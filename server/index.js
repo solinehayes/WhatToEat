@@ -12,6 +12,9 @@ const {
 const {
   archiveCurrentWeekInBackground,
   listArchivedWeeks,
+  listArchivedWeekMeta,
+  listArchivedRecipes,
+  readArchivedRecipe,
 } = require('./archive');
 
 const app = express();
@@ -50,6 +53,30 @@ app.get(
 
 app.get('/api/archive/status', (req, res) => {
   res.json({ archivedWeeks: listArchivedWeeks() });
+});
+
+app.get('/api/archive/weeks', (req, res) => {
+  res.json({ weeks: listArchivedWeekMeta() });
+});
+
+app.get('/api/archive/recipes', (req, res) => {
+  res.json({ recipes: listArchivedRecipes() });
+});
+
+app.get('/api/archive/recipes/:id', (req, res) => {
+  const { id } = req.params;
+  const { week } = req.query;
+  if (!/^[a-f0-9]{24}$/i.test(id)) {
+    return res.status(400).json({ error: 'Invalid recipe id.' });
+  }
+  if (week != null && !/^\d{4}-W\d{2}$/.test(week)) {
+    return res.status(400).json({ error: 'Invalid week.' });
+  }
+  const recipe = readArchivedRecipe(id, week);
+  if (!recipe) {
+    return res.status(404).json({ error: 'Recipe not in the archive.' });
+  }
+  res.json(recipe);
 });
 
 app.get(

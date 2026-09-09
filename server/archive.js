@@ -262,6 +262,116 @@ async function archiveWeek(week, opts = {}) {
   return { week: activeWeek, recipeCount: menu.recipes.length, written, failed };
 }
 
+/* -------------------------------------------------------------------------- */
+/* Reading the archive (for the "saved recipes" page)                          */
+/* -------------------------------------------------------------------------- */
+
+function readJson(file) {
+  return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
+
+/** `[{ week, season, month, weekStart, recipeCount }]`, newest week first. */
+function listArchivedWeekMeta() {
+  return listArchivedWeeks()
+    .map((week) => {
+      const m = readJson(menuPath(week));
+      return {
+        week,
+        season: m.season,
+        month: m.month,
+        weekStart: m.weekStart,
+        recipeCount: m.recipeCount,
+      };
+    })
+    .sort((a, b) => b.week.localeCompare(a.week));
+}
+
+let recipesCache = null; // { key, data }
+
+/**
+ * One entry per (week, course) across the whole archive — enough to render the
+ * grid. Cached until a week's menu.json changes.
+ */
+function listArchivedRecipes() {
+  const weeks = listArchivedWeeks();
+  const key = weeks
+    .map((w) => {
+      try {
+        return `${w}:${fs.statSync(menuPath(w)).mtimeMs}`;
+      } catch {
+        return `${w}:0`;
+      }
+    })
+    .join('|');
+  if (recipesCache && recipesCache.key === key) return recipesCache.data;
+
+  const data = [];
+  for (const week of weeks) {
+    let menu;
+    try {
+      menu = readJson(menuPath(week));
+    } catch {
+      continue;
+    }
+    for (const course of menu.courses || []) {
+      let rec = {};
+      try {
+        rec = readJson(path.join(weekDir(week), 'recipes', `${course.id}.json`));
+      } catch {
+        // partial week / missing file — fall back to the course fields
+      }
+      data.push({
+        week,
+        season: menu.season,
+        month: menu.month,
+        weekStart: menu.weekStart,
+        position: course.position,
+        id: course.id,
+        name: rec.name || course.name,
+        headline: rec.headline || '',
+        slug: rec.slug || course.slug || null,
+        url: rec.url || null,
+        tags: rec.tags || course.tags || [],
+        isVeggie: course.isVeggie,
+        isFish: course.isFish,
+        prepTimeMin: rec.prepTimeMin != null ? rec.prepTimeMin : null,
+        totalTimeMin: rec.totalTimeMin != null ? rec.totalTimeMin : null,
+      });
+    }
+  }
+  data.sort((a, b) => b.week.localeCompare(a.week) || a.position - b.position);
+
+  recipesCache = { key, data };
+  return data;
+}
+
+/**
+ * The full archived recipe for the detail view, merged with its week's
+ * season/date. Searches the given week, or every week (newest first) if none.
+ * Returns null when not archived. `id` / `week` must already be validated.
+ */
+function readArchivedRecipe(id, week) {
+  const candidates = week ? [week] : listArchivedWeeks().slice().reverse();
+  for (const w of candidates) {
+    const file = path.join(weekDir(w), 'recipes', `${id}.json`);
+    if (!fs.existsSync(file)) continue;
+    const recipe = readJson(file);
+    let meta = {};
+    try {
+      meta = readJson(menuPath(w));
+    } catch {
+      // ignore
+    }
+    return {
+      ...recipe,
+      week: w,
+      season: meta.season || null,
+      weekStart: meta.weekStart || null,
+    };
+  }
+  return null;
+}
+
 let running = false;
 
 /**
@@ -288,6 +398,9 @@ module.exports = {
   weekDir,
   isWeekArchived,
   listArchivedWeeks,
+  listArchivedWeekMeta,
+  listArchivedRecipes,
+  readArchivedRecipe,
   isoWeekToMonday,
   seasonOf,
   normalizeRecipe,

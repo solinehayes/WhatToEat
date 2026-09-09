@@ -18,3 +18,22 @@ export function formatWeek(week) {
   const m = /^(\d{4})-W(\d{2})$/.exec(week);
   return m ? `Semaine ${Number(m[2])} · ${m[1]}` : week;
 }
+
+const SEASON_LABEL = {
+  hiver: 'Hiver',
+  printemps: 'Printemps',
+  ete: 'Été',
+  automne: 'Automne',
+};
+
+export function formatSeason(season) {
+  return SEASON_LABEL[season] || season || '';
+}
+
+/** lower-case, accents stripped — for case/accent-insensitive search. */
+export function foldText(str) {
+  return String(str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '');
+}

@@ -4,6 +4,7 @@ import FilterBar from './components/FilterBar.jsx';
 import RecipeGrid from './components/RecipeGrid.jsx';
 import SelectionBar from './components/SelectionBar.jsx';
 import ShoppingList from './components/ShoppingList.jsx';
+import ArchivePage from './components/ArchivePage.jsx';
 
 export default function App() {
   const [week, setWeek] = useState(null);
@@ -19,7 +20,7 @@ export default function App() {
   // recipe id -> number of servings
   const [selections, setSelections] = useState(() => new Map());
 
-  const [view, setView] = useState('menu'); // menu | list
+  const [view, setView] = useState('menu'); // menu | list | archive
   const [listState, setListState] = useState('idle'); // idle | loading | error
   const [shoppingList, setShoppingList] = useState(null);
   const [listError, setListError] = useState(null);
@@ -135,46 +136,77 @@ export default function App() {
   return (
     <div className="app">
       <header className="site-header">
-        <h1>Recettes de la semaine</h1>
-        <p className="tagline">
-          Choisissez vos recettes végétariennes &amp; poisson, ajustez le nombre
-          de portions, puis générez votre liste de courses.
-        </p>
+        <nav className="sitenav">
+          <button
+            type="button"
+            className={view === 'menu' ? 'is-active' : ''}
+            aria-pressed={view === 'menu'}
+            onClick={() => setView('menu')}
+          >
+            Menu de la semaine
+          </button>
+          <button
+            type="button"
+            className={view === 'archive' ? 'is-active' : ''}
+            aria-pressed={view === 'archive'}
+            onClick={() => setView('archive')}
+          >
+            Recettes sauvegardées
+          </button>
+        </nav>
+
+        {view === 'menu' ? (
+          <>
+            <h1>Recettes de la semaine</h1>
+            <p className="tagline">
+              Choisissez vos recettes végétariennes &amp; poisson, ajustez le
+              nombre de portions, puis générez votre liste de courses.
+            </p>
+          </>
+        ) : (
+          <h1>Recettes sauvegardées</h1>
+        )}
       </header>
 
-      {status === 'loading' && (
-        <p className="notice">Chargement du menu HelloFresh…</p>
-      )}
+      {view === 'archive' && <ArchivePage />}
 
-      {status === 'error' && (
-        <div className="notice notice--error">
-          <p>Impossible de charger le menu.</p>
-          <p className="notice__detail">{error}</p>
-        </div>
-      )}
-
-      {status === 'ready' && (
+      {view === 'menu' && (
         <>
-          <FilterBar
-            filter={filter}
-            onChange={setFilter}
-            week={week}
-            count={visibleRecipes.length}
-            archiveState={archiveState}
-          />
-          <RecipeGrid
-            recipes={visibleRecipes}
-            selections={selections}
-            onToggle={toggle}
-            onServings={setServings}
-            minServings={MIN_SERVINGS}
-            maxServings={MAX_SERVINGS}
-          />
-          <SelectionBar
-            selected={selectedRecipes}
-            onClear={clearSelection}
-            onGenerate={generate}
-          />
+          {status === 'loading' && (
+            <p className="notice">Chargement du menu HelloFresh…</p>
+          )}
+
+          {status === 'error' && (
+            <div className="notice notice--error">
+              <p>Impossible de charger le menu.</p>
+              <p className="notice__detail">{error}</p>
+            </div>
+          )}
+
+          {status === 'ready' && (
+            <>
+              <FilterBar
+                filter={filter}
+                onChange={setFilter}
+                week={week}
+                count={visibleRecipes.length}
+                archiveState={archiveState}
+              />
+              <RecipeGrid
+                recipes={visibleRecipes}
+                selections={selections}
+                onToggle={toggle}
+                onServings={setServings}
+                minServings={MIN_SERVINGS}
+                maxServings={MAX_SERVINGS}
+              />
+              <SelectionBar
+                selected={selectedRecipes}
+                onClear={clearSelection}
+                onGenerate={generate}
+              />
+            </>
+          )}
         </>
       )}
     </div>

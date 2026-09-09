@@ -22,6 +22,19 @@ export function getArchiveStatus() {
   return request('/api/archive/status');
 }
 
+export function getArchivedWeeks() {
+  return request('/api/archive/weeks');
+}
+
+export function getArchivedRecipes() {
+  return request('/api/archive/recipes');
+}
+
+export function getArchivedRecipe(id, week) {
+  const q = week ? `?week=${encodeURIComponent(week)}` : '';
+  return request(`/api/archive/recipes/${encodeURIComponent(id)}${q}`);
+}
+
 /** @param {Array<{ id: string, servings: number }>} items */
 export function getShoppingList(items) {
   return request('/api/shopping-list', {

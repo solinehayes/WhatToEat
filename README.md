@@ -45,6 +45,9 @@ Node proxy does it:
 | `GET /api/recipe/:id?servings=N` | Calls `https://www.hellofresh.fr/gw/api/recipes/:id` with that token, picks the `yields == N` quantities (N = 1–6, default 2), and joins them with ingredient names/images. Cached ~6 h. |
 | `POST /api/shopping-list` | `{ items: [{ id, servings }, ...] }` → fetches each recipe at its own serving count and aggregates ingredients by type, summing amounts per unit. Pantry staples are split into their own section. (Legacy `{ ids: [...] }` still works, defaulting to 2 servings.) |
 | `GET /api/archive/status` | `{ archivedWeeks: ["2026-W38", …] }` — which weeks are already saved locally (see **Recipe archive** below). |
+| `GET /api/archive/weeks` | `{ weeks: [{ week, season, month, weekStart, recipeCount }] }` for the saved-recipes page filters. |
+| `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid. Cached until a week is (re-)archived. |
+| `GET /api/archive/recipes/:id?week=<w>` | The full archived recipe (ingredients + steps) for the detail view. `id` must be 24 hex chars; `week` must be `YYYY-Www`. |
 
 Only the **current** week is available — HelloFresh serves just the live week to
 the page, and the old per-week API is discontinued.
@@ -85,6 +88,13 @@ npm run archive -- --week 2026-W38 --concurrency 4
 
 Size: a trimmed recipe is ~4–6 KB, a full week ~0.3 MB, roughly **15–20 MB per
 year**.
+
+### Browsing the archive
+
+The **"Recettes sauvegardées"** tab in the app lists every saved recipe
+(image-free cards, one per week it appeared in) with name search and
+Végétarien+Poisson / season / week filters. Click a card for the ingredients
+(for 2) and steps.
 
 ## Tuning
 
