@@ -1,0 +1,181 @@
+{
+  "id": "6a352f0966e2e6a02a0d2d16",
+  "uuid": "d317ebed-a571-41b8-a0b7-2bf0b5952552",
+  "uniqueRecipeCode": "RFR20743-32",
+  "name": "Tenders de poisson & ravigote pleine de peps",
+  "headline": "avec des frites de courgette au thym",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/tenders-de-poisson-and-ravigote-pleine-de-peps-6a352f0966e2e6a02a0d2d16",
+  "slug": "tenders-de-poisson-and-ravigote-pleine-de-peps",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "extra-vegetables",
+    "high-protein",
+    "family-friendly",
+    "egg-free",
+    "coconut",
+    "air-fryer",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "fish",
+    "mustard",
+    "egg"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb19c6d10cd16eab626",
+      "name": "Sauce ravigote",
+      "type": "ravigote-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). \nCoupez les courgettes en fins bâtonnets de 5 mm de large. Ciselez l’ail."
+    },
+    {
+      "index": 2,
+      "text": "Dans un saladier, mélangez un filet d'huile d'olive avec l’ail et ½ cc de thym séché par personne (selon votre goût). Ajoutez les frites de courgette et la moitié du fromage râpé. Salez, poivrez et mélangez.\nÉtalez les frites de courgette sur une plaque recouverte de papier sulfurisé. Saupoudrez-les du reste de fromage. Enfournez-les 17-25 min, ou jusqu'à ce qu'elles soient fondantes et légèrement colorées."
+    },
+    {
+      "index": 3,
+      "text": "Dans une assiette creuse, versez la farine. Dans une deuxième assiette, mélangez la chapelure panko et 1 cc de thym séché par personne (selon votre goût) avec du sel et du poivre. Dans une dernière assiette, battez l'œuf.\nLorsqu'il reste 7-8 min de cuisson aux courgettes, faites chauffer environ 2 mm d’huile de tournesol dans une poêle à feu moyen-vif."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le lieu en 3 morceaux dans la longueur. Épongez-les avec de l'essuie-tout. Trempez les morceaux de lieu dans la farine, dans l’œuf, puis dans la chapelure jusqu'à ce qu'ils en soient uniformément recouverts.\nFaites-les cuire 3-4 min de chaque côté dans l’huile bien chaude, ou jusqu'à ce qu'ils soient cuits à cœur, puis réservez-les sur de l'essuie-tout. \n\nMAKE IT AIRFRYER : Placez les tenders de lieu dans le panier avec de l'huile d'olive. Faites cuire 12-15 min à 180°C, en secouant à mi-cuisson."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant une pointe de moutarde avec un filet d’huile d’olive et du vinaigre balsamique dans un saladier. Salez et poivrez. \nJuste avant de servir, ajoutez la salade. Mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade et les courgettes dans les assiettes avec les tenders de lieu. \nPrésentez la sauce ravigote à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-04T18:53:34+00:00",
+  "archivedAt": "2026-09-09T21:46:22.833Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f0966e2e6a02a0d2d16?country=FR&locale=fr-FR"
+}

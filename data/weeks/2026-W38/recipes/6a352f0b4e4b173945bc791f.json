@@ -1,0 +1,194 @@
+{
+  "id": "6a352f0b4e4b173945bc791f",
+  "uuid": "38a4a83c-fc57-426a-aa43-ac86e7d025f3",
+  "uniqueRecipeCode": "PFR59046-7",
+  "name": "Tajine de veau aux abricots secs & amandes",
+  "headline": "avec de la semoule, du navet & du persil",
+  "description": "Notre veau est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tajine-de-veau-aux-abricots-secs-and-amandes-6a352f0b4e4b173945bc791f",
+  "slug": "tajine-de-veau-aux-abricots-secs-and-amandes",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "worldwide",
+    "premium-ingredient",
+    "mediterranean",
+    "pork-free",
+    "curries",
+    "source-of-fibre",
+    "spicy",
+    "new"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "gluten",
+    "wheat",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "maycontaintracesofallergens",
+    "traces-of-celery",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-gluten",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Saladier",
+    "Spatule",
+    "Bouilloire"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67eb2f2d04b78afaf8eb4ff4",
+      "name": "Sauté de veau",
+      "type": "diced-veal-loin",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf1daf4af6d531d50a57",
+      "name": "Ras el-hanout",
+      "type": "ras-el-hanout-spice-mix",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbfdf6297bb5beef123",
+      "name": "Morceaux d'abricots secs",
+      "type": "pieces-of-dried-apricots",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer une marmite à feu moyen-vif et faites-y dorer les amandes effilées 1-2 min. Réservez hors de la marmite et conservez celle-ci pour la suite. Épluchez et coupez la carotte en demi-lunes de 5 mm d'épaisseur. Faites de même avec le navet. Ciselez finement l'ail et l'oignon. Râpez le gingembre (ça pique ! Dosez-le selon votre goût). Effeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le veau en dés d'environ 2 cm. \nDans un saladier, mélangez-le avec ½ cc de ras el-hanout par personne, du sel et du poivre.\nFaites chauffer un filet d'huile d'olive dans la marmite des amandes à feu moyen-vif. Faites-y revenir le veau 2-3 min de chaque côté, ou jusqu'à ce qu'il soit bien doré. \nRéservez-le dans une assiette pour l'étape 4."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la marmite à chauffer à feu moyen-vif avec un généreux filet d'huile d'olive. Faites-y revenir l’oignon, la carotte, le navet, l’ail et le gingembre 2-3 min.\nDéglacez avec le vinaigre de vin rouge (ou vinaigre de cidre) en grattant bien les sucs de cuisson avec une spatule. \nAjoutez le miel et 1 cc de ras el-hanout par personne. Remuez quelques secondes."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez la viande et les abricots séchés à la marmite. Couvrez aux ⅓ de la hauteur des ingrédients avec environ 75-100 ml d'eau par personne. Émiettez ¼ cube de bouillon par personne par-dessus.\nFaites mijoter à couvert et à feu moyen 35-45 min, ou jusqu'à ce que les légumes soient légèrement fondants. Salez et poivrez. Remuez de temps à autre. Ôtez le couvercle lorsqu'il reste 10 min de cuisson.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau si la sauce réduit trop."
+    },
+    {
+      "index": 5,
+      "text": "Mettez la quantité indiquée de semoule dans un saladier avec un filet d'huile d'olive.\nVersez 100 ml d'eau bouillante par personne par-dessus, couvrez et laissez reposer jusqu'à ce qu'elle gonfle et ait absorbé toute l'eau. Égrenez-la avec une fourchette, puis assaisonnez-la d'un filet d'huile d'olive, de sel et de poivre."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez la viande, les légumes et leur sauce dans des assiettes creuses.\nSaupoudrez d’amandes effilées et de persil.\nPrésentez la semoule dans un bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-30T15:28:34+00:00",
+  "hellofreshUpdatedAt": "2026-09-03T19:36:27+00:00",
+  "archivedAt": "2026-09-09T21:46:22.787Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f0b4e4b173945bc791f?country=FR&locale=fr-FR"
+}

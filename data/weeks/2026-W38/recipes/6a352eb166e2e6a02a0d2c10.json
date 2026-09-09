@@ -1,0 +1,202 @@
+{
+  "id": "6a352eb166e2e6a02a0d2c10",
+  "uuid": "3838c696-5458-4cfa-a21e-53fe8dc5083e",
+  "uniqueRecipeCode": "RFR20161756-14",
+  "name": "Crumble de poireau, champis & thym",
+  "headline": "garni de pecorino AOP, crème & noix de pécan",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/crumble-de-poireau-champis-and-thym-6a352eb166e2e6a02a0d2c10",
+  "slug": "crumble-de-poireau-champis-and-thym",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "christmas",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "nuts",
+    "pecan_nuts",
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Saladier",
+    "Sauteuse avec couvercle",
+    "Plat à four"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68b56f8464e0f866f5dab86a",
+      "name": "Noix de pécan concassées",
+      "type": "pecan-nut-halves",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123381b4b295e66f0260",
+      "name": "Vinaigre de vin blanc",
+      "type": "vinaigre-de-vin-blanc-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nCiselez finement l'ail et l’oignon. Coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes. Nettoyez les champignons avec un essuie-tout humide, puis coupez-les en petits dés.\nÉpluchez les carottes et taillez-les en dés de 5 mm. Concassez très finement les noix de pécan et réservez-les dans un saladier."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif. Faites-y revenir l’oignon, le poireau, les carottes, les champignons et ½ cc par personne de thym séché (selon votre goût) 4-5 min.\nDéglacez avec, par personne : ½ cs de vinaigre balsamique blanc (ou du vin blanc si vous en avez) et 1 cs d’eau.\nAjoutez l'ail et émiettez le cube de bouillon par-dessus.\nFaites mijoter à couvert 6-8 min à feu moyen."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le beurre froid (voir L'ASTUCE), le pecorino râpé, la farine, la chapelure et ½ cc de thym séché (selon votre goût) par personne au saladier avec les noix de pécan.\nMélangez du bout des doigts 2 min, ou jusqu’à obtenir un mélange sableux dans lequel le beurre est bien incorporé. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Pour réaliser un crumble, privilégiez un beurre bien froid qui se mélangera mieux aux poudres (farine, fromage, etc.)."
+    },
+    {
+      "index": 4,
+      "text": "Badigeonnez un plat à four plus long que haut (20-22 cm de longueur) avec un trait d’huile d’olive.\nAjoutez la crème, la moutarde, du sel et du poivre à la sauteuse. Incorporez 1-2 min.\nVersez ce mélange dans le plat à four. Répartissez le crumble au pecorino par-dessus.\nEnfournez 20-25 min dans la partie haute du four, ou jusqu’à ce qu'il soit doré."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites une vinaigrette avec un filet de vinaigre balsamique noir et d’huile d’olive dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez la salade dans les assiettes.\nDisposez une part de crumble à côté. \n\nL'ASTUCE DU CHEF : Si vous n’êtes pas pressé(e), attendez un peu avant de servir le crumble afin que les parts puissent mieux se tenir."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:23:51+00:00",
+  "hellofreshUpdatedAt": "2026-09-03T11:44:33+00:00",
+  "archivedAt": "2026-09-09T21:46:21.545Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eb166e2e6a02a0d2c10?country=FR&locale=fr-FR"
+}

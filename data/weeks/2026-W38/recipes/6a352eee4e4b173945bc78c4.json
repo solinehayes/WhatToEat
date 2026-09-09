@@ -1,0 +1,172 @@
+{
+  "id": "6a352eee4e4b173945bc78c4",
+  "uuid": "fbc71953-b782-480e-b375-c5ea4c7a1d07",
+  "uniqueRecipeCode": "QFR25171-13",
+  "name": "Lieu poêlé & lentilles curry-coco",
+  "headline": "avec des épinards & des amandes effilées",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-poele-and-lentilles-curry-coco-6a352eee4e4b173945bc78c4",
+  "slug": "lieu-poele-and-lentilles-curry-coco",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "classic-plates",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "fish",
+    "nuts",
+    "almonds",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6a43d9cfd3d3e0dadd36f311",
+      "name": "Lentilles précuites",
+      "type": "pre-cooked-lentils",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude. \nCiselez finement l’ail et l’oignon. \nÉpluchez la carotte et coupez-la en fines demi-lunes.\n\nL'ASTUCE DU CHEF : Plus la découpe de la carotte sera fine, plus elle cuira vite !"
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif. Faites-y revenir l’oignon et la carotte 4-6 min. Ajoutez l'ail, la purée de gingembre et ½ cc de curry par personne (ça pique ! Dosez-les selon votre goût). Remuez 1 min. \nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent. Versez-le ainsi que le bouillon à la sauteuse. \nLaissez mijoter la sauce 4-6 min, ou jusqu'à ce qu'elle ait légèrement épaissi en remuant régulièrement."
+    },
+    {
+      "index": 3,
+      "text": "Épongez le lieu avec de l'essuie-tout, puis salez et poivrez-le généreusement.\nIncorporez une noix de beurre et ½ cc de curry par personne dans une poêle et faites-les fondre à feu moyen. \nAjoutez le lieu et faites-le cuire 1-2 min de chaque côté dans la poêle en l'arrosant du beurre aux épices, ou jusqu'à ce qu'il soit cuit à cœur. \nÉgouttez les lentilles."
+    },
+    {
+      "index": 4,
+      "text": "Après avoir lavé les épinards, déchirez-les au-dessus de la sauteuse contenant la sauce. Mélangez-les bien pour les faire flétrir.\nIncorporez les lentilles et rectifiez l'assaisonnement en sel et en poivre selon votre goût. \nServez les lentilles au curry et ses légumes dans des assiettes creuses. \nServez le lieu par-dessus. \nSaupoudrez d'amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:29:11+00:00",
+  "hellofreshUpdatedAt": "2026-09-06T21:29:41+00:00",
+  "archivedAt": "2026-09-09T21:46:22.429Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eee4e4b173945bc78c4?country=FR&locale=fr-FR"
+}

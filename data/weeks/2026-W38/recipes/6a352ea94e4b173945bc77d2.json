@@ -1,0 +1,162 @@
+{
+  "id": "6a352ea94e4b173945bc77d2",
+  "uuid": "dc06a17e-6201-4fbc-b268-c14a7fc67062",
+  "uniqueRecipeCode": "RFR29804442-68",
+  "name": "Burger de portobello glacé au balsamique",
+  "headline": "avec des oignons caramélisés & de l'aïoli",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/burger-de-portobello-glace-au-balsamique-6a352ea94e4b173945bc77d2",
+  "slug": "burger-de-portobello-glace-au-balsamique",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "veggie",
+    "spicy",
+    "coconut",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "wheat",
+    "gluten",
+    "mustard",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Poêle",
+    "Spatule",
+    "Poêle avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez et coupez les pommes de terre en potatoes de 1½ cm environ. Sur une plaque recouverte de papier sulfurisé, épongez-les avec un essuie-tout et mélangez-les avec ½ cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût), un filet d’huile d’olive, du sel et du poivre. Enfournez-les 25-30 min, ou jusqu'à ce qu'elles soient dorées. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Ôtez le pied des portobellos. Coupez les oignons en demi-lunes.\nDans un bol, mélangez le vinaigre balsamique noir avec le sucre, une pincée de sel et de poivre, 1 cs d'eau par personne et une pincée d'épices à l'italienne.\nLorsqu'il reste 10-15 min de cuisson aux potatoes, faites chauffer un généreux filet d'huile d'olive dans une poêle à feu moyen.\nFaites-y dorer les oignons 8-12 min, ou jusqu'à ce qu'ils soient bien colorés. Veillez à ce qu'il ne brûle pas en remuant régulièrement. Salez, poivrez et réservez-le hors de la poêle."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une autre poêle à feu moyen-vif. Faites-y dorer les portobellos 7-12 min côté creux vers le bas, en les pressant délicatement avec une spatule.\nRetournez-les et garnissez-les de fromage râpé. Retirez la poêle du feu, déglacez avec les ¾ du mélange au vinaigre balsamique noir, couvrez immédiatement et laissez le fromage fondre jusqu’au service."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, ouvrez les pains burger.\nEnfournez-les 2-4 min à côté des potatoes, ou jusqu'à ce qu'ils soient bien chauds et légèrement dorés.\n\nL'ASTUCE DU CHEF : Si vous êtes nombreux à table, utilisez plusieurs plaques de cuisson."
+    },
+    {
+      "index": 5,
+      "text": "Étalez la moitié de l'aïoli sur la base des pains burger.\nAjoutez quelques feuilles de salade et les portobellos, côté creux vers le haut.\nDisposez les oignons caramélisés par-dessus et refermez le burger."
+    },
+    {
+      "index": 6,
+      "text": "Servez les burgers dans les assiettes. Ajoutez les potatoes à côté et servez le reste d'aïoli dans un petit bol pour y tremper les potatoes.\nMélangez la salade avec le reste de sauce au vinaigre balsamique, un petit filet d'huile d'olive et servez-la à côté des burgers."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:22:53+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:02:54+00:00",
+  "archivedAt": "2026-09-09T21:46:21.441Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ea94e4b173945bc77d2?country=FR&locale=fr-FR"
+}

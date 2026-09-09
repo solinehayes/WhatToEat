@@ -1,0 +1,168 @@
+{
+  "id": "6a352ee166e2e6a02a0d2cb2",
+  "uuid": "51ad720d-bbf2-4ab3-8981-e0c4688b156a",
+  "uniqueRecipeCode": "RFF58747-5",
+  "name": "Thoran de poulet, haricots & coco à l'indienne",
+  "headline": "avec du curcuma, du piment & des tomates",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/thoran-de-poulet-haricots-and-coco-a-lindienne-6a352ee166e2e6a02a0d2cb2",
+  "slug": "thoran-de-poulet-haricots-and-coco-a-lindienne",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "spicy",
+    "quick",
+    "healthy",
+    "pan-asian-plates",
+    "pork-free",
+    "curries",
+    "new"
+  ],
+  "allergens": [
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Wok",
+    "Casserole avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfa5b0da19477798632d",
+      "name": "Haricots plats",
+      "type": "runner-beans",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62d",
+      "name": "Noix de coco râpée",
+      "type": "desiccated-coconut",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nPortez une grande casserole d'eau salée à ébullition. Faites-y cuire les haricots plats à couvert 4-5 min. Égouttez et réservez. \nFaites chauffer un wok ou une sauteuse à feu moyen-vif et faites-y dorer la noix de coco râpée 1 min. Réservez hors de la sauteuse et conservez celle-ci. \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Épépinez le piment (ça pique ! Dosez-le selon votre goût). Ciselez finement l’oignon, l’ail et le piment.\nCoupez les tomates en petits dés.\nFaites chauffer un filet d’huile d’olive dans une casserole à feu moyen et faites-y revenir la moitié de l’oignon 2 min.\nAjoutez le riz et le bouillon, puis faites cuire 12-15 min à couvert. Versez éventuellement un peu d’eau si le riz s’assèche trop vite.\nAssaisonnez-le avec une noix de beurre et réservez-le sans couvercle."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile de tournesol dans la sauteuse ou le wok utilisé pour la noix de coco, à feu moyen. \nFaites-y revenir le poulet 4-5 min. \nAjoutez les haricots plats, le reste de l'oignon et faites sauter le tout 3-4 min, ou jusqu'à ce que le poulet soit cuit à cœur.\nAjoutez l’ail, le piment et, par personne : ⅓ sachet de curcuma et ⅓ sachet de gingembre (ça pique ! Dosez-le selon votre goût). Faites revenir 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les tomates, la noix de coco râpée et faites cuire 4 min en remuant régulièrement. Salez et poivrez. \nServez le riz dans des assiettes creuses. \nPrésentez le thoran de poulet à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-30T14:02:43+00:00",
+  "hellofreshUpdatedAt": "2026-09-03T20:58:03+00:00",
+  "archivedAt": "2026-09-09T21:46:22.211Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ee166e2e6a02a0d2cb2?country=FR&locale=fr-FR"
+}

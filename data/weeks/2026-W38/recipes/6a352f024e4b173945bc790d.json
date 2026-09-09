@@ -1,0 +1,141 @@
+{
+  "id": "6a352f024e4b173945bc790d",
+  "uuid": "dbf16a4b-2cc8-4c92-92f9-1ef463bc5fe2",
+  "uniqueRecipeCode": "QFR29804740-21",
+  "name": "La BLT : lardons grillés, tomate & sucrine",
+  "headline": "avec de l'avocat & des croûtons à l'ail",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/la-blt-lardons-grilles-tomate-and-sucrine-6a352f024e4b173945bc790d",
+  "slug": "la-blt-lardons-grilles-tomate-and-sucrine",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "coconut",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Sucrine",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6a43db8ed3d3e0dadd36f34b",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer une poêle à sec et à feu moyen-vif (voir L'ASTUCE).\nFaites-y revenir les lardons 6-8 min, ou jusqu'à ce qu'ils soient dorés, puis réservez-les hors de la poêle.\n\nL'ASTUCE DU CHEF : Utilisez une grande poêle ou deux poêles si vous êtes plus de deux à table, car vous en aurez besoin pour faire les croûtons."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l'ail en deux et écrasez-le avec le plat d'un couteau.\nCoupez le pain en deux dans l'épaisseur, puis en dés de 1-2 cm pour en faire des croûtons. Coupez la sucrine en fines lanières (voir L'ASTUCE).\nCoupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines tranches.\nEffeuillez et ciselez le persil. Coupez les tomates cerises en deux.\n\nL'ASTUCE DU CHEF : Les premières feuilles de votre sucrine peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Faites à nouveau chauffer la poêle des lardons à feu moyen-vif avec un filet d'huile d'olive. Faites-y revenir les dés de pain avec l'ail et ¼ sachet d'origan séché par personne 6-8 min, ou jusqu’à ce que les croûtons soient bien dorés et croustillants.\nÔtez l'ail, salez et poivrez, puis laissez-les refroidir hors du feu."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette en mélangeant, par personne : 2 cs d'huile d'olive et 1 cs de vinaigre balsamique dans un saladier. Salez et poivrez.\nAu moment de servir, ajoutez au saladier : la sucrine, les tomates cerises, la moitié du persil, l'avocat, les croûtons et les lardons. Mélangez délicatement et servez dans les assiettes.\nSaupoudrez du reste de persil et dégustez aussitôt, sans attendre que les croûtons s'imbibent de la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:00+00:00",
+  "hellofreshUpdatedAt": "2026-09-07T20:51:35+00:00",
+  "archivedAt": "2026-09-09T21:46:22.643Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f024e4b173945bc790d?country=FR&locale=fr-FR"
+}

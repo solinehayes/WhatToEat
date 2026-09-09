@@ -1,0 +1,137 @@
+{
+  "id": "6a352ed666e2e6a02a0d2c7f",
+  "uuid": "1ab88fec-c26c-4f2e-a6b5-bc60af9f4007",
+  "uniqueRecipeCode": "QFR42050-12",
+  "name": "Bowl de haricots, lardons & crème de basilic",
+  "headline": "avec des légumes de saison & des pignons",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-haricots-lardons-and-creme-de-basilic-6a352ed666e2e6a02a0d2c7f",
+  "slug": "bowl-de-haricots-lardons-and-creme-de-basilic",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "calorie-smart",
+    "healthy",
+    "extra-vegetables",
+    "dinner-bowls",
+    "mediterranean",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Passoire",
+    "Couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a43900266926770e8ccf381",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986387",
+      "name": "Mélange de haricots",
+      "type": "mixed-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer une poêle à feu vif et faites-y dorer les pignons de pin à sec 1-2 min, ou jusqu'à ce qu'ils soient colorés. Réservez-les hors de la poêle.\nAjoutez les lardons et faites-les revenir 6-8 min, ou jusqu’à ce qu’ils soient dorés. Réservez-les hors de la poêle. Conservez la poêle pour la prochaine étape."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épépinez le poivron et coupez-le ainsi que la courgette en dés de 5 mm d'épaisseur.\nRemettez la poêle avec les sucs de lardons à chauffer à feu moyen-vif et ajoutez la courgette, le poivron ainsi que ⅓ sachet d'origan séché par personne. Faites revenir 6-8 min à couvert, ou jusqu'à ce que les légumes soient tendres.\nPendant ce temps, égouttez les haricots."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les tomates cerises, puis faites cuire 6-8 min supplémentaires. Déglacez avec, par personne : ½ cs de vinaigre balsamique noir et ½ cc de sucre. Salez et poivrez.\nAjoutez les haricots, les lardons et la crème de basilic.\nMélangez 1-2 min pour lier le tout et réchauffer les haricots."
+    },
+    {
+      "index": 4,
+      "text": "Servez les légumes et lardons en sauce dans des assiettes creuses.\nParsemez de pignons de pin."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:26:59+00:00",
+  "hellofreshUpdatedAt": "2026-08-27T20:18:44+00:00",
+  "archivedAt": "2026-09-09T21:46:21.998Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ed666e2e6a02a0d2c7f?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "6a352e9627757fc0a2600755",
+  "uuid": "ea6937d6-cd67-45e6-9d81-ec8e3e425137",
+  "uniqueRecipeCode": "RFR16631737-35",
+  "name": "Porc au caramel vietnamien",
+  "headline": "avec du riz, du gomasio & de la coriandre",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/porc-au-caramel-vietnamien-6a352e9627757fc0a2600755",
+  "slug": "porc-au-caramel-vietnamien",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "worldwide",
+    "spicy",
+    "classic-plates",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Sauteuse",
+    "Passoire",
+    "Poêle",
+    "Spatule"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nEffeuillez et ciselez la coriandre. Ciselez séparément le blanc et le vert de l'oignon nouveau. Râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût). Épluchez la carotte et coupez-la ainsi que le poireau en demi-lunes de 5 mm.\nPréparez le bouillon avec de l'eau chaude et ajoutez-y le gingembre et la sauce soja."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau salée à ébullition.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen et faites-y revenir le blanc de l'oignon nouveau, la carotte et le poireau. Salez et poivrez.\nLaissez cuire 15-20 min en remuant de temps en temps, ou jusqu'à ce que les légumes soient tendres. Ajoutez un filet d'eau à mi-cuisson pour les attendrir et qu'ils n'accrochent pas."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites cuire le riz 12-14 min dans la casserole d'eau bouillante, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le porc en dés de 1-2 cm.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu vif. Faites-y revenir la viande 2-3 min pour la colorer. Réservez-la hors de la poêle.\nBaissez le feu sur moyen, ajoutez le sucre (environ 1 cs par personne) et 15 ml d'eau par personne dans la poêle avec les sucs de cuisson. Faites cuire jusqu'à ce que la sauce épaississe (le sucre doit fondre et devenir marron clair).\n\nL'ASTUCE DU CHEF : Soyez vigilant(e) lors de la cuisson du sucre : il va faire des bulles quelques secondes avant de commencer à caraméliser !"
+    },
+    {
+      "index": 5,
+      "text": "Lorsque le caramel est roux, versez le bouillon en une seule fois par-dessus et mélangez bien avec une spatule pour le dissoudre.\nAjoutez la viande et faites-la cuire à feu moyen-vif 4-6 min, ou jusqu'à ce que la sauce ait réduit et soit nappante (ajoutez un tout petit filet d'eau chaude si elle réduit trop).\n\nL'ASTUCE DU CHEF : Pour nettoyer la poêle utilisée pour faire le caramel, ajoutez de l’eau et portez à ébullition. Le caramel va fondre et il sera simple de nettoyer votre ustensile."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans les assiettes, puis les légumes et le porc au caramel.\nSaupoudrez de coriandre, du vert de l'oignon nouveau et de gomasio (selon votre goût, le gomasio est salé !)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:21:07+00:00",
+  "hellofreshUpdatedAt": "2026-09-02T12:24:16+00:00",
+  "archivedAt": "2026-09-09T21:46:21.258Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352e9627757fc0a2600755?country=FR&locale=fr-FR"
+}

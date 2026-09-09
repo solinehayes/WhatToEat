@@ -1,0 +1,158 @@
+{
+  "id": "6a352eed66e2e6a02a0d2cc0",
+  "uuid": "7e254b5e-42da-4937-a54c-374b6436bdd3",
+  "uniqueRecipeCode": "QFR57807-6",
+  "name": "Ravioli courge-sauge aux lardons & fenouil",
+  "headline": "avec du mascarpone, du persil & du fromage",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/ravioli-courge-sauge-aux-lardons-and-fenouil-6a352eed66e2e6a02a0d2cc0",
+  "slug": "ravioli-courge-sauge-aux-lardons-and-fenouil",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "winter",
+    "pasta-noodles",
+    "mediterranean",
+    "new"
+  ],
+  "allergens": [
+    "egg",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-fish",
+    "traces-of-gluten",
+    "traces-of-molluscs",
+    "traces-of-hazelnuts",
+    "traces-of-celery",
+    "traces-of-nuts",
+    "traces-of-soya",
+    "traces-of-almonds",
+    "traces-of-crustaceans",
+    "traces-of-cashew_nuts",
+    "traces-of-barley"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 3,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfd2af4af6d531d50cf8",
+      "name": "Fenouil moulu",
+      "type": "ground-fennel-seeds",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4c107defeabaeea84f063",
+      "name": "Girasoli courge & sauge",
+      "type": "pumpkin-and-sage-girasoli",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. \nCoupez l’oignon en fines demi-lunes. Ciselez l'ail.\nPesez votre fenouil : il vous faudra environ 100 g par personne pour réaliser cette recette. Coupez-le en quarts, ôtez le cœur dur central et taillez le reste en très fines lanières de 5 mm.\nRéservez éventuellement les fanes (partie verte) pour décorer le plat."
+    },
+    {
+      "index": 2,
+      "text": "Effeuillez et ciselez le persil. \nDans une sauteuse, faites chauffer un petit filet d’huile d’olive à feu moyen-vif. Faites revenir l’oignon, l’ail, le fenouil, les lardons et une pincée de fenouil moulu par personne.\nFaites cuire le tout 7-9 min à feu moyen, ou jusqu'à ce que le fenouil soit fondant et déglacez en fin de cuisson avec un filet de vinaigre de vin blanc (ou de riz)."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les raviolis 3-4 min dans la casserole d'eau bouillante, ou jusqu'à ce qu'ils remontent à la surface.\nRéservez ¼ louche d’eau de cuisson par personne, puis égouttez-les.\nVersez le mascarpone, une noisette de beurre, l'eau des ravioli et la moitié du persil à la poêle, puis ajoutez les raviolis. Mélangez bien, salez et poivrez"
+    },
+    {
+      "index": 4,
+      "text": "Servez les raviolis dans des assiettes. \nDécorez avec les fanes de fenouil et le persil restant."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-30T10:12:25+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:02:59+00:00",
+  "archivedAt": "2026-09-09T21:46:22.342Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eed66e2e6a02a0d2cc0?country=FR&locale=fr-FR"
+}

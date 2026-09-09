@@ -1,0 +1,169 @@
+{
+  "id": "6a352eb466e2e6a02a0d2c1d",
+  "uuid": "a6b60c39-2045-4474-b85a-240d36821b3c",
+  "uniqueRecipeCode": "QFR59371-6",
+  "name": "Ravioli courge-sauge & pesto de chou kale",
+  "headline": "avec du grana padano, des champis & des noix",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/ravioli-courge-sauge-and-pesto-de-chou-kale-6a352eb466e2e6a02a0d2c1d",
+  "slug": "ravioli-courge-sauge-and-pesto-de-chou-kale",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "quick",
+    "healthy",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "new"
+  ],
+  "allergens": [
+    "egg",
+    "wheat",
+    "gluten",
+    "milk",
+    "nuts",
+    "walnuts",
+    "traces-of-pistachio",
+    "traces-of-mustard",
+    "traces-of-walnuts",
+    "traces-of-fish",
+    "traces-of-gluten",
+    "traces-of-molluscs",
+    "traces-of-hazelnuts",
+    "traces-of-celery",
+    "traces-of-nuts",
+    "traces-of-soya",
+    "traces-of-almonds",
+    "traces-of-crustaceans",
+    "traces-of-cashew_nuts",
+    "traces-of-barley",
+    "maycontaintracesofallergens",
+    "traces-of-brazil_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-macadamia"
+  ],
+  "utensils": [
+    "Casserole",
+    "Écumoire",
+    "Râpe",
+    "Mixeur plongeant",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6992da74947f254b5171af86",
+      "name": "Chou kale",
+      "type": "black-kale",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69d4c107defeabaeea84f063",
+      "name": "Girasoli courge & sauge",
+      "type": "pumpkin-and-sage-girasoli",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f65266b1eaecd2e312215",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nRetirez la base dure du chou kale, puis prélevez-en les feuilles.\nFaites blanchir le chou kale 3 min dans la casserole.\nSortez le chou kale avec un écumoire et transférez-le dans un récipient à bords hauts, en gardant la casserole sur le feu pour les pâtes."
+    },
+    {
+      "index": 2,
+      "text": "Nettoyez les champignons avec un essuie-tout humide, puis coupez-les en quartiers.\nCoupez l'oignon en fines demi-lunes. Ciselez l'ail.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez le citron en quartiers.\nAjoutez au récipient contenant le chou la moitié de l'ail, la crème de basilic, les noix, ¾ du fromage râpé, le jus de ¼ citron par personne, et une pincée de zeste.\nArrosez d'un généreux filet d'huile d'olive, du sel et du poivre, puis mixez au mixeur plongeant jusqu'à l'obtention d'un pesto crémeux et homogène."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande sauteuse à feu moyen-vif. \nFaites-y revenir les champignons et l'oignon 5-6 min, ou jusqu'à ce qu'ils soient dorés. \nAjoutez l'ail, du sel et du poivre, puis déglacez avec 1 cc de vinaigre balsamique noir par personne. Poursuivez la cuisson 1-2 min, en remuant.\nPendant ce temps, faites cuire les ravioli dans l'eau bouillante 3-4 min, ou jusqu'à ce qu'ils remontent à la surface."
+    },
+    {
+      "index": 4,
+      "text": "Transférez les ravioli dans la sauteuse avec l'écumoire et gardez l'eau de cuisson.\nAjoutez le pesto de chou, puis mélangez délicatement. Versez 1-2 cs d'eau de cuisson pour allonger la sauce si nécessaire. Salez et poivrez.\nServez les ravioli dans des assiettes. \nSoupoudrez du reste de fromage râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T13:54:23+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:02:55+00:00",
+  "archivedAt": "2026-09-09T21:46:21.549Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eb466e2e6a02a0d2c1d?country=FR&locale=fr-FR"
+}

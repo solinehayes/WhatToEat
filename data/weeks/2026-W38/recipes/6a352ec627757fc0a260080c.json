@@ -1,0 +1,135 @@
+{
+  "id": "6a352ec627757fc0a260080c",
+  "uuid": "b319926f-18de-4b6a-b5d0-454babaae500",
+  "uniqueRecipeCode": "QFR22094-23",
+  "name": "La Mexico Rapido : tomates, avocat & chorizo",
+  "headline": "garnie de fromage frais, haricots & citron",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/la-mexico-rapido-tomates-avocat-and-chorizo-6a352ec627757fc0a260080c",
+  "slug": "la-mexico-rapido-tomates-avocat-and-chorizo",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "spicy",
+    "super-quick",
+    "worldwide",
+    "coconut",
+    "dinner-bowls",
+    "latin-american-faves",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Poêle",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Sucrine",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986387",
+      "name": "Mélange de haricots",
+      "type": "mixed-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer une poêle à sec et à feu moyen-vif. Faites-y dorer le chorizo 2-4 min avec ½ cc d'épices mexicaines par personne (ça pique ! Dosez-les selon votre goût).\nCoupez le feu et déglacez en versant 1 cc de vinaigre balsamique noir par personne. Mélangez et laissez refroidir dans la poêle."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en dés.\nCoupez grossièrement la sucrine en lanières (voir L'ASTUCE) et les tomates cerises en deux. \nCoupez le citron en quartiers. Émiettez le fromage à la grecque.\nÉgouttez le mélange de haricots et rincez-les légèrement. \n\n L‘ASTUCE DU CHEF : Les premières feuilles de votre sucrine peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Faites une vinaigrette en mélangeant un filet d'huile d'olive avec, par personne : ½ cc d'épices mexicaines, le jus de ¼ citron (selon votre goût), du sel et du poivre dans un saladier.\nAu moment de servir, ajoutez les haricots, les tomates cerises, les dés d'avocat et la sucrine. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans des assiettes creuses. \nParsemez de dés de chorizo et de fromage à la grecque. Servez avec le citron s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:25:09+00:00",
+  "hellofreshUpdatedAt": "2026-08-13T07:49:49+00:00",
+  "archivedAt": "2026-09-09T21:46:21.767Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ec627757fc0a260080c?country=FR&locale=fr-FR"
+}

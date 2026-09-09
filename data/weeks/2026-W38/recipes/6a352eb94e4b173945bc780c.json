@@ -1,0 +1,186 @@
+{
+  "id": "6a352eb94e4b173945bc780c",
+  "uuid": "19c53db2-611b-4b39-897a-ace19bcca6c2",
+  "uniqueRecipeCode": "RFR17533-23",
+  "name": "Poulet façon chich taouk, labneh & fenouil",
+  "headline": "avec un boulgour pilaf & de la menthe",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-facon-chich-taouk-labneh-and-fenouil-6a352eb94e4b173945bc780c",
+  "slug": "poulet-facon-chich-taouk-labneh-and-fenouil",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "healthy",
+    "high-protein",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-oats",
+    "traces-of-khorasan"
+  ],
+  "utensils": [
+    "Râpe",
+    "Bol",
+    "Sauteuse",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "687994e07299475a5b05753a",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nCoupez les dés de poulet en plus petits dés si nécessaire. Ciselez finement l'ail.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Dans un bol, mélangez l'ail, ⅓ du labneh et, par personne : le jus de ¼ citron et 1 cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût).\nAjoutez les dés de poulet et mélangez. Faites-les mariner une dizaine de min.\n\nL'ASTUCE DU CHEF : Pour une viande plus savoureuse, préparez la marinade le matin. Ajoutez-y le poulet, mélangez et conservez le tout au réfrigérateur."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le fenouil en deux, puis en quartiers (retirez-en la partie dure) et en petit dés de 5 mm. Réservez éventuellement les fanes pour décorer le plat final.\nCiselez finement l'oignon.\nEffeuillez les herbes et ciselez-les (vous pouvez garder quelques feuilles pour la décoration)."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir l'oignon, le fenouil, et, par personne : ¼ sachet de curcuma et 1 cc d'épices du Moyen-Orient 8-10 min, ou jusqu'à ce que le fenouil soit presque fondant.\nAjoutez le boulgour et déglacez avec 1 cc de vinaigre balsamique blanc (ou de riz) par personne. Versez le bouillon, portez à ébullition puis faites cuire 15-20 min à feu moyen, ou jusqu’à ce que le boulgour soit cuit. Ajoutez de l'eau et prolongez la cuisson si nécessaire."
+    },
+    {
+      "index": 5,
+      "text": "Faites fondre une noix de beurre dans une grande poêle à feu moyen-vif, ajoutez-y le reste des épices du Moyen-Orient et faites revenir le tout 1-2 min. Réservez le beurre aux épices dans un petit bol. \nFaites chauffer un filet d'huile d'olive dans la même poêle à feu moyen-vif. Faites-y dorer le poulet de tous les côtés 5-6 min, ou jusqu'à ce qu'il soit cuit à cœur, salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Dans un petit bol, mélangez le reste de labneh, les herbes ciselées, une pincée de zeste de citron (selon votre goût), un petit filet d'huile d'olive, du sel et poivre\nServez le boulgour dans des assiettes creuses et disposez le poulet par-dessus.\nParsemez de fanes de fenouil et d'herbes si vous en avez gardé et arrosez de labneh et de beurre d'épices. Mélangez le tout avant de déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:24:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T06:18:21+00:00",
+  "archivedAt": "2026-09-09T21:46:21.644Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eb94e4b173945bc780c?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,182 @@
+{
+  "id": "6a352ee827757fc0a260086b",
+  "uuid": "b02b28ab-45f2-4d67-91db-51c5365ef411",
+  "uniqueRecipeCode": "RFR59152-19",
+  "name": "Lasagne vertes de Cyril Lignac",
+  "headline": "avec du parmesan AOP & des épinards",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/lasagne-vertes-de-cyril-lignac-6a352ee827757fc0a260086b",
+  "slug": "lasagne-vertes-de-cyril-lignac",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "wheat",
+    "gluten",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Saladier",
+    "Passoire",
+    "Papier sulfurisé",
+    "Papier aluminium"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad9c6d10cd16eab61e",
+      "name": "Ricotta",
+      "type": "ricotta-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69411c91351bdfaa40d7f5ae",
+      "name": "Feuilles de lasagne fraîches",
+      "type": "lasagna-sheets",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190 °C chaleur tournante).\nPortez une casserole d'eau salée à ébullition. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nCiselez l'ail.\nLavez les épinards et effeuillez le persil. \nRâpez le parmesan."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les épinards et le persil 2-3 min dans l'eau bouillante, puis rincez-les sous l'eau froide et égouttez-les en les pressant bien avec votre main. \nHachez finement les épinards et le persil.\nPlacez-les dans un saladier avec la ricotta. Ajoutez la crème de basilic, la moitié de l'ail et, par personne : une pincée de zestes de citron, le jus de ¼ citron, du sel et du poivre. Mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Dans une casserole, faites chauffer 25 g de beurre par personne avec le reste d'ail à feu moyen, puis ajoutez 25 g de farine par personne. Faites cuire la farine 2-3 min en remuant.\nRéduisez le feu et ajoutez ⅓ du lait. Remuez constamment au fouet. Lorsqu'il est entièrement absorbé, répétez l’opération avec le reste du lait. Augmentez le feu, laissez frémir 3-4 min, ou jusqu'à ce que la sauce épaississe.\nIncorporez le parmesan."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les feuilles de lasagne en deux dans la longueur. \nHuilez un moule à cake avec de l'huile, puis placez du papier sulfurisé dans le moule.\nVersez une couche fine de béchamel, répartissez un peu de farce aux épinards, puis de la mozzarella râpée. Couvrez d'une feuille de lasagne et répétez l'opération jusqu'en haut du moule. \nFinissez par une couche de béchamel et saupoudrez du reste de mozzarella râpée."
+    },
+    {
+      "index": 5,
+      "text": "Recouvrez d’aluminium pour éviter que la lasagne ne colore trop et enfournez 30 min. \nRetirez l’aluminium et poursuivez la cuisson 10 min dans la partie haute du four, ou jusqu’à ce que le fromage soit gratiné.\nPendant ce temps, faites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre balsamique dans un saladier. Juste avant de servir, ajoutez la salade. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Sortez les lasagne du moule à cake et coupez-les en parts.\nServez-les dans les assiettes avec la salade à côté.\n\nL'ASTUCE DU CHEF : Si vous n’êtes pas pressé(e), laissez les lasagne reposer 10 min. Le tout sera ainsi moins liquide et il sera plus facile de couper les parts."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-22T15:52:13+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T19:16:21+00:00",
+  "archivedAt": "2026-09-09T21:46:22.210Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ee827757fc0a260086b?country=FR&locale=fr-FR"
+}

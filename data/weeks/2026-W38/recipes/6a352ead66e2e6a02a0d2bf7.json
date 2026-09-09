@@ -1,0 +1,165 @@
+{
+  "id": "6a352ead66e2e6a02a0d2bf7",
+  "uuid": "c2e7baf2-a93a-40b4-9dcf-e61a2d8bafc0",
+  "uniqueRecipeCode": "RFR50095-7",
+  "name": "Casarecce al pomodoro & burrata cremosa",
+  "headline": "garnies de tomates cerises & crème de basilic",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/casarecce-al-pomodoro-and-burrata-cremosa-6a352ead66e2e6a02a0d2bf7",
+  "slug": "casarecce-al-pomodoro-and-burrata-cremosa",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick-pasta",
+    "spicy",
+    "veggie",
+    "family-friendly",
+    "coconut",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "64073bcedf6297bb5beef139",
+      "name": "Casarecce",
+      "type": "casarecce",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez la burrata du réfrigérateur.\nCiselez finement l'oignon et l’ail.\nCoupez 125 g de tomates cerises par personne en deux."
+    },
+    {
+      "index": 2,
+      "text": "Portez une grande quantité d'eau salée à ébullition dans une casserole pour les pâtes et émiettez ¼ cube de bouillon de légumes par personne au-dessus.\nFaites-y cuire les casarecce 7-9 min, puis égouttez-les en prenant soin de réserver ¼ louche d'eau de cuisson par personne.\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes contient de l'amidon et donnera du corps à la sauce. Prolongez un peu la cuisson si la sauce devient trop liquide."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu vif. Faites-y revenir les ¾ des tomates cerises (voir L'ASTUCE), l'ail et l'oignon en remuant souvent.\nAjoutez, par personne : ⅓ sachet de concentré de tomates, ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) et 1 cc de sucre. Laissez cuire doucement 6-7 min à feu moyen, en remuant régulièrement.\nCoupez la burrata en deux.\n\nL'ASTUCE DU CHEF : Gardez quelques tomates fraîches pour le dressage."
+    },
+    {
+      "index": 4,
+      "text": "Une fois que le mélange dans la sauteuse a pris une couleur rouge foncé, versez la crème et l'eau des pâtes réservée. \nSalez, poivrez et mélangez bien."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les pâtes égouttées, ajoutez-les aussitôt à la sauce dans la sauteuse.\nMélangez jusqu’à obtenir une consistance soyeuse."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes dans des assiettes creuses. Placez ½ burrata par personne et le reste des tomates cerises par-dessus.\nSalez et poivrez selon votre goût, puis garnissez de la crème de basilic. Mélangez le tout avant de déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:23:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T05:45:37+00:00",
+  "archivedAt": "2026-09-09T21:46:21.445Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ead66e2e6a02a0d2bf7?country=FR&locale=fr-FR"
+}

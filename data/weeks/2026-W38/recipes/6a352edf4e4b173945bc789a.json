@@ -1,0 +1,147 @@
+{
+  "id": "6a352edf4e4b173945bc789a",
+  "uuid": "773ba773-d660-4778-9724-b591104f24c1",
+  "uniqueRecipeCode": "RFR57075-8",
+  "name": "MVP de la saison : filet mignon de porc au thym",
+  "headline": "avec des légumes rôtis",
+  "description": "Allez les Bleues ! À l'occasion de la Coupe du Monde féminine de basketball à Berlin, votre menu passe en mode supporter avec une sélection de recettes Cocorico à souhait. Ce soir : un dîner bleu-blanc-rouge pour supporter l'Équipe de France féminine jusque dans l'assiette.",
+  "url": "https://www.hellofresh.fr/recipes/mvp-de-la-saison-filet-mignon-de-porc-au-thym-6a352edf4e4b173945bc789a",
+  "slug": "mvp-de-la-saison-filet-mignon-de-porc-au-thym",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeeb0da194777986421",
+      "name": "Haricots verts",
+      "type": "green-beans",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51235a0a0603e5708dcc8",
+      "name": "Cube de bouillon de bœuf",
+      "type": "cube-de-bouillon-de-boeuf-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nPréparez 150 ml de bouillon avec ¼ cube de bouillon par personne et de l'eau chaude. \nÉpluchez les pommes de terre. Coupez-les en dés de 1-2 cm.\nÉqueutez les haricots verts en les alignant et en coupant leurs extrémités au couteau\nCiselez finement l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez séparément les pommes de terre et les haricots verts avec un filet d’huile d’olive. Salez et poivrez.\nAjoutez également la gousse d'ail entière sur la plaque et enfournez 20-25 min, ou jusqu’à ce que les pommes de terre soient dorées et fondantes à cœur et les haricots colorés.\n\nL'ASTUCE DU CHEF : Si les haricots sont cuits avant les pommes de terre, retirez-les de la plaque et poursuivez la cuisson des pommes de terre."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, séchez le filet mignon de porc avec un essuie-tout, puis salez et poivrez.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen.\nFaites-y dorer le filet mignon sur tous les côtés 5-6 min en le retournant régulièrement. Retirez-le de la poêle et réservez-le pour l'étape suivante.\nConservez les sucs de cuisson dans la poêle pour l'étape 5."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez un petit filet d'eau et, par personne : ½ cc de miel et ½ cc de thym séché. \nBadigeonnez le filet mignon avec ce mélange.\nLorsqu'il reste 7-8 min de cuisson pour les légumes, placez le filet mignon sur la plaque, pour terminer la cuisson de tous les éléments ensemble, ou jusqu'à ce que le porc soit cuit au cœur."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle avec les sucs de cuisson à feu moyen. Faites-y revenir l’oignon et ½ cc de thym séché par personne 5-6 min.\nVersez-y le bouillon. Laissez réduire la sauce 6-10 min à feu moyen, ou jusqu'à ce qu'elle épaississe légèrement.\nAjoutez la crème et laissez réduire 2-3 min de plus."
+    },
+    {
+      "index": 6,
+      "text": "Une fois les légumes cuits, écrasez la gousse d'ail afin d'en faire sortir la pulpe, puis enlevez sa peau. Écrasez-le avec une fourchette et mélangez-le aux haricots. Coupez le filet mignon en tranches. \nDans des assiettes, placez le filet mignon d'un côté et les pommes de terre et haricots verts rôtis de l'autre. Versez la sauce sur la viande."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:27:37+00:00",
+  "hellofreshUpdatedAt": "2026-08-28T16:06:50+00:00",
+  "archivedAt": "2026-09-09T21:46:22.109Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352edf4e4b173945bc789a?country=FR&locale=fr-FR"
+}

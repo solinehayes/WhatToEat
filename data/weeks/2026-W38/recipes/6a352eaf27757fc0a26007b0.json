@@ -1,0 +1,143 @@
+{
+  "id": "6a352eaf27757fc0a26007b0",
+  "uuid": "4bf6c465-94b5-41d7-a505-af15fd493e67",
+  "uniqueRecipeCode": "QFR59319-5",
+  "name": "La Grecque : tomates cerises, olives & pita",
+  "headline": "avec du fromage à la grecque et de l'origan",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/la-grecque-tomates-cerises-olives-and-pita-6a352eaf27757fc0a26007b0",
+  "slug": "la-grecque-tomates-cerises-olives-and-pita",
+  "cuisines": [
+    "Grecque"
+  ],
+  "tags": [
+    "veggie",
+    "super-quick",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "new"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-wheat",
+    "traces-of-gluten",
+    "traces-of-spelt",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Plaque de cuisson",
+    "Passoire",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6a5768a93cd318353e2a5f30",
+      "name": "Pain pita",
+      "type": "pita-bread",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Sucrine",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a4cb24f746dd895cd0b3a63",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\n Si vous n'avez pas de grille-pain, préchauffez le four à 180°C (160°C chaleur tournante). Enfournez les pitas 4-6 min sur une plaque de cuisson ou toastez-les au grille-pain."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement ½ oignon par personne.\nMettez l'oignon à tremper quelques min dans un bol d'eau froide ou glacée pour atténuer le goût de l'oignon cru (n'en mettez pas dans la salade si vous ne l'aimez pas cru), puis égouttez-le.\nCoupez les tomates cerises en deux et le concombre en fines demi-lunes.\nCoupez la sucrine en fines lanières.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre sucrine peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Faites une vinaigrette en mélangeant le vinaigre de vin avec un généreux filet d'huile d'olive, l'origan séché, du sel et du poivre dans un saladier.\nÉgouttez les olives et rincez-les sous l'eau froide.\nAu moment de servir, mélangez la vinaigrette avec les tomates, le concombre, la sucrine, les olives et l'oignon cru (selon votre goût).\n\nL'ASTUCE DU CHEF : Vous pouvez également couper les olives en morceaux si vous préférez."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans des assiettes creuses.\nÉmiettez le fromage à la grecque par-dessus.\nServez avec les pain pita."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:23:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-05T08:00:14+00:00",
+  "archivedAt": "2026-09-09T21:46:21.539Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eaf27757fc0a26007b0?country=FR&locale=fr-FR"
+}

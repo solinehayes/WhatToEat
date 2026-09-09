@@ -1,0 +1,141 @@
+{
+  "id": "6a352e9c4e4b173945bc779f",
+  "uuid": "c9f47e05-6e6f-4072-9bdd-697047c73b70",
+  "uniqueRecipeCode": "RFR29804205-10",
+  "name": "Saucisse de Toulouse sauce au thym & oignon",
+  "headline": "avec des légumes rôtis & une salade",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/saucisse-de-toulouse-sauce-au-thym-and-oignon-6a352e9c4e4b173945bc779f",
+  "slug": "saucisse-de-toulouse-sauce-au-thym-and-oignon",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Essuie-tout",
+    "Poêle avec couvercle",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez les pommes de terre en bâtonnets de 1 cm de largeur.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive, du sel et du poivre. Enfournez-les 8-10 min (vous poursuivrez la cuisson plus tard)."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poivron en lanières.\nSortez la plaque du four et ajoutez-y les lanières de poivron (voir L'ASTUCE). Arrosez d'huile d'olive, de sel et de poivre. Répartissez-les bien afin qu'ils ne se chevauchent pas. Enfournez le tout 20-25 min. Remuez à mi-cuisson.\nCoupez l'oignon en fines demi-lunes.\n\nL'ASTUCE DU CHEF : Utilisez une deuxième plaque si vous êtes plus de 2 à table !"
+    },
+    {
+      "index": 3,
+      "text": "Dans une poêle, faites chauffer un filet d’huile d’olive à feu moyen-vif. Faites-y revenir les saucisses sur toutes les faces 5-7 min.\nAjoutez l'oignon et poursuivez la cuisson 2-3 min, ou jusqu’à ce qu'il commence à dorer.\nVersez un filet d'eau, couvrez et poursuivez la cuisson 8-10 min à feu moyen. Remuez de temps en temps.\n\nL'ASTUCE DU CHEF : Ajoutez un peu plus d'eau si les oignons ne sont pas encore cuits et commencent à accrocher."
+    },
+    {
+      "index": 4,
+      "text": "Pendant que la viande cuit, faites une vinaigrette dans un saladier en mélangeant un filet d'huile d'olive avec une pointe de moutarde et de vinaigre balsamique. Salez et poivrez.\nJuste avant de servir, ajoutez la salade. Mélangez bien."
+    },
+    {
+      "index": 5,
+      "text": "Incorporez la crème et ⅓ sachet de thym séché par personne à la poêle avec la saucisse.\nRemuez et faites chauffer 1-2 min. Réservez hors du feu lorsque la sauce devient nappante.\nÀ la fin de la cuisson, les saucisses doivent être colorées à l’extérieur et ne plus être rosées à cœur. Salez et poivrez la sauce selon votre goût."
+    },
+    {
+      "index": 6,
+      "text": "Servez les saucisses et leur sauce dans les assiettes.\nPlacez les légumes rôtis et la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:21:28+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T06:55:02+00:00",
+  "archivedAt": "2026-09-09T21:46:21.348Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352e9c4e4b173945bc779f?country=FR&locale=fr-FR"
+}

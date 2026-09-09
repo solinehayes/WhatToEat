@@ -1,0 +1,168 @@
+{
+  "id": "6a352f004e4b173945bc7903",
+  "uuid": "660a4760-ffb5-48e2-a2fc-db1a07dd0e14",
+  "uniqueRecipeCode": "QFR29804002-17",
+  "name": "Poulet à l'orientale, boulgour & houmous",
+  "headline": "avec des tomates citronnées & des amandes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-a-lorientale-boulgour-and-houmous-6a352f004e4b173945bc7903",
+  "slug": "poulet-a-lorientale-boulgour-and-houmous",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "calorie-smart",
+    "extra-vegetables",
+    "healthy",
+    "high-protein",
+    "quick",
+    "spicy",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "peanuts",
+    "sesame",
+    "mustard",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Passoire",
+    "Poêle",
+    "Saladier",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa0f908d83fec55e3cd27d5",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69f9baedb066be2fe1b53723",
+      "name": "Houmous",
+      "type": "hummus",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le boulgour avec le cube de bouillon 12-15 min, puis égouttez-le et réservez-le. Égrainez-le avec une fourchette. \nEn attendant, coupez l’oignon en fines demi-lunes. Épluchez et taillez la carotte en rubans avec un éplucheur (ou râpez-la).\nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers ainsi que les tomates."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poulet en fines lanières. Faites chauffer une poêle à feu moyen-vif.\nFaites-y revenir l’oignon, le poulet, 1 cc de mélange d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne, du sel et du poivre 3-4 min de chaque côté, ou jusqu’à ce que la chair du poulet soit opaque et cuite à cœur. Salez et poivrez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant que le poulet cuit, préparez une vinaigrette en mélangeant les zestes de citron, un filet d’huile d’olive et, par personne : quelques gouttes de jus de citron et ½ cc d’épices du Moyen-Orient dans un saladier. Salez et poivrez.\nHachez grossièrement les amandes.\nDans un petit bol, assaisonnez l'houmous avec une pincée d'épices du Moyen-Orient, quelques gouttes de jus de citron et un filet d'huile d'olive. Salez et poivrez, mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Juste avant de servir, ajoutez le boulgour, la salade, les tomates et la carotte au saladier. Salez, poivrez et mélangez délicatement.  \nServez la salade dans les assiettes et saupoudrez-la d’amandes.\nPrésentez le poulet et le houmous à côté avec ¼ citron s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:30:29+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T06:14:04+00:00",
+  "archivedAt": "2026-09-09T21:46:22.658Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f004e4b173945bc7903?country=FR&locale=fr-FR"
+}

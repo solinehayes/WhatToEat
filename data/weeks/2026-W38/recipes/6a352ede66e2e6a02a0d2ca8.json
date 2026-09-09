@@ -1,0 +1,139 @@
+{
+  "id": "6a352ede66e2e6a02a0d2ca8",
+  "uuid": "b00c052f-2340-4e4d-bfd6-658930743d5d",
+  "uniqueRecipeCode": "RFR56595-6",
+  "name": "Alley-oop entre le canard & la sauce à l’orange",
+  "headline": "avec une gremolata & des carottes glacées",
+  "description": "Allez les Bleues ! À l'occasion de la Coupe du Monde féminine de basketball à Berlin, votre menu passe en mode supporter avec une sélection de recettes Cocorico à souhait. Ce soir : un dîner bleu-blanc-rouge pour supporter l'Équipe de France féminine jusque dans l'assiette.",
+  "url": "https://www.hellofresh.fr/recipes/alley-oop-entre-le-canard-and-la-sauce-a-lorange-6a352ede66e2e6a02a0d2ca8",
+  "slug": "alley-oop-entre-le-canard-and-la-sauce-a-lorange",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "new"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Poêle",
+    "Éplucheur",
+    "Passoire",
+    "Râpe",
+    "Presse-purée",
+    "Casserole avec couvercle",
+    "Bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfa4b0da19477798632c",
+      "name": "Persil plat et ciboulette",
+      "type": "flat-leaf-parsley-and-fresh-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf83b9d07cd5d38d7aee",
+      "name": "Filet de canard",
+      "type": "duck-breast",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nÉpluchez et coupez la carotte en 4 bâtonnets.\nDans une poêle, disposez-les sans qu’ils ne se chevauchent. Versez de l'eau par-dessus pour arriver à 2 mm de hauteur. \nAjoutez 1 cs de beurre et ½ cc de miel par personne. Salez et couvrez, puis faites cuire 15-20 min à feu moyen. Vérifiez de temps en temps s’il reste bien un fond d’eau.   \n\nL'ASTUCE DU CHEF : Contrôlez la cuisson avec la pointe d'un couteau : celle-ci doit s'enfoncer facilement dans les carottes."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et coupez les pommes de terre en dés de taille égale. Mettez-les dans une casserole avec du sel et versez de l’eau à hauteur. \nPortez à ébullition et faites cuire 15-17 min. Contrôlez la cuisson avec la pointe d’un couteau. Réservez un peu d’eau de cuisson, puis égouttez. \nRâpez le parmesan. \nÉcrasez les pommes de terre avec un presse-purée. Ajoutez 1 cs de beurre par personne, un peu d’eau de cuisson ainsi que le parmesan râpé. Salez, poivrez et mélangez, puis couvrez jusqu’au service."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien l'orange, puis prélevez-en le zeste de ¼ orange par personne avec une râpe fine. \nCiselez finement l'oignon, la ciboulette et le persil séparément. \nDans un bol, mélangez le persil et les zestes d’orange pour faire la gremolata."
+    },
+    {
+      "index": 4,
+      "text": "Incisez la peau des filets de canard en croisillons, puis salez et poivrez-les. \nFaites chauffer une poêle à sec à feu moyen. Une fois chaude, faites-y cuire les filets de canard 6 min côté peau, puis 5-6 min sur chaque face. Vérifiez la cuisson à cœur (selon votre goût). Le canard sera bien cuit.\nRéservez-les dans une assiette recourverte d’aluminium hors de la poêle."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle à feu moyen-doux avec les sucs de cuisson. Faites-y revenir l’oignon 3-4 min. \nAjoutez, par personne, le jus de ½ orange et ½ cc de miel. Faites revenir le tout 1 min à feu moyen, ou jusqu’à ce que la sauce épaississe et devienne nappante. Salez et poivrez puis, servez aussitôt sur la viande."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans les assiettes. Saupoudrez-la de ciboulette. \nDisposez quelques carottes glacées à côté puis le filet de canard. Versez la sauce par-dessus et saupoudrez de gremolata."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:27:37+00:00",
+  "hellofreshUpdatedAt": "2026-08-17T08:58:29+00:00",
+  "archivedAt": "2026-09-09T21:46:22.104Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ede66e2e6a02a0d2ca8?country=FR&locale=fr-FR"
+}

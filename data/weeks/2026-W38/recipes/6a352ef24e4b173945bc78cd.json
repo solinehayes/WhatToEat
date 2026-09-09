@@ -1,0 +1,164 @@
+{
+  "id": "6a352ef24e4b173945bc78cd",
+  "uuid": "b7b94906-1e7c-4b65-9750-7a4c63386698",
+  "uniqueRecipeCode": "RFR29803973-7",
+  "name": "La quasi Fattoush : quinoa & tomates côtelées",
+  "headline": "avec une vinaigrette à la mélasse de grenade",
+  "description": "Nouvel ingrédient dans votre Box ! Découvrez la mélasse de grenade, une préparation de couleur pourpre obtenue par réduction du jus de grenade. Son goût, à la fois sucré, acidulé et légèrement amer, vient sublimer vos salades, marinades ou desserts.",
+  "url": "https://www.hellofresh.fr/recipes/la-quasi-fattoush-quinoa-and-tomates-cotelees-6a352ef24e4b173945bc78cd",
+  "slug": "la-quasi-fattoush-quinoa-and-tomates-cotelees",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "quick",
+    "healthy",
+    "extra-vegetables",
+    "veggie",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "new"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfedb0da19477798641d",
+      "name": "Quinoa",
+      "type": "quinoa",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "69e1ecf5fe534c766c44bb33",
+      "name": "Pain libanais",
+      "type": "lebanese-flatbread",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 0.66,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "67bf0f978e41cf2506379ed3",
+      "name": "Tomate côtelée",
+      "type": "black-krim-tomato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfeeaf4af6d531d50d44",
+      "name": "Mélasse de grenade",
+      "type": "pomegranate-molasses",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "6a3e87190875049c063d550e",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 220°C sur le mode grill. \nPortez une grande casserole d’eau à ébullition pour le quinoa. Émiettez le cube de bouillon par-dessus et faites-y cuire le quinoa 12-15 min.\nÉgouttez-le et rincez-le à l’eau froide avant de le laisser s’égoutter dans la passoire jusqu’au moment de servir. Pressez avec votre main ou une cuillère pour bien en extraire l'eau."
+    },
+    {
+      "index": 2,
+      "text": "Déchirez les pains libanais en morceaux de taille plus ou moins égale.\nSur une plaque recouverte de papier sulfurisé, mélangez ces morceaux avec un filet d’huile d’olive, du sel et du poivre. \nEnfournez-les 5-7 min, en retournant les morceaux à mi-cuisson, ou jusqu’à ce qu’ils soient dorés et croustillants. \nLaissez-les refroidir hors du four."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez les radis en fines rondelles. \nCoupez la tomate en petits dés de 1 cm . \nÉmiettez le fromage à la grecque avec vos mains ou une fourchette."
+    },
+    {
+      "index": 4,
+      "text": "Pressez le jus de ¼ citron par personne. \nEffeuillez et ciselez le persil et la menthe.\nDans un saladier, mélangez un filet d'huile d'olive et, par personne : ½ sachet de mélasse de grenade,⅓ sachet d'origan séché et le jus de citron, puis salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez le quinoa refroidi au saladier contenant la vinaigrette.\nMélangez-le avec les dés de tomate, la salade, les radis et les herbes."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade façon fattoush dans les assiettes.\nGarnissez-la de morceaux de pain grillés et de fromage à la grecque."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-26T15:02:37+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T07:00:38+00:00",
+  "archivedAt": "2026-09-09T21:46:22.437Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ef24e4b173945bc78cd?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "6a6c87c5640e6eb29c2b733d",
+  "uuid": "4cb0f0fd-132b-4920-94e1-a8dd9314b584",
+  "uniqueRecipeCode": "PFR57029-3",
+  "name": "Cabillaud au four & sauce vierge à l'orange",
+  "headline": "avec du fenouil & des tomates cerises",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-au-four-and-sauce-vierge-a-lorange-6a6c87c5640e6eb29c2b733d",
+  "slug": "cabillaud-au-four-and-sauce-vierge-a-lorange",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "pescatarian",
+    "back-to-school"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Plat à four",
+    "Râpe",
+    "Presse agrumes",
+    "Bol",
+    "Petit bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nLavez et coupez les grosses grenailles en 2 et laissez les autres entières.\nDisposez-les sur une plaque recouverte de papier sulfurisé et mélangez-les avec un filet d’huile d’olive, du sel, du poivre et ¼ sachet de thym séché par personne."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le fenouil en quartiers. Retirez la partie dure et coupez les quartiers en lanières de 1 cm. Réservez éventuellement les fanes pour décorer le plat final.\nCoupez l'oignon en quartiers de 1 cm. Ciselez l'ail.\nDans un plat à four, mélangez le fenouil, l'oignon, la moitié de l'ail et ¾ des tomates cerises (entières) avec un filet d'huile d'olive, ¼ sachet de thym séché par personne, du sel et du poivre.\nEnfournez les légumes ainsi que les grenailles 20 min (vous allez terminer la cuisson plus tard)."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les tomates cerises restantes en très petits quartiers.\nCiselez l'échalote finement.\nHachez les herbes fraîches.\nLavez bien l'orange et prélevez-en le zeste avec une râpe fine.\nCoupez au milieu de l'orange 1 tranche par personne.\nPressez le jus du reste de l'orange."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, ajoutez les herbes fraîches, les tomates cerises, l'échalote ciselée et une pincée d'ail (vous les mangerez cru, dosez selon votre goût).\nAjoutez, par personne : 1 cs de jus d'orange, 1 cs d'huile d'olive, une pincée de zestes d'orange, du sel et du poivre.\nMélangez et laissez mariner jusqu'au moment de servir."
+    },
+    {
+      "index": 5,
+      "text": "Épongez le cabillaud avec de l'essuie-tout, puis salez et poivrez-le généreusement.\nDisposez une petite noix de beurre sur chaque filet, et couvrez d'une tranche d'orange.\nUne fois les 20 min de cuisson des légumes écoulées, faites de la place dans le plat à four et ajoutez le cabillaud.\nEnfournez le plat pour 10-15 min de plus, ou jusqu'à ce que le poisson soit cuit à cœur, les légumes fondants et les grenailles dorées."
+    },
+    {
+      "index": 6,
+      "text": "Servez les grenailles, les légumes et le cabillaud dans des assiettes. \nDisposez un peu de sauce vierge sur le poisson. S'il vous en reste, servez-la dans un petit bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-31T11:32:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T10:56:42+00:00",
+  "archivedAt": "2026-09-09T21:46:22.931Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a6c87c5640e6eb29c2b733d?country=FR&locale=fr-FR"
+}

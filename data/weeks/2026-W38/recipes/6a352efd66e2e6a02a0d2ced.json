@@ -1,0 +1,129 @@
+{
+  "id": "6a352efd66e2e6a02a0d2ced",
+  "uuid": "574196f2-4f07-4172-8dea-adc6a003a30b",
+  "uniqueRecipeCode": "QFR29804148-15",
+  "name": "Cuisse de poulet rôtie & grenailles au romarin",
+  "headline": "avec des tomates & une sauce aux herbes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cuisse-de-poulet-rotie-and-grenailles-au-romarin-6a352efd66e2e6a02a0d2ced",
+  "slug": "cuisse-de-poulet-rotie-and-grenailles-au-romarin",
+  "cuisines": [
+    "Southern European"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick-prep",
+    "coconut",
+    "easy-cleanup",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf29b9d07cd5d38d799d",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 225°C (205°C chaleur tournante).\nÉpépinez, puis coupez le poivron en fines lanières et les grenailles en 4, voire en 6 pour les plus grosses. Coupez les tomates en quartiers.\nCiselez l'ail et mélangez-le dans un bol avec, par personne : ½ cs d'huile d'olive, 1 cc de moutarde et ½ cc de romarin séché (selon votre goût). Salez et poivrez.\nFaites deux entailles sur le poulet (une au niveau du haut de cuisse et l'autre sur le pilon)."
+    },
+    {
+      "index": 2,
+      "text": "Disposez le poulet sur une plaque recouverte de papier sulfurisé. Versez et étalez la sauce du bol par-dessus.\nAjoutez le poivron, les tomates et les grenailles à côté du poulet (voir L'ASTUCE). Arrosez-les d'un filet d'huile d'olive. Salez, poivrez et saupoudrez à nouveau une pincée de romarin séché, puis mélangez.\nEnfournez le tout 35-45 min dans la partie haute du four, ou jusqu’à ce que le poulet soit doré à l’extérieur et cuit à cœur. \nRemuez les légumes au bout de 20 min de cuisson.\n\nL'ASTUCE DU CHEF : Si vous êtes nombreux, utilisez plusieurs plaques de cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Dans un petit bol, ajoutez le fromage frais aux herbes avec un petit filet d'eau, du sel et du poivre.\nMélangez jusqu'à obtenir une sauce homogène."
+    },
+    {
+      "index": 4,
+      "text": "Servez les cuisses de poulet et les légumes dans les assiettes.\nVersez la sauce au fromage frais sur les légumes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:30:29+00:00",
+  "hellofreshUpdatedAt": "2026-09-02T12:40:16+00:00",
+  "archivedAt": "2026-09-09T21:46:22.534Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352efd66e2e6a02a0d2ced?country=FR&locale=fr-FR"
+}

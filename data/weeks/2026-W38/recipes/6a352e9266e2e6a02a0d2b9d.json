@@ -1,0 +1,178 @@
+{
+  "id": "6a352e9266e2e6a02a0d2b9d",
+  "uuid": "421a7dee-7fc1-4217-8bcf-12797ee50c75",
+  "uniqueRecipeCode": "RFR29593-35",
+  "name": "Velouté lentilles corail au curry & coco",
+  "headline": "avec des tortillas à la coriandre & du citron",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-lentilles-corail-au-curry-and-coco-6a352e9266e2e6a02a0d2b9d",
+  "slug": "veloute-lentilles-corail-au-curry-and-coco",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "calorie-smart",
+    "quick",
+    "spicy",
+    "veggie",
+    "extra-vegetables",
+    "worldwide",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "nuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Petit bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa0f4a7ab95f37e5f0bedc5",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.33,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante) pour les tortillas.\nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nEffeuillez la coriandre et ciselez-la très finement, ainsi que l'oignon.\nCoupez le citron en quartiers. \nÉpluchez et coupez les carottes en fines rondelles de 5 mm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une marmite à feu moyen-vif. Faites-y revenir l’oignon, l’ail et le gingembre 3-4 min en remuant.\nAjoutez les lentilles corail, les carottes et ½ sachet de curry rouge par personne (ça pique ! Dosez-le selon votre goût). Faites cuire 1 min.\nVersez de l'eau chaude à hauteur et émiettez ¼ cube de bouillon par personne au-dessus.\nPortez à ébullition, puis baissez le feu à moyen, couvrez et laissez mijoter 12-15 min, ou jusqu'à ce que les légumes et les lentilles soient fondants."
+    },
+    {
+      "index": 3,
+      "text": "Pendant que les légumes cuisent, coupez les tortillas en 8 triangles (comptez 1½ tortillas par personne). \nDans un petit bol, mélangez un filet d'huile d'olive avec la coriandre finement ciselée. Gardez un peu de coriandre pour le dressage si vous le souhaitez.\nSalez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Sur une plaque recouverte de papier sulfurisé, disposez les triangles de tortillas et badigeonnez-les avec l'huile de coriandre. \nEnfournez-les 5-6 min, ou jusqu'à ce qu'ils soient dorés et croustillants."
+    },
+    {
+      "index": 5,
+      "text": "Vérifiez la cuisson des légumes avec la pointe d'un couteau.\nUne fois cuits, hors du feu, ajoutez la quantité indiquée de lait de coco dans la marmite, puis mixez le tout avec un mixeur plongeant, jusqu'à obtenir la texture désirée (plus vous mixez longtemps, plus la texture sera lisse).\nAjoutez un peu d’eau pour allonger la soupe si besoin, puis salez et poivrez (selon votre goût)."
+    },
+    {
+      "index": 6,
+      "text": "Versez le velouté dans des assiettes creuses. Saupoudrez de noix de cajou concassées, de coriandre et d'un peu de lait de coco si vous le souhaitez.\nServez avec les chips de tortillas et arrosez le velouté de quelques gouttes de jus de citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:20:41+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T05:55:22+00:00",
+  "archivedAt": "2026-09-09T21:46:21.225Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352e9266e2e6a02a0d2b9d?country=FR&locale=fr-FR"
+}

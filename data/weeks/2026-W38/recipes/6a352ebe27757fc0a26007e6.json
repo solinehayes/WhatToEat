@@ -1,0 +1,174 @@
+{
+  "id": "6a352ebe27757fc0a26007e6",
+  "uuid": "d38ea389-95f7-4ffb-8d6b-9790f9a92e20",
+  "uniqueRecipeCode": "RFR57506-8",
+  "name": "Dinde & poivrons à la sauce mojo verde",
+  "headline": "avec des pommes de terre au thym",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-and-poivrons-a-la-sauce-mojo-verde-6a352ebe27757fc0a26007e6",
+  "slug": "dinde-and-poivrons-a-la-sauce-mojo-verde",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "spicy",
+    "healthy",
+    "worldwide",
+    "high-protein",
+    "calorie-smart",
+    "classic-plates",
+    "latin-american-faves",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCoupez la moitié de l'oignon en fines demi-lunes et coupez le reste en dés de 1 cm. Épépinez et coupez le poivron en dés de 1 cm.\nLavez bien ou épluchez les pommes de terre et coupez-les en dés de 1 cm.\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Placez les pommes de terre, le poivron, et les dés d'oignon sur une plaque recouverte de papier sulfurisé.\nAjoutez, par personne : 1 cc de cumin, et ¼ sachet de thym séché. Arrosez d’un filet d'huile d’olive, salez et poivrez. Mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Enfournez les pommes de terre et les légumes 25 min dans la partie haute du four. \nUne fois les légumes précuits, ajoutez les dés de dinde et la moitié de l'ail sur la plaque. Mélangez et prolongez la cuisson de 15 min, ou jusqu'à ce que les légumes soient dorés et que la dinde soit cuite à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, mettez les demi-lunes d'oignon dans un bol. Ajoutez une pincée de sel et de sucre, et 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Mélangez bien et laissez reposer. Remuez de temps à autre.\nCoupez la tomate en petits dés. Épépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût). Ajoutez-les au bol des pickles d'oignon et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Dans un récipient à bords hauts, ajoutez les ¾ de la coriandre (vous pouvez garder les tiges), le yaourt à la grecque, le reste de l'ail (vous le mangerez cru, dosez selon le goût) et, par personne : ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) et 1 cc de cumin.\nSalez et poivrez, puis mixez le tout avec un mixeur plongeant et un généreux filet d'huile d'olive jusqu'à obtenir une sauce homogène.\n\nL'ASTUCE DU CHEF : Versez un tout petit peu d'eau si la sauce est trop épaisse."
+    },
+    {
+      "index": 6,
+      "text": "Effeuillez et ciselez le reste de la coriandre.\nDisposez les légumes et la viande dans des assiettes. \nArrosez de sauce mojo verde. Répartissez la salsa de tomates.\nSaupoudrez le reste de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:24:34+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:02:56+00:00",
+  "archivedAt": "2026-09-09T21:46:21.650Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ebe27757fc0a26007e6?country=FR&locale=fr-FR"
+}

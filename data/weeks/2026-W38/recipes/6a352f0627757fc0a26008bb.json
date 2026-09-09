@@ -1,0 +1,164 @@
+{
+  "id": "6a352f0627757fc0a26008bb",
+  "uuid": "cf6f2981-6322-42ec-986c-52d310a98d9f",
+  "uniqueRecipeCode": "RFR53788-7",
+  "name": "Burger de poisson pané & sauce curry-passion",
+  "headline": "avec des potatoes & une salade de concombre",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/burger-de-poisson-pane-and-sauce-curry-passion-6a352f0627757fc0a26008bb",
+  "slug": "burger-de-poisson-pane-and-sauce-curry-passion",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "worldwide",
+    "pescatarian",
+    "spicy",
+    "air-fryer",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "soya",
+    "wheat",
+    "gluten",
+    "milk",
+    "fish",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf29af4af6d531d50a90",
+      "name": "Curry jaune",
+      "type": "yellow-curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff0b0da194777986425",
+      "name": "Fruit de la passion",
+      "type": "passion-fruit",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a0ef8aeab504c4de2b52347",
+      "name": "Poisson pané",
+      "type": "fish-burger-breaded",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez les pommes de terre et coupez-les en potatoes de 2 cm d'épaisseur. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive, du sel, du poivre et ½ cc de curry par personne (ça pique ! Dosez-le selon votre goût). \nEnfournez 30-35 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement.\n\nMAKE IT AIRFRYER : Placez les potatoes dans le panier avec un filet d’huile d’olive, du sel et du poivre. Faites-les cuire 18-22 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le fruit de la passion en deux et récupérez sa chair avec une cuillère. \nDans un bol, mélangez la mayonnaise avec la sauce soja, ½ cc de curry par personne, et la chair de fruit de la passion (selon le goût). Mélangez et poivrez. \nRéservez jusqu'au service."
+    },
+    {
+      "index": 3,
+      "text": "Épluchez ou lavez bien le concombre et coupez-le en fines rondelles.\nGardez quelques rondelles pour le burger, et mélangez le reste dans un saladier avec un filet d'huile d'olive, du sel, du poivre et 1 cc de vinaigre balsamique par personne.\nLorsqu'il reste 5 min de cuisson aux potatoes, ouvrez les pains burger en deux. Tartinez-les avec un peu de beurre, puis enfournez-les 3-4 min à côté des potatoes."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nFaites-y colorer le poisson pané 2-3 min de chaque côté, ou jusqu'à ce qu'il soit légèrement doré et cuit au cœur."
+    },
+    {
+      "index": 5,
+      "text": "Tartinez un peu de mayonnaise au fruit de la passion sur les burgers, placez le poisson pané et quelques rondelles de concombre par-dessus.\nRefermez les burgers."
+    },
+    {
+      "index": 6,
+      "text": "Servez le burger dans les assiettes. \nAjoutez les potatoes au curry et la salade de concombre à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:13+00:00",
+  "hellofreshUpdatedAt": "2026-08-27T20:39:54+00:00",
+  "archivedAt": "2026-09-09T21:46:22.793Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f0627757fc0a26008bb?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "6a352eae4e4b173945bc77e6",
+  "uuid": "34e16b8e-3696-4beb-be50-9becf16302c9",
+  "uniqueRecipeCode": "RFR19663-35",
+  "name": "Berkoukes : couscous perlé & pois chiches",
+  "headline": "avec du ras el-hanout & du céleri",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/berkoukes-couscous-perle-and-pois-chiches-6a352eae4e4b173945bc77e6",
+  "slug": "berkoukes-couscous-perle-and-pois-chiches",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "veggie",
+    "one-pot",
+    "easy-cleanup",
+    "classic-plates",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "celery",
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-soya",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6691c4cb857799fb13525447",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf1daf4af6d531d50a57",
+      "name": "Ras el-hanout",
+      "type": "ras-el-hanout-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbcdf6297bb5beef117",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 650,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l’oignon et l'ail.\nÉpluchez et coupez la carotte en très fines demi-lunes. Coupez le céleri branche en petits dés de 5 mm.\nÉgouttez ⅓ boîte de pois chiches par personne."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive et une noisette de beurre dans une casserole (ou une marmite si vous êtes nombreux) à feu moyen-vif.\nDisposez-y l’oignon, l'ail, la carotte et le céleri branche.\nAjoutez-y, par personne : ¼ sachet de cumin et ⅓ sachet de ras el-hanout.\nFaites revenir le tout 7-8 min pour précuire les légumes."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le couscous perlé, ¼ sachet de chair de tomates par personne et versez le bouillon dans la casserole.\nPortez à ébullition et faites cuire 15-18 min à feu moyen-doux (ou à petite ébullition), ou jusqu'à ce que le couscous perlé soit presque cuit et que le bouillon soit onctueux.\nRemuez régulièrement pour éviter que le tout n'accroche.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau chaude si tout le bouillon s'est évaporé avant la fin de la cuisson du couscous."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les pois chiches égouttés dans la marmite. Salez et poivrez (selon votre goût).\nProlongez la cuisson de 2-3 min à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, effeuillez la coriandre.\nCiselez-la."
+    },
+    {
+      "index": 6,
+      "text": "Servez la soupe dans des assiettes creuses.\nDisposez quelques cuillères de fromage frais aux herbes par-dessus.\nParsemez de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:23:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-04T13:04:43+00:00",
+  "archivedAt": "2026-09-09T21:46:21.533Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eae4e4b173945bc77e6?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "6a352ea566e2e6a02a0d2bd8",
+  "uuid": "a593e3e2-4020-4e75-819d-8ee6ab0b64f1",
+  "uniqueRecipeCode": "RFR29804556-33",
+  "name": "Rentrée dolce vita : orzo aux épinards & pesto",
+  "headline": "garni de grana padano AOP & tomates séchées",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/rentree-dolce-vita-orzo-aux-epinards-and-pesto-6a352ea566e2e6a02a0d2bd8",
+  "slug": "rentree-dolce-vita-orzo-aux-epinards-and-pesto",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "back-to-school"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "nuts",
+    "almonds",
+    "milk",
+    "egg",
+    "sulphites",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc19c6d10cd16eab63b",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l’oignon et l’ail.\nCoupez les tomates séchées en petits dés."
+    },
+    {
+      "index": 2,
+      "text": "Dans une casserole, faites revenir une noisette de beurre avec l’oignon et l’ail 2 min à feu doux.\nAjoutez l’orzo et faites cuire 1 min de plus en remuant.\nVersez le bouillon par-dessus et faites cuire le tout 10-12 min à feu doux et à couvert. Remuez souvent. Incorporez un peu d’eau si l’orzo s’assèche trop."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites torréfier les amandes effilées dans un wok ou une sauteuse à sec et à feu moyen jusqu’à ce qu’elles commencent à dorer.\nRéservez-les hors du wok."
+    },
+    {
+      "index": 4,
+      "text": "Remettez le wok à feu moyen-vif et ajoutez-y un petit filet d'huile d'olive.\nAprès avoir lavé les épinards, déchirez-les grossièrement avec vos mains au-dessus et faites-les réduire en remuant. Salez et poivrez, puis faites cuire 3 min à feu moyen-vif."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez la moitié des copeaux de grana padano, les tomates séchées et le pesto rosso à l’orzo dans la casserole et laissez-les fondre 1 min en remuant.\nVersez le tout dans le wok avec les épinards et faites cuire 1 min supplémentaire.\n\nLE SAVIEZ-VOUS ? L’orzo est une variété de pâtes dont le nom provient de sa forme, le mot « orzo » signifiant « orge » en italien."
+    },
+    {
+      "index": 6,
+      "text": "Disposez l’orzo dans des assiettes creuses.\nGarnissez avec les amandes effilées et le reste des copeaux de grana padano."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:22:45+00:00",
+  "hellofreshUpdatedAt": "2026-08-17T04:06:50+00:00",
+  "archivedAt": "2026-09-09T21:46:21.448Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ea566e2e6a02a0d2bd8?country=FR&locale=fr-FR"
+}

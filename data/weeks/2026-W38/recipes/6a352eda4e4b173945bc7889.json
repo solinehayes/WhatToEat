@@ -1,0 +1,174 @@
+{
+  "id": "6a352eda4e4b173945bc7889",
+  "uuid": "269309ef-489c-49eb-92f4-6c3c8a95ff4d",
+  "uniqueRecipeCode": "RFR20161868-54",
+  "name": "Pavé de bœuf sauce Bercy & linguine",
+  "headline": "avec du persil & du fromage râpé",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/pave-de-boeuf-sauce-bercy-and-linguine-6a352eda4e4b173945bc7889",
+  "slug": "pave-de-boeuf-sauce-bercy-and-linguine",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "mustard",
+    "egg",
+    "celery",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68cac9a204558429ef033d45",
+      "name": "Pavé de bœuf de race",
+      "type": "premium-fillet-of-beef-loin",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 160,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez la viande du réfrigérateur. Préparez le bouillon avec de l’eau chaude. \nPortez une casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l’ail, l’oignon et le persil séparément. \nÉpluchez et coupez la carotte en dés de 5 mm (plus ils seront petits, plus ils cuiront vite)."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d’huile d’olive à feu moyen-vif dans une sauteuse. Faites-y revenir la moitié de l’oignon, la carotte et l'ail 3-5 min. \nDéglacez avec 40 ml de bouillon par personne (vous n’utilisez pas tout le bouillon pour la carotte. Veillez à en conserver pour l’étape 5). Poivrez.\nCouvrez et faites mijoter à feu moyen 6-9 min, ou jusqu'à ce que la carotte soit légèrement fondante. Remuez régulièrement."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les linguine avec la feuille de laurier 8-10 min dans la casserole d'eau bouillante.\nÉgouttez-les et retirez la feuille de laurier.\nAjoutez-les à la sauteuse des légumes, remuez 1 min et réservez à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Épongez le bœuf avec de l’essuie-tout. Salez et poivrez-le des deux côtés.\nFaites chauffer une poêle à sec et à feu vif. Faites-y cuire la viande 1-2 min d'un côté, puis 1-2 min de l’autre (voir L'ASTUCE).\nRéservez-la dans une assiette recouverte d'aluminium pour la garder au chaud.\n\nL'ASTUCE DU CHEF : Prolongez la cuisson de la viande de 1-2 min si vous l'aimez bien cuite."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle de la viande à feu moyen avec le jus de cuisson. Ajoutez 1 cs de beurre par personne et faites-y revenir le reste de l'oignon 3-5 min, ou jusqu’à ce qu’il soit fondant. \nDéglacez avec 1½ cs de vinaigre balsamique blanc (ou de riz) par personne et le bouillon restant. Portez à ébullition, puis faites réduire la sauce d’au moins la moitié, environ 2 à 4 min.\nHors du feu, ajoutez la crème. Mélangez vigoureusement. Salez, poivrez, ajoutez les linguine et les ⅔ du persil."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la viande en tranches dans le sens inverse des fibres afin de conserver sa tendreté. \nServez les linguine en sauce dans les assiettes et saupoudrez de fromage râpé. \nDisposez les tranches de viande par-dessus. Saupoudrez du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:26:59+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:02:58+00:00",
+  "archivedAt": "2026-09-09T21:46:22.104Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eda4e4b173945bc7889?country=FR&locale=fr-FR"
+}

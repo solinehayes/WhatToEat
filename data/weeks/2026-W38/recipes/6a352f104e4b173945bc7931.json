@@ -1,0 +1,181 @@
+{
+  "id": "6a352f104e4b173945bc7931",
+  "uuid": "443df94b-9f26-4a9c-b8c3-62075e66f2ba",
+  "uniqueRecipeCode": "RFR20161961-44",
+  "name": "Cordon bleu blanc rouge : parmesan AOP & jambon",
+  "headline": "avec de la mozza & des légumes rôtis",
+  "description": "Allez les Bleues ! À l'occasion de la Coupe du Monde féminine de basketball à Berlin, votre menu passe en mode supporter avec une sélection de recettes Cocorico à souhait. Ce soir : un dîner bleu-blanc-rouge pour supporter l'Équipe de France féminine jusque dans l'assiette.",
+  "url": "https://www.hellofresh.fr/recipes/cordon-bleu-blanc-rouge-parmesan-aop-and-jambon-6a352f104e4b173945bc7931",
+  "slug": "cordon-bleu-blanc-rouge-parmesan-aop-and-jambon",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "double-protein",
+    "spicy",
+    "classic-plates",
+    "regional-specialty",
+    "back-to-school"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Shallow Dish",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 210°C (190°C chaleur tournante). \nLavez et coupez les grenailles en 2 ou 4 pour les plus grosses.\nÉpépinez et coupez le poivron en lanières de 1 cm et l'oignon en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les légumes sur une plaque recouverte de papier sulfurisé et arrosez-les d’un filet d’huile d’olive et ½ cc d’épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Salez, poivrez et mélangez. \nEnfournez le tout 30-35 min et remuez à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ouvrez les filets de poulet en deux dans l’épaisseur sans les séparer totalement. Couvrez-les d’un film étirable et affinez-les en les « frappant » avec une casserole ou la paume de votre main. Râpez le parmesan.\nCoupez la mozzarella en tranches et garnissez chaque filet de poulet d’environ ¼ de mozzarella et de ½ tranche de jambon par personne.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Battez l'œuf dans une assiette creuse. Dans une deuxième, mélangez la chapelure panko avec le parmesan râpé, ½ cc d’épices à l’italienne par personne, un peu de sel et du poivre. Placez la farine dans une troisième assiette.\nSalez et poivrez, puis repliez le cordon bleu en joignant bien les bords.\nTrempez successivement le poulet dans la farine, puis dans l’œuf et enfin dans la chapelure au parmesan, jusqu’à ce qu’il en soit entièrement recouvert."
+    },
+    {
+      "index": 5,
+      "text": "Faites fondre le beurre avec un filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y revenir les cordons bleus 4-5 min de chaque côté à feu moyen, ou jusqu'à ce qu'ils soient bien dorés à l'extérieur et cuits à cœur.\n\nL'ASTUCE DU CHEF : Pour maintenir les cordons bleus bien fermés, vous pouvez utiliser un cure-dents que vous piquerez dans la chair, le long de l'incision."
+    },
+    {
+      "index": 6,
+      "text": "Faites une vinaigrette en mélangeant un filet de vinaigre balsamique avec un filet d’huile d’olive dans un saladier. Salez et poivrez. Lorsqu’il reste 5 min de cuisson aux légumes, ajoutez la salade et le reste de mozzarella au saladier. Mélangez.\nDisposez les légumes rôtis ainsi que le cordon-bleu dans l'assiette. Servez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:25+00:00",
+  "hellofreshUpdatedAt": "2026-09-03T11:36:43+00:00",
+  "archivedAt": "2026-09-09T21:46:22.933Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f104e4b173945bc7931?country=FR&locale=fr-FR"
+}

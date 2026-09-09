@@ -1,0 +1,174 @@
+{
+  "id": "6a352ea766e2e6a02a0d2be1",
+  "uuid": "84424f50-37b0-4926-b24e-3d38a042b518",
+  "uniqueRecipeCode": "RFR29804005-38",
+  "name": "Bowl de boulettes veggie thaï & portobello",
+  "headline": "garni de graines de sésame & sauce chili",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-boulettes-veggie-thai-and-portobello-6a352ea766e2e6a02a0d2be1",
+  "slug": "bowl-de-boulettes-veggie-thai-and-portobello",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "soya",
+    "wheat",
+    "sesame",
+    "traces-of-egg",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-barley",
+    "traces-of-oats",
+    "traces-of-milk",
+    "traces-of-molluscs",
+    "traces-of-fish",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "688ab5e0b6ffa7a20c3c33c6",
+      "name": "Boulettes thaï",
+      "type": "veggie-thai-spiced-balls",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c008b0da19477798647b",
+      "name": "Sauce au chili sucrée et épicée",
+      "type": "sweet-and-spicy-chili-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Préparez le bouillon avec de l’eau chaude. \nCiselez finement l’ail et l'oignon. Effeuillez et ciselez la coriandre.\nÉpluchez, puis coupez les carottes en dés de 5 mm. Nettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une casserole à feu moyen-vif. \nFaites-y revenir les carottes et la moitié de l’ail 4-6 min. Remuez souvent.\n\nL'ASTUCE DU CHEF : Si vous aimez le gingembre et que vous en avez chez vous, ajoutez-en environ 1 cm à cette étape, pour parfumer le riz."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le riz et le bouillon à la casserole, puis portez à ébullition. Baissez le feu sur moyen et faites cuire 10 min à couvert, ou jusqu'à ce que le bouillon soit complètement absorbé et que le riz et les carottes soient tendres (voir L'ASTUCE).\nRetirez la casserole du feu et laissez reposer 10 min, toujours à couvert.\n\nL'ASTUCE DU CHEF : Ajoutez un peu plus d'eau chaude et poursuivez la cuisson s'ils ne sont pas encore tout à fait cuits."
+    },
+    {
+      "index": 4,
+      "text": "Placez les boulettes thaï sur une plaque recouverte de papier sulfurisé.\nUtilisez deux plaques différentes si vous êtes plus de deux à table."
+    },
+    {
+      "index": 5,
+      "text": "Sur la même plaque, mélangez à côté des boulettes, les portobellos et l'oignon avec le reste d’ail, un filet d’huile de tournesol et la sauce soja. Poivrez.\nEnfournez le tout 12-15 min, ou jusqu’à ce que les boulettes soient dorées et les portobellos cuits."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. Placez les boulettes et les légumes rôtis par-dessus. Arrosez d'un filet d'huile de tournesol.\nNappez les boulettes de sauce au chili (ça pique ! Dosez-la selon votre goût), puis saupoudrez le tout de coriandre et de graines de sésame.\nMélangez un peu de sauce au riz pour équilibrer les saveurs."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:22:45+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:02:54+00:00",
+  "archivedAt": "2026-09-09T21:46:21.440Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ea766e2e6a02a0d2be1?country=FR&locale=fr-FR"
+}

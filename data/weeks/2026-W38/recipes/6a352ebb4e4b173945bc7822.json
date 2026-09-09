@@ -1,0 +1,142 @@
+{
+  "id": "6a352ebb4e4b173945bc7822",
+  "uuid": "2e55fa7d-37bf-49ba-ba0f-38594f4427fd",
+  "uniqueRecipeCode": "RFR23448-17",
+  "name": "Keftas de bœuf, houmous & légumes de saison",
+  "headline": "avec du persil & des épices du Moyen-Orient",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/keftas-de-boeuf-houmous-and-legumes-de-saison-6a352ebb4e4b173945bc7822",
+  "slug": "keftas-de-boeuf-houmous-and-legumes-de-saison",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "healthy",
+    "high-protein",
+    "extra-vegetables",
+    "calorie-smart",
+    "carb-smart",
+    "air-fryer",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "sesame",
+    "mustard"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69f9baedb066be2fe1b53723",
+      "name": "Houmous",
+      "type": "hummus",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51222bc1d64f7b96e2706",
+      "name": "Lait",
+      "type": "lait-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nCoupez l'oignon en fines demi-lunes et les poivrons en fines lanières. \nEffeuillez et ciselez le persil. Ciselez finement la moitié de l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Placez les poivrons et la gousse d'ail non ciselée sur une plaque recouverte de papier sulfurisé.\nAjoutez, par personne : ½ cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût). Arrosez d’un mince filet d'huile de tournesol, salez et poivrez. Mélangez.\n\nMAKE IT AIRFRYER : Placez les légumes dans le panier avec un filet d’huile d’olive, les épices, du sel et du poivre. Faites cuire 12-15 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 3,
+      "text": "Enfournez les légumes 10 min dans la partie haute du four.\nAu bout de 10 min de cuisson des légumes, ajoutez les oignons sur la plaque de cuisson avec un mince filet d'huile de tournesol, du sel et du poivre. Prolongez la cuisson de 15-20 min, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un saladier, mélangez le bœuf avec l'ail ciselé, ⅓ de persil, ½ cc d'épices du Moyen-Orient, du sel et du poivre. Versez un petit filet de lait.\nAvec vos mains, formez 3 petites boulettes allongées et légèrement aplaties par personne."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un mince filet d'huile de tournesol dans une petite poêle à feu moyen-vif. Faites-y revenir les keftas 4-5 min de chaque côté, ou jusqu'à ce qu'elles soient cuites à cœur et bien colorées.\nUne fois les légumes cuits, sortez la plaque et écrasez la gousse d’ail afin d’en faire sortir la pulpe. Mélangez-la aux légumes."
+    },
+    {
+      "index": 6,
+      "text": "Servez dans des assiettes creuses, les légumes rôtis et les keftas de bœuf.\nAjoutez le houmous sur le côté. Saupoudrez-le d'épices du Moyen-Orient s'il vous en reste. Répartissez le reste de persil sur le plat."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:24:25+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T06:56:38+00:00",
+  "archivedAt": "2026-09-09T21:46:21.676Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ebb4e4b173945bc7822?country=FR&locale=fr-FR"
+}

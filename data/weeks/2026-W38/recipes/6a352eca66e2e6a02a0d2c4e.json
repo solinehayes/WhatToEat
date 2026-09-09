@@ -1,0 +1,165 @@
+{
+  "id": "6a352eca66e2e6a02a0d2c4e",
+  "uuid": "5f2903a6-7432-46ea-9cae-d1595f001f99",
+  "uniqueRecipeCode": "RFR51768-9",
+  "name": "Spicy creamy merguez pasta",
+  "headline": "garnies de pecorino AOP, épinards & citron",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-creamy-merguez-pasta-6a352eca66e2e6a02a0d2c4e",
+  "slug": "spicy-creamy-merguez-pasta",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "spicy",
+    "quick",
+    "worldwide",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Spatule",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bcf9c6d10cd16eab64e",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "693feba1353e00bd89ba20ea",
+      "name": "Merguez",
+      "type": "merguez-sausages",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition. Ajoutez-y ¼ cube de bouillon par personne. \nCiselez finement l'ail et l'oignon. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les rigatoni 11-13 min dans la casserole.\nRéservez ¼ louche d'eau de cuisson des pâtes par personne, puis égouttez-les. Réservez-les à couvert."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir l'ail et l'oignon 2-3 min. \nEntaillez les merguez dans la longueur et prélevez-en la chair. \nAjoutez la chair des merguez à la sauteuse et faites revenir 3-4 min de plus en émiettant avec une spatule."
+    },
+    {
+      "index": 4,
+      "text": "Déglacez la sauteuse avec le jus de ¼ citron par personne en prenant bien soin de décoller les sucs avec une spatule. \nAjoutez le mascarpone et, par personne : ¼ sachet de piri-piri (ça pique ! Dosez-le selon le goût) et ¼ de concentré de tomates. Salez et poivrez. \nAprès avoir lavé les épinards, déchirez-les grossièrement avec vos mains au-dessus de la sauteuse. \nLaissez revenir le tout 3 min à feu moyen-vif, ou jusqu’à ce que les épinards flétrissent."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les pâtes à la sauteuse avec l'eau de cuisson réservée, la moitié du pecorino râpé et une pincée de zeste de citron.\nRemuez 1-2 min, ou jusqu'à ce que la sauce soit nappante."
+    },
+    {
+      "index": 6,
+      "text": "Servez les rigatoni aux merguez dans des assiettes creuses. \nSaupoudrez du reste de pecorino râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:25:39+00:00",
+  "hellofreshUpdatedAt": "2026-09-02T12:31:56+00:00",
+  "archivedAt": "2026-09-09T21:46:21.893Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eca66e2e6a02a0d2c4e?country=FR&locale=fr-FR"
+}

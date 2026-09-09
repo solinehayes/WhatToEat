@@ -1,0 +1,138 @@
+{
+  "id": "6a352f034e4b173945bc7915",
+  "uuid": "e83cceda-9388-45f1-ad05-1d95ad14419f",
+  "uniqueRecipeCode": "QFR20818-30",
+  "name": "La Rustique : cantal AOP, jambon & champignons",
+  "headline": "avec de l'origan & des tomates",
+  "description": "Découvrez le plaisir du jambon de porc issu de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour notre jambon bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/la-rustique-cantal-aop-jambon-and-champignons-6a352f034e4b173945bc7915",
+  "slug": "la-rustique-cantal-aop-jambon-and-champignons",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "super-quick",
+    "coconut",
+    "healthy",
+    "under-650-calories",
+    "low-carb",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Essuie-tout",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Sucrine",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a43dbc9d3d3e0dadd36f351",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une petite casserole d'eau à ébullition pour les œufs. \nEn attendant que l'eau bouille, nettoyez les champignons avec un essuie-tout humide, puis coupez-les en très fines tranches (vous allez les manger crus).\nCoupez le cantal en petits dés de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Plongez délicatement les œufs dans l’eau avec une cuillère et faites-les cuire 7-8 min. \nPassez-les sous l’eau froide. Écalez-les une fois refroidis et coupez-les en quatre.\n\nL'ASTUCE DU CHEF : Il est plus facile d'écaler les œufs dans l'eau. Cela permet de mieux décoller la coquille."
+    },
+    {
+      "index": 3,
+      "text": "Pendant que les œufs cuisent, coupez 1 sucrine par personne en lanières. Coupez les tomates en 8 quartiers.\nCoupez ou déchirez le jambon en carrés de 2-3 cm.\nFaites une vinaigrette en mélangeant, par personne : 1 cc de moutarde, ⅓ sachet d'origan séché, 1 cs de vinaigre de vin et 1½ cs d'huile d'olive dans un saladier. Salez, poivrez et mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre sucrine peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Au moment de servir, ajoutez la sucrine, les champignons, la moitié du jambon et les tomates dans le saladier. Mélangez.\nServez la salade dans les assiettes.\nParsemez du reste de jambon, des dés de cantal et disposez les quarts d'œufs par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:13+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:03:01+00:00",
+  "archivedAt": "2026-09-09T21:46:22.671Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f034e4b173945bc7915?country=FR&locale=fr-FR"
+}

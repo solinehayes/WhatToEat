@@ -1,0 +1,168 @@
+{
+  "id": "6a352ec44e4b173945bc7844",
+  "uuid": "48d9c7b0-9d72-4173-badd-003fdac292fa",
+  "uniqueRecipeCode": "QFR20161987-29",
+  "name": "La Bianca : mozza, crème & poivron sur naan",
+  "headline": "avec des épices à l'italienne & une salade",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/la-bianca-mozza-creme-and-poivron-sur-naan-6a352ec44e4b173945bc7844",
+  "slug": "la-bianca-mozza-creme-and-poivron-sur-naan",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "veggie",
+    "spicy",
+    "mediterranean",
+    "pork-free",
+    "soup-stew",
+    "back-to-school"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Poêle",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nCiselez finement l’ail et l’oignon.\nCoupez le poivron en lanières.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir l’oignon, le poivron, l'ail et ½ cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) 5-7 min. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez les tomates en petits dés de 1 cm. \nÉgouttez la mozzarella, puis tamponnez-la avec de l'essuie-tout. Coupez-la en fines tranches. \nDans un petit bol, mélangez la crème avec la crème de basilic et ½ cc d’épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Salez et poivrez. \nPosez les naans sur une plaque recouverte de papier sulfurisé. Garnissez-les, selon les goûts de chacun avec les garnitures suivantes : la crème aux épices, la mozzarella et la moitié du fromage râpé."
+    },
+    {
+      "index": 3,
+      "text": "Disposez les poivrons et quelques morceaux de tomates par-dessus (selon votre goût). Saupoudrez avec le reste de fromage râpé. Enfournez-les 5-8 min dans la partie haute du four, ou jusqu’à ce que le fromage soit fondu.\nFaites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre balsamique avec du sel et du poivre dans un saladier.\nJuste avant de servir, ajoutez-y la salade et les tomates restantes. Mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Saupoudrez les pizzas avec ½ cc d’épices à l'italienne par personne à la sortie du four et arrosez-les éventuellement d’un filet d’huile d’olive. \nCoupez-les en parts et servez-les dans les assiettes accompagnées de la salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:25:03+00:00",
+  "hellofreshUpdatedAt": "2026-09-07T22:02:19+00:00",
+  "archivedAt": "2026-09-09T21:46:21.782Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ec44e4b173945bc7844?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,167 @@
+{
+  "id": "6a352eb727757fc0a26007d4",
+  "uuid": "e666ed1f-635f-44f3-b84a-e1c60d4ef992",
+  "uniqueRecipeCode": "RFR29804180-16",
+  "name": "Bœuf sauté façon lomo saltado péruvien",
+  "headline": "avec des grenailles rôties & de la coriandre",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/boeuf-saute-facon-lomo-saltado-peruvien-6a352eb727757fc0a26007d4",
+  "slug": "boeuf-saute-facon-lomo-saltado-peruvien",
+  "cuisines": [
+    "Peruansk"
+  ],
+  "tags": [
+    "calorie-smart",
+    "easy-cleanup",
+    "healthy",
+    "high-protein",
+    "spicy",
+    "worldwide",
+    "classic-plates",
+    "latin-american-faves",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCoupez l'oignon en 8 quartiers, puis séparez les couches de chaque quartier.\nCoupez la tomate en gros dés. Ciselez l'ail.\nÉpépinez le poivron et coupez-le en fines lanières. Effeuillez la coriandre.\nCoupez les grenailles en potatoes de 1½ cm de large (comme sur la photo)."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les potatoes sur une plaque recouverte de papier sulfurisé.\nVersez un petit filet d'huile d'olive par-dessus, salez et poivrez, puis mélangez.\nEnfournez-les 30-35 min, ou jusqu'à ce qu'elles soient dorées et que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste 20 min de cuisson aux potatoes, faites chauffer un filet d'huile d'olive dans une sauteuse à feu vif.\nUne fois bien chaude, ajoutez-y le bœuf et faites-le revenir 2-3 min, ou jusqu'à ce qu'il soit légèrement doré, mais encore tendre. Salez et poivrez, puis réservez-le hors de la sauteuse à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Remettez la sauteuse à feu moyen et faites-y revenir l'oignon 2-3 min.\nAjoutez l'ail, la tomate, le poivron et, par personne : ½ sachet de paprika fumé et ½ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût).\nFaites revenir le tout 8-10 min."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez la viande dans la sauteuse et mélangez le tout 1 min.\nBaissez le feu jusqu'au minimum et déglacez avec la quantité indiquée de sauce soja, 1 cc de vinaigre balsamique blanc (ou de riz) et 2 cs d'eau par personne. Laissez réduire 1 min."
+    },
+    {
+      "index": 6,
+      "text": "Servez les potatoes dans les assiettes.\nAjoutez les légumes et leur sauce ainsi que la viande sur le côté.\nSaupoudrez de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:23:57+00:00",
+  "hellofreshUpdatedAt": "2026-09-06T21:31:56+00:00",
+  "archivedAt": "2026-09-09T21:46:21.649Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352eb727757fc0a26007d4?country=FR&locale=fr-FR"
+}

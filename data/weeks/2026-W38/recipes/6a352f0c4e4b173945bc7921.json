@@ -1,0 +1,162 @@
+{
+  "id": "6a352f0c4e4b173945bc7921",
+  "uuid": "d114e97d-fdc9-4d9b-85f2-149ac5120371",
+  "uniqueRecipeCode": "BFR29803887-12",
+  "name": "Cassoulet au confit de canard & saucisse",
+  "headline": "avec du persil & du laurier",
+  "description": "Notre canard est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cassoulet-au-confit-de-canard-and-saucisse-6a352f0c4e4b173945bc7921",
+  "slug": "cassoulet-au-confit-de-canard-and-saucisse",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Éplucheur",
+    "Plat à four",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3baf4af6d531d50ad2",
+      "name": "Haricots blancs",
+      "type": "cannellini-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Sucrine",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nPréparez le bouillon avec de l’eau chaude.\nÉmincez l’oignon et ciselez l’ail.\nÉpluchez et coupez la carotte en demi-lunes de 5 mm d’épaisseur.\nEffeuillez et hachez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Réservez 1-2 cs de graisse de canard, puis placez les cuisses et les saucisses dans un plat à four. Enfournez-les 12-15 min, ou jusqu'à ce que la viande soit bien dorée. Retournez à mi-cuisson.\nDans une grande marmite, faites revenir la graisse de canard réservée, le concentré de tomate, l'ail, l’oignon et la carotte 2-3 min à feu moyen-vif.\n\nL'ASTUCE DU CHEF : Ne perforez pas la saucisse. Son boyau naturel conserve le jus et les sucs lors de la cuisson. Elle garde ainsi toute sa saveur, sans s’assécher !"
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez 150 ml de bouillon par personne à la marmite ainsi que le laurier et un peu de persil. Faites mijoter 13-15 min à feu moyen-doux.\nRincez et égouttez bien les haricots blancs, puis ajoutez-les à la marmite. Salez et poivrez avant de mélanger le tout délicatement."
+    },
+    {
+      "index": 4,
+      "text": "Retirez la feuille de laurier de la marmite.\nDans le plat à four, mettez la viande de côté, ajoutez la préparation avec les haricots, puis disposez la viande par-dessus (enfoncez légèrement les morceaux dans les haricots).\nEnfournez le plat 12-15 min de plus, ou jusqu’à ce que le tout soit bien doré."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, coupez la sucrine en fines lanières\nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique ainsi qu'une pincée de persil dans un saladier.\nJuste avant de servir, ajoutez la sucrine. Salez, poivrez et mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre sucrine peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Servez la sucrine dans les assiettes ainsi que les haricots. Placez une cuisse de canard et une saucisse par-dessus.\nSaupoudrez du reste de persil et dégustez en famille !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-06T19:27:18+00:00",
+  "archivedAt": "2026-09-09T21:46:22.944Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f0c4e4b173945bc7921?country=FR&locale=fr-FR"
+}

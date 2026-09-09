@@ -1,0 +1,179 @@
+{
+  "id": "6a352ef666e2e6a02a0d2cca",
+  "uuid": "a0cac50c-2287-4118-9b13-cdd9373ed3c2",
+  "uniqueRecipeCode": "RFR46466-15",
+  "name": "Tajine au poulet, amandes grillées & fenouil",
+  "headline": "garni de ras el-hanout, citron & curcuma",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tajine-au-poulet-amandes-grillees-and-fenouil-6a352ef666e2e6a02a0d2cca",
+  "slug": "tajine-au-poulet-amandes-grillees-and-fenouil",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "worldwide",
+    "calorie-smart",
+    "healthy",
+    "high-protein",
+    "extra-vegetables",
+    "spicy",
+    "mediterranean",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-sesame",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1daf4af6d531d50a57",
+      "name": "Ras el-hanout",
+      "type": "ras-el-hanout-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez et coupez les pommes de terre en potatoes de 1½ cm. Râpez finement le gingembre (ça pique ! Dosez-le selon votre goût).\nÉpluchez les carottes et coupez-les en 4 longs bâtonnets (ou 6 si elles sont grosses). Recoupez ces bâtonnets en deux dans la longueur. \nCoupez le fenouil en quartiers. Retirez-en la partie dure et coupez les quartiers en très fines tranches. Réservez éventuellement les fanes pour décorer le plat final.\nCoupez les oignons en demi-lunes. Ciselez l’ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une marmite.\nAjoutez les filets de poulet. Faites-les dorer 3-5 min de chaque côté, ou jusqu'à ce qu'ils colorent légèrement. Salez et poivrez. Réservez-les dans une assiette (le poulet ne doit pas être entièrement cuit à ce stade). \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites de nouveau chauffer la marmite à feu moyen-vif. Faites-y revenir l’oignon, le fenouil, la carotte, l’ail et le gingembre 2-3 min à feu moyen-vif.\nAjoutez le sucre et, par personne : ½ sachet de ras el-hanout et ¼ de curcuma. Faites revenir un peu en remuant."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les pommes de terre dans la marmite. \nCouvrez à hauteur des ingrédients dans la marmite avec de l'eau et émiettez ¼ cube de bouillon par personne. Faites mijoter à feu moyen 20-25 min, ou jusqu'à ce que la sauce ait réduit et légèrement épaissi."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, hachez les amandes. \nCoupez le citron en rondelles. \nLorsqu'il reste 5 min de cuisson, ajoutez le poulet et 1-2 tranches de citron par personne. Laissez-le pocher jusqu'à ce qu'il soit cuit à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Servez les légumes mijotés dans des assiettes creuses.\nPlacez le poulet par-dessus et arrosez-le de sauce. Vous pouvez décorer votre plat avec les rondelles de citron, les amandes hachées et les fanes de fenouil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:29:53+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:03:00+00:00",
+  "archivedAt": "2026-09-09T21:46:22.521Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ef666e2e6a02a0d2cca?country=FR&locale=fr-FR"
+}

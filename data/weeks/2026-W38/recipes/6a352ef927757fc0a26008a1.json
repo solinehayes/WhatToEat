@@ -1,0 +1,161 @@
+{
+  "id": "6a352ef927757fc0a26008a1",
+  "uuid": "2a861c4c-4233-428a-9b86-84f88af80e7a",
+  "uniqueRecipeCode": "RNL2582-32",
+  "name": "La Padano : poulet, crème de basilic & croûtons",
+  "headline": "garnie de grana padano AOP, tomate & poivron",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/la-padano-poulet-creme-de-basilic-and-croutons-6a352ef927757fc0a26008a1",
+  "slug": "la-padano-poulet-creme-de-basilic-and-croutons",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "family-friendly",
+    "healthy",
+    "high-protein",
+    "quick",
+    "coconut",
+    "spicy",
+    "bestseller"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Poêle",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon en fines demi-lunes. Épépinez le poivron et coupez-le en petits dés de 1 cm. Recoupez le poulet en plus petits dés.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y revenir l'oignon, le poulet et le poivron 6-8 min en remuant, ou jusqu’à ce que le poulet soit cuit à cœur et les légumes colorés. \nDéglacez avec, par personne : ½ cs de vinaigre balsamique noir et 1 cs d'eau. Faites revenir 2-3 min de plus, ou jusqu'à ce que les légumes soient fondants. Laissez refroidir hors du feu."
+    },
+    {
+      "index": 2,
+      "text": "Coupez 1 tranche de pain par personne en dés de 1-1½ cm. \nFaites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Faites-y revenir le pain 6-8 min, ou jusqu’à ce que les croûtons soient bien dorés.\nSalez, poivrez et parsemez de ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Mélangez et laissez refroidir hors du feu.\n\nL'ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la tomate en dés de 1½ cm environ (avec un couteau à dents, c'est plus facile).\nDans un saladier, préparez une vinaigrette en mélangeant une pointe de moutarde, un filet d'huile d'olive et de vinaigre balsamique. Salez, poivrez, ajoutez la tomate et mélangez.\nAu moment de servir, ajoutez la salade au saladier. Mélangez à nouveau."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez la salade dans les assiettes. Garnissez de légumes, puis de poulet et de croûtons.\nParsemez de copeaux de grana padano et de la crème de basilic. \n\nL'ASTUCE DU CHEF : Ajoutez un filet d'huile d'olive et de vinaigre supplémentaires dans votre salade, si celle-ci manque de sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:29:54+00:00",
+  "hellofreshUpdatedAt": "2026-08-12T12:03:00+00:00",
+  "archivedAt": "2026-09-09T21:46:22.563Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ef927757fc0a26008a1?country=FR&locale=fr-FR"
+}

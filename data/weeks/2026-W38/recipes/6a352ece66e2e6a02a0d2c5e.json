@@ -1,0 +1,142 @@
+{
+  "id": "6a352ece66e2e6a02a0d2c5e",
+  "uuid": "233f2a43-7eda-45bb-93b6-432c82bae06f",
+  "uniqueRecipeCode": "QFR59418-6",
+  "name": "Udon teriyaki & porc épicé à la sauce sriracha",
+  "headline": "avec du pak choï, des portobellos & du sésame",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/udon-teriyaki-and-porc-epice-a-la-sauce-sriracha-6a352ece66e2e6a02a0d2c5e",
+  "slug": "udon-teriyaki-and-porc-epice-a-la-sauce-sriracha",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "new"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "sesame",
+    "traces-of-celery",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Spatule",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c24df6297bb5beef186",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "69fa1173cad850dbd5c505ae",
+      "name": "Sauce teriyaki",
+      "type": "teriyaki-sauce",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les nouilles.\nCoupez l'oignon en demi-lunes. Ciselez l'ail.\nNettoyez les portobellos avec un essuie-tout humide, coupez-les en deux, puis en tranches.\nÔtez le pied dur du pak choï, puis coupez-le en fines lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une sauteuse ou wok à feu moyen-vif.\nFaites-y revenir les oignons et la chair à saucisse 3-4 min, en émiettant la viande avec le dos d'une spatule. La viande ne sera pas encore complètement cuite.\nAjoutez les portobellos, l'ail et le pak choï, puis poursuivez la cuisson 4-5 min, ou jusqu'à ce que la chair à saucisse soit cuite à cœur et les légumes dorés et tendres."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites cuire les nouilles udon 2-3 min dans l'eau bouillante. Égouttez-les et réservez-les sans couvercle.\nLorsque la viande et les légumes sont cuits, ajoutez les nouilles, la sauce teriyaki et la sauce sriracha (ça pique ! Dosez-la selon votre goût) au wok ou à la sauteuse.\nMélangez bien à feu vif pour recouvrir tous les ingrédients de la sauce, puis coupez le feu.\nSalez peu et poivrez au goût."
+    },
+    {
+      "index": 4,
+      "text": "Disposez les nouilles dans des bols ou des assiettes creuses. \nParsemez de graines de sésame.\n\nL'ASTUCE DU CHEF : Si vous avez plus de temps, faites torréfier les graines de sésame dans une casserole à sec pour une saveur encore plus intense."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-29T16:03:51+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T09:20:17+00:00",
+  "archivedAt": "2026-09-09T21:46:21.873Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ece66e2e6a02a0d2c5e?country=FR&locale=fr-FR"
+}

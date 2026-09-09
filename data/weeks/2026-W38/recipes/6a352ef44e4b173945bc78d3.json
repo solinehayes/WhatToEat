@@ -1,0 +1,151 @@
+{
+  "id": "6a352ef44e4b173945bc78d3",
+  "uuid": "3543123d-ae68-4c66-a74c-342994171191",
+  "uniqueRecipeCode": "RFR20161996-27",
+  "name": "Quesadillas au bœuf haché & cheddar râpé",
+  "headline": "avec une salade de tomates & maïs",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/quesadillas-au-boeuf-hache-and-cheddar-rape-6a352ef44e4b173945bc78d3",
+  "slug": "quesadillas-au-boeuf-hache-and-cheddar-rape",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "spicy",
+    "worldwide",
+    "build-your-own-feast",
+    "coconut",
+    "bestseller"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Passoire",
+    "Spatule",
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCiselez finement l'ail et l'oignon.\nCoupez les tomates en petits dés. Égouttez le maïs."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Faites-y revenir l'ail et l'oignon 2-3 min. Ajoutez-y le bœuf et 1 cs d'eau. Salez et faites cuire 2-3 min, ou jusqu'à ce que la viande soit légèrement dorée, en l'émiettant avec une spatule.\nAjoutez la moitié des tomates et, par personne : ⅓ sachet de concentré de tomates et ⅓ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût). Remuez et laissez mijoter 2-3 min."
+    },
+    {
+      "index": 3,
+      "text": "Disposez les tortillas sur une (ou plusieurs) plaque recouverte de papier sulfurisé. Répartissez la moitié du cheddar râpé par-dessus, puis la préparation au bœuf. Saupoudrez de ⅓ du maïs, puis recouvrez du reste de cheddar.\nRepliez les tortillas pour enfermer la farce et appuyez doucement avec une spatule. Badigeonnez d'un filet d'huile d'olive. Enfournez les quesadillas 5-8 min, ou jusqu'à ce qu'elles soient dorées et que le fromage ait fondu. \n\nL'ASTUCE DU CHEF : Envie de préparer ce plat à l'avance ? Préparez la farce et conservez-la au réfrigérateur. Garnissez vos tortillas juste avant de les déguster."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un bol, mélangez le reste des tomates et du maïs.\nJuste avant de servir, assaisonnez ce mélange avec un filet d'huile d'olive et un filet de vinaigre de vin. Salez et poivrez.\nCoupez les quesadillas en parts et servez-les dans les assiettes.\nPrésentez la salade de tomates et maïs dans un bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:29:34+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T07:45:16+00:00",
+  "archivedAt": "2026-09-09T21:46:22.425Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ef44e4b173945bc78d3?country=FR&locale=fr-FR"
+}

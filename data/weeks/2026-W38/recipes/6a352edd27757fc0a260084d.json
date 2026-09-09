@@ -1,0 +1,137 @@
+{
+  "id": "6a352edd27757fc0a260084d",
+  "uuid": "7ed141ea-36fa-4503-86fb-5307d1535f64",
+  "uniqueRecipeCode": "RFR51486-6",
+  "name": "Linguine crémeuses au saumon fumé",
+  "headline": "avec du poireau, de l'origan & du citron",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-cremeuses-au-saumon-fume-6a352edd27757fc0a260084d",
+  "slug": "linguine-cremeuses-au-saumon-fume",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "quick",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free",
+    "new"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "fish",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a428ea2bcb653703ca956a1",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande quantité d'eau salée à ébullition dans une casserole pour les pâtes.\nCiselez l’ail. Coupez le poireau en 2 dans l’épaisseur, lavez-le bien, puis ciselez-le très finement. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole. Égouttez-les et réservez-les.\nRéservez ¼ louche d’eau de cuisson par personne, puis égouttez-les."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif.\nAjoutez une noisette de beurre et faites revenir le poireau et l'ail 3-4 min et à couvert. Remuez de temps en temps.\nVersez la crème, ⅓ sachet d'origan séché par personne, l'eau de cuisson des pâtes réservée et laissez mijoter 4-5 min sur feu moyen et à couvert. Salez et poivrez. \n\nL'ASTUCE DU CHEF : Si la sauce réduit trop, vous pouvez ajouter un filet d'eau."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le saumon fumé en dés ou en lanières.\nUne fois les pâtes cuites, ajoutez-les dans la sauteuse ainsi que la moitié du saumon et du fromage. Arrosez également de quelques gouttes de jus de citron. Mélangez 1 min.\nServez dans des assiettes creuses. Incorporez le reste de saumon par-dessus. Saupoudrez du reste de fromage et d'une pincée de zeste de citron (selon votre goût). Ajustez l'assaisonnement en sel, poivre et citron si nécessaire."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:27:36+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T15:24:04+00:00",
+  "archivedAt": "2026-09-09T21:46:22.117Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352edd27757fc0a260084d?country=FR&locale=fr-FR"
+}

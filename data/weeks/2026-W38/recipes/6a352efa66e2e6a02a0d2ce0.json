@@ -1,0 +1,161 @@
+{
+  "id": "6a352efa66e2e6a02a0d2ce0",
+  "uuid": "837372bc-96a8-49d9-8644-f2e125457f9a",
+  "uniqueRecipeCode": "QFR29804108-22",
+  "name": "Wok de nouilles au porc effiloché teriyaki",
+  "headline": "garnies de légumes d'été sautés & cacahuètes",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/wok-de-nouilles-au-porc-effiloche-teriyaki-6a352efa66e2e6a02a0d2ce0",
+  "slug": "wok-de-nouilles-au-porc-effiloche-teriyaki",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "spicy",
+    "bestseller"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "peanuts",
+    "maycontaintracesofallergens",
+    "traces-of-celery",
+    "traces-of-egg",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-pistachio",
+    "traces-of-cashew_nuts",
+    "traces-of-walnuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f64226b1eaecd2e3120e2",
+      "name": "Effiloché de porc",
+      "type": "shredded-pulled-pork",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69fa1173cad850dbd5c505ae",
+      "name": "Sauce teriyaki",
+      "type": "teriyaki-sauce",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "6a9fdb3cd83fec55e3ccb682",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau à ébullition pour les nouilles.\nCiselez l'ail. Coupez la courgette et l'oignon en fines demi-lunes.\nÉpépinez et coupez le poivron en fines lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol dans un grand wok ou sauteuse à feu moyen-vif.\nAjoutez-y la courgette, l'oignon et le poivron. Faites-les cuire 6-8 min, ou jusqu'à ce que les légumes soient dorés et presque cuits.\nEn attendant, faites cuire 50 g de nouilles par personne 2-4 min dans la casserole d'eau bouillante. Réservez ¼ louche d'eau de cuisson par personne.\nÉgouttez et rincez-les brièvement à l'eau froide pour éviter qu'elles ne collent entre elles. Égouttez-les à nouveau."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l'effiloché de porc au wok ou à la sauteuse (voir L'ASTUCE) avec ½ sachet de purée de gingembre par personne (ça pique ! Dosez-la selon votre goût) et l'ail. Faites revenir le tout 1-2 min supplémentaires. Poivrez.\nCoupez le feu, ajoutez les nouilles, versez la sauce teriyaki, 10 ml de sauce soja par personne, l'eau de cuisson des pâtes réservée et mélangez bien 1 min pour réchauffer les nouilles.\n\nL'ASTUCE DU CHEF : Pour mieux délier la viande, émiettez-la avec deux fourchettes."
+    },
+    {
+      "index": 4,
+      "text": "Servez les nouilles et le contenu du wok dans les assiettes.\nGoûtez avant d’assaisonner (selon votre goût), la sauce soja étant déjà salée.\nParsemez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:29:59+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T09:54:27+00:00",
+  "archivedAt": "2026-09-09T21:46:22.523Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352efa66e2e6a02a0d2ce0?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "6a352ee927757fc0a260086e",
+  "uuid": "5bb2e802-6fe5-415a-a0f2-6fc94ab0255d",
+  "uniqueRecipeCode": "QFR59150-19",
+  "name": "Crevettes sandwich-roll de Cyril Lignac",
+  "headline": "garni d'une mayo-curry, coriandre & pomme",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/crevettes-sandwich-roll-de-cyril-lignac-6a352ee927757fc0a260086e",
+  "slug": "crevettes-sandwich-roll-de-cyril-lignac",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "pescatarian",
+    "spicy",
+    "bestseller"
+  ],
+  "allergens": [
+    "crustaceans",
+    "egg",
+    "mustard",
+    "celery",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-celery",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Poêle",
+    "Essuie-tout",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64e611c42d4763a07ee94806",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Sucrine",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "690e0ccc79e2c370e49286b0",
+      "name": "Pain à hot-dog",
+      "type": "brioche-hot-dog-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez et coupez la pomme en quartiers, ôtez-en le trognon, puis coupez la moitié des quartiers en dés de 1-2 mm et le reste en tranches. \nCoupez l'avocat en deux, retirez-en le noyau et coupez sa chair en dés, puis retirez-les avec une cuillère. \nEffeuillez la coriandre, puis ciselez-en la moitié (réservez le reste). \nCoupez la sucrine en fines lanières."
+    },
+    {
+      "index": 2,
+      "text": "Épongez les crevettes avec de l’essuie-tout, puis coupez-les en dés de 1-2 cm. \nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen. Ajoutez-y les crevettes et faites-les cuire 2-3 min, ou jusqu'à ce qu'elles soient opaques et rosées au cœur. Salez et poivrez.\nRéservez-les hors de la poêle et laissez-les refroidir un peu."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nDans un saladier, mélangez la mayonnaise avec les ¾ de la coriandre ciselée, une pincée de zestes de citron et, par personne : 1 cc de curry et le jus de ¼ citron. Salez et poivrez.\nAjoutez au saladier, les dés de pomme, la moitié de l'avocat et les crevettes. Mélangez délicatement pour enrober le tout."
+    },
+    {
+      "index": 4,
+      "text": "Dans un autre saladier, faites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre de vin, avec du sel et du poivre.\nJuste avant le service, ajoutez-y la sucrine, le reste d'avocat et les tranches de pommes, puis mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Taillez légèrement les bords des pains pour qu'ils tiennent à plat. Coupez chaque pain en deux morceaux de taille égale. Gardez les chutes pour faire des croûtons.\nDans une poêle à feu moyen, faites fondre une généreuse noix de beurre, puis faites dorer les pains de chaque côté ainsi que les chutes de pain coupées pour en faire des croûtons. \nAvec un couteau, ouvrez les pains toastés dans l'épaisseur (sans les couper en deux)."
+    },
+    {
+      "index": 6,
+      "text": "Déposez le mélange de crevettes dans chaque pain, puis parsemez de quelques zestes de citron et du reste de coriandre ciselée. \nServez la salade à côté. Parsemez-la de croûtons en les cassant à la main."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-22T16:44:56+00:00",
+  "hellofreshUpdatedAt": "2026-09-06T19:48:30+00:00",
+  "archivedAt": "2026-09-09T21:46:22.331Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ee927757fc0a260086e?country=FR&locale=fr-FR"
+}
