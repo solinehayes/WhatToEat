@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { getMenu, getShoppingList } from './api.js';
+import { getMenu, getShoppingList, getArchiveStatus } from './api.js';
 import FilterBar from './components/FilterBar.jsx';
 import RecipeGrid from './components/RecipeGrid.jsx';
 import SelectionBar from './components/SelectionBar.jsx';
@@ -24,6 +24,8 @@ export default function App() {
   const [shoppingList, setShoppingList] = useState(null);
   const [listError, setListError] = useState(null);
 
+  const [archiveState, setArchiveState] = useState('unknown'); // unknown | saving | saved
+
   useEffect(() => {
     let alive = true;
     getMenu()
@@ -42,6 +44,33 @@ export default function App() {
       alive = false;
     };
   }, []);
+
+  // Reflect whether this week's recipes have been snapshotted to the local
+  // archive yet. The server starts that in the background on the first /api/menu.
+  useEffect(() => {
+    if (status !== 'ready' || !week) return undefined;
+    let alive = true;
+    let timer;
+
+    const check = (scheduleRetry) =>
+      getArchiveStatus()
+        .then(({ archivedWeeks }) => {
+          if (!alive) return;
+          if (archivedWeeks.includes(week)) {
+            setArchiveState('saved');
+          } else {
+            setArchiveState('saving');
+            if (scheduleRetry) timer = setTimeout(() => check(false), 45000);
+          }
+        })
+        .catch(() => {});
+
+    check(true);
+    return () => {
+      alive = false;
+      clearTimeout(timer);
+    };
+  }, [status, week]);
 
   const visibleRecipes = useMemo(() => {
     if (filter === 'all') return recipes;
@@ -131,6 +160,7 @@ export default function App() {
             onChange={setFilter}
             week={week}
             count={visibleRecipes.length}
+            archiveState={archiveState}
           />
           <RecipeGrid
             recipes={visibleRecipes}

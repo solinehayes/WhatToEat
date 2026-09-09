@@ -9,6 +9,10 @@ const {
   clampServings,
   UpstreamError,
 } = require('./hellofresh');
+const {
+  archiveCurrentWeekInBackground,
+  listArchivedWeeks,
+} = require('./archive');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -33,9 +37,20 @@ app.get('/api/health', (req, res) => res.json({ ok: true }));
 app.get(
   '/api/menu',
   wrap(async (req, res) => {
-    res.json(await getMenu());
+    const data = await getMenu();
+    res.json(data);
+    // Opportunistically snapshot this week to the local archive (non-blocking).
+    try {
+      archiveCurrentWeekInBackground(data.week);
+    } catch (err) {
+      console.error('[archive] trigger error:', err.message);
+    }
   })
 );
+
+app.get('/api/archive/status', (req, res) => {
+  res.json({ archivedWeeks: listArchivedWeeks() });
+});
 
 app.get(
   '/api/recipe/:id',

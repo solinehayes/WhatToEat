@@ -141,9 +141,9 @@ async function fetchMenu() {
   }
 
   const recipes = sp.courses
-    .map((course) => course && course.recipe)
-    .filter(Boolean)
-    .map((r) => {
+    .filter((course) => course && course.recipe)
+    .map((course) => {
+      const r = course.recipe;
       const tags = Array.isArray(r.tags) ? r.tags.map((t) => t.type) : [];
       return {
         id: r.id,
@@ -158,6 +158,7 @@ async function fetchMenu() {
         tags,
         isVeggie: tags.includes('veggie'),
         isFish: tags.includes('pescatarian'),
+        soldOut: !!course.isSoldOut,
       };
     });
 
@@ -373,6 +374,8 @@ module.exports = {
   DEFAULT_SERVINGS,
   MIN_SERVINGS,
   MAX_SERVINGS,
-  // exported for tests
+  // lower-level, used by the archive
+  fetchMenu,
+  fetchRecipeRaw,
   parseDuration,
 };

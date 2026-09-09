@@ -44,9 +44,47 @@ Node proxy does it:
 | `GET /api/menu` | Downloads `https://www.hellofresh.fr/menus`, reads the embedded `__NEXT_DATA__` JSON (`ssrPayload.courses`), and returns a trimmed recipe list plus the active week. Also caches the page's own bearer token. Cached ~30 min. |
 | `GET /api/recipe/:id?servings=N` | Calls `https://www.hellofresh.fr/gw/api/recipes/:id` with that token, picks the `yields == N` quantities (N = 1–6, default 2), and joins them with ingredient names/images. Cached ~6 h. |
 | `POST /api/shopping-list` | `{ items: [{ id, servings }, ...] }` → fetches each recipe at its own serving count and aggregates ingredients by type, summing amounts per unit. Pantry staples are split into their own section. (Legacy `{ ids: [...] }` still works, defaulting to 2 servings.) |
+| `GET /api/archive/status` | `{ archivedWeeks: ["2026-W38", …] }` — which weeks are already saved locally (see **Recipe archive** below). |
 
 Only the **current** week is available — HelloFresh serves just the live week to
 the page, and the old per-week API is discontinued.
+
+## Recipe archive
+
+HelloFresh could lock the API down one day, and a past week's menu is never
+retrievable. So the app keeps a local JSON copy of every week it sees.
+
+- **When** — the first `GET /api/menu` each week kicks off a background job (if
+  that week isn't saved yet). It writes ~64 files over ~20–40 s and never blocks
+  the app. `npm run archive` does the same on demand — put it on a weekly cron so
+  nothing is missed on weeks you don't open the app.
+- **Where** — `data/weeks/<ISO-week>/` in the project. Set `RECIPEES_DATA_DIR` to
+  put it somewhere else (e.g. an external drive). Back it up by copying the
+  folder — it's plain JSON, no database.
+
+```
+data/weeks/2026-W38/
+  menu.json              # week metadata (weekStart, month, season) + ordered courses
+  recipes/<id>.json      # one recipe: name, ingredients (for 2 servings), steps (text),
+                         # tags, allergens, utensils, times, HelloFresh timestamps
+  menu.partial.json      # only if some recipes failed — retried on the next run
+```
+
+Ingredients are stored **for 2 servings** only; scale for other counts.
+Nutrition and step HTML are not kept.
+
+`menu.json` presence = "this week is archived". Each carries `season`
+(`hiver` / `printemps` / `ete` / `automne`), `month` and `weekStart`, so the
+archive can later be filtered by time of year.
+
+```bash
+npm run archive                 # current week, skip if already done
+npm run archive -- --force      # re-fetch and overwrite
+npm run archive -- --week 2026-W38 --concurrency 4
+```
+
+Size: a trimmed recipe is ~4–6 KB, a full week ~0.3 MB, roughly **15–20 MB per
+year**.
 
 ## Tuning
 

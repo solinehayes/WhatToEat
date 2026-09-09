@@ -18,6 +18,10 @@ export function getMenu() {
   return request('/api/menu');
 }
 
+export function getArchiveStatus() {
+  return request('/api/archive/status');
+}
+
 /** @param {Array<{ id: string, servings: number }>} items */
 export function getShoppingList(items) {
   return request('/api/shopping-list', {

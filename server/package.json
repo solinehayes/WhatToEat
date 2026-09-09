@@ -6,7 +6,8 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon --quiet index.js"
+    "dev": "nodemon --quiet index.js",
+    "archive": "node archive.cli.js"
   },
   "dependencies": {
     "express": "^4.19.2",

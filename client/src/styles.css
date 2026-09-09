@@ -115,6 +115,18 @@ img {
   color: var(--ink);
 }
 
+.filterbar__archive {
+  font-size: 0.82rem;
+}
+
+.filterbar__archive--saving {
+  color: var(--muted);
+}
+
+.filterbar__archive--saved {
+  color: var(--green-dark);
+}
+
 /* ---------- grid + cards ---------- */
 .grid {
   display: grid;

@@ -1,0 +1,296 @@
+'use strict';
+
+/**
+ * Local JSON archive of the weekly HelloFresh menu.
+ *
+ * Only the current live week is ever fetchable from HelloFresh, so we snapshot it
+ * whenever the app is used. One folder per ISO week under `data/weeks/<week>/`:
+ *
+ *   menu.json           week metadata + ordered course list (its presence = "archived")
+ *   menu.partial.json   written instead of menu.json when some recipes failed
+ *   recipes/<id>.json   one trimmed recipe (name / ingredients / steps ...)
+ *
+ * Relocate the whole archive with the RECIPEES_DATA_DIR env var.
+ */
+
+const fs = require('fs');
+const path = require('path');
+const {
+  fetchMenu,
+  fetchRecipeRaw,
+  parseDuration,
+  UpstreamError,
+} = require('./hellofresh');
+
+function dataDir() {
+  return (
+    process.env.RECIPEES_DATA_DIR || path.join(__dirname, '..', 'data')
+  );
+}
+
+function weeksDir() {
+  return path.join(dataDir(), 'weeks');
+}
+
+function weekDir(week) {
+  return path.join(weeksDir(), week);
+}
+
+function menuPath(week) {
+  return path.join(weekDir(week), 'menu.json');
+}
+
+function isWeekArchived(week) {
+  return fs.existsSync(menuPath(week));
+}
+
+function listArchivedWeeks() {
+  let entries;
+  try {
+    entries = fs.readdirSync(weeksDir(), { withFileTypes: true });
+  } catch {
+    return [];
+  }
+  return entries
+    .filter((e) => e.isDirectory() && fs.existsSync(menuPath(e.name)))
+    .map((e) => e.name)
+    .sort();
+}
+
+/* -------------------------------------------------------------------------- */
+/* Date / season helpers                                                       */
+/* -------------------------------------------------------------------------- */
+
+/** Monday (YYYY-MM-DD, UTC) of an ISO week id like "2026-W38". */
+function isoWeekToMonday(week) {
+  const m = /^(\d{4})-W(\d{2})$/.exec(week || '');
+  if (!m) throw new Error(`Not an ISO week id: ${week}`);
+  const year = Number(m[1]);
+  const wk = Number(m[2]);
+  const jan4 = new Date(Date.UTC(year, 0, 4));
+  const jan4Dow = jan4.getUTCDay() || 7; // Mon=1..Sun=7
+  const week1Monday = new Date(jan4);
+  week1Monday.setUTCDate(jan4.getUTCDate() - jan4Dow + 1);
+  const monday = new Date(week1Monday);
+  monday.setUTCDate(week1Monday.getUTCDate() + (wk - 1) * 7);
+  return monday.toISOString().slice(0, 10);
+}
+
+/** Meteorological season (France / northern hemisphere) for an ISO week. */
+function seasonOf(week) {
+  const month = Number(isoWeekToMonday(week).slice(5, 7));
+  if (month === 12 || month <= 2) return 'hiver';
+  if (month <= 5) return 'printemps';
+  if (month <= 8) return 'ete';
+  return 'automne';
+}
+
+/* -------------------------------------------------------------------------- */
+/* Normalisation                                                               */
+/* -------------------------------------------------------------------------- */
+
+function names(list) {
+  return Array.isArray(list)
+    ? list.map((x) => (x && x.name ? x.name.trim() : null)).filter(Boolean)
+    : [];
+}
+
+function types(list) {
+  return Array.isArray(list)
+    ? list.map((x) => x && x.type).filter(Boolean)
+    : [];
+}
+
+const ARCHIVE_SERVINGS = 2;
+
+/**
+ * Ingredient lines for a given serving count. HelloFresh publishes explicit
+ * amounts for 1..6; we archive only the 2-serving set and recompute the rest by
+ * scaling. Falls back to scaling the nearest published entry if 2 is missing.
+ */
+function ingredientsForServings(raw, target) {
+  const lookup = new Map((raw.ingredients || []).map((ing) => [ing.id, ing]));
+  const list = Array.isArray(raw.yields) ? raw.yields : [];
+  let entry = list.find((y) => y.yields === target);
+  let scale = 1;
+  if (!entry) {
+    const base = list.find((y) => y.yields === 1) || list[0];
+    if (!base) return [];
+    entry = base;
+    scale = target / (base.yields || 1);
+  }
+  return (entry.ingredients || []).map((line) => {
+    const meta = lookup.get(line.id) || {};
+    const amount =
+      typeof line.amount === 'number'
+        ? Math.round(line.amount * scale * 100) / 100
+        : null;
+    return {
+      id: line.id,
+      name: meta.name ? meta.name.trim() : line.id,
+      type: meta.type || null,
+      amount,
+      unit: line.unit || null,
+    };
+  });
+}
+
+/** Reduce a raw recipe API response to the archived shape. */
+function normalizeRecipe(raw) {
+  const id = raw.id;
+
+  const steps = (Array.isArray(raw.steps) ? raw.steps : []).map((s) => ({
+    index: s.index,
+    text: (s.instructions || '').trim(),
+  }));
+
+  return {
+    id,
+    uuid: raw.uuid || null,
+    uniqueRecipeCode: raw.uniqueRecipeCode || null,
+    name: raw.name,
+    headline: raw.headline || '',
+    description: raw.description || '',
+    url:
+      raw.websiteUrl ||
+      raw.canonicalLink ||
+      (raw.slug ? `https://www.hellofresh.fr/recipes/${raw.slug}-${id}` : null),
+    slug: raw.slug || null,
+    cuisines: names(raw.cuisines),
+    tags: types(raw.tags),
+    allergens: types(raw.allergens),
+    utensils: names(raw.utensils),
+    prepTimeMin: parseDuration(raw.prepTime),
+    totalTimeMin: parseDuration(raw.totalTime),
+    difficulty: typeof raw.difficulty === 'number' ? raw.difficulty : null,
+    servings: ARCHIVE_SERVINGS,
+    ingredients: ingredientsForServings(raw, ARCHIVE_SERVINGS),
+    steps,
+    hellofreshCreatedAt: raw.createdAt || null,
+    hellofreshUpdatedAt: raw.updatedAt || null,
+    archivedAt: new Date().toISOString(),
+    source: `https://www.hellofresh.fr/gw/api/recipes/${id}?country=FR&locale=fr-FR`,
+  };
+}
+
+/* -------------------------------------------------------------------------- */
+/* Archiving                                                                   */
+/* -------------------------------------------------------------------------- */
+
+function writeJson(file, obj) {
+  fs.writeFileSync(file, JSON.stringify(obj, null, 2) + '\n');
+}
+
+async function inBatches(items, size, worker) {
+  const results = [];
+  for (let i = 0; i < items.length; i += size) {
+    const slice = items.slice(i, i + size);
+    results.push(...(await Promise.all(slice.map(worker))));
+  }
+  return results;
+}
+
+/**
+ * Snapshot a week's menu + every recipe to disk.
+ *
+ * @param {string} week ISO week id; must equal the current live week
+ * @param {{ force?: boolean, concurrency?: number }} [opts]
+ * @returns {Promise<{week:string, skipped?:boolean, recipeCount?:number, written?:number, failed?:Array}>}
+ */
+async function archiveWeek(week, opts = {}) {
+  const { force = false, concurrency = 4 } = opts;
+
+  if (!force && isWeekArchived(week)) {
+    return { week, skipped: true };
+  }
+
+  const menu = await fetchMenu();
+  if (menu.week && week && menu.week !== week) {
+    throw new UpstreamError(
+      `Only the current week (${menu.week}) can be archived, not ${week}.`
+    );
+  }
+  const activeWeek = menu.week || week;
+  const dir = weekDir(activeWeek);
+  const recipesDir = path.join(dir, 'recipes');
+  fs.mkdirSync(recipesDir, { recursive: true });
+
+  const failed = [];
+  let written = 0;
+
+  await inBatches(menu.recipes, concurrency, async (r) => {
+    const file = path.join(recipesDir, `${r.id}.json`);
+    if (!force && fs.existsSync(file)) return;
+    try {
+      const raw = await fetchRecipeRaw(r.id);
+      writeJson(file, normalizeRecipe(raw));
+      written += 1;
+    } catch (err) {
+      failed.push({ id: r.id, name: r.name, error: err.message });
+    }
+  });
+
+  const menuDoc = {
+    week: activeWeek,
+    weekStart: isoWeekToMonday(activeWeek),
+    month: Number(isoWeekToMonday(activeWeek).slice(5, 7)),
+    season: seasonOf(activeWeek),
+    fetchedAt: new Date().toISOString(),
+    recipeCount: menu.recipes.length,
+    failed,
+    courses: menu.recipes.map((r, i) => ({
+      position: i + 1,
+      id: r.id,
+      name: r.name,
+      slug: r.slug,
+      tags: r.tags,
+      isVeggie: r.isVeggie,
+      isFish: r.isFish,
+      soldOut: r.soldOut,
+      file: `recipes/${r.id}.json`,
+    })),
+  };
+
+  const partialPath = path.join(dir, 'menu.partial.json');
+  if (failed.length === 0) {
+    writeJson(menuPath(activeWeek), menuDoc);
+    if (fs.existsSync(partialPath)) fs.rmSync(partialPath);
+  } else {
+    writeJson(partialPath, menuDoc);
+  }
+
+  return { week: activeWeek, recipeCount: menu.recipes.length, written, failed };
+}
+
+let running = false;
+
+/**
+ * Fire-and-forget archive of the current week. Safe to call unawaited from a
+ * request handler: it never throws and no-ops if already done or in progress.
+ */
+function archiveCurrentWeekInBackground(week) {
+  if (running || !week || isWeekArchived(week)) return;
+  running = true;
+  archiveWeek(week)
+    .then((res) => {
+      if (res.skipped) return;
+      const msg = `[archive] ${res.week}: ${res.written} recipe(s) written`;
+      console.log(res.failed && res.failed.length ? `${msg}, ${res.failed.length} failed (menu.partial.json)` : msg);
+    })
+    .catch((err) => console.error('[archive] failed:', err.message))
+    .finally(() => {
+      running = false;
+    });
+}
+
+module.exports = {
+  dataDir,
+  weekDir,
+  isWeekArchived,
+  listArchivedWeeks,
+  isoWeekToMonday,
+  seasonOf,
+  normalizeRecipe,
+  archiveWeek,
+  archiveCurrentWeekInBackground,
+};

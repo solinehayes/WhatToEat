@@ -1,6 +1,12 @@
 import { formatWeek } from '../lib/format.js';
 
-export default function FilterBar({ filter, onChange, week, count }) {
+const ARCHIVE_LABEL = {
+  saving: '⏳ Archivage de la semaine…',
+  saved: '✓ Semaine archivée',
+};
+
+export default function FilterBar({ filter, onChange, week, count, archiveState }) {
+  const archiveLabel = ARCHIVE_LABEL[archiveState];
   return (
     <div className="filterbar">
       <div className="segmented" role="group" aria-label="Filtrer les recettes">
@@ -24,6 +30,14 @@ export default function FilterBar({ filter, onChange, week, count }) {
       <div className="filterbar__meta">
         <span className="filterbar__count">{count} recettes</span>
         {week && <span className="filterbar__week">{formatWeek(week)}</span>}
+        {archiveLabel && (
+          <span
+            className={`filterbar__archive filterbar__archive--${archiveState}`}
+            title="Sauvegarde locale des recettes de la semaine"
+          >
+            {archiveLabel}
+          </span>
+        )}
       </div>
     </div>
   );
