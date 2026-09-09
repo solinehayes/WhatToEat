@@ -1,0 +1,15 @@
+{
+  "name": "recipees",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browse the HelloFresh weekly menu, pick recipes, and generate a combined shopping list for 2.",
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n server,client -c green,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
