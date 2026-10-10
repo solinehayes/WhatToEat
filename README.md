@@ -46,9 +46,10 @@ Node proxy does it:
 | `POST /api/shopping-list` | `{ items: [{ id, servings }, ...] }` → fetches each recipe at its own serving count and aggregates ingredients by type, summing amounts per unit. Pantry staples are split into their own section. (Legacy `{ ids: [...] }` still works, defaulting to 2 servings.) |
 | `GET /api/archive/status` | `{ archivedWeeks: ["2026-W38", …] }` — which weeks are already saved locally (see **Recipe archive** below). |
 | `GET /api/archive/weeks` | `{ weeks: [{ week, season, month, weekStart, recipeCount }] }` for the saved-recipes page filters. |
-| `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid, with its `rating`. Cached until a week is (re-)archived. |
+| `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid, with its `rating`. Recipes saved from a link have `week: "manual"`. Cached until a week is (re-)archived. |
+| `POST /api/archive/recipes` | `{ url }` → saves any HelloFresh recipe from its link (`…/recipes/<name>-<id>`) into `data/manual/`. Returns `{ id, week, name, alreadySaved }`. |
 | `PUT /api/archive/ratings/:id` | `{ rating: "star" \| "down" \| null }` — rate an archived recipe. |
-| `GET /api/archive/images/<week>/<id>.jpg` | The archived main image of a recipe (served from disk). |
+| `GET /api/archive/images/<week>/<id>.jpg` | The archived main image of a recipe (served from disk; `<week>` can be `manual`). |
 | `GET /api/archive/recipes/:id?week=<w>` | The full archived recipe (ingredients + steps) for the detail view. `id` must be 24 hex chars; `week` must be `YYYY-Www`. |
 
 Only the **current** week is available — HelloFresh serves just the live week to
@@ -76,7 +77,8 @@ data/weeks/2026-W38/
   menu.partial.json      # only if some recipes failed — retried on the next run
 ```
 
-Ratings live in `data/ratings.json`
+Recipes saved by hand from a link go to `data/manual/recipes/` + `data/manual/images/`
+(same file format, no `menu.json`). Ratings live in `data/ratings.json`
 (`{ "<id>": "star" | "down" }`, one per recipe, shared by every week it appeared in).
 
 Ingredients are stored **for 2 servings** only; scale for other counts.
@@ -108,6 +110,9 @@ for the ingredients (for 2) and steps.
 
 - **Rate** a recipe with ★ (favorite) or 👎 on its card or detail page; click
   again to clear. 👎 cards are dimmed; "★ Favorites" shows only starred ones.
+- **Save any recipe** by pasting its HelloFresh link (e.g.
+  `https://www.hellofresh.fr/recipes/kare-udon-…-64fb2d8d32e9107c6db88674`) in
+  the field at the top. It's listed under "Ajoutées depuis un lien".
 
 ## Tuning
 

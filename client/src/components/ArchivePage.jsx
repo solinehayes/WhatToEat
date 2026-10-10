@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { getArchivedWeeks, getArchivedRecipes, setRecipeRating } from '../api.js';
 import { formatWeek, foldText } from '../lib/format.js';
 import ArchiveCard from './ArchiveCard.jsx';
 import ArchiveRecipeDetail from './ArchiveRecipeDetail.jsx';
+import SaveRecipeForm from './SaveRecipeForm.jsx';
 
 const SEASONS = [
   ['all', 'Toutes saisons'],
@@ -22,19 +23,23 @@ export default function ArchivePage() {
   const [veg, setVeg] = useState('all'); // all | veggieFish
   const [rated, setRated] = useState('all'); // all | star | hideDown
   const [season, setSeason] = useState('all');
-  const [weekId, setWeekId] = useState('all');
+  const [weekId, setWeekId] = useState('all'); // all | manual | <ISO week>
   const [selected, setSelected] = useState(null); // { id, week } | null
-  const [flash, setFlash] = useState(null); // { text, error? }
+  const [flash, setFlash] = useState(null); // { text, error?, open?: { id, week } }
+
+  const load = useCallback(
+    () =>
+      Promise.all([getArchivedWeeks(), getArchivedRecipes()]).then(([w, r]) => {
+        setWeeks(w.weeks || []);
+        setRecipes(r.recipes || []);
+      }),
+    []
+  );
 
   useEffect(() => {
     let alive = true;
-    Promise.all([getArchivedWeeks(), getArchivedRecipes()])
-      .then(([w, r]) => {
-        if (!alive) return;
-        setWeeks(w.weeks || []);
-        setRecipes(r.recipes || []);
-        setStatus('ready');
-      })
+    load()
+      .then(() => alive && setStatus('ready'))
       .catch((err) => {
         if (!alive) return;
         setError(err.message);
@@ -43,7 +48,7 @@ export default function ArchivePage() {
     return () => {
       alive = false;
     };
-  }, []);
+  }, [load]);
 
   // A recipe that appeared in several weeks shares one rating: update every card.
   function rate(id, rating) {
@@ -55,6 +60,17 @@ export default function ArchivePage() {
       apply(previous);
       setFlash({ text: `Note non enregistrée : ${err.message}`, error: true });
     });
+  }
+
+  function onSaved(res) {
+    setFlash({
+      text: res.alreadySaved
+        ? `« ${res.name} » était déjà sauvegardée.`
+        : `« ${res.name} » a été sauvegardée.` +
+          (res.imageError ? ' (image non récupérée)' : ''),
+      open: { id: res.id, week: res.week },
+    });
+    load().catch((err) => setFlash({ text: err.message, error: true }));
   }
 
   const starredCount = useMemo(
@@ -98,20 +114,19 @@ export default function ArchivePage() {
       </div>
     );
   }
-  if (recipes.length === 0) {
-    return (
-      <p className="notice">
-        Aucune recette sauvegardée pour le moment. Ouvrez le menu de la semaine :
-        les recettes se sauvegardent automatiquement.
-      </p>
-    );
-  }
 
   return (
     <>
+      <SaveRecipeForm onSaved={onSaved} />
+
       {flash && (
         <div className={`flash${flash.error ? ' flash--error' : ''}`} role="status">
           <span>{flash.text}</span>
+          {flash.open && (
+            <button type="button" className="linkbtn" onClick={() => setSelected(flash.open)}>
+              Ouvrir
+            </button>
+          )}
           <button
             type="button"
             className="flash__close"
@@ -123,99 +138,110 @@ export default function ArchivePage() {
         </div>
       )}
 
-      <div className="archive-controls">
-        <input
-          type="search"
-          className="archive-controls__search"
-          placeholder="Rechercher une recette…"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-        <div className="segmented" role="group" aria-label="Filtrer">
-          <button
-            type="button"
-            className={veg === 'veggieFish' ? 'is-active' : ''}
-            aria-pressed={veg === 'veggieFish'}
-            onClick={() => setVeg('veggieFish')}
-          >
-            Végétarien + Poisson
-          </button>
-          <button
-            type="button"
-            className={veg === 'all' ? 'is-active' : ''}
-            aria-pressed={veg === 'all'}
-            onClick={() => setVeg('all')}
-          >
-            Tout
-          </button>
-        </div>
-        <div className="segmented" role="group" aria-label="Note">
-          <button
-            type="button"
-            className={rated === 'all' ? 'is-active' : ''}
-            aria-pressed={rated === 'all'}
-            onClick={() => setRated('all')}
-          >
-            Toutes
-          </button>
-          <button
-            type="button"
-            className={rated === 'star' ? 'is-active' : ''}
-            aria-pressed={rated === 'star'}
-            onClick={() => setRated('star')}
-          >
-            ★ Favorites ({starredCount})
-          </button>
-          <button
-            type="button"
-            className={rated === 'hideDown' ? 'is-active' : ''}
-            aria-pressed={rated === 'hideDown'}
-            onClick={() => setRated('hideDown')}
-          >
-            Sans 👎
-          </button>
-        </div>
-        <select
-          className="archive-controls__select"
-          value={season}
-          onChange={(e) => setSeason(e.target.value)}
-          aria-label="Saison"
-        >
-          {SEASONS.map(([value, label]) => (
-            <option key={value} value={value}>
-              {label}
-            </option>
-          ))}
-        </select>
-        <select
-          className="archive-controls__select"
-          value={weekId}
-          onChange={(e) => setWeekId(e.target.value)}
-          aria-label="Semaine"
-        >
-          <option value="all">Toutes les semaines</option>
-          {weeks.map((w) => (
-            <option key={w.week} value={w.week}>
-              {formatWeek(w.week)}
-            </option>
-          ))}
-        </select>
-        <span className="archive-controls__count">{filtered.length} recettes</span>
-      </div>
-
-      {filtered.length === 0 ? (
-        <p className="notice">Aucune recette ne correspond à ces filtres.</p>
+      {recipes.length === 0 ? (
+        <p className="notice">
+          Aucune recette sauvegardée pour le moment. Ouvrez le menu de la semaine :
+          les recettes se sauvegardent automatiquement. Vous pouvez aussi coller
+          le lien d’une recette HelloFresh ci-dessus.
+        </p>
       ) : (
-        <div className="grid">
-          {filtered.map((r) => (
-            <ArchiveCard
-              key={`${r.week}/${r.id}`}
-              recipe={r}
-              onOpen={() => setSelected({ id: r.id, week: r.week })}
-              onRate={(rating) => rate(r.id, rating)}
+        <>
+          <div className="archive-controls">
+            <input
+              type="search"
+              className="archive-controls__search"
+              placeholder="Rechercher une recette…"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
             />
-          ))}
-        </div>
+            <div className="segmented" role="group" aria-label="Filtrer">
+              <button
+                type="button"
+                className={veg === 'veggieFish' ? 'is-active' : ''}
+                aria-pressed={veg === 'veggieFish'}
+                onClick={() => setVeg('veggieFish')}
+              >
+                Végétarien + Poisson
+              </button>
+              <button
+                type="button"
+                className={veg === 'all' ? 'is-active' : ''}
+                aria-pressed={veg === 'all'}
+                onClick={() => setVeg('all')}
+              >
+                Tout
+              </button>
+            </div>
+            <div className="segmented" role="group" aria-label="Note">
+              <button
+                type="button"
+                className={rated === 'all' ? 'is-active' : ''}
+                aria-pressed={rated === 'all'}
+                onClick={() => setRated('all')}
+              >
+                Toutes
+              </button>
+              <button
+                type="button"
+                className={rated === 'star' ? 'is-active' : ''}
+                aria-pressed={rated === 'star'}
+                onClick={() => setRated('star')}
+              >
+                ★ Favorites ({starredCount})
+              </button>
+              <button
+                type="button"
+                className={rated === 'hideDown' ? 'is-active' : ''}
+                aria-pressed={rated === 'hideDown'}
+                onClick={() => setRated('hideDown')}
+              >
+                Sans 👎
+              </button>
+            </div>
+            <select
+              className="archive-controls__select"
+              value={season}
+              onChange={(e) => setSeason(e.target.value)}
+              aria-label="Saison"
+            >
+              {SEASONS.map(([value, label]) => (
+                <option key={value} value={value}>
+                  {label}
+                </option>
+              ))}
+            </select>
+            <select
+              className="archive-controls__select"
+              value={weekId}
+              onChange={(e) => setWeekId(e.target.value)}
+              aria-label="Semaine"
+            >
+              <option value="all">Toutes les semaines</option>
+              <option value="manual">Ajoutées depuis un lien</option>
+              {weeks.map((w) => (
+                <option key={w.week} value={w.week}>
+                  {formatWeek(w.week)}
+                </option>
+              ))}
+            </select>
+            <span className="archive-controls__count">{filtered.length} recettes</span>
+          </div>
+
+          {filtered.length === 0 ? (
+            <p className="notice">Aucune recette ne correspond à ces filtres.</p>
+          ) : (
+            <div className="grid">
+              {filtered.map((r) => (
+                <ArchiveCard
+                  key={`${r.week}/${r.id}`}
+                  recipe={r}
+                  onOpen={() => setSelected({ id: r.id, week: r.week })}
+                  onRate={(rating) => rate(r.id, rating)}
+                />
+              ))}
+            </div>
+          )}
+        </>
       )}
     </>
   );

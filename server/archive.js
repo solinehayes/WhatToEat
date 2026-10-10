@@ -11,6 +11,10 @@
  *   recipes/<id>.json   one trimmed recipe (name / ingredients / steps ...)
  *   images/<id>.jpg     the recipe's main image (480px JPEG); optional
  *
+ * Recipes saved by hand from a HelloFresh URL live in `data/manual/` with the
+ * same recipes/ + images/ layout (no menu.json). Everywhere a week id is taken,
+ * MANUAL ("manual") stands for that folder.
+ *
  * Relocate the whole archive with the RECIPEES_DATA_DIR env var.
  */
 
@@ -43,12 +47,30 @@ function menuPath(week) {
   return path.join(weekDir(week), 'menu.json');
 }
 
+const MANUAL = 'manual';
+
+/** Folder holding recipes/ and images/ for a week id, or for MANUAL. */
+function groupDir(week) {
+  return week === MANUAL ? path.join(dataDir(), 'manual') : weekDir(week);
+}
+
 function recipeFile(week, id) {
-  return path.join(weekDir(week), 'recipes', `${id}.json`);
+  return path.join(groupDir(week), 'recipes', `${id}.json`);
 }
 
 function imageFile(week, id) {
-  return path.join(weekDir(week), 'images', `${id}.jpg`);
+  return path.join(groupDir(week), 'images', `${id}.jpg`);
+}
+
+function listManualIds() {
+  try {
+    return fs
+      .readdirSync(path.join(groupDir(MANUAL), 'recipes'))
+      .filter((f) => /^[a-f0-9]{24}\.json$/i.test(f))
+      .map((f) => f.slice(0, -5));
+  } catch {
+    return [];
+  }
 }
 
 function isWeekArchived(week) {
@@ -316,6 +338,55 @@ async function archiveWeek(week, opts = {}) {
   };
 }
 
+/** Extract the 24-hex recipe id from a HelloFresh recipe URL (or a bare id). */
+function recipeIdFromUrl(input) {
+  const str = String(input || '').trim();
+  if (/^[a-f0-9]{24}$/i.test(str)) return str.toLowerCase();
+  let url;
+  try {
+    url = new URL(str);
+  } catch {
+    return null;
+  }
+  if (!/(^|\.)hellofresh\.[a-z.]+$/i.test(url.hostname)) return null;
+  const m = /([a-f0-9]{24})\/?$/i.exec(url.pathname);
+  return m ? m[1].toLowerCase() : null;
+}
+
+/**
+ * Save one recipe from its HelloFresh URL into `data/manual/` (any recipe, not
+ * only the current menu). If it's already archived (in a week or by hand),
+ * nothing is fetched.
+ *
+ * @returns {Promise<{id:string, week:string, name:string, alreadySaved:boolean, imageError?:string}>}
+ */
+async function saveRecipeFromUrl(input) {
+  const id = recipeIdFromUrl(input);
+  if (!id) {
+    throw new UpstreamError('Not a HelloFresh recipe URL (expected …/recipes/<name>-<id>).', 400);
+  }
+
+  const existing = readArchivedRecipe(id);
+  if (existing) {
+    return { id, week: existing.week, name: existing.name, alreadySaved: true };
+  }
+
+  const raw = await fetchRecipeRaw(id);
+  const recipe = normalizeRecipe(raw);
+  const file = recipeFile(MANUAL, id);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  writeJson(file, recipe);
+  recipesCache = null;
+
+  const res = { id, week: MANUAL, name: recipe.name, alreadySaved: false };
+  try {
+    await ensureImage(MANUAL, id);
+  } catch (err) {
+    res.imageError = err.message;
+  }
+  return res;
+}
+
 /**
  * Download the missing main images of every archived week (past weeks too —
  * HelloFresh still serves old recipes and images by id).
@@ -332,6 +403,9 @@ async function archiveMissingImages(opts = {}) {
         todo.push({ week, id: c.id, name: c.name });
       }
     }
+  }
+  for (const id of listManualIds()) {
+    if (!fs.existsSync(imageFile(MANUAL, id))) todo.push({ week: MANUAL, id, name: id });
   }
 
   const failed = [];
@@ -385,9 +459,13 @@ function listArchivedRecipes() {
       return 0;
     }
   };
-  // The images dir mtime changes when a backfill adds files to it.
+  // A dir's mtime changes when files are added to it (backfilled images,
+  // recipes saved by hand).
   const key = weeks
     .map((w) => `${w}:${mtime(menuPath(w))}:${mtime(path.join(weekDir(w), 'images'))}`)
+    .concat(
+      `${MANUAL}:${mtime(path.join(groupDir(MANUAL), 'recipes'))}:${mtime(path.join(groupDir(MANUAL), 'images'))}`
+    )
     .join('|');
   if (recipesCache && recipesCache.key === key) return recipesCache.data;
 
@@ -428,6 +506,42 @@ function listArchivedRecipes() {
       });
     }
   }
+
+  // Saved by hand: newest first, listed before the weeks ("manual" > "2026-…").
+  const manual = [];
+  for (const id of listManualIds()) {
+    try {
+      manual.push(readJson(recipeFile(MANUAL, id)));
+    } catch {
+      // half-written / corrupt file — skip
+    }
+  }
+  manual.sort((a, b) => String(b.archivedAt).localeCompare(String(a.archivedAt)));
+  manual.forEach((rec, i) => {
+    const tags = rec.tags || [];
+    data.push({
+      week: MANUAL,
+      season: null,
+      month: null,
+      weekStart: null,
+      addedAt: rec.archivedAt || null,
+      position: i + 1,
+      id: rec.id,
+      name: rec.name,
+      headline: rec.headline || '',
+      slug: rec.slug || null,
+      url: rec.url || null,
+      image: fs.existsSync(imageFile(MANUAL, rec.id))
+        ? `/api/archive/images/${MANUAL}/${rec.id}.jpg`
+        : null,
+      tags,
+      isVeggie: tags.includes('veggie'),
+      isFish: tags.includes('pescatarian'),
+      prepTimeMin: rec.prepTimeMin != null ? rec.prepTimeMin : null,
+      totalTimeMin: rec.totalTimeMin != null ? rec.totalTimeMin : null,
+    });
+  });
+
   data.sort((a, b) => b.week.localeCompare(a.week) || a.position - b.position);
 
   recipesCache = { key, data };
@@ -436,11 +550,12 @@ function listArchivedRecipes() {
 
 /**
  * The full archived recipe for the detail view, merged with its week's
- * season/date. Searches the given week, or every week (newest first) if none.
- * Returns null when not archived. `id` / `week` must already be validated.
+ * season/date. Searches the given week (or MANUAL), or every week (newest first)
+ * then the hand-saved recipes if none. Returns null when not archived.
+ * `id` / `week` must already be validated.
  */
 function readArchivedRecipe(id, week) {
-  const candidates = week ? [week] : listArchivedWeeks().slice().reverse();
+  const candidates = week ? [week] : listArchivedWeeks().slice().reverse().concat(MANUAL);
   for (const w of candidates) {
     const file = recipeFile(w, id);
     if (!fs.existsSync(file)) continue;
@@ -456,6 +571,7 @@ function readArchivedRecipe(id, week) {
       week: w,
       season: meta.season || null,
       weekStart: meta.weekStart || null,
+      addedAt: w === MANUAL ? recipe.archivedAt || null : null,
     };
   }
   return null;
@@ -485,6 +601,7 @@ function archiveCurrentWeekInBackground(week) {
 }
 
 module.exports = {
+  MANUAL,
   dataDir,
   weekDir,
   imageFile,
@@ -498,5 +615,6 @@ module.exports = {
   normalizeRecipe,
   archiveWeek,
   archiveMissingImages,
+  saveRecipeFromUrl,
   archiveCurrentWeekInBackground,
 };

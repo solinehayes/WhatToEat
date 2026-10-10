@@ -1,4 +1,4 @@
-import { formatMinutes, formatWeek, formatSeason } from '../lib/format.js';
+import { formatMinutes, formatArchiveOrigin } from '../lib/format.js';
 import RatingButtons from './RatingButtons.jsx';
 
 export default function ArchiveCard({ recipe, onOpen, onRate }) {
@@ -23,9 +23,7 @@ export default function ArchiveCard({ recipe, onOpen, onRate }) {
             {time && <span>⏱ {time}</span>}
             {recipe.isVeggie && <span className="tag tag--veggie">Végétarien</span>}
             {recipe.isFish && <span className="tag tag--fish">Poisson</span>}
-            <span className="archivecard__week">
-              {formatWeek(recipe.week)} · {formatSeason(recipe.season)}
-            </span>
+            <span className="archivecard__week">{formatArchiveOrigin(recipe)}</span>
           </div>
         </div>
       </button>

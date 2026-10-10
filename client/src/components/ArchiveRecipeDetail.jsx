@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { getArchivedRecipe } from '../api.js';
-import { formatAmount, formatWeek, formatSeason } from '../lib/format.js';
+import { formatAmount, formatArchiveOrigin } from '../lib/format.js';
 import RatingButtons from './RatingButtons.jsx';
 
 function ingredientQty(ing) {
@@ -84,9 +84,7 @@ export default function ArchiveRecipeDetail({ id, week, rating, onRate, onBack }
             )}
             {recipe.isVeggie && <span className="tag tag--veggie">Végétarien</span>}
             {recipe.isFish && <span className="tag tag--fish">Poisson</span>}
-            <span className="recipe-detail__week">
-              {formatWeek(recipe.week)} · {formatSeason(recipe.season)}
-            </span>
+            <span className="recipe-detail__week">{formatArchiveOrigin(recipe)}</span>
           </div>
 
           {recipe.description && (

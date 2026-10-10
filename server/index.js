@@ -15,6 +15,7 @@ const {
   listArchivedWeekMeta,
   listArchivedRecipes,
   readArchivedRecipe,
+  saveRecipeFromUrl,
   imageFile,
 } = require('./archive');
 const { RATINGS, readRatings, setRating } = require('./ratings');
@@ -23,6 +24,8 @@ const app = express();
 const PORT = process.env.PORT || 3001;
 const MAX_RECIPES = 15;
 const RECIPE_ID = /^[a-f0-9]{24}$/i;
+// An ISO week, or "manual" for recipes saved by hand from a URL.
+const ARCHIVE_GROUP = /^(\d{4}-W\d{2}|manual)$/;
 
 app.use(express.json());
 
@@ -69,6 +72,17 @@ app.get('/api/archive/recipes', (req, res) => {
   });
 });
 
+app.post(
+  '/api/archive/recipes',
+  wrap(async (req, res) => {
+    const url = req.body && req.body.url;
+    if (typeof url !== 'string' || !url.trim()) {
+      return res.status(400).json({ error: 'Body must be { url: "https://www.hellofresh.fr/recipes/…" }.' });
+    }
+    res.json(await saveRecipeFromUrl(url));
+  })
+);
+
 app.put('/api/archive/ratings/:id', (req, res) => {
   const { id } = req.params;
   const rating = req.body ? req.body.rating : undefined;
@@ -90,7 +104,7 @@ app.get('/api/archive/recipes/:id', (req, res) => {
   if (!RECIPE_ID.test(id)) {
     return res.status(400).json({ error: 'Invalid recipe id.' });
   }
-  if (week != null && !/^\d{4}-W\d{2}$/.test(week)) {
+  if (week != null && !ARCHIVE_GROUP.test(week)) {
     return res.status(400).json({ error: 'Invalid week.' });
   }
   const recipe = readArchivedRecipe(id, week);
@@ -103,7 +117,7 @@ app.get('/api/archive/recipes/:id', (req, res) => {
 app.get('/api/archive/images/:week/:file', (req, res) => {
   const { week, file } = req.params;
   const m = /^([a-f0-9]{24})\.jpg$/i.exec(file);
-  if (!m || !/^\d{4}-W\d{2}$/.test(week)) {
+  if (!m || !ARCHIVE_GROUP.test(week)) {
     return res.status(400).json({ error: 'Invalid image path.' });
   }
   res.set('Cache-Control', 'public, max-age=31536000, immutable');

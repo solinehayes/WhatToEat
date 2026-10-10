@@ -37,3 +37,17 @@ export function foldText(str) {
     .normalize('NFD')
     .replace(/\p{Diacritic}/gu, '');
 }
+
+/** Where an archived recipe comes from: its menu week, or the day it was added by URL. */
+export function formatArchiveOrigin(recipe) {
+  if (recipe.week === 'manual') {
+    if (!recipe.addedAt) return 'Ajoutée depuis un lien';
+    const day = new Date(recipe.addedAt).toLocaleDateString('fr-FR', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+    });
+    return `Ajoutée le ${day}`;
+  }
+  return `${formatWeek(recipe.week)} · ${formatSeason(recipe.season)}`;
+}

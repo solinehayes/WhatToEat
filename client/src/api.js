@@ -44,6 +44,15 @@ export function getShoppingList(items) {
   });
 }
 
+/** Save one recipe from its HelloFresh URL into the archive. */
+export function saveRecipeFromUrl(url) {
+  return request('/api/archive/recipes', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ url }),
+  });
+}
+
 /** @param {'star' | 'down' | null} rating */
 export function setRecipeRating(id, rating) {
   return request(`/api/archive/ratings/${encodeURIComponent(id)}`, {
