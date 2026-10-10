@@ -258,6 +258,24 @@ img {
   font-size: 0.83rem;
 }
 
+.card__link {
+  margin-top: auto;
+  padding: 0 14px 14px;
+  color: var(--green);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card__link:hover {
+  text-decoration: underline;
+}
+
+.card__link:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 2px;
+}
+
 /* ---------- servings stepper ---------- */
 .stepper {
   display: flex;

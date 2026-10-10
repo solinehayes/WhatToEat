@@ -46,6 +46,17 @@ export default function RecipeCard({
         </div>
       </button>
 
+      {recipe.url && (
+        <a
+          className="card__link"
+          href={recipe.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Voir la recette ↗
+        </a>
+      )}
+
       {selected && (
         <div className="stepper">
           <span className="stepper__label">Portions</span>
