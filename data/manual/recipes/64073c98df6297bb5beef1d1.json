@@ -1,0 +1,181 @@
+{
+  "id": "64073c98df6297bb5beef1d1",
+  "uuid": "76142b38-28ab-429b-8414-ee45d1ae77f4",
+  "uniqueRecipeCode": "RFR20161930-3",
+  "name": "Palak paneer : fromage indien & épinards",
+  "headline": "avec du riz au jasmin & des noix de cajou",
+  "description": "Le palak paneer est un plat traditionnel indien et végétarien, composé d'une sauce crémeuse à base de tomates, d'épinards et de garam masala. Surtout, il contient du paneer, un fromage indien frais, à base de lait de bufflonne bouilli, coagulé et enfin pressé. Son goût est proche de la mozzarella, sa texture proche du halloumi. Il est riche en protéines. Le paneer se sert aussi bien frit que mariné ou dans des plats en sauce.",
+  "url": "https://www.hellofresh.fr/recipes/palak-paneer-fromage-indien-and-epinards-64073c98df6297bb5beef1d1",
+  "slug": "palak-paneer-fromage-indien-and-epinards",
+  "imagePath": "/image/HF210330_R212_W20_FR_RFR20161930-1_MB_Main_low-1e1eaf5b.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "veggie",
+    "spicy",
+    "under-650-calories"
+  ],
+  "allergens": [
+    "nuts",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Sauteuse avec couvercle",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf62b9d07cd5d38d7a7d",
+      "name": "Tête d'ail",
+      "type": "garlic",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405c001b0da194777986460",
+      "name": "Piment",
+      "type": "green-chilli",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf65b9d07cd5d38d7a83",
+      "name": "Panir",
+      "type": "paneer",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff9b0da19477798644a",
+      "name": "Garam masala",
+      "type": "garam-masala",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 0.25,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 0.75,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !Portez une casserole d'eau salée à ébullition pour le riz.Préparez le bouillon avec de l’eau chaude. Faites cuire le riz dans la casserole 12-14 min. Égouttez-le puis réservez-le à couvert jusqu’au service.Une fois le riz cuit, remplissez de nouveau la casserole d'eau salée et portez-la à ébullition pour les épinards à l'étape 5."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'oignon.Râpez l'ail et le gingembre (si vous le souhaitez avec la peau).Épépinez et hachez finement le piment vert (ça pique ! Dosez-le selon votre goût).Coupez le paneer en dés de 1 cm. Saupoudrez-le de farine jusqu'à ce qu'il en soit recouvert.Coupez la tomate en petits dés."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol à feu moyen-vif dans une sauteuse. Faites-y dorer le paneer 1-2 min de chaque côté. Salez et poivrez. Réservez hors de la sauteuse.Remettez la sauteuse à feu moyen-vif avec le beurre et un filet d’huile de tournesol pour qu'il ne brûle pas. Faites-y revenir l’oignon, le piment vert, l’ail et le gingembre 1-3 min﻿."
+    },
+    {
+      "index": 4,
+      "text": "Réservez quelques morceaux de tomate fraîche pour le service, puis ajoutez-les à la sauteuse avec ½ cc garam masala par personne.Ajoutez le bouillon, couvrez, et faites revenir le tout 8-12 min à feu moyen en remuant. Poivrez.CONSEIL: Ajoutez un peu d'eau ou de bouillon si la sauce s'assèche trop."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites cuire les épinards 2 min dans la casserole de l'étape 1. Égouttez-les puis mettez-les dans un récipient à bords hauts. Mixez-les au mixeur plongeant avec les noix de cajou, le yaourt, du sel, du poivre et 30 ml d’eau par personne jusqu’à obtention d’une crème lisse (voir CONSEIL). Ajoutez la crème d’épinards à la sauteuse ainsi que le paneer. Mélangez bien et faites réchauffer 1-3 min. Salez et poivrez. CONSEIL: Ajoutez un peu d'eau pour fluidifier la crème si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. Nappez de crème aux épinards. Disposez les morceaux de tomate restants par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2023-10-13T10:42:49+00:00",
+  "hellofreshUpdatedAt": "2026-03-11T07:53:51+00:00",
+  "archivedAt": "2026-10-10T12:34:04.016Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/64073c98df6297bb5beef1d1?country=FR&locale=fr-FR"
+}
