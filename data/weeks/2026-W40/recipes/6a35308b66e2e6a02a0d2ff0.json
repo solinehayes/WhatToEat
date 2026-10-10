@@ -1,0 +1,175 @@
+{
+  "id": "6a35308b66e2e6a02a0d2ff0",
+  "uuid": "65cac947-2f18-4ea5-b7e3-cad1165f5af2",
+  "uniqueRecipeCode": "PFR30625-7",
+  "name": "Canard grillé & poêlée de choux aux lardons",
+  "headline": "avec sa purée au pecorino & sa sauce cerfeuil",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/canard-grille-and-poelee-de-choux-aux-lardons-6a35308b66e2e6a02a0d2ff0",
+  "slug": "canard-grille-and-poelee-de-choux-aux-lardons",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "new"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Presse-purée",
+    "Spatule",
+    "Poêle",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab9",
+      "name": "Cerfeuil",
+      "type": "chervil",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf83b9d07cd5d38d7aee",
+      "name": "Filet de canard",
+      "type": "duck-breast",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau à ébullition pour les pommes de terre.\nCiselez finement l'ail et l'échalote. Épluchez les pommes de terre et coupez-les en dés. \nCoupez les choux de Bruxelles en deux. Effeuillez et ciselez le cerfeuil."
+    },
+    {
+      "index": 2,
+      "text": "Émiettez le cube de bouillon dans la casserole. Faites-y cuire les pommes de terre 12-16 min, ou jusqu’à ce qu'elles soient fondantes. Réservez 1 cs d’eau de cuisson par personne, puis égouttez-les.\nDans la casserole, écrasez les pommes de terre au presse-purée avec une noix de beurre et la moitié de la crème.\nVersez l’eau de cuisson, la moitié de l'ail, le pecorino et râpez un peu de noix de muscade. Salez, poivrez et mélangez. Réservez à couvert."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y revenir les choux de Bruxelles et le reste d'ail 7-9 min. Versez un filet d'eau pour attendrir les choux. Salez et poivrez.\nAjoutez les lardons et faites cuire 4-6 min de plus, ou jusqu’à ce qu’ils soient dorés.\nDéglacez avec ½ cs de vinaigre balsamique blanc (ou du vin blanc si vous en avez) par personne et grattez les sucs de cuisson avec une spatule."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle à sec à feu moyen.\nUne fois chaude, faites-y cuire les filets de canard 6 min côté peau, puis 5-6 min sur chaque face, ou jusqu'à ce qu'ils soient cuits à cœur. \nRéservez hors de la poêle dans de l'aluminium."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle avec les sucs de cuisson de canard sur le feu. Faites-y revenir l'échalote 1 min à feu moyen-vif.\nDéglacez avec ½ cs de vinaigre balsamique blanc (ou de riz) par personne. Remuez jusqu’à évaporation totale du vinaigre, environ 1-2 min. \nÀ feu moyen, ajoutez le reste de crème.\nFaites réduire la sauce 4-5 min en remuant, ou jusqu'à ce qu'elle soit nappante. Salez, poivrez et saupoudrez de cerfeuil."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée de pommes de terre dans les assiettes avec les choux de Bruxelles aux lardons et le canard.\nNappez la viande de sauce au cerfeuil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:42:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:42:00+00:00",
+  "archivedAt": "2026-09-22T18:27:51.761Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35308b66e2e6a02a0d2ff0?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R293_W40_FR_PFR30625-7_main_high-c112ed5a.jpg"
+}

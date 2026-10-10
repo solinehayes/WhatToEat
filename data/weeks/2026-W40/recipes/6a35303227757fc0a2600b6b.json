@@ -1,0 +1,151 @@
+{
+  "id": "6a35303227757fc0a2600b6b",
+  "uuid": "163081d2-8292-4def-8b72-b801c4280834",
+  "uniqueRecipeCode": "RFR52221-7",
+  "name": "Filet mignon de porc grillé à la sauce BBQ",
+  "headline": "avec un coleslaw & des frites croustillantes",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-de-porc-grille-a-la-sauce-bbq-6a35303227757fc0a2600b6b",
+  "slug": "filet-mignon-de-porc-grille-a-la-sauce-bbq",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "world-flavors"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole",
+    "Poêle",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f616275e3b6f4db5c844e",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220˚C (200°C chaleur tournante).\nLavez ou épluchez les pommes de terre, puis coupez-les en frites de 1 cm.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile. Salez et poivrez. Enfournez 30-40 min, ou utilisez une friteuse si vous en avez une ! Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l’ail.\nDans une petite casserole, ajoutez le ketchup, l’ail et, par personne : ½ cc de cassonade, 1 cc d'épices BBQ, 4 cs d’eau et ½ cc de vinaigre de vin rouge (ou vinaigre de cidre).\nPortez à ébullition, baissez le feu sur moyen et laissez réduire 5-8 min. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Ajoutez un filet d'eau à la sauce si elle réduit trop : elle doit être nappante."
+    },
+    {
+      "index": 3,
+      "text": "Disposez les filets mignons dans un petit plat à four.\nVersez la moitié de la sauce BBQ par-dessus (conservez le reste).\nMélangez bien pour que les filets mignons soient entièrement recouverts de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Enfournez-les 25-30 min au milieu du four.\nLorsqu'ils sont cuits, badigeonnez-les de la sauce BBQ restante."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, préparez le coleslaw en mélangeant la mayonnaise avec 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne et la quantité indiquée de mélange chou-carotte.\nMélangez bien, salez, poivrez et réservez au réfrigérateur."
+    },
+    {
+      "index": 6,
+      "text": "Placez le coleslaw et les frites dans les assiettes.\nServez les filets mignons de porc à la sauce BBQ à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:34+00:00",
+  "hellofreshUpdatedAt": "2026-08-26T12:28:39+00:00",
+  "archivedAt": "2026-09-22T18:27:51.305Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35303227757fc0a2600b6b?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R237_W08_FR_RFR52221-2_Main_high-4fab0d8b.jpg"
+}

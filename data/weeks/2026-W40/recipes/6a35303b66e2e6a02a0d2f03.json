@@ -1,0 +1,134 @@
+{
+  "id": "6a35303b66e2e6a02a0d2f03",
+  "uuid": "6a34fc31-640c-46e0-a2dc-b1faee6e1f48",
+  "uniqueRecipeCode": "RFR16771-37",
+  "name": "Cheesy Fries & dinde grillée",
+  "headline": "avec un coleslaw maison",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cheesy-fries-and-dinde-grillee-6a35303b66e2e6a02a0d2f03",
+  "slug": "cheesy-fries-and-dinde-grillee",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "air-fryer",
+    "bestseller"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "mustard",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Essuie-tout",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Spatule",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f63856b1eaecd2e312041",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez ou épluchez les pommes de terre et coupez-les en frites de 1 cm d’épaisseur maximum. Épongez-les avec un essuie-tout pour qu’elles soient bien croustillantes."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les frites sur une plaque recouverte de papier sulfurisé, arrosez-les avec un filet d’huile d’olive, puis salez et poivrez. \nEnfournez-les 30-35 min, ou jusqu’à ce qu’elles soient croustillantes et dorées et que la pointe d'un couteau y rentre facilement. Mélangez à mi-cuisson.\n\nMAKE IT AIRFRYER : Placez les frites dans le panier de cuisson avec un filet d’huile d’olive, du sel et du poivre. Faites cuire 18-22 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste environ 15 min de cuisson aux frites, assaisonnez les escalopes de dinde des deux côtés avec ½ sachet d'épices BBQ par personne, du sel et du poivre. Massez la dinde pour bien l'imbiber.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir la dinde 2-3 min de chaque côté.\nBaissez le feu et faites cuire 3-5 min de plus, ou jusqu’à ce que sa chair soit d’un blanc opaque à cœur. Réservez-la hors de la poêle à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Déglacez la poêle de la dinde en versant un mince filet d'eau.\nGrattez bien les sucs de la dinde avec une spatule pour obtenir un jus de cuisson bien savoureux. Réservez hors du feu."
+    },
+    {
+      "index": 5,
+      "text": "Lorsqu'il reste 3 min de cuisson aux pommes de terre, parsemez-les de cheddar râpé et enfournez dans la partie haute du four jusqu'à ce que le fromage soit fondu (voir L'ASTUCE). \nMélangez la mayonnaise avec ½ cc de moutarde par personne et le mélange chou-carotte dans un saladier. Salez et poivrez. \n\nL'ASTUCE DU CHEF: Vous utilisez une friteuse à air chaud ? Dans ce cas, saupoudrez les frites de cheddar de la même manière et faites-les cuire une dernière minute pour le faire fondre."
+    },
+    {
+      "index": 6,
+      "text": "Servez la dinde grillée et le coleslaw dans les assiettes. Versez le jus de cuisson sur la dinde. \nRépartissez les frites au fromage à côté. Dégustez-les aussitôt."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:52+00:00",
+  "hellofreshUpdatedAt": "2026-09-01T21:51:46+00:00",
+  "archivedAt": "2026-09-22T18:27:51.299Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35303b66e2e6a02a0d2f03?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y23_R225_W47_FR_RFR16771-1_Main-2high-1e24703d.jpg"
+}

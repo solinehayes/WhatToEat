@@ -1,0 +1,193 @@
+{
+  "id": "6a352fd527757fc0a2600ab5",
+  "uuid": "057b3641-69b2-44cd-8466-2b554e698b8c",
+  "uniqueRecipeCode": "RFR20161762-44",
+  "name": "Riz à la coco, poireau & tofu doré",
+  "headline": "avec des cacahuètes, du gomasio & du citron",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/riz-a-la-coco-poireau-and-tofu-dore-6a352fd527757fc0a2600ab5",
+  "slug": "riz-a-la-coco-poireau-and-tofu-dore",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "veggie",
+    "spicy",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "peanuts",
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "traces-of-macadamia",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-brazil_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Bol",
+    "Casserole avec couvercle",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fe1c850d85bbd02ecf964",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 110,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.75,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51213a0a0603e5708dcbb",
+      "name": "Miel",
+      "type": "miel-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRâpez l’ail et le gingembre (ça pique ! Dosez-le selon votre goût). Ciselez le blanc et le vert de l'oignon nouveau séparément. Coupez le poireau en deux dans l'épaisseur, lavez-le, puis coupez-le en demi-lunes de 5 mm.\nÉpluchez et coupez la carotte en petits dés.\nLavez bien le citron et prélevez-en le zeste avec une râpe, puis coupez-le en quartiers. Concassez les cacahuètes."
+    },
+    {
+      "index": 2,
+      "text": "Placez la quantité indiquée de tofu entre quelques feuilles d’essuie-tout, puis posez une assiette par-dessus pour le presser.\nCoupez-le en dés de 1-2 cm.\nDans un bol, mélangez un filet d'huile de tournesol avec le miel, ainsi que la moitié de l'ail, des zestes de citron (selon votre goût) et de la sauce soja.\nAjoutez-y ½ cs de vinaigre balsamique blanc (ou de riz) par personne et le tofu. Poivrez, mélangez et réservez en remuant de temps à autre."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une casserole à feu moyen-vif. Faites-y revenir le blanc de l'oignon nouveau et les dés de carotte 3-4 min.\nAjoutez la quantité indiquée de riz et faites-le dorer un peu en remuant."
+    },
+    {
+      "index": 4,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nÀ feu moyen, ajoutez le reste d’ail, la moitié du gingembre, la quantité indiquée de lait de coco et 110 ml d’eau par personne à la casserole.\nCouvrez et faites mijoter 12-16 min, ou jusqu’à ce que le riz ait absorbé tout le liquide et soit cuit. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le riz s'assèche ou n'est pas tout à fait cuit."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif. Faites-y caraméliser le tofu 2 min (réservez la marinade).\nAjoutez le poireau et le reste de gingembre, puis faites revenir 1-2 min.\nÀ feu vif, ajoutez la marinade ainsi que le reste de sauce soja. Faites revenir le tout 5-7 min, ou jusqu'à ce que le poireau soit fondant et le tofu doré. Prolongez légèrement la cuisson si nécessaire pour que le tofu grille un peu."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. Garnissez avec le reste des zestes et quelques gouttes de jus de citron (selon votre goût).\nPlacez le poireau et le tofu par-dessus. Saupoudrez de gomasio, du vert de l'oignon nouveau et des cacahuètes.\nServez avec le reste des quartiers de citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:37:37+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T16:50:43+00:00",
+  "archivedAt": "2026-09-22T18:27:50.852Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fd527757fc0a2600ab5?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R210_W39_FR_RFR20161762-31_Main_-7high-2340671e.jpg"
+}

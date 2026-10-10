@@ -1,0 +1,149 @@
+{
+  "id": "6a3530734e4b173945bc7bf6",
+  "uuid": "f51859e9-879d-4e52-9ed2-180873751e2d",
+  "uniqueRecipeCode": "QFR20335-36",
+  "name": "Bœuf haché & haricots mijotés à la texane",
+  "headline": "avec des tortillas & une sauce yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/boeuf-hache-and-haricots-mijotes-a-la-texane-6a3530734e4b173945bc7bf6",
+  "slug": "boeuf-hache-and-haricots-mijotes-a-la-texane",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Petit bol",
+    "Spatule",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc9b0da1947779863a7",
+      "name": "Haricots noirs",
+      "type": "black-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "696602cbcb804208c4a06f87",
+      "name": "Chips tortillas",
+      "type": "tortilla-chips",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nCiselez l’ail et coupez l’oignon en très fines demi-lunes. \nMettez la moitié de l’oignon dans un bol (réservez l’autre moitié pour la cuisson). Ajoutez-y 2 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Remuez de temps à autre. \nÉgouttez les haricots noirs dans une passoire. Rincez-les et égouttez-les à nouveau."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu vif. \nAjoutez-y le reste de l’oignon et le bœuf haché, faites-les revenir 5 min en les émiettant avec le dos d'une spatule. Remuez, salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Incorporez l’ail et ½ sachet d’épices mexicaines par personne (ça pique ! Dosez-les selon votre goût). Mélangez et faites cuire le tout 1-2 min.\nVersez la chair de tomates, les haricots et ½ cc de cassonade par personne. Baissez le feu et laissez mijoter environ 3-4 min.\n\nL'ASTUCE DU CHEF : Si la sauce est trop épaisse, vous pouvez ajouter 2 cs d'eau par personne."
+    },
+    {
+      "index": 4,
+      "text": "Servez le mijoté dans des assiettes creuses, ajoutez par-dessus une cuillère de yaourt et les pickles d’oignons. \nPrésentez les chips de tortillas tout autour. Goûtez et ajustez l’assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:41:30+00:00",
+  "hellofreshUpdatedAt": "2026-08-26T12:28:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.598Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a3530734e4b173945bc7bf6?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R255_W40_FR_QFR20335-36_main_high-ccf27aae.jpg"
+}

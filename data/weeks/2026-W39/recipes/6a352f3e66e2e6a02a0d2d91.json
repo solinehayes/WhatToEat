@@ -1,0 +1,181 @@
+{
+  "id": "6a352f3e66e2e6a02a0d2d91",
+  "uuid": "7a357035-7776-423a-ac2d-de68c26bb50e",
+  "uniqueRecipeCode": "QFR20819-27",
+  "name": "Bowl de lieu pané à la provençale & crudités",
+  "headline": "avec de l'aïoli, des tomates & une salade",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-lieu-pane-a-la-provencale-and-crudites-6a352f3e66e2e6a02a0d2d91",
+  "slug": "bowl-de-lieu-pane-a-la-provencale-and-crudites",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "build-your-own-feast",
+    "carb-smart",
+    "egg-free",
+    "extra-vegetables",
+    "healthy",
+    "quick",
+    "coconut",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "egg",
+    "mustard"
+  ],
+  "utensils": [
+    "Shallow Dish",
+    "Poêle",
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l'ail (ou râpez-le).\nDans une assiette creuse, mélangez la chapelure, l'ail, ½ cc d'herbes de Provence par personne, du sel et du poivre. Dans une deuxième assiette, placez la farine. Battez l’œuf dans une troisième assiette.\nCoupez les filets de lieu en deux pour obtenir 2 bâtonnets par personne.\nPassez-les délicatement dans la farine, puis dans l'œuf, et enfin dans la chapelure jusqu'à ce qu'ils en soient entièrement recouverts."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer environ 2 mm d'huile de tournesol (ou une quantité suffisante pour recouvrir le fond) dans une poêle à feu moyen.\nCouvrez une assiette d’essuie-tout pour y déposer le lieu pané après cuisson.\nLorsque l’huile est chaude, faites-y cuire le poisson 3-4 min de chaque côté, ou jusqu'à ce que la panure soit bien dorée et le poisson cuit à cœur.\nDisposez le poisson sur l'assiette, salez et poivrez (selon votre goût)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant que le poisson cuit, coupez les tomates en dés d'environ 5 mm (avec un couteau à dents, c'est plus simple). Ajoutez-les dans un bol avec du sel et du poivre. Laissez mariner.\nÉpluchez et râpez la carotte.\nCoupez le concombre en fines rondelles.\nDans un bol, faites une vinaigrette en mélangeant, par personne : ½ cc d'herbes de Provence, 1 cc de moutarde, 1 cs de vinaigre de vin et 1½ cs d'huile d'olive. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Disposez en cercle dans des assiettes creuses : la salade, la carotte râpée, le concombre et les tomates.\nVersez la vinaigrette par-dessus. \nAjoutez les bâtonnets de poisson pané au centre du bowl ainsi que l'aïoli à côté ou dans un petit bol pour y tremper les bâtonnets.\nPour bien répartir les goûts, mélangez la vinaigrette avec les crudités avant de déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:33:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:41+00:00",
+  "archivedAt": "2026-09-15T18:09:50.236Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3e66e2e6a02a0d2d91?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R222_W22_FR_QFR20819-20_main_high-a64ec808.jpg"
+}

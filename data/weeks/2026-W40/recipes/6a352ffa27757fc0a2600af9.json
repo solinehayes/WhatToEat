@@ -1,0 +1,162 @@
+{
+  "id": "6a352ffa27757fc0a2600af9",
+  "uuid": "ce3ff110-2e84-446f-802a-dfabc7648d7c",
+  "uniqueRecipeCode": "QFR50675-7",
+  "name": "Bruschetta grillée mozza, épinards & origan",
+  "headline": "avec de la crème de basilic & une salade",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/bruschetta-grillee-mozza-epinards-and-origan-6a352ffa27757fc0a2600af9",
+  "slug": "bruschetta-grillee-mozza-epinards-and-origan",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick-prep"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier",
+    "Essuie-tout",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a58e6474749d89b81557535",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nAllumez le four sur le mode grill à 230°C. \nAprès avoir lavé les épinards, hachez-les finement avec un couteau. Hachez l'ail. \nFaites chauffer une poêle avec un filet d'huile d'olive, ajoutez les épinards et faites revenir 3 min à feu moyen-vif, ou jusqu’à ce qu'ils flétrissent et que leur eau se soit évaporée. \nVersez en fin de cuisson la chair de tomate, l'ail, la crème de basilic et, par personne : ⅓ sachet d'origan séché et ½ cc de sucre."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez les tranches de pain 3-4 min, ou jusqu'à ce qu'elles soient grillées. \nPendant ce temps, coupez le concombre en fines demi-lunes.  \nCoupez la mozzarella en tranches et épongez chaque tranche avec de l'essuie-tout.  \nDans un saladier, faites une vinaigrette en mélangeant un filet d'huile d’olive et de vinaigre de vin. Au moment de servir, ajoutez la salade et le concombre et mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Lorsque les tranches de pain sont toastées, répartissez la sauce tomate-épinards.\nRépartissez les tranches de mozzarella et le fromage râpé sur chaque tranche de pain. \nEnfournez 8-10 min sur une plaque recouverte de papier sulfurisé, ou jusqu'à ce que le fromage soit fondu et légèrement coloré."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pizza-toast dans les assiettes.\nAccompagnez-les de salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:38:19+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-22T18:27:50.992Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352ffa27757fc0a2600af9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R229_W02_FR_QFR50675-2_Main_high-49a301ca.jpg"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "6a352f8727757fc0a2600a40",
+  "uuid": "d437bc12-4385-426c-9eb7-745fab90f978",
+  "uniqueRecipeCode": "QFR37399-25",
+  "name": "Pasta Salad : maïs doré, lardons & sauce avocat",
+  "headline": "avec des tomates cerises & du sarasson",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/pasta-salad-mais-dore-lardons-and-sauce-avocat-6a352f8727757fc0a2600a40",
+  "slug": "pasta-salad-mais-dore-lardons-and-sauce-avocat",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick-prep",
+    "family-friendly",
+    "healthy",
+    "extra-vegetables",
+    "spicy",
+    "bestseller",
+    "back-to-school"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Poêle",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646b26f622f7f34e1f95d047",
+      "name": "Guacamole",
+      "type": "guacamole",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "675727af8e49d3d7ba0b3392",
+      "name": "Sarasson aux herbes",
+      "type": "herbed-cottage-cheese",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire les penne 12-14 min.\nÉgouttez-les et rincez-les à l’eau froide, puis égouttez-les de nouveau.\nÉgouttez le maïs. Ciselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, faites chauffer une poêle à sec à feu moyen-vif. Faites-y revenir les lardons fumés 3-4 min, ou jusqu'à ce qu'ils soient bien grillés. Réservez-les hors de la poêle en veillant à conserver les sucs de cuisson.\nAjoutez le maïs et l'ail à la poêle et faites-le revenir 3-4 min, ou jusqu'à ce qu'il soit légèrement doré. Saupoudrez ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) par personne, salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les tomates cerises en deux.\nEffeuillez et hachez le persil.\nDans un bol, mélangez le guacamole, le sarasson et ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Dans un grand saladier, mélangez les pâtes, les tomates cerises, la salade, les lardons, la crème d'avocat ainsi que la moitié du maïs grillé et des lardons.\nServez la salade dans les assiettes. Ajoutez le restant de maïs et lardons et saupoudrez de persil.\nPoivrez généreusement et arrosez d'un filet d'huile d'olive si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:48+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:47+00:00",
+  "archivedAt": "2026-09-15T18:09:50.908Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f8727757fc0a2600a40?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R228_W24_FR_QFR37399-12_edit_Main_swap_rocket_lambs_lettuce_edit_high-bafc5a68.jpg"
+}

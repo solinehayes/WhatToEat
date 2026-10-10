@@ -1,0 +1,163 @@
+{
+  "id": "6a35304e4e4b173945bc7b77",
+  "uuid": "881c24d2-8d8d-4fb7-aaba-790544ba8cb3",
+  "uniqueRecipeCode": "RFR53789-12",
+  "name": "Pâtes aux lardons & artichauts façon barigoule",
+  "headline": "garnies d'herbes de Provence & fromage frais",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/pates-aux-lardons-and-artichauts-facon-barigoule-6a35304e4e4b173945bc7b77",
+  "slug": "pates-aux-lardons-and-artichauts-facon-barigoule",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "easy-cleanup",
+    "family-friendly",
+    "bestseller"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-soya",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "685eab96b3c183c7dd02a668",
+      "name": "Artichauts marinés",
+      "type": "marinated-artichokes",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa79d970e8238019825d44b",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l'oignon.\nÉpluchez et coupez la carotte en demi-lunes. \nEffeuillez et ciselez le persil. Égouttez et rincez les artichauts marinés, puis coupez-les en petits dés de 1-2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites revenir les lardons et l'oignon 6-7 min dans une marmite à feu moyen-vif, ou jusqu'à ce qu'ils soient bien dorés. \nAjoutez les carottes, les artichauts marinés, et ¼ sachet d'herbes de Provence par personne. Remuez 3-4 min, puis déglacez avec 1 cc de vinaigre balsamique blanc (ou de riz) par personne. \n\nL'ASTUCE DU CHEF : Si vous en avez à disposition, utilisez du vin blanc sec à la place du vinaigre."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les tomates concassées, le bouillon, la moitié de persil, et ½ cc de sucre par personne à la marmite.\nSalez et poivrez, couvrez et laissez mijoter 15-17 min à feu doux, ou jusqu'à ce que les carottes soient cuites et la sauce onctueuse."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, portez une casserole d'eau salée à ébullition. \nFaites cuire les rigatoni 11-13 min dans la casserole.\nRéservez ¼ louche d'eau de cuisson des pâtes par personne, puis égouttez-les."
+    },
+    {
+      "index": 5,
+      "text": "Rectifiez l'assaisonnement du mijoté en sel et en poivre si nécessaire. \nAjoutez les rigatoni à la marmite ainsi qu'un peu d'eau de cuisson des pâtes. \nMélangez pour les enrober de sauce."
+    },
+    {
+      "index": 6,
+      "text": "Servez les rigatoni façon barigoule dans des assiettes creuses. \nSaupoudrez le reste de persil. Ajoutez 1 cs de fromage frais aux herbes par-dessus. \nDégustez sans attendre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:40:31+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T07:09:39+00:00",
+  "archivedAt": "2026-09-22T18:27:51.454Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35304e4e4b173945bc7b77?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R231_W16_FR_RFR53789-3_Main_high-312ca10d.jpg"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "6a352f3227757fc0a260094d",
+  "uuid": "d41a21ab-a573-41b5-80eb-254f5888250a",
+  "uniqueRecipeCode": "QNL2029-27",
+  "name": "Nouilles udon sautées au poulet & cacahuètes",
+  "headline": "garnies de poivron, pak choï & sauce sucrée",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-udon-sautees-au-poulet-and-cacahuetes-6a352f3227757fc0a260094d",
+  "slug": "nouilles-udon-sautees-au-poulet-and-cacahuetes",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "one-pot",
+    "quick",
+    "worldwide",
+    "calorie-smart",
+    "healthy",
+    "spicy",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "peanuts",
+    "traces-of-celery",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "traces-of-pistachio",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Grand bol",
+    "Râpe",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c24df6297bb5beef186",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 440,
+      "unit": "g"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdefb50d85bbd02ecf0bf",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCoupez l'oignon en fines demi-lunes. Râpez le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail.\nÉpépinez et coupez le poivron en fines lanières de 5 mm, puis en 2.\nÔtez le pied dur du pak choï, puis coupez-le en fines lanières.\nRecoupez le poulet en plus petits dés.\nFaites tremper les nouilles dans un grand bol d'eau tiède 1 min pour les délier délicatement, puis égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol à feu moyen-vif dans une grande sauteuse. Faites-y revenir le poulet, l'ail et le gingembre 1-2 min. Salez et poivrez.\nAjoutez l'oignon, le poivron et le pak choï, puis faites cuire le tout 5-6 min à couvert, ou jusqu’à ce que le poulet soit opaque et cuit à cœur.\n\nL'ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez le contenu de la sauteuse avec le vinaigre balsamique blanc (ou de riz), puis versez le bouillon et la sauce asiatique sucrée.\nProlongez la cuisson de 4-5 min à feu moyen et à couvert.\nLorsqu'il reste 2 min de cuisson, ajoutez les nouilles udon et mélangez bien pour qu'elles se délient."
+    },
+    {
+      "index": 4,
+      "text": "Servez les nouilles udon, le poulet et les légumes dans les assiettes.\nGarnissez de cacahuètes (concassez-les au préalable si vous les préférez en petits morceaux)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:58+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T10:10:30+00:00",
+  "archivedAt": "2026-09-15T18:09:50.126Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3227757fc0a260094d?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R230_W31_FR_QNL2029-16_Main_high-593932ad.jpg"
+}

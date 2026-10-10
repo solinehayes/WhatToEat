@@ -1,0 +1,159 @@
+{
+  "id": "6a35308566e2e6a02a0d2fdd",
+  "uuid": "6287f667-33df-4725-8882-dd04fd52d4b9",
+  "uniqueRecipeCode": "RFR26094-8",
+  "name": "Gua Bao au crispy bacon & sauce miel-gingembre",
+  "headline": "avec des frites, de la mayo & du sésame",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/gua-bao-au-crispy-bacon-and-sauce-miel-gingembre-6a35308566e2e6a02a0d2fdd",
+  "slug": "gua-bao-au-crispy-bacon-and-sauce-miel-gingembre",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "pasta-noodles",
+    "world-flavors",
+    "spicy",
+    "new",
+    "back-to-school"
+  ],
+  "allergens": [
+    "mustard",
+    "gluten",
+    "wheat",
+    "egg",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Râpe",
+    "Bol",
+    "Grand bol",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "640f439a7bee82308d55128f",
+      "name": "Sauce miel-gingembre",
+      "type": "honey-and-ginger-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073c7d9c6d10cd16eab6d4",
+      "name": "Pain bao",
+      "type": "bao-bun",
+      "amount": 6,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez ou lavez les pommes de terre, puis taillez-les en frites d’environ 1 cm de largeur. Rincez-les, puis épongez-les avec un torchon propre ou de l’essuie-tout."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les frites avec un filet d'huile de tournesol, du sel et du poivre.\nEnfournez-les 30-40 min, ou jusqu’à ce qu’elles soient dorées et tendres à cœur. Remuez à mi-cuisson. Contrôlez la cuisson avec la pointe d’un couteau.\nPendant ce temps, lavez et coupez le concombre en très fines demi-lunes. Râpez l'ail (ou ciselez-le)."
+    },
+    {
+      "index": 3,
+      "text": "Dans un grand bol, mélangez, par personne : ½ cc de sucre avec ½ cs de vinaigre balsamique blanc (ou de riz) et une pincée de sel. Ajoutez le concombre, mélangez bien et laissez mariner jusqu'au moment de servir.\nDans un autre bol, mélangez la sauce miel-gingembre avec l'ail. Poivrez."
+    },
+    {
+      "index": 4,
+      "text": "15 min avant la fin de la cuisson des pommes de terre, faites chauffer un wok ou une sauteuse à feu moyen-vif. \nFaites-y cuire la poitrine fumée 3-5 min d'un côté, puis 1-2 min de l'autre côté, ou jusqu'à ce qu'elle soit bien colorée. \nCoupez le feu, puis déglacez en versant la sauce miel-gingembre. Mélangez un peu pour que la sauce enrobe bien la viande."
+    },
+    {
+      "index": 5,
+      "text": "Percez le sachet des pains bao (voir L'ASTUCE).\nFaites-les réchauffer au micro-ondes 30-45 secondes.\n\nL'ASTUCE DU CHEF : Si vous n'avez pas de micro-ondes, sortez les pains bao de leur sachet et badigeonnez-les d'eau. Enveloppez-les individuellement dans du papier sulfurisé et enfournez-les 4-5 min à 160°C (140°C chaleur tournante). Vous pouvez également les huiler légèrement."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la moitié de la mayonnaise à l'intérieur des pains bao, puis garnissez-les de poitrine fumée.\nAjoutez quelques demi-lunes de concombre. Saupoudrez les graines de sésame. \nServez les pains bao dans les assiettes, avec les frites et le reste de concombre et de mayonnaise à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-13T13:12:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T15:07:20+00:00",
+  "archivedAt": "2026-09-22T18:27:51.757Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35308566e2e6a02a0d2fdd?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R291_W40_FR_RFR26094-8_main_high-d41232b7.jpg"
+}

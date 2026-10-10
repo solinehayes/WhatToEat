@@ -1,0 +1,200 @@
+{
+  "id": "6a35304a66e2e6a02a0d2f29",
+  "uuid": "93cbf300-a01d-408e-9297-76b2b2c7d2bb",
+  "uniqueRecipeCode": "RFR46464-10",
+  "name": "La Beyrouth : betterave, boulgour & zaatar",
+  "headline": "garnie de fromage à la grecque & noix",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/la-beyrouth-betterave-boulgour-and-zaatar-6a35304a66e2e6a02a0d2f29",
+  "slug": "la-beyrouth-betterave-boulgour-and-zaatar",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "veggie",
+    "healthy",
+    "calorie-smart",
+    "extra-vegetables",
+    "under-650-calories",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "nuts",
+    "hazelnuts",
+    "walnuts",
+    "sesame",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa0f96dab95f37e5f0bf262",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f64a46b1eaecd2e312169",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bf2683721c9a32b078e",
+      "name": "Zaatar",
+      "type": "zaatar",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉpluchez la carotte et coupez-la en longs bâtonnets. Épluchez l'oignon et coupez-le en 8 quartiers.  \nMélangez les légumes sur la moitié d'une plaque recouverte de papier sulfurisé avec un filet d'huile d'olive. Salez et poivrez.\nEnfournez-les 30-35 min, ou jusqu'à ce qu'ils soient dorés et fondants."
+    },
+    {
+      "index": 2,
+      "text": "Préparez le bouillon avec de l’eau chaude.\nAjoutez le boulgour à une casserole. \nVersez le bouillon par-dessus, portez à ébullition, puis couvrez, baissez le feu sur doux et laissez mijoter 10-12 min, ou jusqu'à ce que tout le bouillon soit absorbé et que le boulgour soit cuit.\nÉgrainez-le à la fourchette et réservez-le sans couvercle.\n\nL'ASTUCE DU CHEF : Pour une salade plus fraîche, rincez le boulgour à l'eau froide une fois qu'il est cuit."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la betterave en dés de 1 cm. \nEffeuillez et ciselez les herbes fraîches séparément.  \nDans un bol, mélangez le labneh avec les herbes fraîches (selon le goût), du sel et du poivre."
+    },
+    {
+      "index": 4,
+      "text": "Hachez légèrement les noisettes. \nDans un bol ou un saladier, mélangez toutes les noix avec, par personne : ⅓ sachet de zaatar, ½ cc de miel, un mince filet d'huile d'olive, du sel et du poivre.\nÉtalez les noix sur la plaque de cuisson à côté des carottes. Enfournez-les 6-8 min, ou jusqu'à ce que les noix soient torréfiées. Laissez refroidir un peu en dehors du four pour que les noix se solidifient avec le miel."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez dans un saladier la carotte rôtie, le boulgour, la betterave et la salade. Mélangez bien.\nAssaisonnez le tout avec du sel, du poivre et un filet d’huile d’olive. \n\nL'ASTUCE DU CHEF : Une fois les légumes cuits, laissez-les refroidir un peu avant de les ajouter au saladier. La salade sera ainsi plus fraîche."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez la salade dans les assiettes.\nÉmiettez le fromage à la grecque par-dessus. \nGarnissez avec le granola et le labneh."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:40:18+00:00",
+  "hellofreshUpdatedAt": "2026-09-20T20:04:48+00:00",
+  "archivedAt": "2026-09-22T18:27:51.441Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35304a66e2e6a02a0d2f29?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R216_W45_FR_RFR46464-3_Main_high-391abbea.jpg"
+}

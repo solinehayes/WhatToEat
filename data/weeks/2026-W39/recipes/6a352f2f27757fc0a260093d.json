@@ -1,0 +1,145 @@
+{
+  "id": "6a352f2f27757fc0a260093d",
+  "uuid": "f554bbab-ea6b-42d6-8af6-793c3471d355",
+  "uniqueRecipeCode": "QFR54021-7",
+  "name": "Pasta alla Toscana : haricots blancs & pesto",
+  "headline": "avec des tomates cerises & du fromage frais",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le pesto utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/pasta-alla-toscana-haricots-blancs-and-pesto-6a352f2f27757fc0a260093d",
+  "slug": "pasta-alla-toscana-haricots-blancs-and-pesto",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "quick",
+    "spicy",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "cashew_nuts",
+    "nuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa79c9324258ceb6ceef117",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6421532320d75c77facda436",
+      "name": "Pesto au basilic et cajous",
+      "type": "green-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3baf4af6d531d50ad2",
+      "name": "Haricots blancs",
+      "type": "cannellini-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nFaites-y cuire les rigatoni 11-13 min. Réserver ¼ louche d'eau de cuisson par personne. Égouttez-les et réservez-les.\nÉpépinez et ciselez séparément le piment, l'ail et le persil.\nCoupez les tomates cerises en deux.\nÉmiettez le fromage à la grecque."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif et faites-y dorer les pignons de pin à sec, jusqu'à ce qu'ils soient colorés. Réservez-les hors de la poêle.\nDans la même sauteuse, versez un filet d'huile d'olive et faites revenir les tomates 4-5 min, ou jusqu'à ce qu'elles commencent à colorer.\nAjoutez l'ail et le piment (ça pique ! Dosez-le selon votre goût) et faites revenir 1-2 min de plus."
+    },
+    {
+      "index": 3,
+      "text": "Incorporez les pâtes et leur eau de cuisson réservée, le pesto et la moitié de fromage à la grecque.\nÉgouttez et rincez les haricots blancs. Ajoutez-les délicatement au dernier moment dans la sauteuse, puis réchauffez 30 secondes.\nRectifiez l'assaisonnement en sel ou poivre, selon votre goût."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes dans les assiettes creuses.\nGarnissez avec des pignons de pin, du persil et le reste de fromage à la grecque.\n\nLE SAVIEZ VOUS ? Ce plat d'origine toscane définit la cucina povera (cuisine paysanne). Les haricots cannellini, un ingrédient fondamental de la région, sont au cœur de la recette, offrant naturellement à la sauce une texture onctueuse et crémeuse."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:52+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T07:05:20+00:00",
+  "archivedAt": "2026-09-15T18:09:50.020Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f2f27757fc0a260093d?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R213_W29_FR_QFR54021-3main_high-d7338c76.jpg"
+}

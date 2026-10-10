@@ -1,0 +1,194 @@
+{
+  "id": "6a35308d4e4b173945bc7c49",
+  "uuid": "3e127106-4889-4d27-87f3-3d4062532f0d",
+  "uniqueRecipeCode": "BFR29803863-15",
+  "name": "Couscous royal poulet & merguez",
+  "headline": "garni de pois chiches, harissa & navet",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/couscous-royal-poulet-and-merguez-6a35308d4e4b173945bc7c49",
+  "slug": "couscous-royal-poulet-and-merguez",
+  "cuisines": [
+    "North African"
+  ],
+  "tags": [
+    "spicy",
+    "double-protein",
+    "mediterranean",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-soya",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Poêle",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Petit bol"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf1daf4af6d531d50a57",
+      "name": "Ras el-hanout",
+      "type": "ras-el-hanout-spice-mix",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "693feba1353e00bd89ba20ea",
+      "name": "Merguez",
+      "type": "merguez-sausages",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073d67683721c9a32b083c",
+      "name": "Raisins secs Sultanines",
+      "type": "sultana-raisins",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6985ede360fdaa1d8555f96e",
+      "name": "Harissa",
+      "type": "harissa-paste",
+      "amount": 0.5,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'oignon et l’ail.\nÉpluchez et coupez les navets en dés.\nÉpluchez et coupez la carotte en tronçons légèrement biseautés de 1 cm. \n\nL’ASTUCE DU CHEF : Si votre poulet présente une odeur à l’ouverture, pas d’inquiétude : c’est lié à l’emballage qui préserve sa qualité. Laissez-le s’aérer quelques minutes. Une fois cuisiné, il sera délicieux !"
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une grande marmite ou une grande casserole à feu moyen-vif. Faites-y dorer les cuisses de poulet 2-3 min de chaque côté.\nAjoutez l’oignon, ainsi que, par personne: ¼ sachet de concentré de tomates et ¼ sachet de ras el-hanout. Salez et poivrez. Faites revenir quelques secondes en remuant."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez la carotte et les navets à la marmite.\nCouvrez d’eau à hauteur et ajoutez ¼ cube de bouillon par personne. Portez à ébullition, puis laissez mijoter 30-35 min à feu moyen et à couvert, ou jusqu'à ce que les cuisses de poulet soient bien cuites à cœur et que la sauce épaississe légèrement et devienne un peu sirupeuse. Remuez de temps à autre.\n\nL'ASTUCE DU CHEF : Si la sauce est encore liquide en fin de cuisson, ôtez le couvercle et laissez réduire 3-5 min à feu moyen-vif."
+    },
+    {
+      "index": 4,
+      "text": "Préparez le bouillon avec de l'eau chaude dans une casserole. Versez-y la semoule et laissez reposer 10 min à couvert. Égrainez-la avec une fourchette.\nFaites cuire les merguez 8-10 min de tous les côtés dans une poêle à sec et à feu moyen-vif. \nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez les pois chiches.\nLorsqu'il reste 5-8 min de cuisson, ajoutez ¼ boîte de pois chiches par personne et les raisins secs à la marmite. Salez et poivrez.\nJuste avant de servir, prélevez un peu de sauce de la marmite et mélangez-la avec ½ cc de harissa par personne (ça pique! Dosez-la selon votre goût) et l'ail dans un petit bol."
+    },
+    {
+      "index": 6,
+      "text": "Servez la semoule dans des assiettes creuses. Arrosez de sauce et placez les légumes et les viandes par-dessus.\nSaupoudrez de persil et arrosez de sauce à la harissa si vous le souhaitez ou d'un filet d'huile d'olive."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:42:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T11:47:09+00:00",
+  "archivedAt": "2026-09-22T18:27:51.754Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35308d4e4b173945bc7c49?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R292_W44_FR_BFR29803863-9_Main_high-9f09a2e2.jpg"
+}

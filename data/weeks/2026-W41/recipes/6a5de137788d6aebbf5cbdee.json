@@ -1,0 +1,191 @@
+{
+  "id": "6a5de137788d6aebbf5cbdee",
+  "uuid": "73dcc914-e7f4-4fdc-b452-3f9129ea113a",
+  "uniqueRecipeCode": "RFR46152-5",
+  "name": "Navet & champignons braisés à la sauce miso",
+  "headline": "avec du riz au sésame & des cacahuètes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/navet-and-champignons-braises-a-la-sauce-miso-6a5de137788d6aebbf5cbdee",
+  "slug": "navet-and-champignons-braises-a-la-sauce-miso",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "veggie",
+    "worldwide",
+    "egg-free",
+    "spicy",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "peanuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-macadamia",
+    "traces-of-walnuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-pistachio",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Bol",
+    "Passoire",
+    "Sauteuse avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c44683721c9a32b07c3",
+      "name": "Miso blanc",
+      "type": "miso-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9ff09d548a82de3e1ae3c1",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer une grande quantité d'eau dans une casserole jusqu'à ébullition.\nAjoutez-y délicatement les œufs dans l'eau avec une cuillère et faites-les cuire 7-8 min.\nPassez-les sous l'eau froide. Une fois refroidis, écalez-les."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et coupez le navet en rondelles de 1 cm.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en deux ou quatre s'ils sont trop gros.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût). Ciselez l'ail."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, versez la moitié de la sauce soja et d'huile de sésame. Ajoutez-y les œufs et laissez mariner. Remuez de temps à autre.\nPortez une grande casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Dans une grande sauteuse, faites fondre une noix de beurre à feu moyen-vif. Ajoutez-y le navet, le blanc de l'oignon nouveau, les champignons et faites-les colorer 5-6 min. \nIncorporez le gingembre et l'ail. Faites-y revenir 1-2 min.\nMouillez à hauteur, couvrez et poursuivez la cuisson 14-18 min, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, dans un petit bol, mélangez la sauce asiatique avec le miso et le reste de la sauce soja.\nUne fois les légumes cuits, ajoutez la sauce dans la poêle des légumes. Remuez bien et laissez réduire légèrement, 2-4 min.\nVersez le reste d'huile de sésame dans le riz. Mélangez.\nCoupez les œufs en deux."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez le riz dans des assiettes creuses. Présentez les légumes braisés et les œufs marinés par-dessus (versez bien la sauce sur le plat).\nParsemez le tout du vert d'oignon nouveau et de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:02+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T15:34:15+00:00",
+  "archivedAt": "2026-09-27T16:25:46.325Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de137788d6aebbf5cbdee?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R203_W41_FR_RFR46152-5_main_high-1af476c0.jpg"
+}

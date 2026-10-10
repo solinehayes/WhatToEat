@@ -1,0 +1,163 @@
+{
+  "id": "6a352f7727757fc0a2600a1d",
+  "uuid": "b39194e6-4cb3-41d7-b18a-7a7353479715",
+  "uniqueRecipeCode": "RFR20703-37",
+  "name": "Poivron farci tex-mex : dinde & cheddar",
+  "headline": "avec une crema à la coriandre",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poivron-farci-tex-mex-dinde-and-cheddar-6a352f7727757fc0a2600a1d",
+  "slug": "poivron-farci-tex-mex-dinde-and-cheddar",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "extra-vegetables",
+    "family-friendly",
+    "healthy",
+    "high-protein",
+    "spicy",
+    "coconut",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220 °C en mode grill.\nCoupez les poivrons en deux et évidez-les. Placez-les sur une plaque recouverte de papier sulfurisé, côté peau vers le haut et badigeonnez-les d'huile d'olive. Enfournez-les 15-20 min ou jusqu'à ce que la peau soit colorée.\nCiselez l’ail et la coriandre. Découpez la dinde en plus petits dés de 1½ cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d’huile d’olive à feu moyen-vif dans une sauteuse.\nFaites-y dorer la dinde, l’ail et ½ cc d’épices mexicaines par personne (ça pique ! Dosez-les selon votre goût) 1-2 min. La dinde ne doit pas encore être totalement cuite à ce stade.\nBaissez le feu sur moyen, ajoutez la quantité indiquée de chair de tomates, ½ cc de cassonade par personne, un filet d'eau (2-3 cs par personne environ), du sel et du poivre.\nFaites réduire 2-4 min, ou jusqu’à ce que la sauce épaississe un peu. Ajustez la consistance en prolongeant la cuisson ou en ajoutant de l’eau si nécessaire."
+    },
+    {
+      "index": 3,
+      "text": "Hors du feu, ajoutez la moitié de la coriandre à la sauce. Mélangez.\nGarnissez les poivrons de dinde en sauce, saupoudrez-les de cheddar. \nEnfournez-les 15-20 min, ou jusqu’à ce que la pointe d’un couteau rentre facilement dans la chair du poivron et que la dinde soit cuite à cœur. S'il vous reste de la farce, servez-la en accompagnement du plat.\n\nL'ASTUCE DU CHEF : Selon la puissance de votre four, la cuisson des légumes farcis peut parfois prendre plus de temps qu'annoncé : prolongez la cuisson de quelques minutes si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un bol, mélangez le reste de coriandre avec la crème et un petit filet d'huile d'olive.\nSalez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant un petit filet d’huile d’olive et de vinaigre de vin dans un saladier. \nJuste avant de servir, ajoutez la salade. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez les poivrons farcis dans les assiettes. Nappez-les de crème de coriandre.\nPrésentez la salade en accompagnement."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-15T18:09:50.841Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f7727757fc0a2600a1d?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R212_W20_FR_RFR20703-1_Main_high-28bbc9a9.jpg"
+}

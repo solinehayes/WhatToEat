@@ -1,0 +1,169 @@
+{
+  "id": "6a5de19e75e3b6f4db5c44f9",
+  "uuid": "e743aae5-e318-4d0b-88aa-c80c58196652",
+  "uniqueRecipeCode": "RFR44967-21",
+  "name": "Poulet grillé, chorizo & purée panais-carotte",
+  "headline": "avec du persil, du paprika & des noisettes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-grille-chorizo-and-puree-panais-carotte-6a5de19e75e3b6f4db5c44f9",
+  "slug": "poulet-grille-chorizo-and-puree-panais-carotte",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "high-protein",
+    "extra-vegetables",
+    "calorie-smart",
+    "carb-smart",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Mixeur ou blender",
+    "Passoire",
+    "Casserole",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. \nÉpluchez les carottes et les panais et coupez-les en fines demi-lunes. Placez-les dans la casserole et faites-les cuire 24-26 min à feu moyen-vif, ou jusqu'à ce qu'ils soient tendres."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'ail et l'échalote.\nEffeuillez et ciselez le persil. \nConcassez les noisettes."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, salez et poivrez les deux côtés du poulet.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Ajoutez l'échalote, l'ail, le persil, les noisettes, les dés de chorizo et ½ cc de paprika fumé par personne. Faites-les dorer 3-4 min, puis réservez-les dans une assiette. \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Faites de nouveau chauffer la poêle à feu moyen-vif et faites-y dorer le poulet 4-6 min de chaque côté, ou jusqu’à ce qu'il soit cuit à cœur. Adaptez le temps de cuisson selon l’épaisseur des filets.\nÀ la fin de la cuisson, ajoutez le chorizo et les condiments à la poêle."
+    },
+    {
+      "index": 5,
+      "text": "Contrôlez la cuisson des légumes avec la pointe d'un couteau, égouttez-les.\nRéduisez-les en purée avec un mixeur plongeant. Ajoutez une noix de beurre et un petit filet de lait.\nAssaisonnez avec du sel, du poivre et ½ cc de paprika fumé par personne.  Mélangez bien, puis couvrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans chaque assiette. \nAjoutez les filets de poulet et la sauce au chorizo par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:51:44+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:25:24+00:00",
+  "archivedAt": "2026-09-27T16:26:09.648Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de19e75e3b6f4db5c44f9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R217_W43_FR_RFR44967-2_Main_high-92cd3965.jpg"
+}

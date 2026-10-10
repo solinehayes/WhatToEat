@@ -1,0 +1,152 @@
+{
+  "id": "6a5de1a76b1eaecd2e30deee",
+  "uuid": "e605c6fc-e2fe-4db2-97ff-64b56562399b",
+  "uniqueRecipeCode": "QFR59708-5",
+  "name": "Crevettes aux saveurs mexicaines",
+  "headline": "avec du quinoa-boulgour précuits & de l’aïoli",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/crevettes-aux-saveurs-mexicaines-6a5de1a76b1eaecd2e30deee",
+  "slug": "crevettes-aux-saveurs-mexicaines",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "super-quick",
+    "healthy",
+    "spicy",
+    "pre-prepped",
+    "pescatarian",
+    "dinner-bowls",
+    "latin-american-faves",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "crustaceans",
+    "wheat",
+    "gluten",
+    "egg",
+    "mustard"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "692ec125114b735a00617c27",
+      "name": "Boulgour et quinoa précuits",
+      "type": "precooked-quinoa-and-bulgur",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez le concombre en dés de 1 cm.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nAjoutez les crudités dans un grand saladier (capable de contenir tout le plat) et assaisonnez-les avec un filet d'huile d'olive, du sel et du poivre.\nCoupez l'oignon en fines demi-lunes et le citron en quartiers.\nMélangez la moitié des oignons dans un bol avec, par personne : le jus de ¼ citron et une pincée de sel et de sucre. Laissez reposer."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y revenir les crevettes et le reste des oignons 4-6 min, ou jusqu'à ce que les crevettes soient cuites à cœur et les oignons bien fondants.\nAjoutez l'ail et ½ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût), puis poursuivez la cuisson 1 min en remuant constamment. Salez et poivrez au goût."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, déchirez légèrement le sachet de boulgour et quinoa précuits. \nFaites-le chauffer au micro-ondes 2 min (voir L'ASTUCE), puis retirez-le : attention, c'est chaud !\nLaissez refroidir légèrement.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, versez le contenu du sachet dans une casserole avec 1 cs d'eau par personne. Faites chauffer 2-3 min à feu moyen en mélangeant régulièrement."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez l'aïoli avec le jus de ¼ citron par personne.\nAjoutez le boulgour et quinoa précuits au saladier, mélangez, puis servez-le dans des bols ou des assiettes creuses.\nDisposez les crevettes par-dessus.\nGarnissez d'oignons pickles et arrosez de la sauce aïoli-citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T12:57:42+00:00",
+  "hellofreshUpdatedAt": "2026-09-10T09:04:28+00:00",
+  "archivedAt": "2026-09-27T16:26:09.806Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1a76b1eaecd2e30deee?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R248_W41_FR_QFR59708-5_main_high-4dbbad35.jpg"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "6a35300966e2e6a02a0d2ec7",
+  "uuid": "ac8e07d4-5674-435c-a0d3-bb3c6dad4f14",
+  "uniqueRecipeCode": "RFR59377-6",
+  "name": "Lieu grillé & semoule façon Kabkabou tunisien",
+  "headline": "dans une sauce tomate épicée aux câpres",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-grille-and-semoule-facon-kabkabou-tunisien-6a35300966e2e6a02a0d2ec7",
+  "slug": "lieu-grille-and-semoule-facon-kabkabou-tunisien",
+  "cuisines": [
+    "North African"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "easy-cleanup",
+    "quick",
+    "pescatarian",
+    "calorie-smart",
+    "new"
+  ],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Wok ou sauteuse avec couvercle",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfb8b0da19477798636a",
+      "name": "Câpres",
+      "type": "capers",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9db0da194777986312",
+      "name": "Tomates cerises en boîte",
+      "type": "cherry-tomatoes-in-can",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6985ede360fdaa1d8555f96e",
+      "name": "Harissa",
+      "type": "harissa-paste",
+      "amount": 0.5,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122ba0a0603e5708dcc1",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l’ail et l’oignon.\nPréparez le bouillon avec de l'eau chaude.\nÉgouttez les câpres et rincez-les à l'eau. \nÉpluchez la carotte et coupez-la en fines demi-lunes. \nTamponnez le poisson avec de l’essuie-tout, puis coupez-le en 4 morceaux de taille égale. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans un wok ou une sauteuse. Faites-y revenir l’oignon et la carotte 3-4 min. \nAjoutez l’ail et ½ cc de cumin par personne, faites revenir 3-4 min à feu moyen-doux.\nIncorporez les tomates cerises en conserve, ½ cc de harissa par personne (ça pique ! Dosez-la selon votre goût) et les câpres. Salez et poivrez. \nDisposez les morceaux de poisson par-dessus. Couvrez et laissez cuire à feu moyen-doux 6-8 min, ou jusqu'à ce que la sauce ait épaissi et que le poisson soit cuit à cœur ."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites fondre le beurre avec ½ cc de cumin par personne, dans une casserole à feu moyen-vif. \nLorsque le beurre commence à mousser, ajoutez-y la semoule et le bouillon. Mélangez bien. \nCouvrez et laissez reposer un peu jusqu'à ce qu'elle gonfle et que toute l'eau ait été absorbée."
+    },
+    {
+      "index": 4,
+      "text": "Servez la semoule dans des assiettes creuses. \nPrésentez le lieu et sa sauce façon Kabkaou par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-23T15:33:09+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T11:46:21+00:00",
+  "archivedAt": "2026-09-22T18:27:51.073Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35300966e2e6a02a0d2ec7?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R224_W40_FR_RFR59377-6_main_high-eb64e33c.jpg"
+}

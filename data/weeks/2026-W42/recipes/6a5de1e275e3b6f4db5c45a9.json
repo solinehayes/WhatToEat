@@ -1,0 +1,163 @@
+{
+  "id": "6a5de1e275e3b6f4db5c45a9",
+  "uuid": "60f51214-e9b3-4106-b097-68db0a68e5ce",
+  "uniqueRecipeCode": "RFR58409-5",
+  "name": "Wok de porc & broccolini sauce hoisin",
+  "headline": "avec du poireau & une purée d'ail noir",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/wok-de-porc-and-broccolini-sauce-hoisin-6a5de1e275e3b6f4db5c45a9",
+  "slug": "wok-de-porc-and-broccolini-sauce-hoisin",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "extra-vegetables",
+    "spicy",
+    "classic-plates",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Wok ou sauteuse",
+    "Petit bol"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "68f62007c310625e17190350",
+      "name": "Purée d'ail noir",
+      "type": "black-garlic-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez 90 ml de bouillon par personne avec de l'eau chaude.\nCoupez les oignons en fines demi-lunes. \nAprès avoir lavé le poireau, coupez-le en deux dans l'épaisseur, puis ciselez-le finement.\nCoupez les broccolini en tronçons d'environ 2-3 cm.\nRâpez le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail.\nCoupez le porc en fines tranches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une casserole à feu moyen-vif. Faites-y revenir la moitié de l'ail et du gingembre 1-2 min.\nAjoutez le riz et le bouillon, portez à ébullition, puis baissez le feu à moyen-doux. Couvrez et faites cuire 11-12 min, ou jusqu'à ce qu'il soit tendre.\nRetirez la casserole du feu et laissez reposer à couvert jusqu'au service."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol dans un wok ou une sauteuse à feu vif.\nPendant ce temps, dans un petit bol, mélangez la purée d'ail noir, la sauce hoisin, la sauce soja et du poivre. \nUne fois l’huile bien chaude, ajoutez-y les tranches de porc. Faites-les sauter 1-2 min, ou jusqu'à ce qu'elles soient bien grillées, puis réservez-les.\nConservez le wok ou la sauteuse pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez dans le wok ou la sateuse l'oignon, le poireau, les tronçons de broccolini et le reste de gingembre et d'ail. Faites revenir 2-3 min. \nArrosez avec 50 ml d'eau par personne. Baissez le feu sur doux, couvrez et laissez cuire à couvert 8-10 min."
+    },
+    {
+      "index": 5,
+      "text": "Remettez le porc dans le wok.\nUne fois les légumes tendres, ajoutez la sauce du bol au wok ou à la sauteuse et mélangez 2-3 min, ou jusqu'à ce qu'elle épaississe et enrobe bien le porc et les légumes."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nRépartissez le porc, les légumes et leur sauce par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:51+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T02:13:59+00:00",
+  "archivedAt": "2026-10-03T10:22:23.661Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1e275e3b6f4db5c45a9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R202_W35_FR_RFR58409-2main_high-81ab11f1.jpg"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "6a352f9766e2e6a02a0d2e3e",
+  "uuid": "236bb8b8-67db-421c-88bb-2d5406aa0b7b",
+  "uniqueRecipeCode": "QFR41298-11",
+  "name": "Gnocchi crémeux au fromage frais saveur truffe",
+  "headline": "avec de la courgette & de la ciboulette",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/gnocchi-cremeux-au-fromage-frais-saveur-truffe-6a352f9766e2e6a02a0d2e3e",
+  "slug": "gnocchi-cremeux-au-fromage-frais-saveur-truffe",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a4e7260d3d0197c614e4991",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "66ea1a1c3c5fed5af3e8dd4c",
+      "name": "Fromage à tartiner à la truffe",
+      "type": "truffle-cream-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon et la courgette en fines demi-lunes de 5 mm d’épaisseur.\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noisette de beurre dans une poêle à feu moyen-vif.\nAjoutez-y la courgette, l'oignon, l'ail et ⅓ sachet d'origan séché par personne. Faites revenir le tout 7-8 min, ou jusqu'à ce que la courgette soit fondante et légèrement grillée. \nPendant ce temps, ciselez la ciboulette."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen. Ajoutez-y les gnocchi, 2 cs d'eau par personne ainsi que du sel et du poivre. Couvrez et faites-les revenir 2-3 min. Ôtez le couvercle et faites cuire 1-2 min de plus sans couvercle. Remuez régulièrement.\nTransvasez les gnocchis dans la poêle avec les légumes. Ajoutez-y la crème et le fromage frais à la truffe. Mélangez pour enrober le tout. \nSalez légèrement et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Présentez les gnocchi en sauce dans des assiettes creuses. \nSaupoudrez de ciboulette.\nDégustez sans attendre !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:36:08+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:43:00+00:00",
+  "archivedAt": "2026-09-15T18:09:51.028Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f9766e2e6a02a0d2e3e?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R214_W38_FR_QFR41298-5_Main_high-dab4b852.jpg"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "6a8463dd6a08324360c8f881",
+  "uuid": "5ed0a02b-88ce-4fb0-8d3e-edf30033e2c8",
+  "uniqueRecipeCode": "RFR17978-4",
+  "name": "Tarte fine endives, pomme & lardons",
+  "headline": "sur une base crème & moutarde",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-fine-endives-pomme-and-lardons-6a8463dd6a08324360c8f881",
+  "slug": "tarte-fine-endives-pomme-and-lardons",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "regional-specialty",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-celery",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64e611c42d4763a07ee94806",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf49b0da1947779861ee",
+      "name": "Endive",
+      "type": "chicory",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCoupez l'oignon en fines demi-lunes. Coupez la pomme en quartiers (comptez ⅓ de pièce par personne) et ôtez-en le trognon. Coupez la moitié en fines tranches d'environ 1 mm et le reste en dés.\nCoupez les endives en deux dans l'épaisseur et ôtez la partie dure de la base en y prélevant un cône, puis coupez-les en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive à feu moyen-vif dans une sauteuse. Faites-y revenir l'oignon et les lardons 2-3 min. \nAjoutez les endives et poursuivez la cuisson 4-6 min. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, disposez la pâte sur une plaque recouverte de papier sulfurisé.\nPiquez le fond de la pâte avec une fourchette.\nEnfournez-la seule 3-5 min pour la cuire à blanc, puis réservez-la hors du four.\n\nLE SAVIEZ-VOUS ? Cuire une pâte à blanc consiste à la précuire sans garniture. Cela permet d'éviter que la pâte détrempe avec un appareil un peu trop liquide ou qui rend beaucoup de jus à la cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez la crème avec la moutarde et une pincée de sel et de poivre.\nÉtalez le mélange crème-moutarde sur la pâte, puis garnissez-la avec le mélange endives-lardons. \nDisposez les tranches de pomme par-dessus. \nEnfournez la tarte 15-20 min, ou jusqu'à ce qu'elle soit bien dorée."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, coupez la salade en fines lanières. \nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nAu moment de servir, ajoutez la salade et les dés de pomme. Mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la tarte en parts.\nServez-les dans les assiettes et présentez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-18T13:53:33+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T21:23:49+00:00",
+  "archivedAt": "2026-10-03T10:22:24.510Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a8463dd6a08324360c8f881?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R218_W17_FR_RFR17978-2_Main_R_high-4dc5861a.jpg"
+}

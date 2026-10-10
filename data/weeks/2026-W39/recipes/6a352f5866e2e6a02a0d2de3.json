@@ -1,0 +1,152 @@
+{
+  "id": "6a352f5866e2e6a02a0d2de3",
+  "uuid": "355d8d3a-2cb7-47ba-95fc-39f159cf528a",
+  "uniqueRecipeCode": "QFR59668-6",
+  "name": "Pizza bagels au chorizo & mozza râpée",
+  "headline": "avec une salade de concombre",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/pizza-bagels-au-chorizo-and-mozza-rapee-6a352f5866e2e6a02a0d2de3",
+  "slug": "pizza-bagels-au-chorizo-and-mozza-rapee",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "super-quick",
+    "family-friendly",
+    "world-flavors",
+    "soup-stew",
+    "new",
+    "back-to-school"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-walnuts",
+    "traces-of-almonds"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a4b94a6ceb866f38d44293b",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69411ca7351bdfaa40d7f62f",
+      "name": "Bagel",
+      "type": "bagel",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four en mode grill (220°C chaleur tournante). \nRâpez l'ail. \nDans un bol, mélangez le concentré de tomates avec, par personne : 1 cs d'eau, ½ cc de sucre, une pointe d'ail et ½ sachet d'origan séché. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les bagels en deux dans l’épaisseur. \nTartinez un peu de sauce tomate sur chaque face. \nRepartissez la mozzarella râpée et les dés de chorizo sur chaque face. \nEnfournez 4-6 min sur une plaque recouverte de papier sulfurisé, ou jusqu'à ce que le fromage soit fondu et le chorizo légèrement grillé."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez le concombre en fines demi-lunes. \nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade, le concombre et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pizza bagels dans les assiettes. \nDisposez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-06T11:42:31+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T13:00:39+00:00",
+  "archivedAt": "2026-09-15T18:09:50.562Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f5866e2e6a02a0d2de3?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R237_W39_FR_QFR59668-6main_swap_rocket_and_lambs_lettuce_edit_high-e6b794f3.jpg"
+}

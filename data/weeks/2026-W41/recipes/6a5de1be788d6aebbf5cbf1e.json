@@ -1,0 +1,209 @@
+{
+  "id": "6a5de1be788d6aebbf5cbf1e",
+  "uuid": "4f04c88f-d0bb-4c03-aee3-20ae6e0b7ac3",
+  "uniqueRecipeCode": "PFR57693-5",
+  "name": "Risotto del bosco & burrata à la truffe",
+  "headline": "aves des pleurotes & une salade à la poire",
+  "description": "Ingrédient à la une dans votre Box ! Les copeaux de grana padano AOP offrent une qualité exceptionnelle avec leur label AOP. 100% d'origine italienne, ils apportent une touche authentique et savoureuse à ce plat.",
+  "url": "https://www.hellofresh.fr/recipes/risotto-del-bosco-and-burrata-a-la-truffe-6a5de1be788d6aebbf5cbf1e",
+  "slug": "risotto-del-bosco-and-burrata-a-la-truffe",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "certified-regional-product",
+    "pasta-noodles",
+    "regional-specialty",
+    "mediterranean"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "nuts",
+    "walnuts",
+    "traces-of-walnuts",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Essuie-tout",
+    "Sauteuse",
+    "Poêle",
+    "Éplucheur",
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 40,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfedb9d07cd5d38d7c53",
+      "name": "Pleurotes",
+      "type": "oyster-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00ab9d07cd5d38d7cb7",
+      "name": "Poire",
+      "type": "pear",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64bfce72a7c1f8a1e13bf741",
+      "name": "Burrata à la truffe",
+      "type": "truffle-burrata",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3a7d788d6aebbf5cef65",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nNettoyez les portobellos avec un essuie-tout humide, coupez-les en deux, puis en fines tranches. Coupez les pleurotes en deux et les plus grandes en quatre. \nCiselez l'échalote. Écrasez l'ail avec le plat de votre couteau, puis coupez-le en deux. Réservez 2-3 feuilles de sauge par personne."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noix de beurre et un filet d'huile d'olive dans une sauteuse à feu moyen.\nAjoutez-y la sauge entière et l'ail, puis laissez infuser 2-3 min. \nRetirez-les de la poêle, puis placez l'échalote, les portobellos et les pleurotes. Faites revenir le tout avec une pincée de sel et de poivre 6-7 min, ou jusqu'à ce qu'ils soient bien dorés.\nIncorporez le riz à la sauteuse et mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez avec 1 cc de vinaigre balsamique blanc par personne (ou un trait de vin blanc si vous en avez).\nVersez ⅓ du bouillon et laissez les grains de riz s’en imbiber lentement. Remuez régulièrement. Dès que les grains de riz ont absorbé le bouillon, ajoutez-en à nouveau ⅓, puis répétez l’opération avec le reste de bouillon.\nFaites cuire le risotto 15-20 min à feu doux en remuant souvent. Ajoutez si besoin de l’eau ou du bouillon pour cuire davantage le riz."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle à sec à feu moyen-vif et faites-y griller les tranches de poitrine 1-2 min de chaque côté, ou jusqu'à ce qu'elles soient dorées.\nRéservez-les dans une assiette recouverte d'essuie-tout pour absorber la graisse et préserver leur croustillant.\nFaites cuire les feuilles de sauge restantes dans les sucs de cuisson à feu moyen 30 secondes, ou jusqu'à ce qu'elles soient dorées. Réservez-les dans l'assiette."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque le riz est cuit, versez un filet de bouillon et la moitié du grana padano, puis remuez 30 secondes pour obtenir une texture crémeuse.\nRectifiez l'assaisonnement si nécessaire.\nÉpluchez et coupez la poire en deux, puis retirez-en le trognon. Coupez-la en quartiers, puis chaque quartier en tranches.\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre."
+    },
+    {
+      "index": 6,
+      "text": "Égouttez et coupez la burrata en deux. Émiettez ou coupez la poitrine en dés.\nServez le risotto dans des assiettes, puis mettez par-dessus une poignée de salade, une moitié de burrata, la poitrine et les feuilles de sauge.\nMélangez le reste de la salade, la poire et les noix avec la vinaigrette, puis servez-la à côté.\nSaupoudrez le risotto du reste de grana padano."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T09:23:10+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T10:09:27+00:00",
+  "archivedAt": "2026-09-27T16:26:10.619Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1be788d6aebbf5cbf1e?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R291_W41_FR_PFR57693-5_main_edit3_high-31f350c3.jpg"
+}

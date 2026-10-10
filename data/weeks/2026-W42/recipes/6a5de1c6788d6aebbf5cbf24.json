@@ -1,0 +1,160 @@
+{
+  "id": "6a5de1c6788d6aebbf5cbf24",
+  "uuid": "bddd4266-655a-4daa-ad9e-0172afc9ced1",
+  "uniqueRecipeCode": "RFR51777-12",
+  "name": "Rigatoni au thon-épinards sauce curry",
+  "headline": "avec des graines de courge & du citron",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-au-thon-epinards-sauce-curry-6a5de1c6788d6aebbf5cbf24",
+  "slug": "rigatoni-au-thon-epinards-sauce-curry",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "pescatarian",
+    "spicy",
+    "quick",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "fish",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa79bbe0e8238019825d195",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l'ail et l'oignon. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nFaites cuire les rigatoni 11-13 min dans la casserole.\nRéservez ¼ louche d'eau de cuisson des pâtes par personne, puis égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites revenir l'oignon 2-3 min, ou jusqu'à ce qu'il devienne translucide. \nBaissez le feu sur moyen, ajoutez l'ail. Lavez, puis déchirez les épinards au-dessus de la poêle avec vos mains. \nDéglacez avec le jus de ¼ citron par personne, couvrez et faites cuire 6-8 min de plus, ou jusqu’à ce qu'ils commencent à flétrir.\nRemuez de temps à autre. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Versez la crème et, par personne : ½ sachet de curry rouge (ça pique ! Dosez-le selon votre goût), ¼ cube de bouillon émietté et ¼ concentré de tomates. Laissez mijoter 1-2 min.\nAjoutez les pâtes à la sauteuse avec l'eau de cuisson réservée et remuez 1-2 min, ou jusqu'à ce que la sauce soit nappante.\nÉgouttez le thon et incorporez-le à la sauteuse en mélangeant délicatement afin qu'il ne s'écrase pas totalement."
+    },
+    {
+      "index": 4,
+      "text": "Servez les rigatoni au thon et au curry dans des assiettes creuses. \nParsemez de graines de courge et de zestes de citron (selon votre goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:22+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T09:17:57+00:00",
+  "archivedAt": "2026-10-03T10:22:23.265Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1c6788d6aebbf5cbf24?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R221_W12_FR_RFR51777-5_Main_high-4a35fce7.jpg"
+}

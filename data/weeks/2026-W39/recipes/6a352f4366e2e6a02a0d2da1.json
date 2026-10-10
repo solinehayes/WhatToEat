@@ -1,0 +1,182 @@
+{
+  "id": "6a352f4366e2e6a02a0d2da1",
+  "uuid": "162c7b2d-696f-4eb0-a879-9d517b775528",
+  "uniqueRecipeCode": "RFR59373-6",
+  "name": "Pilons de poulet & orzo façon tlitli algérien",
+  "headline": "avec de la courgette & des pois chiches",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/pilons-de-poulet-and-orzo-facon-tlitli-algerien-6a352f4366e2e6a02a0d2da1",
+  "slug": "pilons-de-poulet-and-orzo-facon-tlitli-algerien",
+  "cuisines": [
+    "North African"
+  ],
+  "tags": [
+    "worldwide",
+    "easy-cleanup",
+    "one-pot",
+    "spicy",
+    "new"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1eb9d07cd5d38d797a",
+      "name": "Pilons de poulet",
+      "type": "chicken-drumstick",
+      "amount": 6,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa0f2f2ab95f37e5f0bebf3",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa79e1d87970cc2cf3bcc58",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez et coupez la carotte en biseaux d'environ 1 cm.\nCoupez la courgette en deux dans la longueur, puis en biseaux d'environ 1 cm.\nCoupez les oignons en demi-lunes. Râpez finement le gingembre (ça pique ! Dosez-le selon votre goût).\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une marmite.\nAjoutez les pilons de poulet et ⅓ sachet de paprika fumé par personne. Faites dorer 3-5 min de chaque côté, ou jusqu'à ce que les pilons colorent légèrement. Salez et poivrez.\nRéservez hors de la casserole. \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites revenir l’oignon, la carotte, la courgette, l’ail et le gingembre 2-3 min à feu moyen-vif dans la marmite. \nAjoutez par personne : 1 cc de miel, ½ sachet de mélange d'épices africaines et ⅓ de sachet de concentré de tomates. Faites revenir un peu en remuant."
+    },
+    {
+      "index": 4,
+      "text": "Versez l'orzo, puis couvrez d'eau à hauteur. Émiettez ¼ cube de bouillon par personne par-dessus. \nAjoutez les pilons de poulet, puis faites mijoter à couvert et à feu moyen 10-15 min."
+    },
+    {
+      "index": 5,
+      "text": "Ôtez le couvercle, faites cuire 8-10 min de plus, ou jusqu'à ce que le poulet soit cuit à cœur et que la sauce ait légèrement épaissi (voir L'ASTUCE).\nÉgouttez les pois chiches. \nAjoutez-les à la marmite, ainsi qu'une noix de beurre, lorsqu'il reste 2-3 min de cuisson. Mélangez bien. \n\nL'ASTUCE DU CHEF : Ajoutez un peu d’eau si la sauce réduit trop. Si elle est trop liquide, augmentez légèrement le feu jusqu'à ce qu'elle réduise."
+    },
+    {
+      "index": 6,
+      "text": "Présentez l'orzo dans des assiettes creuses. \nPlacez les pilons de poulet par-dessus. \n\nL'ASTUCE DU CHEF : Attendez que ce plat tiédisse : les arômes des épices seront plus puissants."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-05T00:40:52+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T10:37:22+00:00",
+  "archivedAt": "2026-09-15T18:09:50.309Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f4366e2e6a02a0d2da1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R225_W39_FR_RFR59373-6main_high-1a618b1e.jpg"
+}

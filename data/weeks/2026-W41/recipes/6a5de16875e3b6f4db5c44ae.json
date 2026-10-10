@@ -1,0 +1,149 @@
+{
+  "id": "6a5de16875e3b6f4db5c44ae",
+  "uuid": "ba6e2b58-10b9-4091-b8e3-02d46b31a067",
+  "uniqueRecipeCode": "RFR55106-6",
+  "name": "La Primavera : grenailles, burrata & haricots",
+  "headline": "avec un pesto relevé & des amandes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/la-primavera-grenailles-burrata-and-haricots-6a5de16875e3b6f4db5c44ae",
+  "slug": "la-primavera-grenailles-burrata-and-haricots",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "coconut",
+    "veggie",
+    "quick",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "peanuts",
+    "milk",
+    "traces-of-sesame",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Mixeur plongeant",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfeeb0da194777986421",
+      "name": "Haricots verts",
+      "type": "green-beans",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau salée à ébullition.\nLavez les grenailles, puis coupez-les en 2, voire en 4 pour les plus grosses. Équeutez les haricots verts et coupez-les en 2 tronçons de taille égale.\nConcassez grossièrement les amandes. \n\nL'ASTUCE DU CHEF : Vous pouvez équeuter rapidement les haricots en les alignant et en les coupant au couteau."
+    },
+    {
+      "index": 2,
+      "text": "Baissez le feu sur moyen, ajoutez les grenailles, couvrez et laissez cuire 7-8 min.\nAjoutez les haricots verts et prolongez la cuisson de 8-9 min, ou jusqu'à ce que les grenailles et les haricots soient tendres. Égouttez, rincez à l’eau froide et réservez le tout sans couvercle.\n\nL'ASTUCE DU CHEF : Pour contrôler la cuisson des pommes de terre, utilisez la pointe d'un couteau. Si elle s'enfonce sans forcer, les pommes de terre sont cuites."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ciselez l'échalote très finement (vous l'utiliserez crue, dosez selon votre goût).\nCoupez le citron en quartiers. Épluchez l'ail.\nPlacez le fromage, l'ail, les ⅔ de la salade et les amandes dans un récipient à bord haut. \nPressez le jus de ¼ citron par personne, un généreux filet d'huile d'olive, du sel et du poivre. \nRéduisez le tout en pesto avec un mixeur plongeant. \n\nL'ASTUCE DU CHEF : Versez un peu d'eau froide si votre pesto est trop épais."
+    },
+    {
+      "index": 4,
+      "text": "Égouttez puis coupez la burrata en deux. \nDans un saladier, ajoutez les grenailles, les haricots verts, l’échalote (selon votre goût) et le pesto. \nMélangez délicatement pour enrober le tout du pesto. \nServez les légumes dans des assiettes creuses.\nParsemez avec le restant de salade et d'amandes. \nPlacez une demi-burrata par personne par-dessus. Assaisonnez-la selon le goût avec un peu de vinaigre balsamique, du sel et du poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:50+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:49+00:00",
+  "archivedAt": "2026-09-27T16:26:05.623Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de16875e3b6f4db5c44ae?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R215_W33_FR_RFR55106-2main_high-642a91af.jpg"
+}

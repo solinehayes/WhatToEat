@@ -1,0 +1,140 @@
+{
+  "id": "6a352f6e66e2e6a02a0d2e0c",
+  "uuid": "3f30cd3f-5b56-41c5-9c11-e69fe8ae4cc2",
+  "uniqueRecipeCode": "QFR17585-77",
+  "name": "La Chèvre Chaud : betterave & bacon",
+  "headline": "avec des graines de tournesol & un petit pain",
+  "description": "Ingrédient à la une dans votre Box ! Vous dégusterez des petits pains de Maison Salesse, boulangers depuis plusieurs générations. Fabriqués avec des matières premières de qualité et en circuit court, Maison Salesse garantit des petits pains savoureux et 100% origine France.",
+  "url": "https://www.hellofresh.fr/recipes/la-chevre-chaud-betterave-and-bacon-6a352f6e66e2e6a02a0d2e0c",
+  "slug": "la-chevre-chaud-betterave-and-bacon",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-peanuts",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "687849ae5a587f17f45981cc",
+      "name": "Graines de tournesol",
+      "type": "sunflower-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nFaites chauffer une poêle à feu vif et faites-y griller ¼ sachet de graines de tournesol par personne à sec jusqu'à ce qu'elles soient dorées. Réservez-les hors de la poêle."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le chèvre en dés et les petits pains en deux.\nRépartissez les dés de chèvre sur chaque moitié de pain. Placez-les sur un côté d'une plaque recouverte de papier sulfurisé.\nArrosez d'un filet d'huile d'olive, de sel, de poivre ainsi que du miel (si vous le souhaitez).\nSur l'autre côté de la plaque, séparez les tranches de poitrine fumée et disposez-les côte à côte.\nEnfournez-les 10 min dans la partie supérieure du four, ou jusqu'à ce que les tartines soient bien grillées et les tranches de poitrine soient croustillantes."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, faites une vinaigrette en mélangeant un généreux filet d'huile d'olive avec de la moutarde, du vinaigre balsamique, du sel et du poivre.\nDécoupez 100 g de betterave par personne en petits dés de 1 cm."
+    },
+    {
+      "index": 4,
+      "text": "Juste avant de servir, ajoutez la betterave et la salade dans le saladier. Mélangez.\nRépartissez la salade dans des assiettes creuses et ajoutez par-dessus les tranches de poitrine grillée, les toasts de chèvre ainsi que les graines de tournesol.\n\nL'ASTUCE DU CHEF : Vous pouvez également couper les toasts en petits morceaux pour plus de gourmandise."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:07+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:47+00:00",
+  "archivedAt": "2026-09-15T18:09:50.837Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f6e66e2e6a02a0d2e0c?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R221_W48_FR_QFR17585-61_Main_high-9f336bb8.jpg"
+}

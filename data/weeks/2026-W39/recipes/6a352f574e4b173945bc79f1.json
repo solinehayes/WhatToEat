@@ -1,0 +1,176 @@
+{
+  "id": "6a352f574e4b173945bc79f1",
+  "uuid": "5f94cd2b-5920-43dd-9277-cca1aa4e8445",
+  "uniqueRecipeCode": "RFR56591-7",
+  "name": "Canard poêlé aux cranberries & carottes glacées",
+  "headline": "avec des pommes de terre rôties au romarin",
+  "description": "Notre canard est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/canard-poele-aux-cranberries-and-carottes-glacees-6a352f574e4b173945bc79f1",
+  "slug": "canard-poele-aux-cranberries-and-carottes-glacees",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle avec couvercle",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf29b9d07cd5d38d799d",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf83b9d07cd5d38d7aee",
+      "name": "Filet de canard",
+      "type": "duck-breast",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "687849b4c30d33981f9a7259",
+      "name": "Cranberries séchées",
+      "type": "dried-cranberries",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51213a0a0603e5708dcbb",
+      "name": "Miel",
+      "type": "miel-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez la carotte et coupez-la en quatre longs bâtonnets. \nCoupez les pommes de terre en dés de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les pommes de terre avec un filet d’huile d’olive, ¼ sachet de romarin séché par personne, du sel et du poivre. Répartissez-les bien sur la plaque. \nPlacez les gousses d’ail entières au milieu. \nEnfournez-les 20-30 min, ou jusqu’à ce que les pommes de terre soient légèrement dorées. Remuez à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, dans une grande poêle, disposez les bâtonnets de carotte les uns à côté des autres (ils ne doivent pas se chevaucher). \nAjoutez, par personne : ½ cs de beurre et ½ cs de sucre. Versez un peu d’eau par-dessus pour arriver à environ 2 mm de hauteur. Salez et poivrez. Couvrez et faites cuire à feu moyen 20 min. Remuez de temps à autre et incorporez un petit filet d'eau si cela accroche.\n\nL'ASTUCE DU CHEF : Utilisez plusieurs poêles si vous êtes nombreux."
+    },
+    {
+      "index": 4,
+      "text": "Préparez la vinaigrette en mélangeant la moutarde avec un filet de vinaigre balsamique et d'huile d'olive dans un saladier. Salez et poivrez. \nIncisez la peau du filet de canard en croisillons en évitant d'atteindre la chair. Salez et poivrez-le de chaque côté."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer une poêle à sec à feu moyen. Une fois chaude, faites-y cuire les filets de canard 6 min côté peau, puis 5-6 min sur chaque face. Vérifiez la cuisson à cœur (selon votre goût). Réservez-les dans une assiette.\nÀ feu moyen, déglacez avec ¾ cs de vinaigre balsamique noir par personne et grattez les sucs de cuisson. Ajoutez la quantité indiquée de miel. Faites réduire 1-2 min. Versez les cranberries, remettez les filets de canard dans la poêle et nappez-les de sauce. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Juste avant de servir, ajoutez la salade au saladier et mélangez. \nÉcrasez les gousses d'ail, retirez-en la peau, puis servez-les, ainsi que les pommes de terre, les carottes glacées et la salade dans les assiettes.\nDisposez le filet de canard à côté. Nappez de sauce au miel et cranberries."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:34:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:41+00:00",
+  "archivedAt": "2026-09-15T18:09:50.453Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f574e4b173945bc79f1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R293_W41_FR_PFR20161867-13_Main_edit_high-0f2e33d5.jpg"
+}

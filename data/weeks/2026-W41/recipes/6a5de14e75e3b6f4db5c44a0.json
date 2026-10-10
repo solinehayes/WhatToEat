@@ -1,0 +1,161 @@
+{
+  "id": "6a5de14e75e3b6f4db5c44a0",
+  "uuid": "f461e8d3-febd-4c71-b5dc-3c432fb1fc36",
+  "uniqueRecipeCode": "QFR16631812-72",
+  "name": "La Divine : couscous perlé & avocat",
+  "headline": "garnie de fromage à la grecque & grenade",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/la-divine-couscous-perle-and-avocat-6a5de14e75e3b6f4db5c44a0",
+  "slug": "la-divine-couscous-perle-and-avocat",
+  "cuisines": [
+    "European"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "dinner-bowls",
+    "classic-euro-dishes",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Plat à four",
+    "Poêle",
+    "Mixeur plongeant",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa80c4924258ceb6cef158d",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPortez une grande casserole d'eau salée à ébullition et faites-y cuire le couscous perlé 12-15 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le, puis égrainez-le à la fourchette et laissez-le refroidir."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l’oignon en fines demi-lunes.\nPlacez-les dans un plat à four avec le fromage à la grecque par-dessus. Saupoudrez de ⅓ sachet d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût) et arrosez d’un généreux filet d’huile d’olive. \nEnfournez le tout 12-14 min, ou jusqu'à ce que le fromage commence à dorer."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l'avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en dés.\nEffeuillez et ciselez finement ⅓ sachet d'herbes par personne.\nCoupez la grenade en 4 et retirez-en les graines (faites-le au-dessus de l'évier pour ne pas vous tacher, la grenade contenant beaucoup de jus). Prélevez une vingtaine de graines par personne (vous pourrez en ajouter par la suite).\n\nL'ASTUCE DU CHEF : Dégustez les graines de grenade restantes en salade, en dessert avec du yaourt ou nature, tout simplement !"
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une petite poêle à feu vif et faites-y griller les graines de courge à sec jusqu'à ce qu'elles commencent à sauter.\nRéservez-les hors de la poêle."
+    },
+    {
+      "index": 5,
+      "text": "Juste avant de servir, mélangez, par personne : 1½ cs d’huile d’olive et 1 cc de vinaigre balsamique avec la moitié des herbes ciselées et ⅓ de la salade dans un récipient à bords hauts.\nMixez avec un mixeur plongeant. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Ne mixez pas trop longtemps la vinaigrette. Cela la ferait chauffer et elle risquerait de perdre sa jolie couleur verte. Si vous n'avez pas de mixeur, vous pouvez aussi hacher les herbes avec un couteau ou des ciseaux."
+    },
+    {
+      "index": 6,
+      "text": "Dans un saladier, mélangez le couscous perlé avec l'avocat, le reste des herbes et de la salade, la feta et les oignons rôtis, les graines de courge et de grenade, et la vinaigrette.\nServez la salade dans les assiettes et ajustez l'assaisonnement selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T08:41:09+00:00",
+  "archivedAt": "2026-09-27T16:26:03.993Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de14e75e3b6f4db5c44a0?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R212_W36_FR_QFR16631812-66_Main_high-96f63645.jpg"
+}

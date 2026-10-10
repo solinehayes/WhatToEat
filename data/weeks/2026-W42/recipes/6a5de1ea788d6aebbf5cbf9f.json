@@ -1,0 +1,150 @@
+{
+  "id": "6a5de1ea788d6aebbf5cbf9f",
+  "uuid": "f97698b9-6f03-4b88-84bd-8fe413accfdd",
+  "uniqueRecipeCode": "QFR15706-49",
+  "name": "La Gourmande : chèvre chaud, pomme & lardons",
+  "headline": "garnie de thym & petit pain aux noix",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/la-gourmande-chevre-chaud-pomme-and-lardons-6a5de1ea788d6aebbf5cbf9f",
+  "slug": "la-gourmande-chevre-chaud-pomme-and-lardons",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "build-your-own-feast",
+    "dinner-bowls",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "nuts",
+    "gluten",
+    "walnuts",
+    "milk",
+    "traces-of-milk",
+    "traces-of-hazelnuts",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Râpe",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "69246a9f01ae5540a927fae6",
+      "name": "Petit pain aux noix",
+      "type": "walnut-bread-roll",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64e611c42d4763a07ee94806",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C sur le mode grill.\nCoupez les petits pains en deux dans l'épaisseur."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les pains sur une plaque recouverte de papier sulfurisé. Placez un morceau de chèvre et une petite pincée de thym séché (selon votre goût) sur chaque moitié. \nEnfournez-les 8-10 min, ou jusqu'à ce que le chèvre soit fondant.\nPendant ce temps, faites chauffer une poêle à sec et à feu moyen-vif. Faites-y revenir les lardons 4-6 min, ou jusqu'à ce qu'ils soient bien dorés."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, mélangez un peu de moutarde avec, par personne : 1 pincée de thym séché (selon votre goût), 1 cs d'huile d'olive et ½ cs de vinaigre balsamique. Salez et poivrez.\nCoupez la salade en fines lanières. Coupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en dés.\nÉpluchez et râpez la carotte.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade sont déshydratées ? Ôtez-les avant de la consommer."
+    },
+    {
+      "index": 4,
+      "text": "Juste avant de servir, ajoutez la salade, la carotte et la pomme au saladier. Mélangez.\nDisposez la salade dans des assiettes creuses. Placez les lardons par-dessus, puis les tartines de chèvre chaud.\nArrosez d’un filet d’huile d’olive et de vinaigre balsamique si vous le souhaitez.\n\nL'ASTUCE DU CHEF : Si vous appréciez le mélange sucré-salé, vous pouvez aussi arroser le tout d’un filet de miel."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:59+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T14:12:32+00:00",
+  "archivedAt": "2026-10-03T10:22:23.738Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1ea788d6aebbf5cbf9f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R205_W15_FR_QFR15706-45_Main_high-090600d5.jpg"
+}

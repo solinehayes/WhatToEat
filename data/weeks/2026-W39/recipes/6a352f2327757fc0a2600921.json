@@ -1,0 +1,150 @@
+{
+  "id": "6a352f2327757fc0a2600921",
+  "uuid": "5cb9c521-6159-4a45-a602-2bbb0c46627e",
+  "uniqueRecipeCode": "RFR29804225-15",
+  "name": "Aubergines gratinées au jambon blanc & mozza",
+  "headline": "avec une sauce tomate à l'italienne",
+  "description": "Découvrez le plaisir du jambon de porc issu de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour notre jambon bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/aubergines-gratinees-au-jambon-blanc-and-mozza-6a352f2327757fc0a2600921",
+  "slug": "aubergines-gratinees-au-jambon-blanc-and-mozza",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "coconut",
+    "quick-prep",
+    "classic-plates",
+    "regional-specialty",
+    "spicy"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8eb9d07cd5d38d7b13",
+      "name": "Aubergine",
+      "type": "aubergine",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCoupez les aubergines dans la longueur en lanières de 5 mm.\nPlacez-les sur une plaque recouverte de papier sulfurisé. Badigeonnez chaque lanière d'un mince filet d'huile d'olive avec un pinceau ou une cuillère. Poivrez et enfournez-les 15-18 min dans la partie haute du four, ou jusqu'à ce que les aubergines commencent à dorer et à s'attendrir."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'échalote et l'ail.\nFaites chauffer un filet d’huile d’olive à feu moyen-vif dans une sauteuse. Faites-y revenir l’ail, l'échalote et ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) 1-2 min.\nDéglacez avec ½ cs de vinaigre balsamique noir par personne, puis ajoutez la chair de tomate et la cassonade. Poivrez.\nFaites cuire 4-6 min, ou jusqu'à obtenir une consistance épaisse. Réservez."
+    },
+    {
+      "index": 3,
+      "text": "Coupez la mozzarella en fines tranches. Déchirez ou coupez le jambon en fines lanières.\nHuilez légèrement un plat à four. Disposez une couche d'aubergines au fond du plat à four. Ajoutez la moitié de la sauce tomate, du jambon et du fromage râpé.\nRépétez cette opération une deuxième fois, puis placez la mozzarella en tranches par-dessus.\nEnfournez le tout 15-20 min dans la partie haute du four, ou jusqu'à ce que les aubergines soient complètement cuites et le fromage gratiné."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre balsamique avec du sel et du poivre dans un saladier. Ajoutez la salade et mélangez.\nServez les aubergines gratinées dans les assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:16+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:46+00:00",
+  "archivedAt": "2026-09-15T18:09:49.841Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f2327757fc0a2600921?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y23_R218_W22_FR_RFR29804225-1_Main_-9high-6ce7b057.jpg"
+}

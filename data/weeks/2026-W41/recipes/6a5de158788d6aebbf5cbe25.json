@@ -1,0 +1,183 @@
+{
+  "id": "6a5de158788d6aebbf5cbe25",
+  "uuid": "b4d6043d-c11e-415e-bff8-d759858efb80",
+  "uniqueRecipeCode": "RFR46431-12",
+  "name": "Dinde sauce échalote & purée de carotte du coin",
+  "headline": "avec des choux de Bruxelles poêlés & du citron",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-sauce-echalote-and-puree-de-carotte-du-coin-6a5de158788d6aebbf5cbe25",
+  "slug": "dinde-sauce-echalote-and-puree-de-carotte-du-coin",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "healthy",
+    "high-protein",
+    "extra-vegetables",
+    "bistrot",
+    "classic",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Bol",
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPortez une casserole d'eau salée à ébullition.\nCoupez les choux de Bruxelles en deux (ou en quatre pour les plus gros), puis faites-les précuire 8-10 min dans la casserole, ou jusqu'à ce qu'ils commencent à s'attendrir. Vérifiez la cuisson avec la pointe d'un couteau. Égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez les pommes de terre et les carottes, puis coupez-les en dés de 1½ cm.\nPlacez-les dans une casserole, versez de l'eau à hauteur et salez généreusement.\nPortez à ébullition et faites cuire 15-17 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement.\nRéservez un peu d'eau de cuisson, puis égouttez-les et réservez-les à couvert."
+    },
+    {
+      "index": 3,
+      "text": "Ciselez l'échalote, l'ail et la ciboulette séparément. Lavez le citron, prélevez-en le zeste avec une râpe fine et coupez-le en quartiers.\nDans un bol, ajoutez un mince filet d'huile d'olive, le fromage râpé, une pincée de zeste de citron, la moitié de l'ail, ½ cc d'origan séché par personne et du poivre. Salez légèrement. Placez les choux de Bruxelles et mélangez bien.\nDisposez-les sur une plaque recouverte de papier sulfurisé. Enfournez-les 8-10 min, ou jusqu'à ce qu'ils commencent à dorer. Mélangez délicatement à mi-cuisson et surveillez la cuisson pour éviter que le fromage ne colore trop."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer un mince filet d'huile d'olive dans une poêle à feu moyen-vif. Ajoutez-y la dinde avec une pincée d'origan séché et faites-la cuire 4-5 min de chaque côté, ou jusqu'à ce qu'elle soit cuite à cœur.\nSalez et poivrez, puis réservez-le jusqu'au service dans une assiette recouverte d’aluminium.\n\nL'ASTUCE DU CHEF : Le temps de cuisson dépend de l'épaisseur des filets. Poursuivez la cuisson de quelques minutes si nécessaire."
+    },
+    {
+      "index": 5,
+      "text": "Baissez le feu de la poêle sur moyen et faites-y fondre le beurre. Faites revenir l’échalote et le reste de l’ail, 2-3 min\nAjoutez la moutarde, le miel, des gouttes de citron et 1 cs d'eau par personne. Salez, poivrez et laissez réduire 2-3 min, ou jusqu'à ce que la sauce épaississe.\nÉcrasez les pommes de terre et la carotte avec un presse-purée. Versez l'eau de cuisson (ou un filet de lait). Salez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la dinde dans les assiettes. Versez la sauce miel-moutarde par-dessus la dinde et saupoudrez de ciboulette.\nPrésentez la purée et les choux de Bruxelles rôtis à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:33+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T11:02:01+00:00",
+  "archivedAt": "2026-09-27T16:26:04.644Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de158788d6aebbf5cbe25?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R220_W10_FR_RFR46431-5_Main_edit_high-93ea23a5.jpg"
+}

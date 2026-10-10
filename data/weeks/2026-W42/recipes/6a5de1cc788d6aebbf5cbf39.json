@@ -1,0 +1,122 @@
+{
+  "id": "6a5de1cc788d6aebbf5cbf39",
+  "uuid": "3d8ae1f7-7e24-45e4-8a10-c1dd33bf6140",
+  "uniqueRecipeCode": "QFR20161805-58",
+  "name": "Saucisse de Toulouse & purée au cantal AOP",
+  "headline": "avec des oignons confits",
+  "description": "Le cantal AOP, fromage d'origine française, possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Ses saveurs vous transporteront directement en Auvergne !",
+  "url": "https://www.hellofresh.fr/recipes/saucisse-de-toulouse-and-puree-au-cantal-aop-6a5de1cc788d6aebbf5cbf39",
+  "slug": "saucisse-de-toulouse-and-puree-au-cantal-aop",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle avec couvercle",
+    "Râpe",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nÉpluchez, puis coupez les pommes de terre en dés de taille égale. Faites-les cuire dans la casserole 12-15 min. \nRéservez un peu d’eau de cuisson (environ ¼ louche pour 2 personnes), puis égouttez-les et réservez-les.\n\nLE SAVIEZ-VOUS ? Un simple couvercle sur la casserole permet d'économiser 30% d'énergie, voire 70% dans le cas des liquides. De plus, il permet à votre eau de bouillir plus rapidement !"
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'oignon. Nettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nPiquez les saucisses avec une fourchette.\nFaites chauffer une poêle à sec et à feu moyen-vif. Faites-y revenir les saucisses 5-6 min à couvert en remuant régulièrement.\nAjoutez les champignons et l'oignon, salez, poivrez et laissez cuire 6-8 min de plus à couvert. Versez un petit filet d'eau si le fond accroche.\n\nL'ASTUCE DU CHEF : Une fois les saucisses cuites, vous pouvez, si vous le souhaitez, les laisser reposer quelques secondes sur de l’essuie-tout afin d’absorber un peu de graisse."
+    },
+    {
+      "index": 3,
+      "text": "Râpez le cantal.\nÉcrasez les pommes de terre avec un presse-purée.\nAjoutez ½ cs de beurre par personne ainsi qu'un filet de lait et un peu d’eau de cuisson pour l'onctuosité.\nSaupoudrez le fromage et ¼ sachet de thym séché par personne. Salez, poivrez et mélangez jusqu’à ce que le cantal soit bien incorporé."
+    },
+    {
+      "index": 4,
+      "text": "Servez la purée dans les assiettes avec la saucisse, l'oignon et les champignons.\nAjoutez ½ cs de beurre par personne à la poêle et faites-le fondre jusqu'à ce qu'il devienne légèrement brun et dégage une odeur de noisette.\nFormez un puits dans la purée et versez-y le beurre fondu.\nAjustez l'assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:29+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T11:51:43+00:00",
+  "archivedAt": "2026-10-03T10:22:23.386Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1cc788d6aebbf5cbf39?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R203_W25_FR_QFR20161805-49_edit_Main_high-efd1d78a.jpg"
+}

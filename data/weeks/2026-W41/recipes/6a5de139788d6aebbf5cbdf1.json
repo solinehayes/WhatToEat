@@ -1,0 +1,148 @@
+{
+  "id": "6a5de139788d6aebbf5cbdf1",
+  "uuid": "cbf642ec-865b-4cce-9d13-369bc77ee0fe",
+  "uniqueRecipeCode": "QFR60740-6",
+  "name": "Linguine aux lardons fumés & petits pois",
+  "headline": "avec du fromage frais, du thym & de la salade",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-aux-lardons-fumes-and-petits-pois-6a5de139788d6aebbf5cbdf1",
+  "slug": "linguine-aux-lardons-fumes-and-petits-pois",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "family-friendly",
+    "pasta-noodles",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition pour les pâtes. \nCiselez finement l’ail et l’oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole d'eau.\nRéservez ¼ louche d’eau de cuisson par personne, puis égouttez le tout.\nFaites chauffer une sauteuse à sec à feu moyen-vif et faites-y revenir les lardons et l'oignon 4-6 min, ou jusqu’à ce qu’ils soient dorés. \nAjoutez l'ail et faites cuire 1-2 min de plus, puis déglacez avec 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne."
+    },
+    {
+      "index": 3,
+      "text": "Hors du feu, ajoutez les pâtes, les petits pois, le fromage frais aux herbes, ¼ sachet de thym séché par personne, la moitié du fromage râpé, ainsi que l’eau de cuisson des pâtes à la sauteuse. \nPoivrez généreusement. Mélangez bien, jusqu'à ce que la sauce nappe les pâtes et que le tout soit homogène."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez la salade en nid dans les assiettes. Assaisonnez-la d'un mince filet d'huile d'olive.\nServez par-dessus les linguine aux lardons et aux petits pois.\nParsemez du reste de fromage râpé.\n\nL'ASTUCE DU CHEF : Si vous n'appréciez pas la salade tiède, vous pouvez simplement la servir sur le côté avec une petite vinaigrette."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:02+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:49+00:00",
+  "archivedAt": "2026-09-27T16:26:03.162Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de139788d6aebbf5cbdf1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R204_W41_FR_QFR60740-6_main_high-b91288e5.jpg"
+}

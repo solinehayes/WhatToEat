@@ -1,0 +1,155 @@
+{
+  "id": "6a35307a66e2e6a02a0d2fbf",
+  "uuid": "9c1b562c-da7e-49fa-bb80-69372d7478fb",
+  "uniqueRecipeCode": "QFR18890-22",
+  "name": "Spaghetti au pesto rosso & prosciutto crudo",
+  "headline": "avec du fromage râpé, des champis & des noix",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/spaghetti-au-pesto-rosso-and-prosciutto-crudo-6a35307a66e2e6a02a0d2fbf",
+  "slug": "spaghetti-au-pesto-rosso-and-prosciutto-crudo",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sulphites",
+    "milk",
+    "nuts",
+    "walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-pistachio",
+    "traces-of-sesame",
+    "traces-of-walnuts",
+    "traces-of-peanuts",
+    "traces-of-almonds",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-cashew_nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "674663f0fb7a3ff84744c54e",
+      "name": "Spaghetti",
+      "type": "spaghetti",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f64e16b1eaecd2e3121c7",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l'ail et l'oignon. \nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches de 5 mm environ."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les spaghetti dans la casserole d'eau bouillante 9-11 min.\nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les.\nPendant ce temps, faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. \nFaites-y cuire l'oignon et les champignons 4-6 min, ou jusqu'à ce que les champignons aient relâché toute leur eau. Remuez régulièrement."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l'ail, ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) et le pesto rosso dans la sauteuse et faites revenir le tout 2-3 min.\nAjoutez les pâtes, leur eau de cuisson et la moitié du fromage râpé. Mélangez bien 1-2 min, ou jusqu'à ce que le tout soit chaud et enrobe bien les pâtes. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes au pesto dans des assiettes creuses.\nDéchirez le prosciutto par-dessus pour en faire des petits morceaux, puis parsemez de noix et du reste de fromage râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:41:46+00:00",
+  "hellofreshUpdatedAt": "2026-08-26T12:28:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.693Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35307a66e2e6a02a0d2fbf?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R222_W42_FR_QFR18890-11_Main_high-c5b55875.jpg"
+}

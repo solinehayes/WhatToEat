@@ -1,0 +1,165 @@
+{
+  "id": "6a5de14575e3b6f4db5c4475",
+  "uuid": "04761743-c04b-4384-bf57-1de2cc3323de",
+  "uniqueRecipeCode": "RFR19681-43",
+  "name": "Tarte façon Tatin d'oignons, thym & burrata",
+  "headline": "avec des crudités & des noisettes grillées",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-facon-tatin-doignons-thym-and-burrata-6a5de14575e3b6f4db5c4475",
+  "slug": "tarte-facon-tatin-doignons-thym-and-burrata",
+  "cuisines": [
+    "European"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "classic-euro-dishes",
+    "world-flavors",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "hazelnuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nGardez la pâte à tarte au réfrigérateur jusqu’au dernier moment, ainsi, elle sera plus facile à manipuler.\nCoupez les oignons en fines demi-lunes de 5 mm."
+    },
+    {
+      "index": 2,
+      "text": "Préchauffez le four à 220°C (200°C chaleur tournante).\nFaites fondre le beurre dans une grande poêle à feu moyen-vif. Ajoutez-y ½ cs de sucre par personne et remuez jusqu'à ce qu'il soit presque dissous.\nAjoutez les oignons. Faites-les revenir 8-12 min en remuant régulièrement, ou jusqu'à ce qu'ils soient bien caramélisés et dorés. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Beurrez légèrement un plat à four rond.\nPlacez les oignons au fond du plat. Veillez à ce qu'ils forment une couche uniforme.\nArrosez-les d'un filet de vinaigre balsamique noir et saupoudrez-les de ¼ sachet de thym séché par personne. Salez et poivrez.\nÉtalez une fine couche de moutarde sur la pâte (comptez-en ½ par personne).\nRecouvrez les oignons avec la pâte (côté moutardé vers l'intérieur) en repliant les bords sur les côtés du plat. Piquez-la sur toute sa surface avec une fourchette."
+    },
+    {
+      "index": 4,
+      "text": "Enfournez la tarte 15-20 min, ou jusqu'à ce que la pâte soit dorée et cuite, puis laissez-la reposer 5 min.\nCoupez le concombre en fines demi-lunes.\nÉgouttez la burrata et coupez-la en deux.\nJuste avant de servir, faites une vinaigrette en mélangeant de l’huile d’olive avec du vinaigre balsamique dans un saladier. Salez et poivrez. Ajoutez la salade et le concombre, puis remuez."
+    },
+    {
+      "index": 5,
+      "text": "Passez un couteau le long du bord du plat pour en décoller la pâte. Placez une assiette de service par-dessus.\nAvec des gants de cuisine, saisissez fermement l'assiette et le plat à four en les retournant rapidement.\nSoulevez délicatement le plat à four."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la tarte en deux. Servez-la dans les assiettes. Garnissez chaque assiette de ½ burrata. \nArrosez d’un mince filet d’huile d’olive et de vinaigre balsamique. Parsemez d’une pincée de thym séché (selon votre goût), des noisettes, de sel et de poivre. Servez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T07:51:14+00:00",
+  "archivedAt": "2026-09-27T16:26:03.808Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de14575e3b6f4db5c4475?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R206_W03_FR_RFR19681-39_Main_high-ae30d2dc.jpg"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "6a5de21975e3b6f4db5c460b",
+  "uuid": "7a9008f4-9664-4d22-a5b3-0a65a439a276",
+  "uniqueRecipeCode": "QFR18650-73",
+  "name": "Linguine all'arrabbiata aux crevettes",
+  "headline": "garnies de sauce tomate au piri-piri & persil",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-allarrabbiata-aux-crevettes-6a5de21975e3b6f4db5c460b",
+  "slug": "linguine-allarrabbiata-aux-crevettes",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "spicy"
+  ],
+  "allergens": [
+    "crustaceans",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition.\nCiselez finement l'ail et l'oignon. Effeuillez et ciselez le persil.\nÉpongez les crevettes avec de l'essuie-tout."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un généreux filet d'huile d'olive dans une grande sauteuse à feu moyen-vif.\nAjoutez-y les crevettes, l'oignon, l'ail et une pincée de piri-piri (ça pique ! Dosez-le selon votre goût). Faites sauter le tout 2-3 min, puis déglacez avec le vinaigre balsamique blanc (ou de riz).\n\nL'ASTUCE DU CHEF : Si vous appréciez le piquant, vous pouvez ajouter plus de piri-piri aux crevettes."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole.\nRéserver ¼ louche d'eau de cuisson par personne. Égouttez-les et réservez-les."
+    },
+    {
+      "index": 4,
+      "text": "Incorporez la chair de tomates, le persil et, par personne : ½ cc de sucre et 1 cs d'eau à la sauteuse, puis émiettez le cube de bouillon par-dessus. Faites revenir 3-4 min. \nAjoutez l'eau de cuisson réservée, une généreuse noix de beurre et les pâtes à la sauteuse.\nRemuez jusqu'à ce que les pâtes soient bien enrobées de sauce.\nServez aussitôt dans des assiettes creuses. Repartissez la crème par-dessus et mélangez lors de la dégustation."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:46+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T11:51:51+00:00",
+  "archivedAt": "2026-10-03T10:22:24.196Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de21975e3b6f4db5c460b?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R202_W25_FR_QFR18650-45_Main_high-ad753907.jpg"
+}

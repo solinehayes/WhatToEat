@@ -1,0 +1,132 @@
+{
+  "id": "6a352f2027757fc0a2600917",
+  "uuid": "c963eaa8-939f-4426-a985-98fb48496a53",
+  "uniqueRecipeCode": "QFR15400-37",
+  "name": "Rigatoni, burrata & pesto presto !",
+  "headline": "avec des tomates cerises confites",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord. Le pesto utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-burrata-and-pesto-presto-6a352f2027757fc0a2600917",
+  "slug": "rigatoni-burrata-and-pesto-presto",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "back-to-school"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "cashew_nuts",
+    "nuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Poêle avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa79d3624258ceb6ceef1f4",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6421532320d75c77facda436",
+      "name": "Pesto au basilic et cajous",
+      "type": "green-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nCiselez l'ail.\nSortez la burrata du réfrigérateur pour qu'elle redevienne un peu plus crémeuse en se réchauffant."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Ajoutez-y les tomates cerises et faites-les revenir à couvert 2-3 min.\nPendant ce temps, ajoutez les rigatoni à la casserole d'eau bouillante et faites-les cuire 11-13 min. Réservez ¼ louche d'eau de cuisson par personne, puis égouttez-les."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l'ail et le sucre à la poêle des tomates, salez et poivrez. Prolongez la cuisson de 4-5 min, toujours à couvert et à feu moyen. Faites régulièrement des mouvements de va-et-vient avec la poêle pour faire rouler les tomates et qu'elles cuisent sur tous les côtés.\nRetirez le couvercle, déglacez avec 1 cs de vinaigre balsamique noir par personne et coupez le feu.\nÉgouttez et déchirez la burrata en morceaux."
+    },
+    {
+      "index": 4,
+      "text": "Remettez les rigatoni dans la casserole à feu moyen. Ajoutez le pesto et l'eau de cuisson réservée. Salez, poivrez et mélangez 1-3 min, ou jusqu'à ce que le pesto enrobe bien les pâtes et que le tout soit chaud.\nVersez les rigatoni au centre des assiettes creuses.\nDisposez les tomates cerises poêlées par-dessus, ainsi que l'équivalent de ½ burrata par assiette."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:58+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T07:08:06+00:00",
+  "archivedAt": "2026-09-15T18:09:49.837Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f2027757fc0a2600917?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R212_W35_FR_QFR15400-31_Main_-10high-4812326c.jpg"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "6a5de16d788d6aebbf5cbe46",
+  "uuid": "9cc4fcaf-e054-4f01-936e-55cede51ca7a",
+  "uniqueRecipeCode": "RFR29803938-81",
+  "name": "Poulet doré au curry-coco & mangue",
+  "headline": "avec du riz, du gingembre & de la coriandre",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-dore-au-curry-coco-and-mangue-6a5de16d788d6aebbf5cbe46",
+  "slug": "poulet-dore-au-curry-coco-and-mangue",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "quick-prep",
+    "spicy",
+    "worldwide",
+    "calorie-smart",
+    "healthy",
+    "under-30g-carbs",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "mustard",
+    "celery"
+  ],
+  "utensils": [
+    "Râpe",
+    "Wok ou sauteuse avec couvercle",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff6b0da19477798643f",
+      "name": "Mangue",
+      "type": "mango",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l’ail et l’oignon. Râpez le gingembre (ça pique ! Dosez-le selon votre goût). Coupez le poulet en dés.\nÉpluchez la mangue et coupez-la en deux. Ôtez-en le noyau, puis coupez-la en petits dés (comptez-en ⅓ pièce pour 2).\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Préparez le bouillon avec de l'eau chaude.\nPortez une grande casserole d'eau salée à ébullition pour le riz.\nFaites chauffer un wok ou une sauteuse à feu moyen-vif. Faites-y fondre le beurre, puis ajoutez ½ sachet de curry par personne (ça pique ! Dosez-le selon votre goût).\nFaites-le torréfier 1 min, puis incorporez la moitié du gingembre, l’ail et l’oignon. Faites sauter le tout 3-4 min."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire le riz 12-14 min dans la casserole d'eau bouillante, ou jusqu'à ce qu'il soit tendre. \nÉgouttez-le et réservez-le.\nAssaisonnez-le avec une noix de beurre, le reste du gingembre, du sel et du poivre."
+    },
+    {
+      "index": 4,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent, puis ajoutez-en la quantité indiquée ainsi que le bouillon au wok. Mélangez bien.\nBaissez le feu, poivrez, couvrez et laissez mijoter 3-4 min.\nPendant ce temps, effeuillez et ciselez la coriandre."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez le poulet au wok et faites cuire 2-4 min de plus, toujours à couvert.\nIncorporez la mangue, puis prolongez la cuisson de 3-4 min, ou jusqu’à ce que les dés de poulet soient cuits et opaques à cœur.\nSalez et poivrez selon votre goût.\n\nL'ASTUCE DU CHEF : Si votre curry épaissit trop, versez un petit filet d'eau et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nVersez le curry par-dessus. Parsemez de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:54+00:00",
+  "hellofreshUpdatedAt": "2026-09-17T23:38:38+00:00",
+  "archivedAt": "2026-09-27T16:26:05.626Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de16d788d6aebbf5cbe46?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R218_W12_FR_RFR29803938-32_Main_high-bdd7e640.jpg"
+}

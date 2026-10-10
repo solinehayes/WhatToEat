@@ -1,0 +1,172 @@
+{
+  "id": "6a47cfc6b3fe2ed632826ee9",
+  "uuid": "fa3a1825-e397-4477-805e-f6b67f21fe78",
+  "uniqueRecipeCode": "RFR57546-2",
+  "name": "Barramundi grillé & purée de courge du comptoir",
+  "headline": "avec du boulgour & une salsa de grenade",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/barramundi-grille-and-puree-de-courge-du-comptoir-6a47cfc6b3fe2ed632826ee9",
+  "slug": "barramundi-grille-and-puree-de-courge-du-comptoir",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "bistrot",
+    "healthy",
+    "extra-vegetables",
+    "classic-plates",
+    "regional-specialty",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre",
+    "new"
+  ],
+  "allergens": [
+    "fish",
+    "wheat",
+    "gluten",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Grand bol",
+    "Poêle",
+    "Presse-purée",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aabc8fd57d6feb9ca0b2876",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6944095a35efa043add8e6df",
+      "name": "Filet de barramundi",
+      "type": "salted-barramundi",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68f62007c310625e17190350",
+      "name": "Purée d'ail noir",
+      "type": "black-garlic-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa3a671474eb88651819252",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 220°C (200°C en chaleur tournante).\nPréparez 120 ml de bouillon par personne avec ¼ cube de bouillon et de l'eau chaude. \nCiselez finement l'oignon et le persil.\nCiselez l'échalote. \nÉpluchez le potimarron et évidez-le, puis coupez-le en dés de 2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez les dés de potimarron sur une plaque recouverte de papier sulfurisé. Mélangez-les avec un filet d'huile d'olive et du sel, puis enfournez-les 20-25 min. Contrôlez la cuisson avec la pointe d'un couteau.\nPendant ce temps, épongez le barramundi avec de l'essuie-tout, puis salez et poivrez.\nUne fois les 20-25 min écoulées, ajoutez le barramundi sur la plaque, peau vers le bas, et enfournez 6-8 min de plus."
+    },
+    {
+      "index": 3,
+      "text": "Dans une casserole, faites chauffer un filet d'huile d'olive à feu moyen-vif.\nAjoutez-y l'oignon, ½ sachet de purée d'ail noir par personne et faites revenir 3-4 min.\nIncorporez le boulgour. Mélangez 1-2 min. \nVersez le bouillon et faites cuire à couvert 15-20 min. Le boulgour doit être cuit et le bouillon complètement absorbé. Ajoutez de l'eau en cours de cuisson si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Lorsqu'ils sont cuits, dans un grand bol, réduisez les dés de potimarron en purée avec un filet de lait avec un presse-purée (voir L'ASTUCE).\nAssaisonnez avec du sel et du poivre (selon votre goût). Mélangez bien, puis couvrez.\n\nL'ASTUCE DU CHEF : pour un résultat plus lisse, vous pouvez les mixer à l'aide d'un mixeur plongeant dans un récipient à bords hauts avec un filet d'huile d'olive."
+    },
+    {
+      "index": 5,
+      "text": "Coupez la grenade en quatre et retirez-en les graines (faites-le au-dessus de l'évier pour ne pas vous tâcher).\nPrélevez une vingtaine de graines par personne (vous pourrez en rajouter par la suite). \nDans un petit bol, réalisez une salsa en mélangeant la grenade, le persil, l'échalote (vous allez la manger crue, dosez-la selon votre goût) avec, par personne, 1 cs d'huile d'olive et 1 cc de vinaigre balsamique noir. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le boulgour dans des assiettes creuses.\nDisposez la purée de potimarron à côté.\nDisposez le barramundi sur la purée. \nVersez la salsa sur le poisson."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-13T16:28:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-17T11:03:56+00:00",
+  "archivedAt": "2026-09-22T18:27:51.837Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a47cfc6b3fe2ed632826ee9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R236_W40_FR_RFR57546-2_main_high-75f79f73.jpg"
+}

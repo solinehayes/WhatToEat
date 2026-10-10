@@ -1,0 +1,175 @@
+{
+  "id": "6a5de14275e3b6f4db5c446c",
+  "uuid": "8158fb4c-45b6-4d83-8fae-1fc532186126",
+  "uniqueRecipeCode": "RFR43047-19",
+  "name": "Risotto perlé d'automne, champignons & coppa",
+  "headline": "avec du grana padano AOP & du fromage râpé",
+  "description": "Ingrédient à la une dans votre Box ! Les copeaux de grana padano AOP offrent une qualité exceptionnelle avec leur label AOP. 100% d'origine italienne, ils apportent une touche authentique et savoureuse à ce plat.",
+  "url": "https://www.hellofresh.fr/recipes/risotto-perle-dautomne-champignons-and-coppa-6a5de14275e3b6f4db5c446c",
+  "slug": "risotto-perle-dautomne-champignons-and-coppa",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "traces-of-nuts",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6438256b184668ed677d9e31",
+      "name": "Coppa",
+      "type": "coppa-di-parma",
+      "amount": 5,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6aa80b2124258ceb6cef14b6",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez les champignons avec un essuie-tout humide et taillez-les en tranches de 1 cm (vous pouvez garder quelques tranches fines pour la décoration des assiettes)."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail et l’échalote.\nCoupez la coppa en lanières."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir les champignons 5-8 min, ou jusqu'à ce que leur eau se soit évaporée et qu'ils soient légèrement dorés. Ajoutez la moitié de l'ail et poursuivez la cuisson 1-2 min. Salez légèrement et poivrez.\nRéservez hors de la sauteuse et conservez-la pour l’étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Faites fondre une noix de beurre dans la sauteuse. Ajoutez le couscous perlé, l'échalote et le reste d'ail à la sauteuse et remuez 1 min.\nVersez le vinaigre balsamique blanc (ou du vin blanc si vous en avez) et, par personne : ¼ cube de bouillon et 200 ml d'eau chaude.\nPortez à ébullition, puis couvrez, baissez le feu sur moyen-doux et laissez mijoter 14-20 min, ou jusqu’à absorption totale du bouillon. Remuez régulièrement. Le couscous perlé devrait être tout juste cuit.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le couscous n'est pas cuit."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, préparez une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique dans un saladier, du sel et du poivre.\nAu moment de servir, ajoutez la salade et mélangez.\nUne fois le couscous perlé cuit, ajoutez-y les champignons, le fromage râpé et la crème.\nAjustez l'assaisonnement en sel et en poivre selon votre goût. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le risotto dans des assiettes creuses. \nAjoutez par-dessus la salade (ou dans un bol à côté si vous le souhaitez), les copeaux de grana padano, les tranches de champignons crues et la coppa."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:11+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T00:57:06+00:00",
+  "archivedAt": "2026-09-27T16:26:03.798Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de14275e3b6f4db5c446c?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R230_W33_FR_RFR43047-7_MAIN_high-4171166c.jpg"
+}

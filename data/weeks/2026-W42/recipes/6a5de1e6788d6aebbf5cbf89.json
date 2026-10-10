@@ -1,0 +1,179 @@
+{
+  "id": "6a5de1e6788d6aebbf5cbf89",
+  "uuid": "2083d2b7-5529-490e-ada2-da8781bb2191",
+  "uniqueRecipeCode": "QFR29803867-69",
+  "name": "Nasi Goreng : riz sauté indonésien au poulet",
+  "headline": "garni d'oignons frits & citron",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nasi-goreng-riz-saute-indonesien-au-poulet-6a5de1e6788d6aebbf5cbf89",
+  "slug": "nasi-goreng-riz-saute-indonesien-au-poulet",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "egg-free",
+    "healthy",
+    "high-protein",
+    "quick",
+    "spicy",
+    "worldwide",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Wok ou sauteuse",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "64073c3f683721c9a32b07c2",
+      "name": "Pâte épicée javanaise",
+      "type": "indonesian-spicy-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le riz 10-12 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le. \nCiselez l’ail ainsi que le blanc et le vert de l'oignon nouveau séparément. Épluchez et coupez la carotte en petits dés de 5 mm.\nCoupez le concombre en demi-lunes.\nCoupez le poulet en dés."
+    },
+    {
+      "index": 2,
+      "text": "Mélangez un petit filet d'huile de tournesol et de vinaigre balsamique avec du sel et du poivre dans un saladier. Juste avant de servir, ajoutez le concombre et mélangez.\nFaites chauffer un filet d’huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir le blanc de l'oignon nouveau et la carotte 2-3 min. Poivrez.\nAjoutez le poulet et l’ail. Faites revenir 5-6 min en remuant, ou jusqu'à ce que le poulet soit cuit et opaque à cœur.\nPendant ce temps, coupez le citron en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un petit filet d’huile de tournesol dans une poêle à feu moyen-vif. Cassez-y les œufs et faites-les cuire au plat 2-4 min. Salez et poivrez.\nÀ feu moyen, ajoutez au wok la moitié du vert de l'oignon nouveau, le riz, et, par personne : 10 ml de sauce soja, ½ sachet de pâte javanaise (ça pique ! Dosez-la selon votre goût) et un filet d'eau (2-3 cs par personne).\nFaites sauter le tout 1-2 min à feu vif en mélangeant activement."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des assiettes creuses et placez l’œuf au plat par-dessus. Saupoudrez avec le reste du vert de l'oignon nouveau et une pincée d'oignons frits.\nArrosez de quelques gouttes de jus de citron et rectifiez l'assaisonnement en sel et en poivre (selon votre goût). Servez la salade de concombre sur le côté.\n\nL'ASTUCE DU CHEF : Pour un plat onctueux, percez le jaune de votre œuf et mélangez-le à l’ensemble du plat."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:56+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T09:15:30+00:00",
+  "archivedAt": "2026-10-03T10:22:23.670Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1e6788d6aebbf5cbf89?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R207_W33_FR_QFR29803867-10_edit_salad_Main_-7high-4c80ac77.jpg"
+}

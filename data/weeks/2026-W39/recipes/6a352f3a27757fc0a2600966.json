@@ -1,0 +1,144 @@
+{
+  "id": "6a352f3a27757fc0a2600966",
+  "uuid": "a16f5d00-64cc-40b5-b880-795d9f39e44c",
+  "uniqueRecipeCode": "RNL1802-49",
+  "name": "Pizza naan Diavola à la nduja épicée & ricotta",
+  "headline": "avec de la sauge & des rubans de courgette",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/pizza-naan-diavola-a-la-nduja-epicee-and-ricotta-6a352f3a27757fc0a2600966",
+  "slug": "pizza-naan-diavola-a-la-nduja-epicee-and-ricotta",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "quick",
+    "spicy",
+    "mediterranean",
+    "soup-stew"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6968ac2e850f974aa212f368",
+      "name": "Nduja",
+      "type": "nduja",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bad9c6d10cd16eab61e",
+      "name": "Ricotta",
+      "type": "ricotta-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nEffeuillez et ciselez très finement la sauge.\nCoupez l'oignon en fines demi-lunes.\nFaites chauffer une poêle avec un filet d'huile d'olive à feu moyen-vif. Faites revenir l'oignon 4-5 min, ou jusqu'à ce qu'il soit translucide.\nAjoutez le nduja (ça pique ! Dosez-le selon votre goût) et faites revenir 2-3 min."
+    },
+    {
+      "index": 2,
+      "text": "Placez les pains naan sur une plaque recouverte de papier sulfurisé.\nÉtalez ¼ paquet de chair de tomate par personne dessus en laissant un bord de 5 mm environ, puis répartissez le mélange oignon-nduja sur l’ensemble.\nDéposez des petits dés de ricotta par-dessus avec une cuillère. Salez et poivrez. Saupoudrez de sauge et de gouda râpé.\nEnfournez le tout 8-10 min, ou jusqu’à ce que les pizzas soient légèrement gratinées."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, taillez des rubans de courgettes avec un éplucheur (terminez au couteau pour le cœur).\nÉpépinez et émincez le piment (ça pique ! Dosez-le selon votre goût).\nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique avec du sel et du poivre dans un saladier.\nAjoutez les rubans de courgettes et le piment au saladier. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Coupez chaque pizza en parts et servez-les dans les assiettes.\nServez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:33:12+00:00",
+  "hellofreshUpdatedAt": "2026-08-24T11:42:23+00:00",
+  "archivedAt": "2026-09-15T18:09:50.232Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3a27757fc0a2600966?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R226_W27_FR_RNL1802-10_Main_high-64888222.jpg"
+}

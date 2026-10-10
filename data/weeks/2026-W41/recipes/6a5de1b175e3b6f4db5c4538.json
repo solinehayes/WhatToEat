@@ -1,0 +1,172 @@
+{
+  "id": "6a5de1b175e3b6f4db5c4538",
+  "uuid": "bd693054-4d2a-4960-88d2-788872544903",
+  "uniqueRecipeCode": "RFR49409-24",
+  "name": "Linguine, boudin blanc & sauce au cantal AOP",
+  "headline": "avec du poireau & du thym",
+  "description": "Le cantal AOP, fromage d'origine française possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Ses saveurs vous transporteront directement en Auvergne !",
+  "url": "https://www.hellofresh.fr/recipes/linguine-boudin-blanc-and-sauce-au-cantal-aop-6a5de1b175e3b6f4db5c4538",
+  "slug": "linguine-boudin-blanc-and-sauce-au-cantal-aop",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "certified-regional-product",
+    "family-friendly",
+    "bistrot",
+    "pasta-noodles",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle avec couvercle",
+    "Râpe"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabed5a885da1fe049f8dba",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073d179c6d10cd16eab71a",
+      "name": "Boudin blanc",
+      "type": "white-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nPortez une casserole d'eau salée à ébullition. \nFaites cuire les linguine 8-10 min dans la casserole. Réservez ¼ louche d'eau de cuisson par personne, puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les boudins en fines tranches.\nFaites chauffer un filet d’huile d’olive dans une grande poêle à feu moyen-vif.\nAjoutez les tranches de boudin et faites-les revenir 5-6 min, ou jusqu'à ce qu'elles soient bien grillées, puis réservez-les hors de la poêle (gardez la poêle pour l'étape 4)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, après avoir lavé le poireau, coupez-le en rondelles de 5 mm.\nCiselez finement l'oignon et l'ail.\nRâpez le cantal (ou coupez-le en très petits dés).\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une noisette de beurre dans la poêle à feu moyen-vif.\nAjoutez-y le poireau, l'oignon et l'ail ainsi que 1 cs d'eau par personne. Faites revenir 7-8 min à couvert, ou jusqu'à ce que le poireau soit fondant.\n\nL'ASTUCE DU CHEF : Remuez souvent et versez-y un filet d'eau en plus si les légumes accrochent."
+    },
+    {
+      "index": 5,
+      "text": "Versez la crème, la moitié de cantal, le bouillon, l'eau de cuisson des pâtes réservée et, par personne : ½ cc de moutarde et ⅓ sachet de thym séché. Laissez mijoter 3-4 min sur feu moyen, ou jusqu'à ce que le fromage soit fondu et que la préparation soit crémeuse. Salez et poivrez.\nIncorporez les pâtes et le boudin blanc dans la poêle. Mélangez 1-2 min pour que l'ensemble soit homogène."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes dans des assiettes creuses.\nSaupoudrez du persil et du reste de cantal."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:02+00:00",
+  "hellofreshUpdatedAt": "2026-09-17T13:39:03+00:00",
+  "archivedAt": "2026-09-27T16:26:09.950Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1b175e3b6f4db5c4538?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R237_W01_FR_RFR49409-3_Main_high-4debfe9d.jpg"
+}

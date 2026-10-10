@@ -1,0 +1,213 @@
+{
+  "id": "6a352f294e4b173945bc7984",
+  "uuid": "e968fa2d-fc79-4054-94b0-b783c82c35b7",
+  "uniqueRecipeCode": "QFR17905-36",
+  "name": "Kare udon : nouilles sautées au curry épicé",
+  "headline": "avec du sésame & des cacahuètes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/kare-udon-nouilles-sautees-au-curry-epice-6a352f294e4b173945bc7984",
+  "slug": "kare-udon-nouilles-sautees-au-curry-epice",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "egg-free",
+    "less-carbon",
+    "spicy",
+    "veggie",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "peanuts",
+    "gluten",
+    "wheat",
+    "mustard",
+    "celery",
+    "sesame",
+    "soya",
+    "traces-of-walnuts",
+    "traces-of-hazelnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Passoire",
+    "Écumoire",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9ff1e5548a82de3e1ae4b6",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 440,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67ce2e07849ab09a45ce4b3e",
+      "name": "Sauce soja au sésame",
+      "type": "sesame-soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPortez une casserole d'eau à ébullition pour les udon et les œufs.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nNettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches et l'oignon en fines demi-lunes.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût) et l'ail (ou ciselez-le). Épluchez et coupez la carotte en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Concassez les cacahuètes.\nAjoutez les nouilles udon dans la casserole d'eau bouillante. Mélangez bien 3 min pour les délier, puis égouttez-les avec une écumoire (gardez l'eau bouillante pour les œufs). \nPlacez les œufs dans l'eau bouillante et faites-les cuire 6 min. Égouttez-les et rincez-les à l'eau froide pour arrêter leur cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Pendant que les œufs cuisent, faites chauffer un filet d'huile de tournesol dans une sauteuse ou un wok à feu moyen-vif.\nAjoutez-y l'ail, le gingembre, le blanc de l'oignon nouveau, l'oignon, les portobellos et la carotte. Faites revenir le tout 5-6 min en remuant très régulièrement.\nFaites chauffer ½ cc de beurre par personne à feu moyen-doux dans une petite casserole (ou réutilisez la casserole des œufs). Versez, par personne : ¼ cs ou ½ cc de farine et ½ sachet de curry (ça pique ! Dosez-le selon votre goût) et remuez 1-2 min pour cuire la farine."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le feu sous la petite casserole et versez-y la sauce soja au sésame et, par personne : 5 ml d'huile de sésame, ½ cc de miel, ½ cs de vinaigre balsamique blanc (ou de riz) et 100 ml d'eau. Mélangez bien jusqu'à obtenir une sauce homogène.\nAjoutez cette sauce dans la sauteuse des légumes et prolongez la cuisson à feu moyen de 3-4 min, ou jusqu'à ce qu'elle commence à épaissir."
+    },
+    {
+      "index": 5,
+      "text": "Écalez les œufs (voir L'ASTUCE) et coupez-les en deux.\nAjoutez les nouilles udon dans la sauteuse, mélangez bien 2-4 min pour les réchauffer et les enrober de sauce.\n\nL'ASTUCE DU CHEF : Si cette tâche est compliquée, réalisez-la dans un peu d'eau. Les œufs s'écaleront plus facilement."
+    },
+    {
+      "index": 6,
+      "text": "Servez les nouilles au curry dans des assiettes creuses ou des grands bols.\nAjoutez deux moitiés d'œuf par personne, puis saupoudrez du vert d'oignon nouveau et de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:38+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T11:31:15+00:00",
+  "archivedAt": "2026-09-15T18:09:49.948Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f294e4b173945bc7984?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R219_W09_FR_QFR17905-8_edit_Main_-1high-bdf67bd8.jpg"
+}

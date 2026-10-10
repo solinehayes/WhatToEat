@@ -1,0 +1,143 @@
+{
+  "id": "6a5de192788d6aebbf5cbec0",
+  "uuid": "b5f2d4bb-1ec3-4602-8a00-05129735678b",
+  "uniqueRecipeCode": "QFR29803836-66",
+  "name": "La Sportive : penne, poulet & pesto rosso",
+  "headline": "garnie de tomates séchées & gouda",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/la-sportive-penne-poulet-and-pesto-rosso-6a5de192788d6aebbf5cbec0",
+  "slug": "la-sportive-penne-poulet-and-pesto-rosso",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sulphites",
+    "milk",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nCiselez l’ail. Coupez grossièrement les tomates séchées en lanières (selon votre goût, car elles apportent un goût puissant).\nRecoupez le poulet en plus petits dés.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les penne 11-13 min dans la casserole.\nÉgouttez-les, rincez-les à l’eau froide pour éliminer l’excès d’amidon et égouttez-les de nouveau. \nLaissez-les refroidir dans la passoire."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d’olive dans une poêle à feu moyen-vif. Faites-y dorer le poulet 2 min sur tous les côtés avec ½ sachet d'origan séché par personne. Salez et poivrez.\nAjoutez l’ail et les tomates séchées, puis faites cuire 4-5 min de plus en remuant régulièrement. Le poulet doit être opaque et cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Dans un saladier, mélangez le pesto rosso avec un petit filet d'huile d'olive et de vinaigre de vin. Rectifiez l'assaisonnement en sel et poivre selon votre goût, puis ajoutez les penne, le poulet (voir L'ASTUCE), les tomates séchées et la salade. Mélangez bien.\nServez la salade de penne dans les assiettes et saupoudrez de gouda.\n\nL'ASTUCE DU CHEF : Si vous n’aimez pas les salades tièdes, laissez le poulet refroidir avant de l’ajouter aux pâtes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:51:31+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:49+00:00",
+  "archivedAt": "2026-09-27T16:26:09.211Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de192788d6aebbf5cbec0?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R207_W14_FR_QFR29803836-33_Main_4_high-400a8cbd.jpg"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "6a352f464e4b173945bc79b2",
+  "uuid": "03c9f32b-42a1-4daf-86b1-f9ac5f44d0f0",
+  "uniqueRecipeCode": "RFR22965-5",
+  "name": "Couscous végétarien & tfaya à la marocaine",
+  "headline": "avec des raisins secs, du cumin & des amandes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/couscous-vegetarien-and-tfaya-a-la-marocaine-6a352f464e4b173945bc79b2",
+  "slug": "couscous-vegetarien-and-tfaya-a-la-marocaine",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "veggie",
+    "worldwide",
+    "new"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Casserole"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8eb9d07cd5d38d7b13",
+      "name": "Aubergine",
+      "type": "aubergine",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf1daf4af6d531d50a57",
+      "name": "Ras el-hanout",
+      "type": "ras-el-hanout-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d67683721c9a32b083c",
+      "name": "Raisins secs Sultanines",
+      "type": "sultana-raisins",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez l'ail. Coupez les oignons en fines demi-lunes. \nÉpluchez l'aubergine ainsi que la carotte et coupez-les en dés de 1-2 cm.\nCoupez la courgette en dés de 1-2 cm et égouttez les pois chiches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d'huile d'olive à feu moyen-vif dans une marmite. Ajoutez la moitié de l'oignon, ainsi que la courgette, l'aubergine et la carotte. Faites-les revenir 4-6 min, ou jusqu'à ce qu'ils commencent à dorer.\nBaissez le feu sur moyen, incorporez l'ail et, par personne : ¼ sachet de ras el-hanout et de cumin et 50 ml de bouillon, salez et poivrez. Poursuivez la cuisson à couvert 15-20 min.\nÀ mi-cuisson, ajoutez ⅓ des pois chiches par personne."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre dans une casserole à feu moyen-vif. \nLorsque le beurre commence à mousser, versez la semoule et le reste du bouillon (150 ml par personne). Mélangez bien. \nÔtez la casserole du feu, couvrez et laissez reposer quelques min jusqu'à ce que la semoule gonfle et que toute l'eau ait été absorbée."
+    },
+    {
+      "index": 4,
+      "text": "Dans une petite casserole, arrosez d'un filet d'huile d'olive et une généreuse noix de beurre à feu moyen. \nUne fois le beurre fondu, ajoutez le reste des oignons. Lorsque les oignons deviennent translucides, saupoudrez ¼ sachet de ras el-hanout par personne, salez et poivrez.\nAjoutez les raisins secs et laissez confire à feu doux 5-6 min en remuant de temps en temps. \nIncorporez 1 cc de sucre par personne (dosez selon votre goût) et mélangez. Laissez sur le feu 3-5 min pour caraméliser. Réservez."
+    },
+    {
+      "index": 5,
+      "text": "Ajustez la quantité de bouillon si nécessaire.\nVérifier la cuisson des légumes avec la pointe d'un couteau.\nÉgrainez la semoule avec une fourchette, ajoutez-y un petit filet d'huile d'olive et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la semoule dans des assiettes creuses. Arrosez-la avec les légumes et la sauce, disposez la tfaya des raisins secs par-dessus.\nSaupoudrez d'amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-06T15:06:07+00:00",
+  "hellofreshUpdatedAt": "2026-09-10T19:52:00+00:00",
+  "archivedAt": "2026-09-15T18:09:50.312Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f464e4b173945bc79b2?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R227_W39_FR_RFR22965-5main_high-a172ae48.jpg"
+}

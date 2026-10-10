@@ -1,0 +1,165 @@
+{
+  "id": "6a352f7e27757fc0a2600a2a",
+  "uuid": "70ae8f99-543b-4ea9-9fd6-a14a011e9ca4",
+  "uniqueRecipeCode": "QFR18222-50",
+  "name": "Wraps fraîcheur poulet façon souvlaki",
+  "headline": "avec une sauce yaourt-aneth & de la salade",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/wraps-fraicheur-poulet-facon-souvlaki-6a352f7e27757fc0a2600a2a",
+  "slug": "wraps-fraicheur-poulet-facon-souvlaki",
+  "cuisines": [
+    "Grecque"
+  ],
+  "tags": [
+    "healthy",
+    "high-protein",
+    "quick",
+    "extra-vegetables",
+    "handhelds",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-soya",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Bol",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a4bb2a7746dd895cd0b1dc2",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 180°C (160°C chaleur tournante).\nCiselez l'ail. Coupez séparément le concombre en rondelles, l’oignon en demi-lunes. Effeuillez et ciselez l'aneth. \nCoupez le poulet en dés de 1½ cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Ajoutez-y le poulet, l’oignon, l'ail, ½ cc d’origan séché par personne, du sel et du poivre. Faites cuire 5-6 min, ou jusqu’à ce que le poulet soit doré et cuit à cœur. \nPendant ce temps, dans un bol, mélangez l'aïoli avec le yaourt, l'aneth, un peu de sel et de poivre.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Sortez les tortillas de leur sachet (voir L'ASTUCE) et enveloppez-les dans de l’aluminium. Enfournez-les 3-5 min.\nDans un saladier, mélangez ½ cc d'origan séché par personne avec un petit filet d'huile d'olive et de vinaigre de vin, du sel et du poivre  \nAjoutez la salade, le mélange de carotte et choux et le concombre au moment de servir et mélangez.\n\nL'ASTUCE DU CHEF : Si vous avez un micro-ondes, percez le sachet des tortillas et faites-les chauffer 35-40 secondes."
+    },
+    {
+      "index": 4,
+      "text": "Servez les tortillas à table et disposez les garnitures dans des bols à côté. \nÉtalez un peu de sauce à l'aneth sur vos tortillas, puis ajoutez-y de la salade au concombre et du poulet. Servez le reste de crudités à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:33+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T13:03:00+00:00",
+  "archivedAt": "2026-09-15T18:09:50.913Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f7e27757fc0a2600a2a?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R216_W36_FR_QFR18222-4_MAin_add_grated_carrots_edit_classic_edit_add_mesclun_edit_high-b44c056e.jpg"
+}

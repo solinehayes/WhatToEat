@@ -1,0 +1,144 @@
+{
+  "id": "6a5de1a275e3b6f4db5c451a",
+  "uuid": "f595acf0-35d5-487e-9dc7-3387c41c92d7",
+  "uniqueRecipeCode": "QFR59263-5",
+  "name": "Bagel au thon épicé à la sriracha & aïoli",
+  "headline": "avec une salade de crudités à la sauce soja",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/bagel-au-thon-epice-a-la-sriracha-and-aioli-6a5de1a275e3b6f4db5c451a",
+  "slug": "bagel-au-thon-epice-a-la-sriracha-and-aioli",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "fish",
+    "mustard",
+    "soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-walnuts",
+    "traces-of-almonds",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Grand bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "69411ca7351bdfaa40d7f62f",
+      "name": "Bagel",
+      "type": "bagel",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette. \nCoupez les bagels en deux dans l’épaisseur. Faites-les toaster au grille-pain.\nPendant ce temps, ciselez le blanc et le vert de l'oignon nouveau séparément.\n\nL'ASTUCE DU CHEF : Si vous n'avez pas de grille-pain, enfournez les bagels 4-6 min au four à 180°C."
+    },
+    {
+      "index": 2,
+      "text": "Égouttez le thon, placez-le dans un grand bol puis émiettez-le avec une fourchette.\nAjoutez-y le blanc de l'oignon nouveau, la sriracha (ça pique ! Dosez-la selon votre goût) et l'aïoli. Salez, poivrez et mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en deux dans l'épaisseur, puis en demi-lunes.\nCoupez la salade en fines lanières.\nDans un grand saladier, mélangez un filet d'huile de tournesol avec la sauce soja et le vinaigre de riz.\nConservez quelques demi-lunes de concombre pour le dressage, puis mélangez les légumes à la vinaigrette à la sauce soja. Poivrez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Étalez le thon sur les deux faces des bagels.\nServez les bagels ouverts dans une assiette, garnissez avec les concombres réservés ainsi que le vert de l'oignon nouveau.\nServez la salade de crudités à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T14:40:42+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:04:42+00:00",
+  "archivedAt": "2026-09-27T16:26:09.825Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1a275e3b6f4db5c451a?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R245_W41_FR_QFR59263-5_main_high-a00992bd.jpg"
+}

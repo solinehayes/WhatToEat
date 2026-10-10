@@ -1,0 +1,162 @@
+{
+  "id": "6a35307c4e4b173945bc7c0f",
+  "uuid": "2203c500-cebc-4941-b359-aa3663344880",
+  "uniqueRecipeCode": "QFR19216-65",
+  "name": "Salade Top Chrono : poulet laqué à l'asiatique",
+  "headline": "garnie de citronnelle, cacahuètes & coleslaw",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/salade-top-chrono-poulet-laque-a-lasiatique-6a35307c4e4b173945bc7c0f",
+  "slug": "salade-top-chrono-poulet-laque-a-lasiatique",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "healthy",
+    "high-protein",
+    "super-quick",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "sesame",
+    "egg",
+    "mustard",
+    "peanuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-macadamia"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9feeed548a82de3e1ae24c",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez chaque filet de poulet en 4-5 lanières.\nFaites chauffer un filet d'huile de tournesol dans une poêle à feu moyen-vif.\nFaites-y dorer le poulet 5-6 min de tous les côtés, puis ajoutez la sauce asiatique sucrée et ⅓ sachet de citronnelle moulue par personne.\nProlongez la cuisson de 1-2 min, ou jusqu'à ce que le poulet soit bien enrobé et cuit à cœur.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez le concombre en fines demi-lunes. \nDans un saladier, mélangez l'huile de sésame, la mayonnaise, le vinaigre balsamique blanc (ou de riz) et la sauce soja."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le mélange choux-carotte ainsi que le concombre dans le saladier. Salez et poivrez.\nMélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans les assiettes.\nAjoutez les lanières de poulet laqués par-dessus.\nSaupoudrez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:41:46+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T11:18:43+00:00",
+  "archivedAt": "2026-09-22T18:27:51.693Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35307c4e4b173945bc7c0f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R231_W36_FR_QFR19216-33_Main_high-bd7d84c6.jpg"
+}

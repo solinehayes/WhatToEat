@@ -1,0 +1,134 @@
+{
+  "id": "6a352f9266e2e6a02a0d2e2c",
+  "uuid": "19170846-d45e-4f07-8dd2-c72201e05a17",
+  "uniqueRecipeCode": "QFR20945-20",
+  "name": "La Coppa flash : lentilles, burrata & coppa",
+  "headline": "avec une vinaigrette au basilic",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/la-coppa-flash-lentilles-burrata-and-coppa-6a352f9266e2e6a02a0d2e2c",
+  "slug": "la-coppa-flash-lentilles-burrata-and-coppa",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "super-quick",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-nuts",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye"
+  ],
+  "utensils": [
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6438256b184668ed677d9e31",
+      "name": "Coppa",
+      "type": "coppa-di-parma",
+      "amount": 5,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6a4bb3b3ceb866f38d4437cb",
+      "name": "Lentilles précuites",
+      "type": "pre-cooked-lentils",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites une vinaigrette en mélangeant la moutarde avec la moitié de la crème de basilic et un généreux filet d'huile d'olive et de vinaigre balsamique dans un saladier.\nSalez légèrement et poivrez. \nCoupez les tomates en dés. Ajoutez-les au saladier et laissez mariner jusqu'au service."
+    },
+    {
+      "index": 2,
+      "text": "Coupez la coppa en deux.\nÉgouttez les lentilles avec une passoire et rincez-les."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les lentilles dans le saladier. Mélangez bien. \nJuste avant de servir, ajoutez la salade. Remuez.\nÉgouttez et coupez la burrata en petits morceaux."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans des assiettes creuses.\nRépartissez la coppa par-dessus et les morceaux de burrata. \nGarnissez avec le reste de la crème de basilic."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:36:04+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-15T18:09:51.019Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f9266e2e6a02a0d2e2c?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R231_W24_FR_QFR20945-8_Main_R_high-2609ff64.jpg"
+}

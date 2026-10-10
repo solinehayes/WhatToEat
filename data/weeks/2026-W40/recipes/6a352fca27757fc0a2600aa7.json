@@ -1,0 +1,152 @@
+{
+  "id": "6a352fca27757fc0a2600aa7",
+  "uuid": "db9bb910-12e1-4541-bab6-7ceee52f9454",
+  "uniqueRecipeCode": "RFR32433-6",
+  "name": "Saucisse fumée & haricots blancs sauce tomate",
+  "headline": "avec des pommes de terres rôties & du persil",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/saucisse-fumee-and-haricots-blancs-sauce-tomate-6a352fca27757fc0a2600aa7",
+  "slug": "saucisse-fumee-and-haricots-blancs-sauce-tomate",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "new"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire",
+    "Spatule"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7eaf4af6d531d50be0",
+      "name": "Saucisse de porc fumée",
+      "type": "smoked-pork-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3baf4af6d531d50ad2",
+      "name": "Haricots blancs",
+      "type": "cannellini-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nPréparez le bouillon avec de l'eau chaude. \nÉpluchez ou lavez bien les pommes de terre. Taillez-les en fines rondelles de 5 mm. Mélangez-les avec un filet d'huile d'olive et 1 cc d'herbes de Provence par personne sur une plaque recouverte de papier sulfurisé. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez les pommes de terre 25-35 min, ou jusqu'à ce qu'elles soient joliment dorées. Retournez à mi-cuisson. \nPendant ce temps, ciselez finement l'ail et l'oignon. Épluchez, puis coupez la carotte en dés d'environ 5 mm. \nDans une marmite ou une grande casserole, faites cuire les saucisses  3-4 min à sec, de tous les côtés pour les colorer. La viande ne doit pas encore être cuite à ce stade.\nRéservez-la hors de la marmite."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l'oignon, la carotte et un filet d'huile d'olive à la marmite, et faites revenir 6-8 min en remuant régulièrement.\nPendant ce temps, coupez les saucisses en fines rondelles.\nAjoutez-les à la marmite ainsi que l'ail et, par personne : 1 cc d'herbes de Provence et ½ cc de sucre. Mélangez 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Versez-y le bouillon et la chair de tomate par-dessus. \nCouvrez et laissez mijoter 15-20 min à feu moyen-doux.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez les haricots blancs dans une passoire.\nLorsqu'il reste 10 min de cuisson, ôtez le couvercle de la marmite pour que la sauce réduise.\nAjoutez-y les haricots blancs, mélangez et écrasez-en quelques-uns avec une spatule pour épaissir la sauce. Elle doit être nappante. Poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez les saucisses fumées et haricots en sauce dans des assiettes creuses. \nPrésentez les pommes de terres rôties à côté. \nSaupoudrez du persil frais."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-16T13:31:02+00:00",
+  "hellofreshUpdatedAt": "2026-09-21T10:09:41+00:00",
+  "archivedAt": "2026-09-22T18:27:50.739Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fca27757fc0a2600aa7?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R208_W40_FR_RFR32433-6_main_high-266047d2.jpg"
+}

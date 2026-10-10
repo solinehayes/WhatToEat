@@ -1,0 +1,153 @@
+{
+  "id": "6a352f6666e2e6a02a0d2df9",
+  "uuid": "49dfa457-c6f1-4566-9d24-9838b07d1d95",
+  "uniqueRecipeCode": "RFR56691-10",
+  "name": "Spicy Jerk bowl à la jamaïcaine : tofu & ananas",
+  "headline": "avec du riz, des poivrons & du concombre",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-jerk-bowl-a-la-jamaicaine-tofu-and-ananas-6a352f6666e2e6a02a0d2df9",
+  "slug": "spicy-jerk-bowl-a-la-jamaicaine-tofu-and-ananas",
+  "cuisines": [
+    "Jamaicansk"
+  ],
+  "tags": [
+    "veggie",
+    "spicy",
+    "worldwide",
+    "bestseller"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Saladier",
+    "Petit bol",
+    "Bol",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "685c91dcfa95d35ec971df18",
+      "name": "Pâte épicée jamaïcaine",
+      "type": "jamaican-paste",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff6b9d07cd5d38d7c7b",
+      "name": "Ananas",
+      "type": "pineapple",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois jusqu'à ce que l'eau soit claire. Égouttez-le bien.\nDans une casserole, ajoutez le riz, 150 ml d'eau par personne et une pincée de sel. Portez à ébullition à feu moyen. Remuez une fois, couvrez et faites cuire à feu doux 15 min sans soulevez le couvercle.\nRetirez du feu et laissez reposer à couvert 10 min. Égrenez le riz à la fourchette avant de servir."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail.\nPlacez le tofu entre quelques feuilles d’essuie-tout et posez une assiette par-dessus pour le presser. Coupez-le en dés de 1-2 cm.\nDans un saladier, ajoutez la moitié de pâte jamaïcaine, l'ail et 1 cc de piri-piri (ça pique ! Dosez-le selon votre goût) par personne. Ajoutez les dés de tofu. Salez, poivrez, mélangez, puis laissez mariner."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le poivron en lanières.\nCoupez la tête de l'ananas et épluchez les bords avec un couteau à dents. Pesez environ 100 g d'ananas par personne (voir L'ASTUCE).\nCoupez le concombre et l'ananas en petits dés de 1 cm.\nEffeuillez et ciselez la coriandre.\nDans un petit bol, mélangez la moitié de la coriandre avec un filet d'huile d’olive, du sel et du poivre.\n\nL'ASTUCE DU CHEF : S'il vous reste de l'ananas, gardez-le pour le dessert."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, versez un filet d'huile d'olive. Ajoutez la moitié de l'ananas, le reste de la coriandre, le concombre et 1 cc de piri-piri par personne. Salez et poivrez.\nMélangez et laissez mariner."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir le poivron, le reste de l'ananas et le tofu avec sa marinade 5-7 min, ou jusqu'à ce que le tofu soit doré."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez le reste de la pâte jamaïcaine avec le riz.\nServez le riz dans des assiettes creuses, puis disposez le poivron, l'ananas poelé, le tofu et la salsa d'ananas en cercle par-dessus.\nGarnissez avec l'huile de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:34:52+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:58+00:00",
+  "archivedAt": "2026-09-15T18:09:50.717Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f6666e2e6a02a0d2df9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R214_W28_FR_RFR56691-2_main_high-9917b28e.jpg"
+}

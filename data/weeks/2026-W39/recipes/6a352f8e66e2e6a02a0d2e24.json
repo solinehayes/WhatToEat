@@ -1,0 +1,145 @@
+{
+  "id": "6a352f8e66e2e6a02a0d2e24",
+  "uuid": "387e28ae-a21a-4def-93d7-349dce28d977",
+  "uniqueRecipeCode": "QFR21516-16",
+  "name": "Poulet mariné, poivrons & riz à la citronnelle",
+  "headline": "avec une sauce sucrée & de la coriandre",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-marine-poivrons-and-riz-a-la-citronnelle-6a352f8e66e2e6a02a0d2e24",
+  "slug": "poulet-marine-poivrons-and-riz-a-la-citronnelle",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "low-fat",
+    "quick",
+    "coconut",
+    "worldwide",
+    "spicy",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf52b0da19477798620d",
+      "name": "Citronnelle fraîche",
+      "type": "lemongrass",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf71b0da194777986281",
+      "name": "Coriandre et basilic thaï",
+      "type": "fresh-coriander-and-thai-basil",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour le riz.\nCiselez l’ail et l'oignon. Épépinez et coupez les poivrons en lanières de 5 mm.\nRetirez les deux extrémités ainsi que les premières peaux un peu dures de la citronnelle. Coupez-la en deux tronçons. Hachez le tronçon plus épais en très petits morceaux (vous allez manger cette partie, taillez-la donc très finement) et faites infuser le reste de la tige dans l'eau du riz."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz 12-14 min à feu moyen dans la casserole, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le, retirez la citronnelle, mélangez-le avec une pointe de purée de gingembre (ça pique ! Dosez-la selon votre goût et gardez-en pour l'étape suivante).\nRéservez-le à couvert.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les filets de poulet en dés de 2 cm. Ajoutez-les dans un bol avec l’ail, l’oignon, ½ cc de purée de gingembre par personne, les fines rondelles de citronnelle, la sauce asiatique sucrée et la sauce soja. Poivrez et remuez.\nFaites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir le poivron 2 min.\nAjoutez-y le poulet et sa sauce. Faites-le cuire 5-6 min de tous les côtés, ou jusqu'à ce qu'il soit bien doré."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, effeuillez la coriandre et le basilic thaï séparément. Une fois le poulet cuit, ajoutez-y les feuilles de basilic thaï et 1 cs d'eau par personne. Remuez le tout 1 min.\nDisposez le riz assaisonné au centre des assiettes. Placez le poulet en sauce par-dessus. Parsemez de feuilles de coriandre.\n\nL'ASTUCE DU CHEF : Pour un dressage plus élégant, tassez légèrement chaque portion de riz dans un bol, puis retournez-le sur l'assiette."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:57+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:43:00+00:00",
+  "archivedAt": "2026-09-15T18:09:50.950Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f8e66e2e6a02a0d2e24?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R218_W32_FR_QFR21516-1_Main_edit_high-1edfd276.jpg"
+}

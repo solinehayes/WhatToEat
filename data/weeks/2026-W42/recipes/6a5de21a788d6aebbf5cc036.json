@@ -1,0 +1,162 @@
+{
+  "id": "6a5de21a788d6aebbf5cc036",
+  "uuid": "227e9d10-79ce-481d-aff0-0433949d0dba",
+  "uniqueRecipeCode": "QFR51103-14",
+  "name": "Poulet au pesto de champis comme au bistro",
+  "headline": "avec du portobello & de la purée au thym",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-au-pesto-de-champis-comme-au-bistro-6a5de21a788d6aebbf5cc036",
+  "slug": "poulet-au-pesto-de-champis-comme-au-bistro",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "quick",
+    "calorie-smart"
+  ],
+  "allergens": [
+    "milk",
+    "cashew_nuts",
+    "sulphites",
+    "nuts",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Sauteuse",
+    "Essuie-tout",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparer le bouillon avec de l'eau chaude. \nÉpluchez les pommes de terre et coupez-les en dés. Placez-les dans une casserole et ajoutez de l'eau salée à hauteur. Portez à ébullition, puis faites cuire à couvert 12-15 min, ou jusqu’à ce que la pointe d’un couteau rentre facilement dans les pommes de terre. Égouttez-les en conservant un peu d'eau de cuisson, puis réservez-les à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail et l'oignon. Effeuillez et ciselez le persil. Nettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir les dés de poulet 6-8 min, ou jusqu'à ce qu'ils soient cuits à cœur. Salez et poivrez. Réservez hors de la poêle, mais conservez celle-ci.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Arrosez d'un nouveau filet d'huile d'olive dans la poêle ainsi que l'oignon, les portobellos et l'ail.\nFaites revenir 5-6 min, ou jusqu'à ce que les portobellos soient cuits. \nDéglacez la sauteuse avec le vinaigre balsamique noir. Ajoutez le pesto de champignons et le bouillon.\nLaissez mijoter à feu doux 2-3 min, ou jusqu'à ce que la sauce ait légèrement réduit."
+    },
+    {
+      "index": 4,
+      "text": "Réduisez les pommes de terre en purée avec un presse-purée. Ajoutez une noix de beurre par personne et un filet de lait ou d'eau de cuisson pour l'onctuosité. Saupoudrez d'une pincée de thym séché par personne (selon votre goût) à la purée. Salez, poivrez et mélangez. Servez la purée dans les assiettes.\nPrésentez les dés de poulet par-dessus et nappez-les de sauce au pesto de champignon. Garnissez de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:47+00:00",
+  "hellofreshUpdatedAt": "2026-10-01T10:09:45+00:00",
+  "archivedAt": "2026-10-03T10:22:24.206Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de21a788d6aebbf5cc036?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R235_W14_FR_QFR51103-2_Main_high-7ccb0ec0.jpg"
+}

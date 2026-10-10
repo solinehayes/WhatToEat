@@ -1,0 +1,162 @@
+{
+  "id": "6a352fd827757fc0a2600abe",
+  "uuid": "73dbc28b-282a-42d3-9b9e-1f00d5b2a97e",
+  "uniqueRecipeCode": "QFR57033-6",
+  "name": "Ravioli courge-sauge & sauce aux pleurotes",
+  "headline": "avec de la ciboulette & du portobello",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/ravioli-courge-sauge-and-sauce-aux-pleurotes-6a352fd827757fc0a2600abe",
+  "slug": "ravioli-courge-sauge-and-sauce-aux-pleurotes",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "super-quick",
+    "veggie",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free",
+    "calorie-smart",
+    "new",
+    "bestseller"
+  ],
+  "allergens": [
+    "egg",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-pistachio",
+    "traces-of-mustard",
+    "traces-of-walnuts",
+    "traces-of-fish",
+    "traces-of-gluten",
+    "traces-of-molluscs",
+    "traces-of-hazelnuts",
+    "traces-of-celery",
+    "traces-of-nuts",
+    "traces-of-soya",
+    "traces-of-almonds",
+    "traces-of-crustaceans",
+    "traces-of-cashew_nuts",
+    "traces-of-barley",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfedb9d07cd5d38d7c53",
+      "name": "Pleurotes",
+      "type": "oyster-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4c107defeabaeea84f063",
+      "name": "Girasoli courge & sauge",
+      "type": "pumpkin-and-sage-girasoli",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. \nCoupez l’oignon en fines demi-lunes. Ciselez l'ail.\nCoupez le portobello et les pleurotes en fines tranches.\nPréparez le bouillon avec de l'eau chaude."
+    },
+    {
+      "index": 2,
+      "text": "Dans une sauteuse, faites chauffer un petit filet d’huile d’olive à feu moyen-vif. Faites revenir l’oignon, l’ail, les pleurotes, les portobellos et ¼ sachet d’herbes de Provence par personne.\nFaites cuire le tout 7-9 min à feu moyen, ou jusqu'à ce que les légumes soient dorés. Déglacez avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites cuire les raviolis 3-4 min dans la casserole d'eau bouillante, puis égouttez-les.\nAjoutez le bouillon à la sauteuse des champignons, ainsi que le mascarpone. Mélangez jusqu'à ce que la sauce soit onctueuse.\nCiselez la ciboulette."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les raviolis aux champignons et mélangez pour les enrober de sauce. \nServez le tout dans des assiettes creuses. Saupoudrez la ciboulette. Arrosez d'un filet d'huile d'olive pour plus de gourmandise."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-13T12:50:31+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:31:25+00:00",
+  "archivedAt": "2026-09-22T18:27:50.829Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fd827757fc0a2600abe?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R212_W40_FR_QFR57033-6_main_high-d0a9b034.jpg"
+}

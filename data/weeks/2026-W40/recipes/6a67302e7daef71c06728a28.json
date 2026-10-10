@@ -1,0 +1,165 @@
+{
+  "id": "6a67302e7daef71c06728a28",
+  "uuid": "b5c98c66-61e4-4242-9fd2-84402ff98d40",
+  "uniqueRecipeCode": "RFR19223-19",
+  "name": "One pot tex-mex : chorizo, riz & cheddar",
+  "headline": "avec une sauce yaourt & des poivrons grillés",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/one-pot-tex-mex-chorizo-riz-and-cheddar-6a67302e7daef71c06728a28",
+  "slug": "one-pot-tex-mex-chorizo-riz-and-cheddar",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "classic",
+    "one-pot",
+    "spicy",
+    "worldwide",
+    "classic-plates",
+    "latin-american-faves"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeeb9d07cd5d38d7c55",
+      "name": "Poivrons grillés",
+      "type": "grilled-peppers",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez séparément le blanc et le vert de l'oignon nouveau. \nÉgouttez le maïs. Ciselez l'ail.\nÉgouttez les poivrons grillés, tamponnez-les avec de l'essuie-tout, puis coupez-les en lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une grande casserole à feu moyen-vif (voir L'ASTUCE).\nFaites-y revenir le chorizo 2-3 min, ou jusqu’à ce qu’il commence à dorer.\n\nL'ASTUCE DU CHEF : Vous allez cuire tout le plat dans cet ustensile, assurez-vous qu'il soit suffisamment grand. Vous pouvez également utiliser une cocotte."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le poivron, le maïs et la chair de tomate et ½ cc de sucre par personne. Faites cuire 2 min.\nBaissez le feu à moyen, puis incorporez l'ail et le blanc de l'oignon nouveau. Prolongez la cuisson de 6-7 min."
+    },
+    {
+      "index": 4,
+      "text": "Versez à nouveau un filet d'huile d'olive.\nAjoutez le riz ainsi que ½ sachet d'épices mexicaines par personne (ça pique ! Dosez-les selon votre goût) et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Une fois le riz devenu translucide, après environ 1 min, versez le bouillon.\nPortez à ébullition, puis baissez le feu à moyen-doux et laissez cuire 12-14 min (l'eau doit seulement frémir), ou jusqu’à absorption complète du liquide.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau chaude et prolongez la cuisson si le riz n'est pas tout à fait cuit."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nSaupoudrez de cheddar ainsi que du vert de l'oignon nouveau.\nAjoutez une bonne cuillère de yaourt par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-27T10:17:19+00:00",
+  "hellofreshUpdatedAt": "2026-08-26T12:28:35+00:00",
+  "archivedAt": "2026-09-22T18:27:51.830Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a67302e7daef71c06728a28?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R220_W19_FR_RFR19223-16_MAIN_3_high-1f804f6f.jpg"
+}

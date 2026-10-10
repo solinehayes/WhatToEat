@@ -1,0 +1,178 @@
+{
+  "id": "6a35308866e2e6a02a0d2fe6",
+  "uuid": "9958d7d7-9a45-4074-bbf8-5986b841abcc",
+  "uniqueRecipeCode": "PFR59836-6",
+  "name": "Cabillaud en croûte d'amandes & panais crémeux",
+  "headline": "avec du portobello poêlé à l'ail & au thym",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-en-croute-damandes-and-panais-cremeux-6a35308866e2e6a02a0d2fe6",
+  "slug": "cabillaud-en-croute-damandes-and-panais-cremeux",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "pescatarian",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "new"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "milk",
+    "fish",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Essuie-tout",
+    "Poêle",
+    "Casserole"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCiselez l'ail et l'échalote.\nÉpluchez le panais et les pomme de terre, puis coupez-les en petits dés d'environ 1 cm.\nDans un bol, mélangez les amandes effilées avec, par personne : ¼ sachet de chapelure panko et ½ cc de thym séché. Salez et poivrez selon votre goût."
+    },
+    {
+      "index": 2,
+      "text": "Portez une grand casserole d'eau à ébullition et émiettez ¼ cube de bouillon par personne par-dessus.\nVersez-y 25 ml de crème par personne (vous utiliserez le reste de la crème pour la sauce), les dés de pommes de terre et de panais et faites cuire 13-15 min.\nÉgouttez et remettez le tout dans la casserole."
+    },
+    {
+      "index": 3,
+      "text": "Épongez le cabillaud avec de l'essuie-tout. Salez et poivrez.\nBadigeonnez-le avec un filet d'huile d'olive.\nDisposez le poisson sur une plaque recouverte de papier sulfurisé et ajoutez le mélange de chapelure et d'amandes par-dessus. Pressez fermement pour que la chapelure accroche, arrosez d'un filet d'huile d'olive, puis salez et poivrez.\nEnfournez le poisson 10-15 min."
+    },
+    {
+      "index": 4,
+      "text": "Nettoyez les portobellos avec de l’essuie-tout humide et coupez-les en lanières.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif et faites-y revenir les portobellos, la moitié de l'ail et ½ cc de thym séché par personne 5-7 min. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites chauffer un noix de beurre dans une casserole à feu moyen et faites-y revenir l'échalote et le reste de l'ail 2 min.\nAjoutez le reste de la crème ainsi que les dés de pommes de terre et de panais.\nLaissez cuire à feu doux 3 min. Salez et poivrez selon votre goût."
+    },
+    {
+      "index": 6,
+      "text": "Versez la sauce avec le panais et les pommes de terre dans des assiettes creuses.\nRépartissez les portobellos et placez le cabillaud par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:42:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:42:00+00:00",
+  "archivedAt": "2026-09-22T18:27:51.758Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35308866e2e6a02a0d2fe6?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R292_W40_FR_PFR59836-6_main_high-d5848f63.jpg"
+}

@@ -1,0 +1,167 @@
+{
+  "id": "6a352f3027757fc0a2600944",
+  "uuid": "086e73cc-a48d-4aa3-9d9e-37baa7f49070",
+  "uniqueRecipeCode": "RNL0381-42",
+  "name": "Orzo pilaf de tomates cerises & pesto rosso",
+  "headline": "avec du grana padano AOP & des épinards",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/orzo-pilaf-de-tomates-cerises-and-pesto-rosso-6a352f3027757fc0a2600944",
+  "slug": "orzo-pilaf-de-tomates-cerises-and-pesto-rosso",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "calorie-smart",
+    "easy-cleanup",
+    "extra-vegetables",
+    "family-friendly",
+    "spicy",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "back-to-school"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "sulphites",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6aa79ede24258ceb6ceef413",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec, par personne : ¼ cube de bouillon de légumes et 175 ml d'eau chaude. \nCiselez finement l’oignon et l’ail.\nCoupez les tomates cerises en deux."
+    },
+    {
+      "index": 2,
+      "text": "Dans une casserole, faites revenir le beurre avec l’oignon et l’ail 2 min à feu doux.\nAjoutez l’orzo et faites cuire 1 min de plus en remuant.\nVersez le bouillon et faites cuire le tout 10-12 min à feu doux et à couvert. Remuez souvent. Incorporez un peu d’eau si l’orzo s’assèche.\n\nLE SAVIEZ-VOUS ? L'orzo est une variété de pâte dont le nom provient de sa forme, le mot « orzo » signifiant « orge » en italien."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un petit filet d'huile d'olive dans une sauteuse à feu moyen. Faites-y revenir les tomates cerises avec, par personne : ½ cc de sucre et ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût).\nFaites cuire le tout 3 min à feu moyen-vif.\n\nL'ASTUCE DU CHEF : Pour encore plus de saveurs, vous pouvez déglacer les tomates cerises avec une pointe de vinaigre balsamique."
+    },
+    {
+      "index": 4,
+      "text": "Après avoir lavé les épinards, déchirez-les grossièrement à la main au-dessus de la sauteuse et faites-les réduire en remuant.\nSalez et poivrez, puis faites cuire 3 min à feu moyen-vif."
+    },
+    {
+      "index": 5,
+      "text": "Incorporez la moitié des copeaux de grana padano et le pesto rosso à la casserole avec l'orzo et laissez-les fondre en remuant.\nAjoutez l’orzo aux légumes et faites cuire 1 min de plus."
+    },
+    {
+      "index": 6,
+      "text": "Disposez l’orzo dans des assiettes creuses.\nGarnissez avec le reste des copeaux de grana padano."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:58+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T07:15:10+00:00",
+  "archivedAt": "2026-09-15T18:09:50.028Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3027757fc0a2600944?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R206_W18_FR_RNL0381-23_Main_shaved_parmesan_edit_high-530cfde3.jpg"
+}

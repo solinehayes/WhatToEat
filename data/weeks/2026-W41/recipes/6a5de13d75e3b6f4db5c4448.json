@@ -1,0 +1,170 @@
+{
+  "id": "6a5de13d75e3b6f4db5c4448",
+  "uuid": "fec87962-1970-497f-a593-7eb478450af2",
+  "uniqueRecipeCode": "QFR29804133-61",
+  "name": "Nouilles sautées au bœuf façon thaï",
+  "headline": "avec du piment, des cacahuètes & de la menthe",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-sautees-au-boeuf-facon-thai-6a5de13d75e3b6f4db5c4448",
+  "slug": "nouilles-sautees-au-boeuf-facon-thai",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "family-friendly",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "peanuts",
+    "soya",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-pistachio",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Éplucheur",
+    "Wok ou sauteuse",
+    "Spatule"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fe14650d85bbd02ecf8c7",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b9d07cd5d38d7a09",
+      "name": "Coriandre et menthe",
+      "type": "fresh-coriander-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition.\nFaites-y cuire la quantité indiquée de nouilles 2-3 min. Égouttez-les et rincez-les à l'eau froide, puis remuez-les pour éviter qu'elles ne collent entre elles. Réservez-les.\nPendant ce temps, épluchez et coupez la carotte en dés de 5 mm. Ciselez séparément le blanc et le vert de l'oignon nouveau, ainsi que l’ail.\nÉpépinez et émincez le piment (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse. Faites-y revenir l'ail, le blanc de l'oignon nouveau et la carotte 3-5 min à feu moyen-vif.\nEn attendant, concassez les cacahuètes.\nCoupez le citron en quartiers. Effeuillez et ciselez les herbes."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le piment et la viande hachée au wok. Faites sauter le tout 2-3 min à feu moyen-vif et émiettez la viande hachée avec une spatule.\nVersez la sauce soja et la sauce asiatique sucrée par-dessus. Laissez réduire 1-2 min supplémentaires."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les nouilles au wok et mélangez bien en faisant sauter le tout 1-2 min.\nServez-les dans les assiettes, garnissez de cacahuètes, d'herbes fraîches et du vert de l'oignon nouveau.\nPressez le jus de ¼ citron par personne par-dessus. Poivrez selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:06+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T10:20:32+00:00",
+  "archivedAt": "2026-09-27T16:26:03.589Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de13d75e3b6f4db5c4448?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R209_W45_FR_QFR29804133-51_Main_high-bcf9c67d.jpg"
+}

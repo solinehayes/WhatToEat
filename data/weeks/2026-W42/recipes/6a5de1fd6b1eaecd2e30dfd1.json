@@ -1,0 +1,138 @@
+{
+  "id": "6a5de1fd6b1eaecd2e30dfd1",
+  "uuid": "4392a24b-0d7d-4c0f-a61a-3cd85b38678c",
+  "uniqueRecipeCode": "QFR22753-8",
+  "name": "Salade de pâtes & saumon fumé du comptoir",
+  "headline": "avec une sauce aïoli & aneth",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/salade-de-pates-and-saumon-fume-du-comptoir-6a5de1fd6b1eaecd2e30dfd1",
+  "slug": "salade-de-pates-and-saumon-fume-du-comptoir",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "family-friendly",
+    "quick",
+    "ineligible-for-recommendation",
+    "dinner-bowls",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "fish",
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "mustard",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nCoupez la quantité indiquée de salade en lanières.Effeuillez le persil et l'aneth, puis ciselez-les.\nCoupez le concombre en fines demi-lunes. Vous pouvez également en faire des rubans avec un éplucheur. Coupez le citron en quartiers.\nCoupez le saumon fumé en lanières de 2-3 cm.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les penne 10-12 min dans la casserole.\nÉgouttez-les, rincez-les sous l'eau froide et réservez-les."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, ajoutez le yaourt, l'aïoli, la moutarde, les herbes, du sel, du poivre et, par personne : ½ cc de jus de citron (selon votre goût) et 1 cc d'eau.\nMélangez bien pour obtenir une sauce homogène."
+    },
+    {
+      "index": 4,
+      "text": "Juste avant de servir, ajoutez au saladier la salade, le concombre et les pâtes. Mélangez.\nServez dans les assiettes, puis répartissez le saumon par-dessus.\nMélangez bien avant de déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:19+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T08:04:43+00:00",
+  "archivedAt": "2026-10-03T10:22:23.988Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1fd6b1eaecd2e30dfd1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R219_W51_FR_QFR22753-3_Main_high-9cf437a2.jpg"
+}

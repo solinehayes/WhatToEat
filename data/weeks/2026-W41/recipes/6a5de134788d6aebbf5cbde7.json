@@ -1,0 +1,135 @@
+{
+  "id": "6a5de134788d6aebbf5cbde7",
+  "uuid": "f4ba34c2-40f1-439b-915a-ef771e7638fd",
+  "uniqueRecipeCode": "QFR29051-27",
+  "name": "Croque rustique minute mortadelle & pesto rosso",
+  "headline": "avec une salade fraicheur",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/croque-rustique-minute-mortadelle-and-pesto-rosso-6a5de134788d6aebbf5cbde7",
+  "slug": "croque-rustique-minute-mortadelle-and-pesto-rosso",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "super-quick",
+    "handhelds",
+    "world-flavors"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sulphites",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6968ac1ed936c3797e0f6827",
+      "name": "Mortadelle",
+      "type": "mortadella",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 230°C (210°C chaleur tournante).\nÉtalez le beurre sur une tranche de pain par personne. \nÉtalez le pesto rosso sur une autre tranche de pain par personne et garnissez-les avec les tranches de mortadelle et la mozzarella râpée."
+    },
+    {
+      "index": 2,
+      "text": "Assemblez une tranche de pain au mortadelle et une tranche au beurre (côté beurre vers le haut) pour former un croque par personne.\nPlacez-les sur une plaque recouverte de papier sulfurisé. \nEnfournez-les 6-8 min dans la partie haute du four (sans attendre qu’il soit totalement chaud), ou jusqu’à ce que le fromage soit fondu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, épluchez, puis râpez la carotte. Coupez la salade en lanières.\nFaites une vinaigrette en mélangeant un filet de vinaigre balsamique avec un filet d’huile d'olive dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la carotte, la salade et mélangez.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les croques en deux. \nServez-en deux moitiés par personne avec la salade dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:49:57+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T14:55:54+00:00",
+  "archivedAt": "2026-09-27T16:26:02.841Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de134788d6aebbf5cbde7?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R201_W41_FR_QFR29051-27_main_high-09d700ac.jpg"
+}

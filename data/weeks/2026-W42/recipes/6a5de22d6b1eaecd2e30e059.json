@@ -1,0 +1,177 @@
+{
+  "id": "6a5de22d6b1eaecd2e30e059",
+  "uuid": "e7d4dd48-7d43-4c76-8bd8-d057ea00dda8",
+  "uniqueRecipeCode": "PFR60438-6",
+  "name": "Curry vert thaï au poulet, coco & poireau",
+  "headline": "+1 portion par personne pour le lendemain",
+  "description": "Dans cette recette, on double les portions : cuisinez un plat en grande quantité et gardez les restes pour les jours suivants. Résultat ? Un gain de temps précieux la semaine. Au menu aujourd'hui : curry vert thaï au poulet & coco.",
+  "url": "https://www.hellofresh.fr/recipes/curry-vert-thai-au-poulet-coco-and-poireau-6a5de22d6b1eaecd2e30e059",
+  "slug": "curry-vert-thai-au-poulet-coco-and-poireau",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "peanuts",
+    "fish",
+    "traces-of-hazelnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Wok ou sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9feed7d83fec55e3ccfe5e",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "6405c013b0da19477798649e",
+      "name": "Curry vert",
+      "type": "green-curry-spices",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 2,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour le riz.\nCiselez finement l'oignon. Râpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût). Coupez le poireau en deux dans l'épaisseur, lavez-le bien et coupez-le en fines demi-lunes. \nEffeuillez et ciselez la coriandre, puis coupez le citron en quartiers. Concassez les cacahuètes."
+    },
+    {
+      "index": 2,
+      "text": "Recoupez le poulet en plus petits dés si nécessaire.\nFaites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile de tournesol à feu moyen-vif dans un wok ou une sauteuse.\nFaites-y dorer le poulet 3-4 min sur tous les côtés : il ne doit pas encore être totalement cuit à ce stade. Salez et poivrez-le.\nRéservez-le hors du wok, mais conservez ce dernier avec les sucs de cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Faites revenir l’oignon, l’ail, le gingembre et la quantité indiquée de curry (ça pique ! Dosez-le selon votre goût) 2 min dans le wok à feu moyen-vif.\nAjoutez le poireau, remuez et faites-le cuire 9-11 min de plus à couvert, ou jusqu'à ce qu'il ait bien réduit et qu'il n'y ait plus d'eau dans le wok. Versez un filet d'huile si les légumes accrochent."
+    },
+    {
+      "index": 5,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nAjoutez-le, ainsi que la quantité indiquée de sauce poisson  (voir L'ASTUCE) et le poulet au wok. Mélangez, puis couvrez et laissez mijoter 5 min, ou jusqu'à ce que le poulet soit cuit à cœur.\nRetirez le wok du feu.\n\nL'ASTUCE DU CHEF : Attention à bien respecter les quantités de la recette pour la sauce poisson, au risque que le plat soit trop salé."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz et le curry thaï au poulet dans des assiettes creuses. Saupoudrez le tout de coriandre et de cacahuètes.\nDisposez un quartier de citron par personne dans chaque assiette afin que chacun puisse en presser quelques gouttes au-dessus de son plat (selon votre goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:06+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T09:16:06+00:00",
+  "archivedAt": "2026-10-03T10:22:24.452Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de22d6b1eaecd2e30e059?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R290_W42_FR_PFR60438-6_main_high-ad4af486.jpg"
+}

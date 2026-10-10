@@ -1,0 +1,147 @@
+{
+  "id": "6a5de211788d6aebbf5cc00f",
+  "uuid": "77597bba-2966-4df8-b618-684fac0ef6a0",
+  "uniqueRecipeCode": "QFR59768-4",
+  "name": "Filet de poisson & bouillon comme au Vietnam",
+  "headline": "avec du riz & des oignons nouveaux sautés",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/filet-de-poisson-and-bouillon-comme-au-vietnam-6a5de211788d6aebbf5cc00f",
+  "slug": "filet-de-poisson-and-bouillon-comme-au-vietnam",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "quick",
+    "pescatarian",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "spicy"
+  ],
+  "allergens": [
+    "fish",
+    "soya",
+    "sesame"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67bc258d78dc436a2a514db0",
+      "name": "Filet de pangasius",
+      "type": "pangasius-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "699491b38daf59f464c1daaf",
+      "name": "Pâte Pho vietnamienne",
+      "type": "vietnamese-pho-paste",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert.\nPendant ce temps, coupez l'oignon nouveau en tronçons de 3 cm. Ciselez une partie du vert de l'oignon nouveau pour le dressage.\nÉpluchez la carotte et coupez-la en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Prélevez le zeste du citron avec une râpe fine, puis coupez-le en quartiers.\nCiselez l'ail. Effeuillez et ciselez la coriandre.\nFaites chauffer une sauteuse à feu moyen-vif avec un filet d'huile de tournesol.\nFaites colorer la carotte et les tronçons d'oignon nouveau 4-5 min.\nÉpongez le poisson avec de l'essuie-tout, salez et poivrez-le légèrement."
+    },
+    {
+      "index": 3,
+      "text": "Dans la sauteuse de légumes, ajoutez l'ail, la purée de gingembre (ça pique ! Dosez-la selon votre goût), la pâte pho vietnamienne, l'huile de sésame et quelques gouttes de citron par personne. Faites revenir 1 min.\nVersez 200 ml d'eau par personne et portez à ébullition. Ajoutez le poisson et laissez cuire à feu moyen et à couvert 6-8 min, ou jusqu'à ce qu'il soit cuit à cœur.\n\nL'ASTUCE DU CHEF : Ne salez pas beaucoup les légumes et le poisson, la pâte pho vietnamienne étant déjà salée."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez une pincée de zeste de citron (selon votre goût) dans le riz, puis mélangez.\nServez le bouillon avec les légumes dans les assiettes creuses et placez le poisson au milieu.\nGarnissez de coriandre et du vert d'oignon nouveau.\nServez le riz dans des bols à part."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:04+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T09:53:11+00:00",
+  "archivedAt": "2026-10-03T10:22:24.120Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de211788d6aebbf5cc00f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R245_W42_FR_QFR59768-4_main_edit_high-5772d4d2.jpg"
+}

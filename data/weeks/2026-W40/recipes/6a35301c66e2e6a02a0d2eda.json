@@ -1,0 +1,167 @@
+{
+  "id": "6a35301c66e2e6a02a0d2eda",
+  "uuid": "c22abe76-afbb-4216-ae58-ce476af245fd",
+  "uniqueRecipeCode": "QFR29804044-22",
+  "name": "Udon Salade : dinde à la thaï & cacahuètes",
+  "headline": "avec du piment, des crudités & du citron",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/udon-salade-dinde-a-la-thai-and-cacahuetes-6a35301c66e2e6a02a0d2eda",
+  "slug": "udon-salade-dinde-a-la-thai-and-cacahuetes",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "calorie-smart",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-walnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Saladier",
+    "Bol",
+    "Wok ou sauteuse",
+    "Éplucheur",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 220,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9ff10ad83fec55e3cd0049",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l’ail. Coupez le citron en quartiers.\nRecoupez la dinde en plus petits dés si besoin.\nDans un saladier, mélangez la sauce asiatique sucrée, la sauce soja, l’ail et, par personne : ¼ sachet de purée de gingembre (ça pique ! Dosez-la selon votre goût) et le jus de ¼ citron.\nAjoutez la dinde et mélangez bien."
+    },
+    {
+      "index": 2,
+      "text": "Faites tremper les nouilles udon dans un bol d'eau froide. Séparez-les à la main et laissez-les immergées jusqu'au moment de les cuire.\nÉpluchez la carotte et coupez-la, ainsi que le concombre, en fines demi-lunes.\nFaites chauffer un filet d'huile de tournesol à feu moyen-vif dans un wok ou une sauteuse.\nFaites-y revenir la carotte 3-4 min. Ajoutez la dinde et sa marinade. Poursuivez la cuisson 4-5 min (baissez le feu si besoin).\n\nL'ASTUCE DU CHEF : La carotte sera légèrement croquante. Prolongez sa cuisson de 1-2 min si vous l'aimez fondante."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, concassez les cacahuètes. Épépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût). Lavez le saladier de l'étape 1, puis placez-y le concombre et le piment.\nÉgouttez les nouilles udon. À feu moyen, ajoutez-les au wok et faites cuire 2-3 min de plus. Salez légèrement et poivrez.\n\nL'ASTUCE DU CHEF : La sauce soja étant déjà assez salée, dosez le sel avec précaution."
+    },
+    {
+      "index": 4,
+      "text": "Incorporez les nouilles udon, la carotte et la dinde au saladier (voir L'ASTUCE). Mélangez et servez le tout dans des assiettes creuses.\nGarnissez avec les cacahuètes et le reste des quartiers de citron.\nRectifiez l'assaisonnement, selon votre goût.\n\nL'ASTUCE DU CHEF : Si vous n'appréciez pas les salades tièdes, laissez bien refroidir le contenu du wok avant de mélanger."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:04+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T11:27:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.151Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35301c66e2e6a02a0d2eda?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R219_W01_FR_QFR29804044-10_Main_remove_coriander_edit_high-c4a178c2.jpg"
+}

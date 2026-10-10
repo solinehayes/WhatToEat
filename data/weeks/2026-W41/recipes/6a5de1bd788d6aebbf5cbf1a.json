@@ -1,0 +1,194 @@
+{
+  "id": "6a5de1bd788d6aebbf5cbf1a",
+  "uuid": "9e8c314b-e071-400f-a48f-9aeba5c7568f",
+  "uniqueRecipeCode": "PFR60440-6",
+  "name": "Enchiladas au porc haché, haricots & guacamole",
+  "headline": "2e repas : pâtes bolo au porc haché & gouda",
+  "description": "Connaissez-vous le Batch Cooking ? Ce concept consiste à cuisiner à l’avance plusieurs plats en une seule session pour gagner du temps précieux la semaine. Résultat ? Vos dîners sont déjà prêts, vous n'avez plus qu'à les réchauffer ! Au menu, deux repas : pâtes bolognaises au porc haché & enchiladas*. *Les valeurs nutritionnelles correspondent à la moyenne des deux recettes cuisinées ensemble.",
+  "url": "https://www.hellofresh.fr/recipes/enchiladas-au-porc-hache-haricots-and-guacamole-6a5de1bd788d6aebbf5cbf1a",
+  "slug": "enchiladas-au-porc-hache-haricots-and-guacamole",
+  "cuisines": [
+    "Fusion/Other"
+  ],
+  "tags": [
+    "batch-cooking",
+    "spicy",
+    "family-friendly",
+    "classic-plates",
+    "world-flavors"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Bol",
+    "Spatule",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire",
+    "Plat à four",
+    "Casserole"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 2,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfc9b0da1947779863a7",
+      "name": "Haricots noirs",
+      "type": "black-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aabedb457d6feb9ca0b415d",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "646b26f622f7f34e1f95d047",
+      "name": "Guacamole",
+      "type": "guacamole",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCiselez finement l’oignon et l’ail. Épluchez et coupez les carottes en très petits dés. \nFaites chauffer un filet d'huile d'olive dans une grande sauteuse ou une marmite à feu moyen-vif.\nAjoutez la chair à saucisse, faites-la revenir 4-5 min à feu vif en l'émiettant avec une spatule, ou jusqu'à ce qu'elle soit dorée. Poivrez, puis réservez-la dans un bol."
+    },
+    {
+      "index": 2,
+      "text": "Remettez la marmite avec les sucs de cuisson à feu moyen-vif. Faites-y revenir les légumes 6-8 min, avec du sel et du poivre. Remuez de temps à autre.\nDéglacez avec le vinaigre de vin rouge (ou vinaigre de cidre). Ajoutez le sucre, la chair de tomate et la viande, puis versez 150 ml d'eau par personne. Salez et poivrez généreusement, puis mélangez.\nLaissez mijoter 14-18 min à feu doux, ou jusqu'à ce que les légumes soient fondants et la sauce réduite."
+    },
+    {
+      "index": 3,
+      "text": "Égouttez les haricots noirs, rincez-les et égouttez-les à nouveau.\nPrenez une deuxième marmite ou casserole et versez-y la moitié de la sauce avec une louche.\nTenez les deux sauces en frémissement sur feu doux, pendant que vous saupoudrez ½ sachet d'épices mexicaines par personne et les haricots dans l'une, et ½ sachet d'épices à l'italienne par personne dans l'autre (Les épices piquent ! Dosez-les selon votre goût). Mélangez bien les deux sauces 1 min, puis coupez le feu."
+    },
+    {
+      "index": 4,
+      "text": "Badigeonnez un plat à four rectangulaire moyen (environ 18 x 22 cm pour 2 personnes) d’huile d’olive.\nGarnissez une tortilla avec environ 4 cs de la sauce à la mexicaine. Enroulez la tortilla sur elle-même et placez-la dans le plat (fermeture vers le bas). Répétez l’opération avec le reste des tortillas. S'il vous reste de la sauce, versez-la sur les enchiladas.\nSaupoudrez de la moitié du gouda râpé. Enfournez-les 15-20 min, ou jusqu’à ce qu’elles soient dorées."
+    },
+    {
+      "index": 5,
+      "text": "Portez une casserole d'eau salée à ébullition.\nFaites cuire les linguine 8-10 min dans la casserole. \nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les et transférez-les dans la marmite avec la sauce à l'italienne \nMélangez délicatement et ajoutez un peu d'eau de cuisson si nécessaire.\nAjustez l'assaisonnement en sel et en poivre selon votre goût."
+    },
+    {
+      "index": 6,
+      "text": "Pour les enchiladas, laissez refroidir un peu : elles seront plus faciles à servir. Servez-les dans les assiettes et garnissez-les de guacamole.\nServez les linguine alla bolognese dans des assiettes creuses. Parsemez des pignons de pin et du reste de gouda râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T08:54:44+00:00",
+  "archivedAt": "2026-09-27T16:26:10.641Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1bd788d6aebbf5cbf1a?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R290_W41_FR_PFR60440-6_main_high-a3dc5e27.jpg"
+}

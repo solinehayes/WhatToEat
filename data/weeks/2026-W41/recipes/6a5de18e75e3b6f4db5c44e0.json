@@ -1,0 +1,157 @@
+{
+  "id": "6a5de18e75e3b6f4db5c44e0",
+  "uuid": "e2b76a46-624b-4439-aebc-8d94a410ed51",
+  "uniqueRecipeCode": "RFR59715-6",
+  "name": "Filet mignon de porc laqué à la chinoise",
+  "headline": "avec du brocoli & de la sauce hoisin",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-de-porc-laque-a-la-chinoise-6a5de18e75e3b6f4db5c44e0",
+  "slug": "filet-mignon-de-porc-laque-a-la-chinoise",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "worldwide",
+    "classic-plates",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "soya",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Plat à four",
+    "Poêle",
+    "Passoire",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69b98437d378378da7aba693",
+      "name": "Épices à la chinoise",
+      "type": "chinese-five-spice",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nRâpez l'ail. Ciselez le vert et le blanc de l'oignon nouveau séparément. \nCoupez les bouquets de brocoli en fleurettes et les tiges en morceaux. Répartissez-le sur une plaque recouverte de papier sulfurisé. Arrosez-le d'un filet d'huile d'olive, de la moitié de l'ail, du blanc de l'oignon nouveau, de sel et de poivre."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez le broccoli 15-20 min, ou jusqu'à ce qu'il soit al dente. Remuez à mi-cuisson. Le broccoli peut brunir un peu : vous aurez un goût de noisette, attention à ce qu'il ne brûle pas.\nDans une casserole, mélangez le ketchup, la sauce hoisin, le vinaigre balsamique blanc (ou de riz), un filet d'eau, le reste de l'ail et ½ sachet d'épices à la chinoise par personne. Poivrez. Portez à ébullition, baissez le feu et laissez réduire 2-3 min à feu moyen, ou jusqu'à ce que la sauce épaississe."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une noix de beurre dans une poêle à feu moyen-vif.\nFaites-y colorer les filets mignons de chaque côté 3-4 min. Salez et poivrez.\nPlacez-les dans un plat à four et badigeonnez-les de la moitié du laquage aux épices à la chinoise.\nEnfournez-les 10-13 min, ou jusqu'à ce qu'ils soient cuits à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, portez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les filets mignons cuits, badigeonnez-les avec le reste de la sauce.\nPassez le four sur le mode grill (220°C chaleur tournante) et enfournez 3-4 min de plus, ou jusqu'à ce que la sauce caramélise légèrement. \nTaillez la viande en tranches, dans le sens inverse des fibres afin de conserver sa tendreté."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols. Posez une assiette à l'envers sur chaque bol, saisissez l'assiette et le bol en les retournant. Soulevez le bol pour former un dôme. Servez les brocolis d'un côté et la viande de l'autre. \nDéglacez le plat avec un filet d'eau, puis grattez pour récupérer les sucs. Arrosez la viande de sauce. Garnissez du vert de l'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:51:27+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T12:46:13+00:00",
+  "archivedAt": "2026-09-27T16:26:08.249Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de18e75e3b6f4db5c44e0?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R236_W41_FR_RFR59715-6_main_high-c5cac6d1.jpg"
+}

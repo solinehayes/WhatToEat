@@ -1,0 +1,180 @@
+{
+  "id": "6a5de1c76b1eaecd2e30df33",
+  "uuid": "e442e313-609f-4097-b5e6-a3eaf3b0629c",
+  "uniqueRecipeCode": "RFR29804293-32",
+  "name": "La Radieuse : lentilles, butternut & grenade",
+  "headline": "avec de la coriandre & des cajous",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/la-radieuse-lentilles-butternut-and-grenade-6a5de1c76b1eaecd2e30df33",
+  "slug": "la-radieuse-lentilles-butternut-and-grenade",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "calorie-smart",
+    "extra-vegetables",
+    "healthy",
+    "veggie",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "nuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa0f3cbab95f37e5f0becef",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b9d07cd5d38d7a09",
+      "name": "Coriandre et menthe",
+      "type": "fresh-coriander-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.25,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nÉcrasez l’ail avec le plat d'un couteau et retirez-en la peau. Placez-le dans une casserole avec les lentilles et couvrez-les avec 3 fois leur volume en eau.\nPortez à ébullition et laissez mijoter à feu moyen-doux 20-30 min, ou jusqu’à ce que les lentilles soient tendres.\n\nL'ASTUCE DU CHEF : Surveillez la cuisson des lentilles et arrêtez-la selon votre préférence."
+    },
+    {
+      "index": 2,
+      "text": "Une fois les lentilles cuites, ajoutez le cube de bouillon dans l'eau, mélangez bien jusqu'à ce qu'il soit dissous. Égouttez-les, retirez l’ail et laissez-les refroidir dans la casserole.\nPendant ce temps, coupez le butternut en 2 et pelez-en 200 g par personne avec un couteau aiguisé ou un éplucheur. Évidez-le et coupez-le en dés de 1 cm, puis placez-les sur une plaque recouverte de papier sulfurisé.\nCoupez l'oignon en 6 et ajoutez-le sur la plaque."
+    },
+    {
+      "index": 3,
+      "text": "Arrosez d'un mince filet d'huile d'olive et saupoudrez avec une pincée d’épices africaines, de sel et de poivre. Mélangez bien.\nEnfournez le tout 30 min, ou jusqu’à ce que les légumes soient tendres et légèrement dorés. Remuez à mi-cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Coupez la grenade en 2, puis en 4 et retirez-en les graines (faites-le au-dessus d'un évier pour ne pas vous tacher). Prélevez une vingtaine de graines par personne (vous pourrez en rajouter par la suite).\nEffeuillez et ciselez la coriandre et la menthe."
+    },
+    {
+      "index": 5,
+      "text": "Dans un petit bol, mélangez un filet de vinaigre de vin et d'huile d'olive avec, par personne : ½ cc de moutarde, 1 cc de miel, et ½ sachet d'épices africaines.\nMélangez bien, puis salez et poivrez (selon votre goût)."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez les légumes rôtis avec les lentilles et assaisonnez l'ensemble avec la vinaigrette.\nServez la salade dans les assiettes. Émiettez le fromage à la grecque par-dessus.\nSaupoudrez d’herbes ciselées, de noix de cajou et de graines de grenade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:25+00:00",
+  "hellofreshUpdatedAt": "2026-09-30T14:43:43+00:00",
+  "archivedAt": "2026-10-03T10:22:23.313Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1c76b1eaecd2e30df33?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R213_W52_FR_RFR29804293-26_Main_high-3861e80b.jpg"
+}

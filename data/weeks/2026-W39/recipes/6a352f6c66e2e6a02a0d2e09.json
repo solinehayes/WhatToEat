@@ -1,0 +1,178 @@
+{
+  "id": "6a352f6c66e2e6a02a0d2e09",
+  "uuid": "be725346-7f5a-47b4-9882-b15287c75837",
+  "uniqueRecipeCode": "QFR55293-5",
+  "name": "Burger au poulet pané & sauce mayo-hoisin",
+  "headline": "avec une salade carotte-chou au sésame",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/burger-au-poulet-pane-and-sauce-mayo-hoisin-6a352f6c66e2e6a02a0d2e09",
+  "slug": "burger-au-poulet-pane-and-sauce-mayo-hoisin",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "handhelds",
+    "world-flavors",
+    "pork-free",
+    "new",
+    "egg-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "sesame",
+    "mustard",
+    "soya",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Shallow Dish",
+    "Poêle",
+    "Éplucheur",
+    "Saladier",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPlacez la farine dans une assiette creuse. Battez l’œuf dans une autre assiette et dans une troisième, mélangez la chapelure panko avec une pincée de sel et de poivre.\nTrempez successivement le poulet dans la farine, puis dans l’œuf et enfin dans la chapelure.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer environ 2 mm d’huile de tournesol dans une poêle (ou une quantité suffisante pour recouvrir le fond).\nLorsque l’huile est chaude, faites-y cuire le poulet 5-6 min de chaque côté, ou jusqu’à ce qu’il soit doré à l’extérieur et cuit à cœur. Réservez-le sur une assiette recouverte d’un essuie-tout.\nOuvrez les pains burger.\nDans une autre poêle, faites dorer les pains 2-3 min à feu moyen-vif."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez la salade et le mélange de carotte et choux dans un saladier avec l'huile de sésame ainsi que 1 cc de vinaigre balsamique blanc (ou de riz) par personne, une pincée de sucre, de sel et de poivre.\nMélangez et laissez mariner en remuant de temps en temps."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez la mayonnaise avec la sauce hoisin.\nÉtalez la mayo-hoisin sur la base des pains burger. Ajoutez un peu de salade avant de poser le poulet pané par-dessus. Terminez avec une pincée de gomasio.\nFermez le burger et servez-le dans les assiettes avec le reste de la salade.\nSaupoudrez avec le reste du gomasio."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-06T12:03:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T13:01:51+00:00",
+  "archivedAt": "2026-09-15T18:09:50.715Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f6c66e2e6a02a0d2e09?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R248_W39_FR_QFR55293-5main_edit_swap_mesclun_edit_high-31f60442.jpg"
+}

@@ -1,0 +1,165 @@
+{
+  "id": "6a352fbb4e4b173945bc7a7f",
+  "uuid": "76dcacc2-e36e-409f-a5fc-2fdd1575ab71",
+  "uniqueRecipeCode": "QFR29804436-67",
+  "name": "Aiguillettes de poulet façon teriyaki",
+  "headline": "avec des légumes poêlés, du riz & du gomasio",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/aiguillettes-de-poulet-facon-teriyaki-6a352fbb4e4b173945bc7a7f",
+  "slug": "aiguillettes-de-poulet-facon-teriyaki",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "back-to-school"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Wok ou sauteuse avec couvercle",
+    "Râpe",
+    "Éplucheur",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition et faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez et réservez-le à couvert.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l'oignon en fines demi-lunes. Épluchez et râpez la carotte. Lavez bien, puis ciselez le poireau finement.\nFaites chauffer un filet d'huile d'olive à feu moyen-vif dans un wok ou une sauteuse. Faites-y revenir les légumes 4-6 min à couvert. Remuez régulièrement."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, ciselez la ciboulette et l'ail séparément.\nDans un bol, mélangez l'ail avec la sauce soja (voir L'ASTUCE), l'huile de sésame et, par personne : 1 cs de sucre, ¼ sachet de purée de gingembre (ça pique ! Dosez-la selon votre goût) et 30 ml d'eau.\nCoupez le poulet en 3 aiguillettes.\n\nL'ASTUCE DU CHEF : Si vous consommez peu de sel, réduisez la quantité de sauce soja et de gomasio et ne resalez pas."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif et faites-y cuire le poulet 2-4 min.\nAjoutez la sauce et laissez-la réduire 1-2 min à feu vif, ou jusqu'à ce qu'elle soit légèrement nappante (versez un peu d'eau si besoin) et que le poulet soit cuit à cœur.\nServez le riz dans des assiettes creuses, puis disposez les légumes et le poulet par-dessus avec la sauce. Saupoudrez de ciboulette et de gomasio."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:36:57+00:00",
+  "hellofreshUpdatedAt": "2026-09-19T08:29:08+00:00",
+  "archivedAt": "2026-09-22T18:27:50.672Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fbb4e4b173945bc7a7f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R218_W16_FR_QFR29804436-41_Main_bg_edit_high-d76c5691.jpg"
+}

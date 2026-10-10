@@ -1,0 +1,161 @@
+{
+  "id": "6a352f1727757fc0a26008e1",
+  "uuid": "bf07f42e-faaa-4bf8-b529-5bbac59a7dae",
+  "uniqueRecipeCode": "QFR23297-15",
+  "name": "Crevettes piquantes au piri-piri & poivrons",
+  "headline": "avec de la semoule au thym & du persil",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/crevettes-piquantes-au-piri-piri-and-poivrons-6a352f1727757fc0a26008e1",
+  "slug": "crevettes-piquantes-au-piri-piri-and-poivrons",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "quick",
+    "spicy",
+    "coconut",
+    "classic-plates",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "crustaceans",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff3b9d07cd5d38d7c6b",
+      "name": "Poivron",
+      "type": "bell-pepper",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l'ail.\nFaites chauffer une casserole avec un filet d'huile d'olive et une noix de beurre à feu moyen. Faites-y revenir la moitié de l'ail avec ½ cc de thym séché par personne 1 min.\nRetirez la casserole du feu, ajoutez la semoule et versez 125 ml d’eau bouillante par personne par-dessus. Émiettez le cube de bouillon. Remuez bien pour que la semoule soit immergée. \nCouvrez et laissez-la reposer jusqu'au service."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les poivrons en fines lanières de 5 mm, puis recoupez les lanières en 2.\nCoupez l'oignon en fines demi-lunes.\nÉpongez les crevettes avec de l’essuie-tout. Saupoudrez-les de ½ cc de thym séché par personne. Salez, poivrez et mélangez.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu vif. Faites-y colorer les crevettes 2-4 min, ou jusqu'à ce qu'elles soient cuites. Réservez-les hors de la sauteuse."
+    },
+    {
+      "index": 3,
+      "text": "Arrosez d'un nouveau filet d'huile d'olive à la sauteuse. À feu moyen-vif, faites-y revenir l'oignon 2-3 min, puis les poivrons et faites-les cuire 7-8 min à couvert. \nAjoutez la chair de tomates, le reste de l'ail et, par personne : ¼ sachet de piri-piri (ça pique ! Dosez-le selon votre goût), ½ cc de sucre et 50 ml d'eau. Salez et poivrez. \nPortez à ébullition, puis couvrez et laissez mijoter 6-8 min à feu moyen-doux, ou jusqu'à ce que les poivrons soient fondants.\nPlacez les crevettes dans la sauce pour les réchauffer, 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Effeuillez et ciselez le persil. Ajoutez la moitié dans les légumes et mélangez quelques secondes.\nÉgrainez la semoule, puis servez-la dans des assiettes creuses.\nServez les légumes et crevettes en sauce.\nSaupoudrez du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:31:43+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:52+00:00",
+  "archivedAt": "2026-09-15T18:09:49.767Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f1727757fc0a26008e1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R218_W23_FR_QFR23297-3_Main_high-277dcddc.jpg"
+}

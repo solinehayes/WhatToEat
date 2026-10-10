@@ -1,0 +1,163 @@
+{
+  "id": "6a3530314e4b173945bc7b57",
+  "uuid": "ca9e694f-4d66-4284-90f7-431f14260d2b",
+  "uniqueRecipeCode": "QFR30327-23",
+  "name": "Canard poêlé, sauce échalote & figues",
+  "headline": "avec une purée à la carotte & du thym",
+  "description": "Notre canard est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/canard-poele-sauce-echalote-and-figues-6a3530314e4b173945bc7b57",
+  "slug": "canard-poele-sauce-echalote-and-figues",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "traces-of-nuts",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Saladier",
+    "Poêle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf83b9d07cd5d38d7aee",
+      "name": "Filet de canard",
+      "type": "duck-breast",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073e6f683721c9a32b088d",
+      "name": "Confiture de figues",
+      "type": "fig-jam",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez à ébullition une grande casserole d'eau salée.\nÉpluchez, puis coupez les pommes de terre en dés de 2 cm. Épluchez, puis coupez la carotte en fines demi-lunes.\nFaites cuire les pommes de terre et la carotte à couvert dans la casserole d'eau bouillante 14-15 min, ou jusqu'à ce qu'ils soient tendres. Réservez un peu d’eau de cuisson, puis égouttez et réservez-les à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, faites une vinaigrette en mélangeant un filet de vinaigre balsamique et un filet d’huile d’olive avec une pointe de moutarde dans un saladier. Salez et poivrez.\nAu moment de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une poêle de taille moyenne à sec et à feu moyen. Une fois chaude, saisissez les filets de canard 6 min côté peau. En attendant, ciselez l'échalote et l'ail. \nRetournez la viande côté chair et ajoutez l'échalote et l'ail. Faites cuire le tout 5-6 min de chaque côté en remuant régulièrement. Vérifiez la cuisson à cœur (selon votre goût). Le canard sera bien cuit à cœur.\nVersez la confiture de figues et, par personne : ½ cs de vinaigre balsamique noir, ¼ sachet de thym séché et 2 cs d'eau. Remuez et laissez réduire 1 min, ou jusqu'à ce que la sauce épaississe (incorporez un peu plus d'eau si elle est au contraire trop épaisse)."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le feu et, juste avant de servir, ajoutez une noisette de beurre dans la sauce (cela lui permettra d'être bien brillante). Mélangez, salez et poivrez selon votre goût.\nÉcrasez les pommes de terre et la carotte avec un presse-purée.\nVersez une noix de beurre et un peu d’eau de cuisson ou de lait pour l’onctuosité. Salez et poivrez. \nCoupez la viande en tranches. Servez-la dans les assiettes.\nPlacez la purée à côté, puis la salade. Nappez la viande de sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:33+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:48+00:00",
+  "archivedAt": "2026-09-22T18:27:51.225Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a3530314e4b173945bc7b57?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R236_W37_FR_QFR30327-13_Main_high-71f70049.jpg"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "6a352f2c27757fc0a2600933",
+  "uuid": "8e16a57e-afdb-4b87-94da-da6ef1343073",
+  "uniqueRecipeCode": "RFR20161784-38",
+  "name": "Monggo philippin : lentilles à la coco",
+  "headline": "avec des épinards & du broccolini",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/monggo-philippin-lentilles-a-la-coco-6a352f2c27757fc0a2600933",
+  "slug": "monggo-philippin-lentilles-a-la-coco",
+  "cuisines": [
+    "Filipino"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "one-pot",
+    "veggie",
+    "worldwide",
+    "spicy",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "sesame",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.75,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). Préparez le bouillon avec de l’eau chaude.\nCiselez finement l’ail et l'oignon. Râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCoupez le citron en quartiers.\nCoupez le broccolini en tronçons de 2-3 cm.\n\nL'ASTUCE DU CHEF : Si le broccolini est trop épais, coupez le en deux dans l'épaisseur."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une casserole. Faites-y revenir l’oignon, l'ail et le gingembre 1-2 min à feu moyen-vif. \nAjoutez les lentilles et le bouillon (voir L'ASTUCE). Couvrez et laissez mijoter 15-20 min. Remuez souvent et ajoutez un peu d'eau ou de bouillon si les lentilles accrochent.\n\nL'ASTUCE DU CHEF : N'ajoutez pas trop de bouillon, car les lentilles finiront de cuire dans le lait de coco."
+    },
+    {
+      "index": 3,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent, puis ajoutez-en 100 ml par personne à la casserole.\nLaissez mijoter le monggo 12-15 min à couvert, ou jusqu'à ce qu'il ait légèrement épaissi. Remuez de temps à autre."
+    },
+    {
+      "index": 4,
+      "text": "Lavez les épinards. Lorsqu'il reste 7-10 min de cuisson au mijoté de lentilles, ajoutez-y le broccolini et les épinards (réservez-en quelques feuilles pour le service). Mélangez bien, couvrez et laissez mijoter.\nSalez, poivrez et mélangez bien.\n\nL'ASTUCE DU CHEF : Versez un peu d'eau ou de bouillon et prolongez la cuisson si les lentilles ne sont pas encore cuites et si la pointe d'un couteau ne rentre pas facilement dans le broccolini."
+    },
+    {
+      "index": 5,
+      "text": "Humidifiez légèrement ½ naan par personne avec un peu d’eau.\nEnfournez-le 3-5 min sur une grille ou sur une plaque de cuisson pour le réchauffer."
+    },
+    {
+      "index": 6,
+      "text": "Servez le monggo philippin dans des bols. Disposez quelques feuilles d'épinards par-dessus, puis saupoudrez de gomasio.\nServez le tout avec le naan.\nPressez quelques gouttes de jus de citron (selon votre goût) sur le mijoté avant de le déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:38+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:54+00:00",
+  "archivedAt": "2026-09-15T18:09:50.057Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f2c27757fc0a2600933?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R210_W39_FR_RFR20161784-14_Main_high-762eaf92.jpg"
+}

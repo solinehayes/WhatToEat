@@ -1,0 +1,1193 @@
+{
+  "week": "2026-W42",
+  "weekStart": "2026-10-12",
+  "month": 10,
+  "season": "automne",
+  "fetchedAt": "2026-10-03T10:22:24.542Z",
+  "recipeCount": 64,
+  "failed": [],
+  "courses": [
+    {
+      "position": 1,
+      "id": "6a5de1c6788d6aebbf5cbf24",
+      "name": "Rigatoni au thon-épinards sauce curry",
+      "slug": "rigatoni-au-thon-epinards-sauce-curry",
+      "tags": [
+        "pescatarian",
+        "spicy",
+        "quick",
+        "pasta-noodles",
+        "world-flavors",
+        "pork-free"
+      ],
+      "isVeggie": false,
+      "isFish": true,
+      "soldOut": false,
+      "file": "recipes/6a5de1c6788d6aebbf5cbf24.json"
+    },
+    {
+      "position": 2,
+      "id": "6a5de1c76b1eaecd2e30df33",
+      "name": "La Radieuse : lentilles, butternut & grenade",
+      "slug": "la-radieuse-lentilles-butternut-and-grenade",
+      "tags": [
+        "calorie-smart",
+        "extra-vegetables",
+        "healthy",
+        "veggie",
+        "dinner-bowls",
+        "mediterranean",
+        "pork-free",
+        "source-of-fibre",
+        "fall-flavours"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1c76b1eaecd2e30df33.json"
+    },
+    {
+      "position": 3,
+      "id": "6a5de1c96b1eaecd2e30df3c",
+      "name": "Orzo « Rojo » au poulet & chorizo",
+      "slug": "orzo-rojo-au-poulet-and-chorizo",
+      "tags": [
+        "quick",
+        "spicy",
+        "worldwide",
+        "pasta-noodles",
+        "mediterranean",
+        "calorie-smart",
+        "healthy"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1c96b1eaecd2e30df3c.json"
+    },
+    {
+      "position": 4,
+      "id": "6a5de1ca6b1eaecd2e30df43",
+      "name": "Chow mein : nouilles sautées aux crevettes",
+      "slug": "chow-mein-nouilles-sautees-aux-crevettes",
+      "tags": [
+        "family-friendly",
+        "quick",
+        "spicy",
+        "worldwide",
+        "pasta-noodles",
+        "pan-asian-plates",
+        "pork-free"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1ca6b1eaecd2e30df43.json"
+    },
+    {
+      "position": 5,
+      "id": "6a5de1cc788d6aebbf5cbf39",
+      "name": "Saucisse de Toulouse & purée au cantal AOP",
+      "slug": "saucisse-de-toulouse-and-puree-au-cantal-aop",
+      "tags": [
+        "family-friendly",
+        "quick",
+        "classic-plates",
+        "regional-specialty"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1cc788d6aebbf5cbf39.json"
+    },
+    {
+      "position": 6,
+      "id": "6a5de1ce75e3b6f4db5c458b",
+      "name": "Curry de dinde & cajous à l'indienne",
+      "slug": "curry-de-dinde-and-cajous-a-lindienne",
+      "tags": [
+        "family-friendly",
+        "spicy",
+        "worldwide",
+        "pan-asian-plates",
+        "pork-free",
+        "curries"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1ce75e3b6f4db5c458b.json"
+    },
+    {
+      "position": 7,
+      "id": "6a5de1d0788d6aebbf5cbf44",
+      "name": "Mafé revisité au poulet, cacahuètes & gingembre",
+      "slug": "mafe-revisite-au-poulet-cacahuetes-and-gingembre",
+      "tags": [
+        "family-friendly",
+        "quick",
+        "worldwide",
+        "high-protein",
+        "spicy",
+        "world-flavors",
+        "pork-free",
+        "curries"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1d0788d6aebbf5cbf44.json"
+    },
+    {
+      "position": 8,
+      "id": "6a5de1d26b1eaecd2e30df65",
+      "name": "Linguine alla boscaiola & lardons fumés",
+      "slug": "linguine-alla-boscaiola-and-lardons-fumes",
+      "tags": [
+        "family-friendly",
+        "pasta-noodles",
+        "mediterranean"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1d26b1eaecd2e30df65.json"
+    },
+    {
+      "position": 9,
+      "id": "6a5de1d4788d6aebbf5cbf52",
+      "name": "Tarte fine forestière & duo de fromages",
+      "slug": "tarte-fine-forestiere-and-duo-de-fromages",
+      "tags": [
+        "family-friendly",
+        "veggie",
+        "regional-specialty",
+        "pork-free",
+        "soup-stew"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1d4788d6aebbf5cbf52.json"
+    },
+    {
+      "position": 10,
+      "id": "6a5de1d6788d6aebbf5cbf5b",
+      "name": "Curry vert thaï au tofu, cacahuètes & poireau",
+      "slug": "curry-vert-thai-au-tofu-cacahuetes-and-poireau",
+      "tags": [
+        "quick",
+        "spicy",
+        "veggie",
+        "classic-plates",
+        "pan-asian-plates",
+        "pork-free"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1d6788d6aebbf5cbf5b.json"
+    },
+    {
+      "position": 11,
+      "id": "6a5de1d875e3b6f4db5c4598",
+      "name": "« Sarrasotto » : fourme d'Ambert AOP & champis",
+      "slug": "sarrasotto-fourme-dambert-aop-and-champis",
+      "tags": [
+        "certified-regional-product",
+        "veggie",
+        "pasta-noodles",
+        "regional-specialty",
+        "world-flavors",
+        "pork-free",
+        "calorie-smart",
+        "healthy",
+        "new"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1d875e3b6f4db5c4598.json"
+    },
+    {
+      "position": 12,
+      "id": "6a5de1d975e3b6f4db5c459a",
+      "name": "Tagliatelle fraîches & crème de petits pois",
+      "slug": "tagliatelle-fraiches-and-creme-de-petits-pois",
+      "tags": [
+        "super-quick",
+        "spicy",
+        "veggie",
+        "pasta-noodles",
+        "mediterranean",
+        "pork-free",
+        "new"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1d975e3b6f4db5c459a.json"
+    },
+    {
+      "position": 13,
+      "id": "6a5de1da788d6aebbf5cbf64",
+      "name": "Velouté de panais, coco & noisettes grillées",
+      "slug": "veloute-de-panais-coco-and-noisettes-grillees",
+      "tags": [
+        "veggie",
+        "classic-plates",
+        "regional-specialty",
+        "pork-free"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1da788d6aebbf5cbf64.json"
+    },
+    {
+      "position": 14,
+      "id": "6a5de1dc75e3b6f4db5c459e",
+      "name": "Kadai massala au duo de champignons & cajous",
+      "slug": "kadai-massala-au-duo-de-champignons-and-cajous",
+      "tags": [
+        "worldwide",
+        "spicy",
+        "veggie",
+        "pan-asian-plates",
+        "pork-free",
+        "curries",
+        "new"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1dc75e3b6f4db5c459e.json"
+    },
+    {
+      "position": 15,
+      "id": "6a5de1dd6b1eaecd2e30df83",
+      "name": "Poêlée aux marrons, courge & purée de carotte",
+      "slug": "poelee-aux-marrons-courge-and-puree-de-carotte",
+      "tags": [
+        "veggie",
+        "classic-plates",
+        "regional-specialty",
+        "pork-free",
+        "source-of-fibre",
+        "calorie-smart",
+        "healthy",
+        "fall-flavours"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1dd6b1eaecd2e30df83.json"
+    },
+    {
+      "position": 16,
+      "id": "6a5de1df788d6aebbf5cbf6d",
+      "name": "Cabillaud & purée de lentilles corail au paprika",
+      "slug": "cabillaud-and-puree-de-lentilles-corail-au-paprika",
+      "tags": [
+        "extra-vegetables",
+        "healthy",
+        "air-fryer",
+        "classic-plates",
+        "regional-specialty",
+        "pork-free",
+        "source-of-fibre"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1df788d6aebbf5cbf6d.json"
+    },
+    {
+      "position": 17,
+      "id": "6a5de1e275e3b6f4db5c45a9",
+      "name": "Wok de porc & broccolini sauce hoisin",
+      "slug": "wok-de-porc-and-broccolini-sauce-hoisin",
+      "tags": [
+        "worldwide",
+        "healthy",
+        "extra-vegetables",
+        "spicy",
+        "classic-plates",
+        "pan-asian-plates",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1e275e3b6f4db5c45a9.json"
+    },
+    {
+      "position": 18,
+      "id": "6a5de1e4788d6aebbf5cbf87",
+      "name": "Lahmacun : pizza turque au bœuf haché",
+      "slug": "lahmacun-pizza-turque-au-boeuf-hache",
+      "tags": [
+        "healthy",
+        "quick",
+        "easy-cleanup",
+        "worldwide",
+        "spicy",
+        "extra-vegetables",
+        "mediterranean",
+        "pork-free",
+        "soup-stew",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1e4788d6aebbf5cbf87.json"
+    },
+    {
+      "position": 19,
+      "id": "6a5de1e6788d6aebbf5cbf89",
+      "name": "Nasi Goreng : riz sauté indonésien au poulet",
+      "slug": "nasi-goreng-riz-saute-indonesien-au-poulet",
+      "tags": [
+        "egg-free",
+        "healthy",
+        "high-protein",
+        "quick",
+        "spicy",
+        "worldwide",
+        "classic-plates",
+        "pan-asian-plates",
+        "pork-free"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1e6788d6aebbf5cbf89.json"
+    },
+    {
+      "position": 20,
+      "id": "6a5de1e975e3b6f4db5c45b9",
+      "name": "Hot dog façon Currywurst & salade à la pomme",
+      "slug": "hot-dog-facon-currywurst-and-salade-a-la-pomme",
+      "tags": [
+        "spicy",
+        "super-quick",
+        "handhelds",
+        "classic-euro-dishes",
+        "world-flavors",
+        "new",
+        "cuisine-spotlight"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1e975e3b6f4db5c45b9.json"
+    },
+    {
+      "position": 21,
+      "id": "6a5de1e9788d6aebbf5cbf97",
+      "name": "Orzotto crémeux des bois & fromage frais",
+      "slug": "orzotto-cremeux-des-bois-and-fromage-frais",
+      "tags": [
+        "family-friendly",
+        "quick",
+        "veggie",
+        "pasta-noodles",
+        "mediterranean",
+        "pork-free",
+        "calorie-smart",
+        "healthy"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1e9788d6aebbf5cbf97.json"
+    },
+    {
+      "position": 22,
+      "id": "6a5de1ea788d6aebbf5cbf9f",
+      "name": "La Gourmande : chèvre chaud, pomme & lardons",
+      "slug": "la-gourmande-chevre-chaud-pomme-and-lardons",
+      "tags": [
+        "family-friendly",
+        "quick",
+        "build-your-own-feast",
+        "dinner-bowls",
+        "regional-specialty"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1ea788d6aebbf5cbf9f.json"
+    },
+    {
+      "position": 23,
+      "id": "6a5de1ed6b1eaecd2e30dfac",
+      "name": "Nuggets de poulet fusion & mayo-sriracha",
+      "slug": "nuggets-de-poulet-fusion-and-mayo-sriracha",
+      "tags": [
+        "spicy",
+        "worldwide",
+        "quick",
+        "classic-plates",
+        "pan-asian-plates",
+        "pork-free",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1ed6b1eaecd2e30dfac.json"
+    },
+    {
+      "position": 24,
+      "id": "6a5de1ef75e3b6f4db5c45c4",
+      "name": "Bowl de broccolinis braisés & couscous perlé",
+      "slug": "bowl-de-broccolinis-braises-and-couscous-perle",
+      "tags": [
+        "veggie",
+        "worldwide",
+        "dinner-bowls",
+        "world-flavors",
+        "pork-free"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1ef75e3b6f4db5c45c4.json"
+    },
+    {
+      "position": 25,
+      "id": "6a5de1f0788d6aebbf5cbfa7",
+      "name": "Velouté lentilles-coco & crevettes",
+      "slug": "veloute-lentilles-coco-and-crevettes",
+      "tags": [
+        "spicy",
+        "classic-plates",
+        "pan-asian-plates",
+        "pork-free",
+        "source-of-fibre"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1f0788d6aebbf5cbfa7.json"
+    },
+    {
+      "position": 26,
+      "id": "6a5de1f16b1eaecd2e30dfae",
+      "name": "Bun cha : boulettes de porc à la vietnamienne",
+      "slug": "bun-cha-boulettes-de-porc-a-la-vietnamienne",
+      "tags": [
+        "spicy",
+        "pasta-noodles",
+        "pan-asian-plates"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1f16b1eaecd2e30dfae.json"
+    },
+    {
+      "position": 27,
+      "id": "6a5de1f275e3b6f4db5c45cd",
+      "name": "Pomme de terre garnie au chorizo & cheddar",
+      "slug": "pomme-de-terre-garnie-au-chorizo-and-cheddar",
+      "tags": [
+        "family-friendly",
+        "classic-plates",
+        "world-flavors"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1f275e3b6f4db5c45cd.json"
+    },
+    {
+      "position": 28,
+      "id": "6a5de1f36b1eaecd2e30dfb4",
+      "name": "Curry thaï léger aux crevettes & coco",
+      "slug": "curry-thai-leger-aux-crevettes-and-coco",
+      "tags": [
+        "spicy",
+        "worldwide",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1f36b1eaecd2e30dfb4.json"
+    },
+    {
+      "position": 29,
+      "id": "6a5de1f6788d6aebbf5cbfb1",
+      "name": "Nouilles sautées curry-coco à la dinde",
+      "slug": "nouilles-sautees-curry-coco-a-la-dinde",
+      "tags": [
+        "easy-cleanup",
+        "family-friendly",
+        "one-pot",
+        "quick",
+        "spicy",
+        "worldwide",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1f6788d6aebbf5cbfb1.json"
+    },
+    {
+      "position": 30,
+      "id": "6a5de1f8788d6aebbf5cbfce",
+      "name": "Flash Burger poulet & spicy guacamole",
+      "slug": "flash-burger-poulet-and-spicy-guacamole",
+      "tags": [
+        "spicy",
+        "super-quick",
+        "handhelds",
+        "world-flavors",
+        "pork-free",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1f8788d6aebbf5cbfce.json"
+    },
+    {
+      "position": 31,
+      "id": "6a5de1fa6b1eaecd2e30dfc4",
+      "name": "Soupe de marrons & lardons fumés",
+      "slug": "soupe-de-marrons-and-lardons-fumes",
+      "tags": [
+        "classic",
+        "healthy",
+        "low-calorie",
+        "calorie-smart",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1fa6b1eaecd2e30dfc4.json"
+    },
+    {
+      "position": 32,
+      "id": "6a5de1fb6b1eaecd2e30dfcd",
+      "name": "Pavé de bœuf sauce churrasco & salade de maïs",
+      "slug": "pave-de-boeuf-sauce-churrasco-and-salade-de-mais",
+      "tags": [
+        "spicy",
+        "classic-plates",
+        "latin-american-faves",
+        "pork-free",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1fb6b1eaecd2e30dfcd.json"
+    },
+    {
+      "position": 33,
+      "id": "6a5de1fd6b1eaecd2e30dfd1",
+      "name": "Salade de pâtes & saumon fumé du comptoir",
+      "slug": "salade-de-pates-and-saumon-fume-du-comptoir",
+      "tags": [
+        "bistrot",
+        "family-friendly",
+        "quick",
+        "ineligible-for-recommendation",
+        "dinner-bowls",
+        "regional-specialty",
+        "pork-free",
+        "calorie-smart",
+        "healthy"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1fd6b1eaecd2e30dfd1.json"
+    },
+    {
+      "position": 34,
+      "id": "6a5de1ff788d6aebbf5cbfdd",
+      "name": "Filet mignon & linguine façon Romanoff",
+      "slug": "filet-mignon-and-linguine-facon-romanoff",
+      "tags": [
+        "family-friendly",
+        "ineligible-for-recommendation",
+        "pasta-noodles",
+        "mediterranean"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de1ff788d6aebbf5cbfdd.json"
+    },
+    {
+      "position": 35,
+      "id": "6a5de2026b1eaecd2e30dfdf",
+      "name": "Coquillettes aux oignons confits & chèvre",
+      "slug": "coquillettes-aux-oignons-confits-and-chevre",
+      "tags": [
+        "veggie",
+        "spicy",
+        "quick",
+        "pasta-noodles",
+        "world-flavors",
+        "pork-free",
+        "bestseller"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de2026b1eaecd2e30dfdf.json"
+    },
+    {
+      "position": 36,
+      "id": "6a5de2046b1eaecd2e30dfe4",
+      "name": "Pâtes montagnardes au cantal AOP & lardons",
+      "slug": "pates-montagnardes-au-cantal-aop-and-lardons",
+      "tags": [
+        "certified-regional-product",
+        "quick",
+        "spicy",
+        "pasta-noodles",
+        "regional-specialty",
+        "cuisine-spotlight"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de2046b1eaecd2e30dfe4.json"
+    },
+    {
+      "position": 37,
+      "id": "6a5de207788d6aebbf5cbff1",
+      "name": "Salade de grenailles au poulet doré & radis",
+      "slug": "salade-de-grenailles-au-poulet-dore-and-radis",
+      "tags": [
+        "family-friendly",
+        "quick",
+        "spicy",
+        "classic",
+        "calorie-smart",
+        "healthy",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de207788d6aebbf5cbff1.json"
+    },
+    {
+      "position": 38,
+      "id": "6a5de2086b1eaecd2e30dff9",
+      "name": "Chili con carne de Cyril Lignac",
+      "slug": "chili-con-carne-de-cyril-lignac",
+      "tags": [
+        "family-friendly",
+        "spicy",
+        "quick-prep",
+        "latin-american-faves",
+        "pork-free",
+        "curries",
+        "source-of-fibre",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de2086b1eaecd2e30dff9.json"
+    },
+    {
+      "position": 39,
+      "id": "6a5de2096b1eaecd2e30dffb",
+      "name": "Linguine bolognaise de légumes de Cyril Lignac",
+      "slug": "linguine-bolognaise-de-legumes-de-cyril-lignac",
+      "tags": [
+        "veggie",
+        "pasta-noodles",
+        "mediterranean",
+        "pork-free",
+        "bestseller"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de2096b1eaecd2e30dffb.json"
+    },
+    {
+      "position": 40,
+      "id": "6a5de20a75e3b6f4db5c45e5",
+      "name": "Velouté au potimarron de Cyril Lignac",
+      "slug": "veloute-au-potimarron-de-cyril-lignac",
+      "tags": [
+        "family-friendly",
+        "veggie",
+        "egg-free",
+        "classic-plates",
+        "regional-specialty",
+        "pork-free",
+        "bestseller",
+        "cuisine-spotlight"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de20a75e3b6f4db5c45e5.json"
+    },
+    {
+      "position": 41,
+      "id": "6a5de20c788d6aebbf5cbfff",
+      "name": "Rigatoni bacon, bleu & ciboulette",
+      "slug": "rigatoni-bacon-bleu-and-ciboulette",
+      "tags": [
+        "quick",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de20c788d6aebbf5cbfff.json"
+    },
+    {
+      "position": 42,
+      "id": "6a5de20e6b1eaecd2e30dffd",
+      "name": "Poulet grillé, chorizo & purée panais-carotte",
+      "slug": "poulet-grille-chorizo-and-puree-panais-carotte",
+      "tags": [
+        "healthy",
+        "high-protein",
+        "extra-vegetables",
+        "calorie-smart",
+        "carb-smart",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de20e6b1eaecd2e30dffd.json"
+    },
+    {
+      "position": 43,
+      "id": "6a5de211788d6aebbf5cc00f",
+      "name": "Filet de poisson & bouillon comme au Vietnam",
+      "slug": "filet-de-poisson-and-bouillon-comme-au-vietnam",
+      "tags": [
+        "quick",
+        "pescatarian",
+        "worldwide",
+        "dinner-bowls",
+        "pan-asian-plates",
+        "pork-free",
+        "spicy",
+        "calorie-smart",
+        "healthy",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": true,
+      "soldOut": false,
+      "file": "recipes/6a5de211788d6aebbf5cc00f.json"
+    },
+    {
+      "position": 44,
+      "id": "6a5de213788d6aebbf5cc011",
+      "name": "Porc pané au parmesan & purée de carotte",
+      "slug": "porc-pane-au-parmesan-and-puree-de-carotte",
+      "tags": [
+        "egg-free",
+        "bistrot",
+        "kids-fave",
+        "family-friendly",
+        "classic-plates",
+        "regional-specialty",
+        "source-of-fibre"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de213788d6aebbf5cc011.json"
+    },
+    {
+      "position": 45,
+      "id": "6a5de215788d6aebbf5cc023",
+      "name": "Bowl de poulet & sauce zhoug-coriandre épicée",
+      "slug": "bowl-de-poulet-and-sauce-zhoug-coriandre-epicee",
+      "tags": [
+        "spicy",
+        "healthy",
+        "high-protein",
+        "worldwide",
+        "dinner-bowls",
+        "mediterranean",
+        "pork-free",
+        "source-of-fibre",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de215788d6aebbf5cc023.json"
+    },
+    {
+      "position": 46,
+      "id": "6a5de216788d6aebbf5cc02c",
+      "name": "Pangasius en croûte de noisettes & champis",
+      "slug": "pangasius-en-croute-de-noisettes-and-champis",
+      "tags": [
+        "calorie-smart",
+        "extra-vegetables",
+        "healthy",
+        "high-protein",
+        "air-fryer",
+        "classic-plates",
+        "regional-specialty",
+        "pork-free",
+        "source-of-fibre",
+        "cuisine-spotlight"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de216788d6aebbf5cc02c.json"
+    },
+    {
+      "position": 47,
+      "id": "6a5de21975e3b6f4db5c460b",
+      "name": "Linguine all'arrabbiata aux crevettes",
+      "slug": "linguine-allarrabbiata-aux-crevettes",
+      "tags": [
+        "quick",
+        "spicy",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de21975e3b6f4db5c460b.json"
+    },
+    {
+      "position": 48,
+      "id": "6a5de21a788d6aebbf5cc036",
+      "name": "Poulet au pesto de champis comme au bistro",
+      "slug": "poulet-au-pesto-de-champis-comme-au-bistro",
+      "tags": [
+        "bistrot",
+        "quick",
+        "calorie-smart",
+        "regional-specialty"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de21a788d6aebbf5cc036.json"
+    },
+    {
+      "position": 49,
+      "id": "6a5de21c75e3b6f4db5c4612",
+      "name": "Dinde, pois chiches & potimarron façon tajine",
+      "slug": "dinde-pois-chiches-and-potimarron-facon-tajine",
+      "tags": [
+        "sheet-pan",
+        "healthy",
+        "worldwide",
+        "easy-cleanup",
+        "high-protein",
+        "extra-vegetables",
+        "classic-plates",
+        "mediterranean",
+        "pork-free",
+        "source-of-fibre",
+        "new",
+        "fall-flavours"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de21c75e3b6f4db5c4612.json"
+    },
+    {
+      "position": 50,
+      "id": "6a5de21e6b1eaecd2e30e035",
+      "name": "Udon Salade : tofu grillé, cacahuètes & sésame",
+      "slug": "udon-salade-tofu-grille-cacahuetes-and-sesame",
+      "tags": [
+        "spicy",
+        "veggie",
+        "coconut",
+        "pasta-noodles",
+        "pan-asian-plates",
+        "pork-free",
+        "bestseller"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de21e6b1eaecd2e30e035.json"
+    },
+    {
+      "position": 51,
+      "id": "6a5de22175e3b6f4db5c4615",
+      "name": "Porc & tagliatelle sauce cerfeuil express",
+      "slug": "porc-and-tagliatelle-sauce-cerfeuil-express",
+      "tags": [
+        "family-friendly",
+        "super-quick",
+        "pasta-noodles",
+        "regional-specialty"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22175e3b6f4db5c4615.json"
+    },
+    {
+      "position": 52,
+      "id": "6a5de2226b1eaecd2e30e047",
+      "name": "Cordon bleu maison au poulet, jambon & gouda",
+      "slug": "cordon-bleu-maison-au-poulet-jambon-and-gouda",
+      "tags": [
+        "egg-free",
+        "family-friendly",
+        "classic-plates",
+        "regional-specialty",
+        "cuisine-spotlight"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de2226b1eaecd2e30e047.json"
+    },
+    {
+      "position": 53,
+      "id": "6a5de22475e3b6f4db5c4623",
+      "name": "Gnocchi al funghi, mozza & pesto rosso",
+      "slug": "gnocchi-al-funghi-mozza-and-pesto-rosso",
+      "tags": [
+        "veggie",
+        "quick",
+        "quick-pasta",
+        "super-quick",
+        "pasta-noodles",
+        "mediterranean",
+        "pork-free",
+        "spicy",
+        "bestseller"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22475e3b6f4db5c4623.json"
+    },
+    {
+      "position": 54,
+      "id": "6a5de226788d6aebbf5cc05a",
+      "name": "Farfalle tricolores crémeuses, poulet & poireau",
+      "slug": "farfalle-tricolores-cremeuses-poulet-and-poireau",
+      "tags": [
+        "easy-cleanup",
+        "family-friendly",
+        "quick",
+        "spicy",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de226788d6aebbf5cc05a.json"
+    },
+    {
+      "position": 55,
+      "id": "6a5de22875e3b6f4db5c4638",
+      "name": "Boulettes de bœuf en sauce façon liégeoise",
+      "slug": "boulettes-de-boeuf-en-sauce-facon-liegeoise",
+      "tags": [
+        "family-friendly",
+        "bistrot",
+        "egg-free",
+        "regional-specialty",
+        "classic-euro-dishes",
+        "world-flavors",
+        "pork-free",
+        "curries",
+        "cuisine-spotlight"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22875e3b6f4db5c4638.json"
+    },
+    {
+      "position": 56,
+      "id": "6a5de22a6b1eaecd2e30e050",
+      "name": "Dinde sauce chipotle piquante & crispy potatoes",
+      "slug": "dinde-sauce-chipotle-piquante-and-crispy-potatoes",
+      "tags": [
+        "spicy",
+        "high-protein",
+        "healthy",
+        "calorie-smart",
+        "worldwide",
+        "air-fryer",
+        "world-flavors",
+        "pork-free",
+        "curries",
+        "bestseller"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22a6b1eaecd2e30e050.json"
+    },
+    {
+      "position": 57,
+      "id": "6a5de22b75e3b6f4db5c4641",
+      "name": "La Delhi : paneer & pois chiches rôtis",
+      "slug": "la-delhi-paneer-and-pois-chiches-rotis",
+      "tags": [
+        "healthy",
+        "veggie",
+        "extra-vegetables",
+        "high-protein",
+        "spicy",
+        "quick",
+        "dinner-bowls",
+        "pan-asian-plates",
+        "pork-free",
+        "source-of-fibre",
+        "new"
+      ],
+      "isVeggie": true,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22b75e3b6f4db5c4641.json"
+    },
+    {
+      "position": 58,
+      "id": "6a5de22d6b1eaecd2e30e059",
+      "name": "Curry vert thaï au poulet, coco & poireau",
+      "slug": "curry-vert-thai-au-poulet-coco-and-poireau",
+      "tags": [
+        "family-friendly",
+        "spicy",
+        "pan-asian-plates",
+        "pork-free",
+        "curries",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22d6b1eaecd2e30e059.json"
+    },
+    {
+      "position": 59,
+      "id": "6a5de22f6b1eaecd2e30e06b",
+      "name": "Pizza saumon fumé & stracciatella à la truffe",
+      "slug": "pizza-saumon-fume-and-stracciatella-a-la-truffe",
+      "tags": [
+        "premium-ingredient",
+        "mediterranean",
+        "pork-free",
+        "soup-stew",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22f6b1eaecd2e30e06b.json"
+    },
+    {
+      "position": 60,
+      "id": "6a5de22f788d6aebbf5cc06d",
+      "name": "Le Chèvre-Miel : bœuf & chutney d'oignons",
+      "slug": "le-chevre-miel-boeuf-and-chutney-doignons",
+      "tags": [
+        "street-food",
+        "spicy",
+        "handhelds",
+        "world-flavors",
+        "pork-free"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a5de22f788d6aebbf5cc06d.json"
+    },
+    {
+      "position": 61,
+      "id": "6a5de2326b1eaecd2e30e06d",
+      "name": "Saumon rôti & salsa kiwi-avocat-coriandre",
+      "slug": "saumon-roti-and-salsa-kiwi-avocat-coriandre",
+      "tags": [
+        "carb-smart",
+        "pescatarian",
+        "spicy",
+        "ineligible-for-recommendation",
+        "classic-plates",
+        "latin-american-faves",
+        "pork-free",
+        "fall-flavours"
+      ],
+      "isVeggie": false,
+      "isFish": true,
+      "soldOut": false,
+      "file": "recipes/6a5de2326b1eaecd2e30e06d.json"
+    },
+    {
+      "position": 62,
+      "id": "6a6319a498739a998ee98825",
+      "name": "Bao au poulet frit & spicy mayo-chipotle",
+      "slug": "bao-au-poulet-frit-and-spicy-mayo-chipotle",
+      "tags": [
+        "spicy",
+        "premium-ingredient",
+        "egg-free",
+        "pasta-noodles",
+        "pan-asian-plates",
+        "pork-free",
+        "new"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a6319a498739a998ee98825.json"
+    },
+    {
+      "position": 63,
+      "id": "6a8463cf6a08324360c8f86f",
+      "name": "Poulet-frites & salade éclatante de betterave",
+      "slug": "poulet-frites-and-salade-eclatante-de-betterave",
+      "tags": [
+        "healthy",
+        "high-protein",
+        "air-fryer",
+        "classic-plates",
+        "regional-specialty",
+        "pork-free"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a8463cf6a08324360c8f86f.json"
+    },
+    {
+      "position": 64,
+      "id": "6a8463dd6a08324360c8f881",
+      "name": "Tarte fine endives, pomme & lardons",
+      "slug": "tarte-fine-endives-pomme-and-lardons",
+      "tags": [
+        "regional-specialty",
+        "soup-stew"
+      ],
+      "isVeggie": false,
+      "isFish": false,
+      "soldOut": false,
+      "file": "recipes/6a8463dd6a08324360c8f881.json"
+    }
+  ]
+}

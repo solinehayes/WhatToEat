@@ -1,0 +1,161 @@
+{
+  "id": "6a5de2226b1eaecd2e30e047",
+  "uuid": "3c8ff6b9-fead-41cf-93fc-1dd2070f147f",
+  "uniqueRecipeCode": "RFR29804544-10",
+  "name": "Cordon bleu maison au poulet, jambon & gouda",
+  "headline": "avec une purée au thym",
+  "description": "Découvrez le plaisir du jambon de porc issu de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour notre jambon bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/cordon-bleu-maison-au-poulet-jambon-and-gouda-6a5de2226b1eaecd2e30e047",
+  "slug": "cordon-bleu-maison-au-poulet-jambon-and-gouda",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Plat à four",
+    "Poêle",
+    "Éplucheur",
+    "Passoire",
+    "Saladier",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). Portez une grande casserole d’eau à ébullition.\nCoupez le poulet en deux dans l’épaisseur sans les séparer totalement. Couvrez-les d’un film étirable et affinez-les en les « frappant » avec un rouleau ou la paume de votre main.\nDéposez ½ tranche de jambon sur chaque filet. Ajoutez le gouda par-dessus. Repliez le cordon bleu en joignant bien les bords."
+    },
+    {
+      "index": 2,
+      "text": "Graissez un plat à four avec de l’huile d’olive.\nBattez l'œuf dans une assiette. Déposez la chapelure panko dans une seconde assiette, salez et poivrez. Disposez la farine dans une troisième assiette et ajoutez le filet. Recouvrez-le de farine sur tous les côtés. Trempez-le dans l'œuf battu, puis dans la chapelure.\nDans une poêle, faites fondre ½ cs de beurre par personne et faites-y revenir les cordons bleus 2 min de chaque côté à feu moyen-vif.\nDéposez-les délicatement dans le plat et enfournez 15-17 min, ou jusqu'à ce qu'ils soient cuits à cœur."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, épluchez les pommes de terre et coupez-les en quartiers.\nFaites-les cuire à couvert dans la casserole avec l’eau bouillante 12-15 min.\nRéservez un peu d’eau de cuisson, puis égouttez-les et réservez-les sans couvercle."
+    },
+    {
+      "index": 4,
+      "text": "Coupez la salade en grosses lanières.\nDans un saladier, mélangez un filet d’huile d’olive et de vinaigre balsamique pour faire une vinaigrette. Salez et poivrez. \nJuste avant de servir, ajoutez la salade et mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 5,
+      "text": "Écrasez les pommes de terre avec un presse-purée.\nAjoutez ½ cs de beurre par personne (voir L'ASTUCE) et un peu d’eau de cuisson pour l’onctuosité.\nSaupoudrez ¼ sachet de thym séché par personne. Salez, poivrez et mélangez. \n\nL'ASTUCE DU CHEF : Vous pouvez ajouter plus de beurre pour rendre la purée encore plus onctueuse."
+    },
+    {
+      "index": 6,
+      "text": "Disposez la purée et la salade dans les assiettes.\nServez le cordon bleu maison à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:54+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T08:22:57+00:00",
+  "archivedAt": "2026-10-03T10:22:24.280Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2226b1eaecd2e30e047?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R207_W05_FR_RFR29804544-6_Main_16_high-07a41b21.jpg"
+}

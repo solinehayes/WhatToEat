@@ -1,0 +1,153 @@
+{
+  "id": "6a352fef66e2e6a02a0d2ea2",
+  "uuid": "728bc588-7e10-4424-a19a-1b07c19e4566",
+  "uniqueRecipeCode": "RFR45069-11",
+  "name": "Choux de Bruxelles, lardons rôtis & sarasson",
+  "headline": "garnis de parmesan AOP & patate douce",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène.",
+  "url": "https://www.hellofresh.fr/recipes/choux-de-bruxelles-lardons-rotis-and-sarasson-6a352fef66e2e6a02a0d2ea2",
+  "slug": "choux-de-bruxelles-lardons-rotis-and-sarasson",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "calorie-smart",
+    "easy-cleanup",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 330,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "675727af8e49d3d7ba0b3392",
+      "name": "Sarasson aux herbes",
+      "type": "herbed-cottage-cheese",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nPortez une casserole d'eau salée à ébullition pour les légumes.\nCoupez les choux de Bruxelles en quartiers. \nÉpluchez et coupez la patate douce en dés de 1 cm. \nCoupez les grosses grenailles en deux et laissez les autres entières."
+    },
+    {
+      "index": 2,
+      "text": "Faire cuire les choux de Bruxelles, les grenailles et la patate douce dans l'eau bouillante 4-6 min, ou jusqu'à ce qu'ils soient al dente (ils ne doivent pas être complètement cuits à ce stade). \nÉgouttez-les et réservez-les."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l'oignon en 8 quartiers. \nDisposez les légumes précuits, l'oignon et la gousse d'ail entière sur une plaque recouverte de papier sulfurisé. \nAjoutez un mince filet d'huile d'olive, ¼ sachet de thym séché par personne, du sel et du poivre. Enfournez 10-15 min, dans la partie haute du four."
+    },
+    {
+      "index": 4,
+      "text": "Au bout des 10-15 min de cuisson des légumes, ajoutez les lardons sur la plaque. \nProlongez la cuisson de 7-10 min, ou jusqu'à ce que l'ensemble soit bien grillé."
+    },
+    {
+      "index": 5,
+      "text": "Taillez des copeaux de parmesan avec un éplucheur. \nEffeuillez et ciselez le persil.\nÉtalez le sarasson dans des assiettes creuses."
+    },
+    {
+      "index": 6,
+      "text": "Disposez les légumes et les lardons grillés sur le sarasson.\nRépartissez les copeaux de parmesan et le persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:38:05+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:45:00+00:00",
+  "archivedAt": "2026-09-22T18:27:50.994Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fef66e2e6a02a0d2ea2?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R219_W47_FR_RFR45069-3_Main_high-320f83ca.jpg"
+}

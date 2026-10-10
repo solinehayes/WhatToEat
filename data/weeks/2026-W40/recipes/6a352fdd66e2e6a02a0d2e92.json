@@ -1,0 +1,169 @@
+{
+  "id": "6a352fdd66e2e6a02a0d2e92",
+  "uuid": "4effa418-f81c-431f-8897-936a96ff1b4e",
+  "uniqueRecipeCode": "RFR52092-12",
+  "name": "Velouté de lentilles au cumin & paprika fumé",
+  "headline": "avec des croûtons & des oignons caramélisés",
+  "description": "Ingrédient à la une dans votre Box ! Les petits pains complets de Maison Salesse sont réalisés avec de la farine de blé complète. Composés à 100% de matières premières origine France, ces petits pain complets allient qualité et plaisir.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-lentilles-au-cumin-and-paprika-fume-6a352fdd66e2e6a02a0d2e92",
+  "slug": "veloute-de-lentilles-au-cumin-and-paprika-fume",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "calorie-smart",
+    "healthy",
+    "veggie",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle avec couvercle",
+    "Bol",
+    "Poêle",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa0f4cbab95f37e5f0bee09",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbfdf6297bb5beef124",
+      "name": "Petit pain complet",
+      "type": "wholemeal-bread-roll",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec, par personne : 200 ml de l'eau chaude et ¼ cube de bouillon.\nCiselez l’ail et coupez les oignons en fines demi-lunes.\nÉpluchez et coupez la carotte en petits dés."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une casserole à feu vif. Ajoutez ¼ de l'oignon, la carotte et la moitié de l'ail avec, par personne : ¼ sachet de paprika fumé et 1 cc de cumin. Faites revenir 1 min.\nBaissez le feu sur moyen-vif, puis ajoutez les lentilles. Faites revenir quelques secondes. Versez le bouillon et la chair de tomates. Salez, poivrez et mélangez.\nLaissez mijoter 10-15 min à couvert, ou jusqu’à ce que les lentilles soient cuites. Remuez régulièrement pour qu’elles n’accrochent pas."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un petit filet d'huile d'olive dans une poêle à feu moyen. Faites-y revenir le reste des oignons 3-4 min.\nBaissez le feu à doux et ajoutez, par personne : ½ cc de cumin et 30 ml d'eau. Salez et laissez confire à couvert 8-10 min, ou jusqu'à ce que les oignons soient caramélisés."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, déchirez ou coupez le pain en petits dés et mélangez-les dans un bol avec le reste de l'ail, un petit filet d'huile d’olive, du sel et du poivre. \nFaites chauffer une petite poêle à feu moyen-vif et faites-y dorer les croûtons 6-8 min, ou jusqu’à ce qu’ils soient croustillants. \nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 5,
+      "text": "Mixez grossièrement les légumes au mixeur plongeant (il peut rester des petits morceaux).\nAjoutez ⅔ de la quantité indiquée de crème et mélangez. Rectifiez l'assaisonnement si nécessaire.\nCette soupe se déguste épaisse, néanmoins, vous pouvez verser un trait d'eau pour l'allonger si vous le souhaitez. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Versez la soupe dans des bols ou des assiettes creuses. Répartissez un filet de crème restant par-dessus.\nSaupoudrez les croutons de pain, les oignons caramélisés et le reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:37:37+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T09:42:49+00:00",
+  "archivedAt": "2026-09-22T18:27:50.831Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fdd66e2e6a02a0d2e92?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R219_W11_FR_RFR52092-5_Main_high-9779d004.jpg"
+}

@@ -1,0 +1,190 @@
+{
+  "id": "6a352fe027757fc0a2600ac3",
+  "uuid": "40842e16-bd20-4bed-856d-871314c6b914",
+  "uniqueRecipeCode": "RFR57451-7",
+  "name": "Udon Salade : tofu grillé, cacahuètes & sésame",
+  "headline": "avec des crudités & une sauce chili sucrée",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/udon-salade-tofu-grille-cacahuetes-and-sesame-6a352fe027757fc0a2600ac3",
+  "slug": "udon-salade-tofu-grille-cacahuetes-and-sesame",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "coconut",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "peanuts",
+    "sesame",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-hazelnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Wok ou sauteuse avec couvercle",
+    "Râpe",
+    "Bol",
+    "Wok ou sauteuse",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 440,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c008b0da19477798647b",
+      "name": "Sauce au chili sucrée et épicée",
+      "type": "sweet-and-spicy-chili-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9ff0b950d85bbd02ecfcce",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites tremper les nouilles dans un bol d'eau froide 1 min pour les délier, puis égouttez-les.\nPortez une casserole d'eau salée à ébullition. Faites-y cuire les nouilles 3-4 min. Égouttez-les et faites-les refroidir sous l'eau froide. Réservez-les sans couvercle."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez, puis coupez la carotte et le concombre en deux dans l'épaisseur, puis en deux dans la longueur. Taillez de fins bâtonnets pour obtenir une découpe en julienne.\nRâpez l'ail. \nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 3,
+      "text": "Égouttez le tofu, disposez-le entre quelques feuilles d'essuie-tout et posez une sauteuse (ou un objet lourd) par-dessus.\nAppuyez un peu sur le fond de la sauteuse avec vos mains pour presser le tofu et lui retirer une partie de son eau. Laissez la sauteuse sur le tofu jusqu'à son utilisation."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le beurre de cacahuète, l'ail, le gingembre et, par personne : ½ sachet d'huile de sésame, ½ sachet de sauce au chili, ½ cc de sauce soja, ½ cs de vinaigre balsamique noir et ½ cs de sucre.\nSalez et poivrez. \nCoupez le tofu en dés de 1 cm.\nDisposez ½ cc de sauce soja par personne sur une assiette. Disposez la farine sur une deuxième assiette."
+    },
+    {
+      "index": 5,
+      "text": "Passez le tofu dans la sauce soja, puis dans la farine. Mélangez bien pour qu'il en soit uniformément recouvert et tapotez-le pour retirer l'excédent de farine.\nFaites chauffer un généreux filet d’huile de tournesol dans une poêle à feu vif. Faites-y revenir le tofu 5-7 min, ou jusqu'à ce qu'il soit doré et croustillant à l'extérieur. Salez et poivrez-le dès la cuisson finie.\n\nL'ASTUCE DU CHEF : Vous avez de la fécule de maïs sous la main ? Remplacez la farine par celle-ci pour un tofu encore plus croustillant !"
+    },
+    {
+      "index": 6,
+      "text": "Concassez les cacahuètes avec un couteau.\nMélangez les légumes, la sauce et les nouilles. \nServez les nouilles aux légumes dans des assiettes creuses.\nDéposez les dés de tofu frits et parsemez le tout de cacahuètes concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:37:46+00:00",
+  "hellofreshUpdatedAt": "2026-09-12T14:20:49+00:00",
+  "archivedAt": "2026-09-22T18:27:50.920Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fe027757fc0a2600ac3?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R211_W29_FR_RFR57451-2main_high-ecb9d3f2.jpg"
+}

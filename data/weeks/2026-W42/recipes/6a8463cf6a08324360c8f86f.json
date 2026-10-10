@@ -1,0 +1,180 @@
+{
+  "id": "6a8463cf6a08324360c8f86f",
+  "uuid": "a761d3d8-9e78-490a-9ae8-2d0cd1920841",
+  "uniqueRecipeCode": "RFR21895-20",
+  "name": "Poulet-frites & salade éclatante de betterave",
+  "headline": "avec des noix, du thym & une sauce à l'aneth",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-frites-and-salade-eclatante-de-betterave-6a8463cf6a08324360c8f86f",
+  "slug": "poulet-frites-and-salade-eclatante-de-betterave",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "high-protein",
+    "air-fryer",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "walnuts",
+    "nuts",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Petit bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez ou épluchez les pommes de terre, puis coupez-les en frites de 1 cm d’épaisseur et épongez-les avec de l’essuie-tout. \n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les frites sur une plaque recouverte de papier sulfurisé, arrosez-les avec un petit filet d’huile d’olive, puis salez et poivrez. \nEnfournez-les 30-35 min, ou jusqu’à ce qu’elles soient croustillantes et dorées.\nRemuez-les à mi-cuisson. \n\nMAKE IT AIRFRYER : Placez les frites dans le panier. Faites cuire 18-22 min à 180°C, en secouant le panier toutes les 5-6 min pour une cuisson uniforme et des frites bien dorées."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la betterave en dés de 1 cm. Effeuillez et ciselez l'aneth. Coupez la salade en fines lanières. Ciselez finement l'échalote. \nFaites une vinaigrette en mélangeant 1 cc de moutarde par personne avec un petit filet d'huile d'olive et de vinaigre balsamique dans un saladier. \nAjoutez la moitié de l'aneth, l'échalote (selon le goût), 100 g de betterave par personne et les noix au saladier. Salez et poivrez, puis mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez le reste de l'aneth avec le yaourt et ½ cc de moutarde par personne.\nSalez et poivrez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 5,
+      "text": "Assaisonnez les filets de poulet des deux côtés avec ¼ sachet de thym séché par personne, du sel et du poivre. Massez-les pour bien les imprégner.\nLorsqu'il reste 10 min de cuisson aux frites, faites chauffer un petit filet d’huile d’olive et une noisette de beurre dans une poêle à feu moyen-vif. Faites-y revenir le poulet 2-3 min de chaque côté en l'arrosant de beurre fondu. \nBaissez à feu moyen et faites cuire 3-5 min de plus, ou jusqu’à ce que sa chair soit cuite, blanche et opaque à cœur. Réservez-le hors de la poêle."
+    },
+    {
+      "index": 6,
+      "text": "Au moment de servir, ajoutez la salade dans le saladier contenant la betterave et mélangez.\nDécoupez le poulet en tranches si vous le souhaitez et servez-le dans les assiettes, accompagné de la salade de betterave et la sauce au yaourt.\nRépartissez les frites à côté. Dégustez aussitôt."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-18T13:53:20+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T07:59:50+00:00",
+  "archivedAt": "2026-10-03T10:22:24.523Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a8463cf6a08324360c8f86f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R235_W05_FR_RFR21895-11_Main_edit__high-eccc08a5.jpg"
+}

@@ -1,0 +1,197 @@
+{
+  "id": "6a5de22875e3b6f4db5c4638",
+  "uuid": "ed6a9fb5-285b-4e40-9994-a80891816661",
+  "uniqueRecipeCode": "RFR47871-5",
+  "name": "Boulettes de bœuf en sauce façon liégeoise",
+  "headline": "avec des grenailles au romarin",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/boulettes-de-boeuf-en-sauce-facon-liegeoise-6a5de22875e3b6f4db5c4638",
+  "slug": "boulettes-de-boeuf-en-sauce-facon-liegeoise",
+  "cuisines": [
+    "Belgisk"
+  ],
+  "tags": [
+    "family-friendly",
+    "bistrot",
+    "egg-free",
+    "regional-specialty",
+    "classic-euro-dishes",
+    "world-flavors",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse avec couvercle",
+    "Spatule",
+    "Râpe"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf29b9d07cd5d38d799d",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf22b0da194777986164",
+      "name": "Chutney piquant aux oignons",
+      "type": "spicy-onion-chutney",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l'ail, l'oignon et le persil. \nÉpluchez les carottes et coupez-les en fines demi-lunes.\nCoupez les grenailles en deux, voire en quatre pour les plus grosses."
+    },
+    {
+      "index": 2,
+      "text": "Placez les grenailles sur une plaque recouverte de papier sulfurisé. Arrosez-les d’un filet d'huile d’olive et ajoutez ¼ sachet de romarin séché par personne (selon votre goût). \nSalez, poivrez et mélangez bien. Enfournez-les 25-30 min. Remuez à mi-cuisson.\nPendant ce temps, dans un grand bol, mélangez le haché au bœuf, la quantité d'œufs indiquée, la moitié du persil, ⅓ de l'oignon et 4 cs de chapelure panko par personne, salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Façonnez la viande en petites boulettes de taille égale en les pressant bien avec vos mains pour qu'elles se tiennent (comptez environ 4-5 boulettes par personne).\nFaites chauffer un filet d’huile dans une sauteuse à feu moyen-vif. Faites-y cuire les boulettes 4-5 min à couvert, sans les toucher, avant de les retourner.\nRetournez-les et prolongez la cuisson de 3-5 min, ou jusqu'à ce que les boulettes soient bien colorées et qu'elles soient cuites à cœur. Réservez dans une assiette et conservez la sauteuse pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Dans la même sauteuse, ajoutez un filet d'huile d'olive si nécessaire, puis faites revenir l'ail, le reste de l'oignon et la carotte 5-6 min, ou jusqu'à ce que l'oignon soit translucide.\nAjoutez ½ cs de farine par personne. Laissez très légèrement accrocher. \nVersez le bouillon et décollez les sucs du fond de la sauteuse avec votre spatule.\nRâpez un peu de muscade (selon le goût). Ajustez l'assaisonnement si besoin."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez le chutney d'oignon (ça pique ! Dosez-le selon votre goût), et par personne : 1 cc de moutarde, 1 cc de cassonade, et ½ cs de vinaigre de vin rouge (ou vinaigre de cidre). Poivrez généreusement.\nBaissez le feu et laissez mijoter 8-10 min à feu doux, ou jusqu'à ce que les carottes soient tendres.\nIncorporez les boulettes à la sauce en fin de cuisson."
+    },
+    {
+      "index": 6,
+      "text": "Une fois bien dorées, sortez les grenailles du four. \nServez les boulettes en sauce dans les assiettes. Ajoutez les grenailles rôties sur le côté. Parsemez du reste de persil et dégustez sans attendre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:02+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T08:24:58+00:00",
+  "archivedAt": "2026-10-03T10:22:24.361Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de22875e3b6f4db5c4638?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R208_W51_FR_RFR47871-3_Main_5_high-94f282e1.jpg"
+}

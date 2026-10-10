@@ -1,0 +1,174 @@
+{
+  "id": "6a35300427757fc0a2600b07",
+  "uuid": "8dbfe972-c0bc-41a7-9497-6a48d6df4e0d",
+  "uniqueRecipeCode": "QFR29803866-45",
+  "name": "Chaussons jambon façon panzerotti",
+  "headline": "garnis de tomate, mozza & épices",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/chaussons-jambon-facon-panzerotti-6a35300427757fc0a2600b07",
+  "slug": "chaussons-jambon-facon-panzerotti",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "mediterranean",
+    "soup-stew",
+    "back-to-school"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc8683721c9a32b0762",
+      "name": "Pâte à tarte",
+      "type": "shortcrust-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 250°C (230°C chaleur tournante). Conservez la pâte à tarte au réfrigérateur jusqu'à utilisation.\nCiselez l’ail. Coupez chaque tranche de jambon en deux."
+    },
+    {
+      "index": 2,
+      "text": "Dans un bol, mélangez l’ail, la crème de basilic et, par personne : ¼ paquet de chair de tomates, ¼ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) et ½ cc de cassonade.\nSalez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Sur une plaque recouverte de papier sulfurisé, étalez la pâte et coupez-la en quatre parts (vous utiliserez ½ pâte par personne).\nVeillez à laisser un rebord de ½-1 cm puis, saupoudrez le fromage râpé sur chaque morceau de pâte, disposez ½ tranche de jambon, un peu de sauce tomate-basilic et un peu de mozzarella râpée par-dessus. Salez et poivrez (voir L'ASTUCE).\nRepliez la pâte de manière à former un chausson triangulaire. Scellez-les avec une fourchette pour contenir la garniture.\n\nL'ASTUCE DU CHEF : Attention à ne pas trop garnir vos chaussons sinon vous aurez du mal à les fermer !"
+    },
+    {
+      "index": 4,
+      "text": "Badigeonnez les panzerotti d’huile d’olive.\nEnfournez-les 12-15 min, ou jusqu’à ce qu’ils soient dorés.\n\nL'ASTUCE DU CHEF : Si vous souhaitez cuire les panzerotti comme en Italie, faites chauffer environ 2 mm d'huile de tournesol dans une grande poêle à feu vif et faites-y revenir les chaussons 3-4 min de chaque côté, ou jusqu'à ce qu'ils soient dorés."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites une vinaigrette en mélangeant la moutarde avec un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nJuste avant de servir, ajoutez la salade et la carotte râpée au saladier, puis mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez deux panzerotti par personne dans les assiettes.\nPrésentez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:38:33+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.079Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35300427757fc0a2600b07?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R207_W21_FR_QFR29803866-32_Main_add_grated_carrot_edit_high-cbde6e60.jpg"
+}

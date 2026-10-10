@@ -1,0 +1,170 @@
+{
+  "id": "6a5de18e788d6aebbf5cbeb7",
+  "uuid": "f4f40394-2d9e-4898-94f7-b5fa2c824e1d",
+  "uniqueRecipeCode": "RFR20162036-21",
+  "name": "La Nordique : lentilles vertes & thon",
+  "headline": "garnie de graines de courge & fromage frais",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/la-nordique-lentilles-vertes-and-thon-6a5de18e788d6aebbf5cbeb7",
+  "slug": "la-nordique-lentilles-vertes-and-thon",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "egg-free",
+    "healthy",
+    "high-protein",
+    "ineligible-for-recommendation",
+    "dinner-bowls",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Casserole",
+    "Écumoire",
+    "Éplucheur",
+    "Passoire",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. \nÉpluchez et coupez la carotte en petits dés.\nFaites cuire 50 g de lentilles par personne et les œufs dans la casserole 6 min. Ôtez les œufs de la casserole avec un écumoire et plongez-les directement dans un bol d’eau froide."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez les dés de carottes à la casserole avec les lentilles et faites cuire l'ensemble 12-18 min de plus, ou jusqu’à ce que les lentilles soient légèrement al dente et la carotte cuite.\nÉgouttez-les, rincez-les à l’eau froide puis égouttez-les bien de nouveau. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Si vous avez du temps, préparez cette salade un peu à l'avance et réservez-la au frais. Elle est délicieuse, bien fraîche, notamment en été."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer une petite poêle à feu moyen-vif et faites-y griller les graines de courge à sec jusqu'à ce qu'elles commencent à sauter.\nRéservez-les hors de la poêle.\n\nLE SAVIEZ-VOUS ? Torréfier un aliment en le chauffant permet de lui retirer son humidité et ainsi de concentrer sa saveur."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les tomates séchées en morceaux.\nÉgouttez et émiettez le thon.\nCiselez finement la ciboulette\nÉmiettez le fromage à la grecque.\nUne fois les œufs refroidis, écalez-les délicatement."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant la moutarde avec le vinaigre balsamique et l’huile d'olive dans un saladier.\nAjoutez les lentilles, la ciboulette, les tomates séchées, la salade ainsi que les ⅔ de thon et de graines de courge. Salez, poivrez et mélangez délicatement.\n\nL'ASTUCE DU CHEF : Ajoutez un filet d'huile d'olive supplémentaire si besoin, mais la recette sera plus calorique."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade de lentilles dans des bols ou des assiettes creuses.\nGarnissez avec le reste de thon, des graines de courge et saupoudrez de fromage à la grecque. \nPlacez une moitié d'œuf mollet par personne au-dessus. Rectifiez l'assaisonnement selon le goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:51:27+00:00",
+  "hellofreshUpdatedAt": "2026-09-25T14:37:16+00:00",
+  "archivedAt": "2026-09-27T16:26:08.231Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de18e788d6aebbf5cbeb7?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R226_W11_FR_RFR20162036-7_edit_egg_Main_3_swap_tuna_edit_high-5119a5ed.jpg"
+}

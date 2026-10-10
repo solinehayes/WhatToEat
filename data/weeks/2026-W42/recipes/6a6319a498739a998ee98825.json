@@ -1,0 +1,210 @@
+{
+  "id": "6a6319a498739a998ee98825",
+  "uuid": "81deb027-6abb-4358-9f19-5878680e014e",
+  "uniqueRecipeCode": "PFR57336-5",
+  "name": "Bao au poulet frit & spicy mayo-chipotle",
+  "headline": "avec des frites au sésame & un coleslaw",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bao-au-poulet-frit-and-spicy-mayo-chipotle-6a6319a498739a998ee98825",
+  "slug": "bao-au-poulet-frit-and-spicy-mayo-chipotle",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "spicy",
+    "premium-ingredient",
+    "egg-free",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "sesame",
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Éplucheur",
+    "Saladier",
+    "Shallow Dish",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66b212bfa1293bffe8e015e9",
+      "name": "Sauce chipotle au piment",
+      "type": "chipotle-paste",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c7d9c6d10cd16eab6d4",
+      "name": "Pain bao",
+      "type": "bao-bun",
+      "amount": 6,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nLavez ou épluchez les pommes de terre, puis coupez-les en frites de 1 cm.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive. Salez et poivrez. Enfournez-les 30-40 min, jusqu'à ce qu'elles soient dorées, ou utilisez une friteuse si vous en avez une !"
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et taillez la carotte en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux. Mélangez-la dans un saladier avec de l'huile de sésame, du sel et du poivre. \nCoupez l'oignon en très fines demi-lunes et mettez-les dans un bol.\nAjoutez une pincée de sel et de sucre, puis 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Mélangez bien et laissez reposer. Remuez de temps à autre."
+    },
+    {
+      "index": 3,
+      "text": "Coupez chaque filet de poulet en 3 aiguillettes. Dans une assiette creuse, mélangez la farine avec du sel. Dans une deuxième, battez l’œuf. Dans une troisième, mélangez la chapelure panko avec une pincée de sel et de poivre.\nPassez successivement les morceaux de poulet dans la farine, l’œuf puis la chapelure, en les enrobant entièrement.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale et liée à son emballage. Laissez-le s’aérer quelques instants."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un généreux filet d'huile de tournesol et une noisette de beurre dans une grande poêle.\nFaites-y cuire les aiguillettes de poulet 3-4 min de chaque côté, ou jusqu'à ce qu'elles soient dorées et cuites à cœur.\nRéservez-les sur une assiette recouverte d'essuie-tout."
+    },
+    {
+      "index": 5,
+      "text": "Dans un bol, mélangez la mayonnaise avec ⅓ sachet de sauce chipotle par personne (ça pique ! Dosez-la selon votre goût). Effeuillez et ciselez la coriandre.\nPercez le sachet des pains bao et faites-les réchauffer au micro-ondes 30-45 secondes.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, sortez les pains bao de leur sachet, badigeonnez-les d'eau et enveloppez-les un par un dans du papier sulfurisé. Enfournez 4-5 min à 160°C (140°C chaleur tournante). Vous pouvez les huiler légèrement."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la sauce mayo-chipotle sur les pains bao (comptez-en 3 par personne).\nAjoutez-y un peu de carotte, un morceau de poulet frit, quelques pickles d'oignon ainsi qu'un peu de coriandre.\nDéposez les gua bao dans les assiettes et servez avec les frites, le reste de carotte, et parsemez de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-24T07:52:05+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T08:12:48+00:00",
+  "archivedAt": "2026-10-03T10:22:24.516Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a6319a498739a998ee98825?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R292_W30_FR_PFR57336-2main_high-cf8226e1.jpg"
+}

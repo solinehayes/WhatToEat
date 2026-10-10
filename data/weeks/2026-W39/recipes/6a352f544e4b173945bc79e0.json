@@ -1,0 +1,144 @@
+{
+  "id": "6a352f544e4b173945bc79e0",
+  "uuid": "af38fb10-4f70-486a-9dd1-24938b817b33",
+  "uniqueRecipeCode": "RFR57373-7",
+  "name": "Spaghetti au haddock fumé & crème de courgette",
+  "headline": "avec des épices à l'italienne & du citron",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/spaghetti-au-haddock-fume-and-creme-de-courgette-6a352f544e4b173945bc79e0",
+  "slug": "spaghetti-au-haddock-fume-and-creme-de-courgette",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "pescatarian",
+    "spicy",
+    "quick",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "fish",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Râpe",
+    "Poêle",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "674663f0fb7a3ff84744c54e",
+      "name": "Spaghetti",
+      "type": "spaghetti",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69ab39f4540e60f740cd396a",
+      "name": "Filet de haddock fumé avec peau",
+      "type": "skin-on-smoked-haddock",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nFaites cuire les spaghetti 10-12 min dans la casserole.\nÉgouttez les pâtes et réservez-les à couvert.\nPendant ce temps, coupez la courgette en fines demi-lunes. Ciselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y revenir les courgettes avec l'ail, l'oignon, ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût), du sel et du poivre 5-6 min, ou jusqu'à ce que la courgette soit fondante et dorée. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Versez les ¾ du contenu de la poêle dans un récipient à bords hauts, avec la crème, une pincée de zeste de citron (selon votre goût), ½ cc de vinaigre balsamique blanc (ou de riz) par personne, et quelques gouttes de jus de citron.\nMixez avec un mixeur plongeant ou jusqu'à obtenir une sauce homogène et lisse. \nVersez la sauce sur les pâtes et mélangez pour les enrober. \nRetirez la peau du haddock fumé. Coupez-le en fines lanières. Gardez quelques tranches pour le dressage.\nAjoutez-les aux pâtes."
+    },
+    {
+      "index": 4,
+      "text": "Servez les spaghetti à la crème de courgette dans des assiettes. \nRépartissez les courgettes grillées restantes et les lanières de haddock fumé.\nPressez un peu de jus de citron selon le goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:34:09+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:48:03+00:00",
+  "archivedAt": "2026-09-15T18:09:50.480Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f544e4b173945bc79e0?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R234_W32_FR_RFR57373-3main_TD__Main_swap_haddock_edit_high-a5dad8ca.jpg"
+}

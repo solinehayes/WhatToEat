@@ -1,0 +1,171 @@
+{
+  "id": "6a35307666e2e6a02a0d2fb1",
+  "uuid": "9be49597-f296-48fb-b128-c59683defee2",
+  "uniqueRecipeCode": "RFR29804027-49",
+  "name": "Wok au poulet coco épicé façon bicol",
+  "headline": "avec des nouilles, du piment & du curry",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/wok-au-poulet-coco-epice-facon-bicol-6a35307666e2e6a02a0d2fb1",
+  "slug": "wok-au-poulet-coco-epice-facon-bicol",
+  "cuisines": [
+    "Filipino"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "fish",
+    "mustard",
+    "celery",
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Wok ou sauteuse",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRâpez finement l'ail (ou ciselez-le). Râpez le gingembre, avec la peau si vous le souhaitez, puis épépinez et coupez le piment en fines demi-lunes (ça pique ! Dosez-les selon votre goût). Ciselez finement l'oignon.\nRecoupez le poulet en plus petits dés si nécessaire.\nFaites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir l’ail, l'oignon et le gingembre 1-2 min."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau à ébullition pour les nouilles.\nAjoutez le poulet au wok et faites-le revenir 2-3 min à feu vif, ou jusqu’à ce qu’il soit légèrement doré.\nDéglacez avec 10 ml de sauce poisson par personne. Saupoudrez ¼ sachet de curry par personne (ça pique ! Dosez-le selon votre goût). Faites cuire 1 min.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nVersez le lait de coco, le piment et 2 cs d’eau par personne. Poivrez, portez à ébullition et faites mijoter 5-8 min à feu moyen-vif, ou jusqu’à ce que la sauce réduise de moitié et que le poulet soit cuit à cœur. Remuez souvent."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en deux dans l'épaisseur et épépinez-le à la cuillère. Coupez-le en demi-lunes et placez-les dans un bol.\nAjoutez, par personne : 1 cc de vinaigre balsamique blanc (ou de riz), 1 cc de cassonade, du sel et du poivre. Mélangez et laissez mariner en remuant de temps à autre.\nFaites cuire les nouilles 2-4 min dans la casserole. Égouttez-les, puis rincez-les à l'eau froide pour qu'elles ne collent pas entre elles. Servez-les dans les assiettes. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Placez le poulet sur les nouilles et versez la sauce par-dessus.\nMélangez bien le tout avant de déguster.\nServez le concombre aigre-doux dans un petit bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:41:32+00:00",
+  "hellofreshUpdatedAt": "2026-08-26T12:28:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.613Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35307666e2e6a02a0d2fb1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R203_W37_FR_RFR29804027-34_Main_4_high-4d9153a2.jpg"
+}

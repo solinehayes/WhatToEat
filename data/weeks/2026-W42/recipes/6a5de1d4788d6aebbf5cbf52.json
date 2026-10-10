@@ -1,0 +1,169 @@
+{
+  "id": "6a5de1d4788d6aebbf5cbf52",
+  "uuid": "f023abea-8c0d-4b30-9156-7cdf1921e25f",
+  "uniqueRecipeCode": "RFR29804572-36",
+  "name": "Tarte fine forestière & duo de fromages",
+  "headline": "avec du thym & de la salade",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-fine-forestiere-and-duo-de-fromages-6a5de1d4788d6aebbf5cbf52",
+  "slug": "tarte-fine-forestiere-and-duo-de-fromages",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nÉtalez ½ pâte par personne sur une plaque recouverte de papier sulfurisé. Piquez-la avec une fourchette, puis repliez les bords afin de former une bordure de 5 mm.\nEnfournez-la à blanc (sans garniture) sans attendre que le four soit chaud 6-8 min, ou jusqu'à ce qu'elle soit légèrement dorée."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l’oignon en fines demi-lunes et ciselez l’ail.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches de 1 cm."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une noix de beurre et un filet d’huile d’olive dans une grande sauteuse à feu vif. Faites-y revenir l'oignon, les champignons et l’ail 5-7 min, ou jusqu’à ce que l’eau se soit évaporée. Salez et poivrez. Baissez le feu sur moyen-vif si les légumes accrochent.\nAjoutez, par personne : ¼ sachet de thym séché et ½ cs de vinaigre balsamique blanc (ou de riz).\nHors du feu, incorporez le fromage frais aux herbes. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez le mascarpone avec la moitié de la moutarde.\nSortez la pâte du four et étalez-y le mascarpone à la moutarde. \nRépartissez le mélange champignons et oignon par-dessus. Saupoudrez de fromage râpé et enfournez le tout 6-10 min, ou jusqu’à ce que la pâte soit cuite et le fromage légèrement gratiné."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, faites une vinaigrette en mélangeant le reste de moutarde avec un filet d’huile d’olive et de vinaigre balsamique, du sel et du poivre dans un saladier. \nCoupez la salade en lanières. Juste avant de servir, ajoutez la salade et mélangez bien.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la tarte fine en parts.\nServez-la dans les assiettes avec la salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:38+00:00",
+  "hellofreshUpdatedAt": "2026-09-30T15:03:34+00:00",
+  "archivedAt": "2026-10-03T10:22:23.495Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1d4788d6aebbf5cbf52?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R211_W07_FR_RFR29804572-25_Main_classic_edit_high-79463924.jpg"
+}

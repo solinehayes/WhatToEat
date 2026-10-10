@@ -1,0 +1,128 @@
+{
+  "id": "6a5de22475e3b6f4db5c4623",
+  "uuid": "7a109ace-e428-467b-a979-9b94e91b62df",
+  "uniqueRecipeCode": "QFR20161835-19",
+  "name": "Gnocchi al funghi, mozza & pesto rosso",
+  "headline": "avec des épices à l'italienne",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/gnocchi-al-funghi-mozza-and-pesto-rosso-6a5de22475e3b6f4db5c4623",
+  "slug": "gnocchi-al-funghi-mozza-and-pesto-rosso",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "quick",
+    "quick-pasta",
+    "super-quick",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sulphites",
+    "milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nCiselez l'ail et l'échalote."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un généreux filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites revenir l'échalote et l'ail 2-3 min. \nAjoutez-y les champignons et faites-les cuire 5-6 min en remuant, ou jusqu'à ce qu'ils soient fondants."
+    },
+    {
+      "index": 3,
+      "text": "Baissez le feu, puis ajoutez les gnocchi, le pesto rosso et, par personne : ¼ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) et 2 cs d'eau.\nCouvrez et prolongez la cuisson de 2-3 min en remuant.\nÔtez le couvercle et faites cuire 1-2 min de plus sans couvercle, ou jusqu'à ce que la sauce soit nappante et les gnocchis cuits. Salez et poivrez. \nCoupez la mozzarella en deux."
+    },
+    {
+      "index": 4,
+      "text": "Dressez les gnocchi dans des assiettes creuses.\nDisposez les moitiés de mozzarella par-dessus. Arrosez d'un filet d'huile d'olive si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:57+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T18:16:34+00:00",
+  "archivedAt": "2026-10-03T10:22:24.348Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de22475e3b6f4db5c4623?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R255_W42_FR_QFR20161835-19_main_edit_high-6bd5e981.jpg"
+}

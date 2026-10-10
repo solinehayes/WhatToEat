@@ -1,0 +1,162 @@
+{
+  "id": "6a5105db748b7cf792502a85",
+  "uuid": "ebcc7ffb-f6cc-444f-8f7d-a8a5887c6623",
+  "uniqueRecipeCode": "QFR44047-12",
+  "name": "Wraps au poulet grillé, feta AOP & aïoli",
+  "headline": "garnis d'épices du Moyen-Orient & crudités",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/wraps-au-poulet-grille-feta-aop-and-aioli-6a5105db748b7cf792502a85",
+  "slug": "wraps-au-poulet-grille-feta-aop-and-aioli",
+  "cuisines": [
+    "Grecque"
+  ],
+  "tags": [
+    "quick",
+    "healthy",
+    "worldwide",
+    "high-protein",
+    "spicy",
+    "extra-vegetables",
+    "calorie-smart",
+    "handhelds",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "mustard",
+    "gluten",
+    "wheat",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69e1ecf5fe534c766c44bb33",
+      "name": "Pain libanais",
+      "type": "lebanese-flatbread",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "63e51222bc1d64f7b96e2706",
+      "name": "Lait",
+      "type": "lait-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRecoupez le poulet en plus petits dés de 2 cm environ, si nécessaire.\nFaites-les mariner dans un bol avec, par personne : 1 cs de lait et ¼ sachet d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût). \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et râpez la carotte avec une râpe à gros grains.\nCoupez la salade en fines lanières, et le concombre en rondelles. \nFaites une vinaigrette en mélangeant, par personne : un petit filet d’huile d’olive et ½ cs de vinaigre de vin dans un saladier. Ajoutez la salade et la carotte râpée. Salez et poivrez. \n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une poêle à feu moyen-vif avec un mince filet d’huile d'olive. Faites-y revenir le poulet 3-5 min, ou jusqu'à ce que le poulet soit cuit à cœur. Salez, poivrez. Reservez-le hors de la poêle\nHumidifiez légèrement les pains libanais et toastez-les 1-2 min à la poêle à feu moyen-vif.\nÉmiettez le feta dans un bol. Ajoutez-y le yaourt, l'aïoli, et 1 cs d'eau par personne. Mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Pour le montage des wraps : tartinez généreusement la sauce à l'aïoli.\nRépartissez les dés de poulet aux épices, un peu de salade, de carotte et des rondelles de concombre. \nRefermez les pains en rabattant le bas vers le centre, puis en les roulant. Utilisez du papier d’aluminium pour les maintenir en forme. \nServez les wraps avec le reste des crudités sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-10T14:46:53+00:00",
+  "hellofreshUpdatedAt": "2026-09-25T15:10:10+00:00",
+  "archivedAt": "2026-09-27T16:25:54.338Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5105db748b7cf792502a85?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R249_W41_FR_QFR44047-12_main_high-60993a77.jpg"
+}

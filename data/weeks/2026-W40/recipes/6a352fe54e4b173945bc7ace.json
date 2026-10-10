@@ -1,0 +1,181 @@
+{
+  "id": "6a352fe54e4b173945bc7ace",
+  "uuid": "3964b8b5-1bd7-487a-b50c-9980913fae0d",
+  "uniqueRecipeCode": "RFR19683-31",
+  "name": "Curry Green Power au broccolini à la thaï",
+  "headline": "avec du lait de coco & des cacahuètes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/curry-green-power-au-broccolini-a-la-thai-6a352fe54e4b173945bc7ace",
+  "slug": "curry-green-power-au-broccolini-a-la-thai",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "worldwide",
+    "pan-asian-plates",
+    "pork-free",
+    "curries",
+    "calorie-smart"
+  ],
+  "allergens": [
+    "peanuts",
+    "soya",
+    "gluten",
+    "wheat",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Wok ou sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c013b0da19477798649e",
+      "name": "Curry vert",
+      "type": "green-curry-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdeb0548a82de3e1ad4a6",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour le riz.\nCiselez finement l'oignon et l'ail. Épluchez et coupez la carotte en fines demi-lunes.\nCoupez le broccolini en tronçons de 2-3 cm et le citron en quartiers.\nEffeuillez et ciselez la coriandre."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile de tournesol à feu moyen-vif dans un wok ou une sauteuse.\nFaites-y revenir l’oignon, la carotte, l’ail et ⅓ sachet de curry vert par personne (ça pique ! Dosez-le selon votre goût) 2-3 min."
+    },
+    {
+      "index": 4,
+      "text": "Déglacez le wok ou la sauteuse en versant 1 cc de vinaigre balsamique blanc (ou de riz).\nAjoutez le broccolini et un filet d'eau (l'équivalent de 3 cs par personne environ), remuez, couvrez et faites cuire 9-11 min de plus, ou jusqu'à ce que les légumes soient presque tendres et qu'il n'y ait plus d'eau dans le wok.\n\nL'ASTUCE DU CHEF : Versez un filet d'huile et d'eau si les légumes accrochent."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, concassez les cacahuètes. Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nAjoutez le lait de coco, 10 ml de sauce soja par personne (voir L'ASTUCE) et la moitié de la coriandre. Couvrez et laissez mijoter 4-6 min, ou jusqu'à ce que la sauce soit crémeuse et pas trop liquide.\nRectifiez l'assaisonnement en sel et poivre. Retirez le wok ou la sauteuse du feu.\n\nL'ASTUCE DU CHEF : Attention à bien respecter la quantité indiquée pour la sauce soja."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz et le curry dans les assiettes avec les quartiers de citron pour que chacun puisse ajouter quelques gouttes sur son plat.\nSaupoudrez le tout du reste de coriandre et de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:37:51+00:00",
+  "hellofreshUpdatedAt": "2026-09-08T10:09:19+00:00",
+  "archivedAt": "2026-09-22T18:27:50.924Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fe54e4b173945bc7ace?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R216_W06_FR_RFR19683-1_Main_3_high-87be1e89.jpg"
+}

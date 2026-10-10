@@ -1,0 +1,151 @@
+{
+  "id": "6a5de21c75e3b6f4db5c4612",
+  "uuid": "23e07399-2780-4b2c-b96b-704d239a6485",
+  "uniqueRecipeCode": "RFR60071-6",
+  "name": "Dinde, pois chiches & potimarron façon tajine",
+  "headline": "garni de coriandre & sauce yaourt-menthe",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-pois-chiches-and-potimarron-facon-tajine-6a5de21c75e3b6f4db5c4612",
+  "slug": "dinde-pois-chiches-and-potimarron-facon-tajine",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "healthy",
+    "worldwide",
+    "easy-cleanup",
+    "high-protein",
+    "extra-vegetables"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Bol",
+    "Éplucheur",
+    "Passoire",
+    "Plat à four",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabc8d1885da1fe049f75a3",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69f34bd261fd142127349583",
+      "name": "Pâte pour tajine",
+      "type": "tagine-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four 220°C (200°C chaleur tournante).\nPelez le potimarron avec un couteau aiguisé ou un éplucheur. Évidez-le, puis coupez-le en dés de 2 cm. Coupez l'oignon en 8 quartiers.\nÉgouttez les pois chiches, rincez-les à l'eau, puis égouttez-les de nouveau.\nRassemblez tout dans un grand bol, y compris les gousses d'ail (non pélées)."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez au bol, par personne : ½ cs de pâte pour tajine, ½ cc de coriandre moulue, un filet d'huile d'olive, du sel et du poivre, puis mélangez.\nVersez le contenu du bol dans un plat à four, suffisamment grand pour que les ingrédients ne se chevauchent pas.\nPlacez le plat au milieu du four et faites précuire 20-25 min, ou jusqu'à ce que les légumes commencent à dorer.\nGardez le bol pour l'étape suivante."
+    },
+    {
+      "index": 3,
+      "text": "Dans le bol utilisé pour les légumes, préparez la marinade en mélangeant, par personne : ½ cs de yaourt, ½ cs de pâte pour tajine, ½ cc de coriandre moulue, un filet d'huile d'olive, du sel et du poivre.\nRecoupez la dinde en plus petits dés de 2 cm, ajoutez-les à la marinade, puis mélangez bien pour enrober la dinde.\nLaissez mariner au frais jusqu'au moment de l'utilisation."
+    },
+    {
+      "index": 4,
+      "text": "Une fois le premier temps de cuisson des légumes terminé, sortez le plat du four.\nAjoutez les dés de dinde avec leur marinade, mélangez le tout, puis  remettez au four.\nProlongez la cuisson de 10-15 min, ou jusqu'à ce que les légumes soient dorés et que la dinde soit cuite à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Effeuillez la menthe et ajoutez les feuilles (gardez quelques-unes pour le dressage) dans un récipient à bord haut.\nAjoutez le reste de yaourt, un filet d'huile d'olive et ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nRéduisez le tout avec un mixeur plongeant pour obtenir une sauce lisse."
+    },
+    {
+      "index": 6,
+      "text": "Dès que la cuisson au four est terminée, sortez le plat du four une dernière fois. Retirez les gousses d'ail, puis écrasez-les afin d'en faire sortir la pulpe. Mélangez-la aux autres ingrédients.\nDéposez les légumes et la dinde dans les assiettes.\nArrosez de sauce yaourt et garnissez de feuilles de menthe réservées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:07:26+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T08:16:03+00:00",
+  "archivedAt": "2026-10-03T10:22:24.283Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de21c75e3b6f4db5c4612?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R251_W42_FR_RFR60071-6_main_high-7ee227b7.jpg"
+}

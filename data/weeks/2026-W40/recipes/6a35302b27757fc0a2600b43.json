@@ -1,0 +1,189 @@
+{
+  "id": "6a35302b27757fc0a2600b43",
+  "uuid": "13b5f4cc-b5b8-435f-b976-20e9e76fca8e",
+  "uniqueRecipeCode": "RFR16631825-53",
+  "name": "Bœuf à l'indonésienne façon rendang",
+  "headline": "avec un riz-coco & du sésame",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/boeuf-a-lindonesienne-facon-rendang-6a35302b27757fc0a2600b43",
+  "slug": "boeuf-a-lindonesienne-facon-rendang",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "bestseller"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Grand bol",
+    "Éplucheur",
+    "Passoire",
+    "Sauteuse",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51235a0a0603e5708dcc8",
+      "name": "Cube de bouillon de bœuf",
+      "type": "cube-de-bouillon-de-boeuf-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition avec ¼ cube de bouillon de bœuf par personne. \nCiselez l'ail. Coupez l'échalote en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Taillez la carotte (comptez-en ¼ par personne) et le concombre en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux. \nDans un grand bol, mélangez, par personne : 1 cs de vinaigre balsamique blanc (ou de riz) et 1 cc de sucre, jusqu'à ce que le sucre soit bien dissous.\nAjoutez la carotte et le concombre au grand bol. Remuez de temps en temps pour bien imbiber les légumes."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce qu'il soit tendre.\nÉgouttez et réservez-le sans couvercle.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nMélangez le riz avec 2 cs de lait de coco par personne. Poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu vif.\nFaites-y revenir le bœuf avec l’ail 1-2 min.\nRéservez hors de la sauteuse dans une assiette recouverte d'aluminium jusqu'à l'étape suivante."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la sauteuse (avec les sucs de cuisson) à feu moyen-vif avec un petit filet d'huile de tournesol, l'échalote, et, par personne : ⅓ sachet de citronnelle moulue et ¼ sachet de curry rouge (ça pique ! Dosez-le selon votre goût). Faites revenir 1-2 min.\nBaissez le feu sur moyen-doux, puis versez le reste de lait de coco et la sauce soja dans la sauteuse. Remuez bien. Laissez réduire le tout 1-4 min, ou jusqu'à ce que la sauce épaississe. Ajoutez un filet d'eau si la sauce réduit trop. Incorporez la viande et réchauffez le tout 1 min."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez le riz dans des assiettes creuses et disposez le rendang de bœuf par-dessus. Saupoudrez de graines de sésame.\nÉgouttez la salade aigre-douce de carotte et de concombre si nécessaire et servez-la dans un bol à côté.\nDégustez aussitôt !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:18+00:00",
+  "hellofreshUpdatedAt": "2026-08-31T08:48:35+00:00",
+  "archivedAt": "2026-09-22T18:27:51.230Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35302b27757fc0a2600b43?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R240_W06_FR_RFR16631825-32_Main_RFR16631825_var_high-0b0f2f2f.jpg"
+}

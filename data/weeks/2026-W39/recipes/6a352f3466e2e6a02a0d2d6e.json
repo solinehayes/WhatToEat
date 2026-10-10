@@ -1,0 +1,193 @@
+{
+  "id": "6a352f3466e2e6a02a0d2d6e",
+  "uuid": "58a2a2c9-1828-46cf-b898-f5e35f1562f6",
+  "uniqueRecipeCode": "RFR57554-9",
+  "name": "Porc sauce à l'orange façon chenpi chinois",
+  "headline": "avec du brocoli au sésame & du riz",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/porc-sauce-a-lorange-facon-chenpi-chinois-6a352f3466e2e6a02a0d2d6e",
+  "slug": "porc-sauce-a-lorange-facon-chenpi-chinois",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "high-protein",
+    "spicy",
+    "dinner-bowls",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle",
+    "Bol",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "67ce2e07849ab09a45ce4b3e",
+      "name": "Sauce soja au sésame",
+      "type": "sesame-soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire. Égouttez-le bien.\nDans une casserole, ajoutez le riz, 150 ml d'eau par personne et une pincée de sel. Portez à ébullition, remuez une fois, couvrez et faites cuire à feu doux 15 min, ou jusqu'à ce qu'il soit tendre.\nRetirez du feu et laissez reposer à couvert 10 min. Égrenez le riz à la fourchette."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les bouquets de brocoli en fleurettes et les tiges en morceaux.\nCiselez l'ail.\nCoupez l'oignon nouveau en tronçons de 3 cm. Réservez un peu de partie verte pour le dressage et ciselez-la très finement.\nFaites chauffer un filet d’huile de tournesol à feu moyen-vif dans une sauteuse et faites-y revenir le brocoli, les tronçons d'oignon nouveau et la moitié d'ail 1-2 min.\nArrosez-le avec 125 ml de l'eau par personne. Baissez le feu sur doux et laissez le brocoli étuver à couvert 8-10 min. Vous pouvez allonger le temps de cuisson si vous l'aimez plus fondant. Égouttez-le si nécessaire."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien l'orange et prélevez-en le zeste avec une râpe fine. Pressez le jus d'orange.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nDans un bol, versez la sauce soja-sésame, la sauce soja, les graines de sésame, le reste d'ail, le gingembre et, par personne : un pincée de zeste (selon le goût) et le jus de ½ orange, ½ cc de vinaigre de riz, ½ cc de miel, du sel et du poivre."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le porc en dés de 1 cm.\nSaupoudrez-les de farine, de sel et de poivre.\nFaites chauffer une noix de beurre dans une poêle à feu moyen-vif. Faites-y dorer le porc 2-3 min, ou jusqu'à ce qu'il ne soit plus rosé à cœur.\nVersez la sauce orange, mélangez bien et laissez la réduire 2-3 min."
+    },
+    {
+      "index": 5,
+      "text": "Versez la moitié d'huile de sésame sur le broccoli. Mélangez bien.\nIncorporez le reste d'huile de sésame avec du riz."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans les assiettes creuses.\nPrésentez le porc à la sauce orange sur un côté et les légumes sur l'autre.\nGarnissez de vert d'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:59+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:55+00:00",
+  "archivedAt": "2026-09-15T18:09:50.138Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3466e2e6a02a0d2d6e?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R220_W31_FR_RFR57554-4main_high-57211fc8.jpg"
+}

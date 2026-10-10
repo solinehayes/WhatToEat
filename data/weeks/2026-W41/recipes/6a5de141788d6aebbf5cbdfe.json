@@ -1,0 +1,160 @@
+{
+  "id": "6a5de141788d6aebbf5cbdfe",
+  "uuid": "553b1718-0b30-4e96-a726-c3df5baf02ac",
+  "uniqueRecipeCode": "QFR21159-81",
+  "name": "Poulet pané façon Katsu japonais",
+  "headline": "avec une mayo-soja & du gomasio",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-pane-facon-katsu-japonais-6a5de141788d6aebbf5cbdfe",
+  "slug": "poulet-pane-facon-katsu-japonais",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "egg-free",
+    "worldwide",
+    "air-fryer",
+    "kids-kitchen",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame"
+  ],
+  "utensils": [
+    "Passoire",
+    "Bol",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64143d226b23cefedf01c922",
+      "name": "Riz à sushi",
+      "type": "sushi-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez le citron en quartiers.\nDans un bol, mélangez la mayonnaise avec, par personne : ¼ sachet de sauce soja et du jus de citron (selon votre goût). Poivrez et mélangez. Réservez au frais.\nRincez le riz à l’eau froide jusqu’à ce que l’eau soit claire.\nDans une casserole, ajoutez le riz, 150 ml d’eau par personne et une pincée de sel. Portez à ébullition, puis couvrez, baissez le feu à doux et laissez cuire 15 min. Retirez du feu et, sans retirer le couvercle, laissez reposer 10 minutes à couvert.\nMélangez-le avec l'huile de sésame et ¼ sachet de gomasio par personne. Réservez à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, dans une assiette creuse, disposez la farine.\nDans une deuxième assiette, battez l'œuf.\nDans une troisième, mélangez la quantité indiquée de chapelure panko et ¼ sachet de gomasio par personne avec du poivre et une pincée de sel.\nTrempez successivement le poulet dans la farine, puis dans l'œuf et enfin dans la chapelure jusqu'à ce qu'il en soit entièrement recouvert. Ajoutez un peu plus de chapelure si besoin.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer 1-2 mm d’huile de tournesol par personne dans une poêle à feu moyen-vif (voir L'ASTUCE).\nFaites-y cuire le poulet pané 8-10 min, ou jusqu’à ce qu’il soit bien doré et cuit à cœur. Retournez-le à mi-cuisson. \nUne fois cuit, déposez-le sur un essuie-tout afin de retirer l’excédent d’huile.\n\nMAKE IT AIRFRYER : Placez le poulet pané dans le panier avec un filet d’huile d’olive. Faites cuire 18-20 min à 180 °C, en le retournant à mi-cuisson pour qu’il reste croustillant et doré."
+    },
+    {
+      "index": 4,
+      "text": "Épluchez et râpez les carottes. Versez la moitié de la sauce mayo-soja dans un saladier avec 1 cc d'eau par personne. Ajoutez la carotte râpée dans le saladier et mélangez bien.\nDisposez le riz et le coleslaw dans les assiettes. Placez le poulet pané à côté avec le reste de sauce mayo-soja pour le tremper dedans."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:10+00:00",
+  "hellofreshUpdatedAt": "2026-09-27T13:04:54+00:00",
+  "archivedAt": "2026-09-27T16:26:03.539Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de141788d6aebbf5cbdfe?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R239_W29_FR_QFR21159-58_Main_F1_high-6d5bbd54.jpg"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "6a5de2046b1eaecd2e30dfe4",
+  "uuid": "2de2212d-50c4-458b-b885-2197c67a4717",
+  "uniqueRecipeCode": "QFR29059-35",
+  "name": "Pâtes montagnardes au cantal AOP & lardons",
+  "headline": "avec de la crème, des noix & du poireau",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/pates-montagnardes-au-cantal-aop-and-lardons-6a5de2046b1eaecd2e30dfe4",
+  "slug": "pates-montagnardes-au-cantal-aop-and-lardons",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "certified-regional-product",
+    "quick",
+    "spicy",
+    "pasta-noodles",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts",
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Râpe",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "674663f0fb7a3ff84744c54e",
+      "name": "Spaghetti",
+      "type": "spaghetti",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f61f16b1eaecd2e311e4a",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition avec ¼ cube bouillon par personne pour les pâtes.\nCiselez finement l'ail et l'oignon. \nCoupez le poireau en deux dans l’épaisseur, lavez-le bien, puis ciselez-le finement.\nFaites cuire les spaghetti 9-11 min. Égouttez-les en conservant ½ louche d’eau de cuisson par personne environ et réservez-les sans couvercle."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à sec à feu moyen-vif. Faites-y revenir les lardons 2-3 min, puis ajoutez le poireau, l'oignon, l’ail et prolongez la cuisson 4-5 min. \nPendant ce temps, râpez le cantal grossièrement. \nVersez la crème, l'eau de cuisson réservée, ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) par personne et la moitié du cantal à la sauteuse. Salez légèrement et poivrez.\nFaites revenir 2-3 min, ou jusqu'à ce que le poireau soit fondant."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les spaghetti à la sauteuse.\nRemuez bien et faites chauffer 2 min, ou jusqu'à ce que le tout soit bien mélangé et que les pâtes soient crémeuses."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes au cantal dans des assiettes creuses. \nSaupoudrez du reste de cantal et de noix concassées.\nDégustez aussitôt, avant que les pâtes n'absorbent toute la sauce !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T11:51:48+00:00",
+  "archivedAt": "2026-10-03T10:22:23.988Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2046b1eaecd2e30dfe4?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R232_W17_FR_QFR29059-16_MAIN_14_high-81b30341.jpg"
+}

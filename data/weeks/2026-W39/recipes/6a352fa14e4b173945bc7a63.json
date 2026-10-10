@@ -1,0 +1,205 @@
+{
+  "id": "6a352fa14e4b173945bc7a63",
+  "uuid": "3cb03f4e-77e2-49ba-b5b7-d163be0922c3",
+  "uniqueRecipeCode": "PFR29804759-29",
+  "name": "Bo bun vietnamien au poulet & nems",
+  "headline": "garni de nouilles de riz & menthe",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/bo-bun-vietnamien-au-poulet-and-nems-6a352fa14e4b173945bc7a63",
+  "slug": "bo-bun-vietnamien-au-poulet-and-nems",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "spicy",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "back-to-school"
+  ],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "soya",
+    "sesame",
+    "peanuts",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-crustaceans",
+    "traces-of-molluscs",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-pecan_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-pistachio",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Bol",
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b9d07cd5d38d7a09",
+      "name": "Coriandre et menthe",
+      "type": "fresh-coriander-and-mint",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f1",
+      "name": "Mini nems poulet et sauce poisson",
+      "type": "chicken-spring-rolls",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdc22548a82de3e1aa359",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau salée à ébullition pour les nouilles.\nCiselez l'ail. Recoupez le poulet en plus petits dés. Dans un bol, mélangez le poulet avec la majorité de l'ail (gardez-en une pincée pour l'étape 4) et, par personne : ½ cs de sauce poisson, ½ cc de citronnelle moulue et ½ cc de cassonade. Laissez mariner jusqu’au moment de cuire.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Préchauffez le four à 200°C (180°C chaleur tournante).\nFaites cuire les nouilles 4-8 min (goûtez-les pour vérifier la cuisson) dans l'eau bouillante. Égouttez-les et rincez-les à l'eau froide, puis égouttez-les de nouveau.\nPendant ce temps, épluchez et râpez la carotte.\n\nL'ASTUCE DU CHEF : Les nouilles du Bò bún se mangent traditionnellement froides. Si vous les préférez tièdes, ne les rincez pas à l'eau froide, mais mélangez-les avec un peu d'huile."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en fines demi-lunes de 5 mm.\nÉpépinez et ciselez finement le piment (ça pique ! Dosez-le selon votre goût). Effeuillez et ciselez la menthe et la coriandre.\nPlacez les nems sur une plaque recouverte de papier sulfurisé et enfournez-les 8-10 min, ou jusqu’à ce qu’ils soient dorés. Une fois cuits, coupez-les en trois en veillant à ne pas vous brûler.\n\nL'ASTUCE DU CHEF : Pour ciseler la menthe comme un(e) pro, empilez les feuilles et enroulez-les sur elles-mêmes pour former un rouleau, puis taillez-les finement au couteau."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez la sauce des nems avec le vinaigre balsamique blanc (ou de riz), le piment, la pincée d'ail réservée, l’huile de sésame et le reste de sauce poisson. Ajoutez, par personne : ½ cc de cassonade et ½ cc de citronnelle moulue ainsi qu'un généreux filet d’eau (2-4 cs par personne) jusqu'à obtenir une sauce assez fluide. Mélangez.\nPlacez la carotte et le concombre dans deux bols différents. Salez et poivrez, puis arrosez chaque bol avec ⅓ de la sauce. Mélangez bien."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile de tournesol à feu vif dans un wok ou une sauteuse.\nFaites-y revenir les dés de poulet 4-6 min de tous les côtés, ou jusqu’à ce qu’ils soient dorés, légèrement caramélisés et cuits à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Servez les nouilles dans des bols ou des assiettes creuses. Arrosez-les avec la sauce restante.\nPar-dessus, placez le concombre, la carotte, les nems et le poulet. Saupoudrez de cacahuètes, de coriandre et de menthe."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:36:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-12T16:57:01+00:00",
+  "archivedAt": "2026-09-15T18:09:51.190Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fa14e4b173945bc7a63?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R290_W49_FR_PFR29804759-12_MAINhigh-5bdac4dc.jpg"
+}

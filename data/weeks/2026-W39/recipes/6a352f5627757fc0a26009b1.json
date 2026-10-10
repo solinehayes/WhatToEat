@@ -1,0 +1,155 @@
+{
+  "id": "6a352f5627757fc0a26009b1",
+  "uuid": "ba3c10be-748f-4037-ba5a-6d1798bcb6b8",
+  "uniqueRecipeCode": "RFR49397-7",
+  "name": "Paupiette de veau & sauce échalote façon bistro",
+  "headline": "avec des champis farcis au beurre persillé",
+  "description": "Notre veau est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/paupiette-de-veau-and-sauce-echalote-facon-bistro-6a352f5627757fc0a26009b1",
+  "slug": "paupiette-de-veau-and-sauce-echalote-facon-bistro",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "regional-product",
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf29b9d07cd5d38d799d",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cb8683721c9a32b07fc",
+      "name": "Paupiette de veau",
+      "type": "veal-paupiette",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez le beurre du réfrigérateur.\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉpluchez et coupez les pommes de terres en dés de 1-2 cm. Disposez-les dans un plat à four, puis épongez-les avec un essuie-tout.\nVersez un filet d'huile d'olive et saupoudrez 1 cc de romarin séché par personne. Salez et poivrez. Enfournez les pommes de terre pour 15 min."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y dorer les paupiettes 1 bonne min sur toutes leurs faces (soit environ 6-7 min au total), puis coupez le feu.\nRéservez les paupiettes et gardez leur sauteuse avec les sucs de cuisson de côté pour l'étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Déposez la paupiette au milieu du plat des pommes de terre. \nProlongez la cuisson de 20-25 min, ou jusqu'à ce que les pommes de terre et les paupiettes soient cuites à cœur.\nPendant ce temps, ciselez très finement l'échalote et l'ail.\nPréparez le bouillon avec de l'eau chaude."
+    },
+    {
+      "index": 4,
+      "text": "Nettoyez les champignons avec un essuie-tout humide.\nÔtez le pied des champignons afin de les farcir. Coupez les pieds en petits dés et gardez-les pour l'étape suivante.\nHachez le persil. \nDans un bol, mélangez le beurre ramolli, ¾ du persil haché, l'ail, du sel et du poivre.\nGarnissez chaque champignon de 1 cc de beurre persillé.\nDisposez les champignons farcis dans un plat à four et enfournez-les 15-17 min en haut du four."
+    },
+    {
+      "index": 5,
+      "text": "Versez un filet d'huile d'olive dans la poêle des paupiettes et faites-y revenir l'échalote et les pieds des champignons 4-5 min à feu moyen.\nDéglacez avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne. \nAjoutez le bouillon et 1 cc de romarin séché par personne. Portez la sauce à frémissement et faites-la réduire 5-7 min, ou jusqu'à ce qu'elle épaississe légèrement. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez les paupiettes dans les assiettes.\nAccompagnez de pommes de terre rôties et de champignons farcis. \nArrosez le tout de sauce à l'échalote et saupoudrez le reste de persil frais."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:34:13+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:57+00:00",
+  "archivedAt": "2026-09-15T18:09:50.466Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f5627757fc0a26009b1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R208_W16_FR_RFR49397-2_Main_high-093f1864.jpg"
+}

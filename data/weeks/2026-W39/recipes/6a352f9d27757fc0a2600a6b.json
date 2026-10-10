@@ -1,0 +1,173 @@
+{
+  "id": "6a352f9d27757fc0a2600a6b",
+  "uuid": "db0beef5-3971-4bbb-a250-f8e6636ef10a",
+  "uniqueRecipeCode": "PFR16513-35",
+  "name": "Pavé de saumon en croûte de pistaches",
+  "headline": "avec des frites de patate douce au paprika",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/pave-de-saumon-en-croute-de-pistaches-6a352f9d27757fc0a2600a6b",
+  "slug": "pave-de-saumon-en-croute-de-pistaches",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "pistachio",
+    "nuts",
+    "fish",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Mixeur",
+    "Poêle",
+    "Petit bol",
+    "Spatule",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). \nÉpluchez la patate douce et les pommes de terre, puis coupez-les en frites de 1 cm.\nMélangez-les sur une plaque recouverte de papier sulfurisé avec un filet d’huile d’olive, ½ sachet de paprika fumé par personne, du sel et du poivre.\nPlacez l'ail entier non pelé au milieu. Enfournez-les 20-30 min, ou jusqu'à ce qu'elles soient dorées et fondantes. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, concassez les pistaches avec un mixeur, jusqu’à obtenir une poudre (voir L'ASTUCE). Placez la poudre dans une assiette et réservez.\nCiselez finement l’échalote.\nSalez et poivrez les filets de saumon.\n\nL'ASTUCE DU CHEF : Si vous n’avez pas de mixeur, hachez-les avec un grand couteau."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre à feu moyen-vif dans une poêle. Lorsqu'il mousse, faites-y dorer les filets de saumon 3-4 min côté peau. Le saumon ne sera pas entièrement cuit à cette étape.\nEn attendant, mélangez le miel et la moutarde dans un petit bol. \nBadigeonnez les saumons de sauce miel-moutarde (gardez le reste pour l'étape 5), puis roulez-les de tous les côtés, sauf côté peau, dans les pistaches jusqu’à ce qu’ils en soient enrobés.\n\nL'ASTUCE DU CHEF : S’il reste des pistaches concassées, gardez-les pour l’étape 5."
+    },
+    {
+      "index": 4,
+      "text": "Placez les saumons dans un plat à four. Enfournez-les 7-10 min, selon l'épaisseur des filets, ou jusqu'à ce que les pistaches dorent et que le saumon soit cuit à cœur.\nRéservez 1 pincée d'échalote par personne pour la salade.\nRemettez la poêle du saumon à feu moyen-vif. Faites-y revenir l'échalote 1 min. Déglacez avec du vinaigre balsamique noir et un filet d'eau. Grattez les sucs de cuisson avec une spatule et laissez réduire 1-2 min."
+    },
+    {
+      "index": 5,
+      "text": "Versez la sauce à l'échalote dans le bol de la sauce miel-moutarde et mélangez avec les pistaches concassées, s’il vous en reste.\nDans un saladier, faites une vinaigrette en mélangeant une pointe de moutarde et de miel avec du vinaigre balsamique et de l'huile d’olive.\nAjoutez-y l’échalote crue (selon votre goût) et la salade. Salez et poivrez. Mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez le filet de saumon en croûte de pistaches dans les assiettes avec les frites de patate douce et de pommes de terre, ainsi que l'ail en chemise et la salade.\nPlacez la sauce à l'échalote à côté ou nappez-en votre poisson."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:36:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-15T18:09:51.195Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f9d27757fc0a2600a6b?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R293_W34_FR_PFR16513-26_Main_high-3e802638.jpg"
+}

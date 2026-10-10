@@ -1,0 +1,183 @@
+{
+  "id": "6a35303766e2e6a02a0d2ef8",
+  "uuid": "4a318b61-60c3-491d-b901-98c68768f21b",
+  "uniqueRecipeCode": "RFR29803937-50",
+  "name": "Rajma makhani : soupe de haricots à l'indienne",
+  "headline": "avec un naan, du cumin & des cajous",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/rajma-makhani-soupe-de-haricots-a-lindienne-6a35303766e2e6a02a0d2ef8",
+  "slug": "rajma-makhani-soupe-de-haricots-a-lindienne",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "one-pot",
+    "veggie",
+    "spicy",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole",
+    "Mixeur plongeant",
+    "Bol"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfc9b0da1947779863a7",
+      "name": "Haricots noirs",
+      "type": "black-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l’ail et l’oignon. Épluchez la carotte et râpez-la finement. Effeuillez l’aneth. \nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Préchauffez le four à 200°C (180°C chaleur tournante).\nDans une grande casserole ou une marmite, faites revenir l’ail, le gingembre et l’oignon dans un petit filet d'huile d'olive à feu moyen-vif 1-2 min.\nAjoutez ⅓ sachet de cumin par personne (selon votre goût) et faites-le torréfier 1 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez la carotte, ¼ paquet de chair de tomates par personne et le bouillon et laissez mijoter 10-15 min à feu moyen-doux, ou jusqu'à ce que la carotte soit presque cuite (goûtez-la pour savoir).\nLorsqu'il reste 5 min de cuisson aux légumes, incorporez ½ paquet de haricots noirs (non égouttés) par personne. Salez et poivrez, puis versez le vinaigre balsamique noir.\n\nLE SAVIEZ-VOUS ? La carotte dans votre plat contient de la vitamine A, une vitamine qui contribue au métabolisme normal du fer."
+    },
+    {
+      "index": 4,
+      "text": "Humidifiez les naans.\nEnfournez-les 3 min sur une grille, puis coupez-les en 4."
+    },
+    {
+      "index": 5,
+      "text": "Avec un mixeur plongeant, mixez légèrement les légumes jusqu'à obtenir une soupe : elle doit être fluide, mais contenir quelques morceaux de haricots noirs (voir L'ASTUCE).\nGoûtez, puis salez et poivrez si besoin.\n\nL'ASTUCE DU CHEF : Si vous préférez déguster votre soupe lisse, mixez-la plus longtemps."
+    },
+    {
+      "index": 6,
+      "text": "Servez la soupe dans des assiettes creuses ou dans des bols.\nParsemez de crème, d’aneth (selon votre goût) et de cajous. Servez avec les morceaux de pain naan.\n\nL'ASTUCE DU CHEF : Ce mijoté se déguste épais, néanmoins, vous pouvez ajouter un trait d’eau pour l’allonger si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:46+00:00",
+  "hellofreshUpdatedAt": "2026-09-12T14:06:29+00:00",
+  "archivedAt": "2026-09-22T18:27:51.300Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35303766e2e6a02a0d2ef8?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R216_W39_FR_RFR29803937-39_Main_naan_edit_high-27360d8a.jpg"
+}

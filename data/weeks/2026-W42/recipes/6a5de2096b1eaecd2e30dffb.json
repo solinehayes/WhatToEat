@@ -1,0 +1,183 @@
+{
+  "id": "6a5de2096b1eaecd2e30dffb",
+  "uuid": "22ccf3dc-1c89-46a1-a2e1-de6bfe18439f",
+  "uniqueRecipeCode": "RFR59567-19",
+  "name": "Linguine bolognaise de légumes de Cyril Lignac",
+  "headline": "avec de la burrata, du persil & des amandes",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/linguine-bolognaise-de-legumes-de-cyril-lignac-6a5de2096b1eaecd2e30dffb",
+  "slug": "linguine-bolognaise-de-legumes-de-cyril-lignac",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "celery",
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "almonds",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabc8cb48dfe781c787155c",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6691c4cb857799fb13525447",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aabedeb48dfe781c7872f82",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nPortez une casserole d'eau salée à ébullition.\nÉpluchez le potimarron et évidez-le, puis coupez-le en dés de 5 mm.\nCiselez finement l'oignon et l'ail. Coupez le céleri et la carotte en dés de 5 mm. Effeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Dans une casserole, mélangez la chair de tomates, le bouillon, la moitié de l'ail, le laurier et les tiges de persil. \nFaites cuire à feu doux 8-10 min."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir l'oignon et le reste de l'ail 2-3 min. \nAjoutez les dés de carotte, de céleri et de potimarron ainsi que 1 cs d'eau par personne. Faites cuire 7-8 min à couvert, ou jusqu'à ce qu'ils soient fondants. \nVersez la sauce tomate dans la sauteuse et laissez mijoter à feu doux 5-6 min."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites cuire les linguine 8-10 min dans la casserole d'eau bouillante. \nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les, et réservez-les."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les linguine, une généreuse noisette de beurre et un filet d'eau de cuisson à la sauteuse. Mélangez 2-3 min, ou jusqu'à ce que la sauce enrobe bien les pâtes. \nRectifiez l'assaisonnement si besoin. \n\nL'ASTUCE DU CHEF : Si la sauce est trop épaisse, rajoutez un peu d'eau de cuisson."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la burrata en 4. \nServez les linguine au potimarron dans des assiettes creuses.\nSaupoudrez de persil ciselé et d'amandes effilées, puis répartissez les morceaux de burrata. Salez, poivrez et versez un filet d'huile d'olive sur le tout."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:07:25+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T00:50:14+00:00",
+  "archivedAt": "2026-10-03T10:22:24.050Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2096b1eaecd2e30dffb?country=FR&locale=fr-FR",
+  "imagePath": "/image/INTLBRAND-4752_HF-Recipecard-Image-Overlay-Chef-Partnership-xCL-8256x5504px_V3-6-7feae61a.jpg"
+}

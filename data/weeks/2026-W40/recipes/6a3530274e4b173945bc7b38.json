@@ -1,0 +1,175 @@
+{
+  "id": "6a3530274e4b173945bc7b38",
+  "uuid": "d5752f78-c5c2-4e1f-aa1c-da00b30c5174",
+  "uniqueRecipeCode": "RFR17170-24",
+  "name": "Orzo au chorizo, gouda & choux de Bruxelles",
+  "headline": "avec un pangrattato persillé & de la crème",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/orzo-au-chorizo-gouda-and-choux-de-bruxelles-6a3530274e4b173945bc7b38",
+  "slug": "orzo-au-chorizo-gouda-and-choux-de-bruxelles",
+  "cuisines": [
+    "Belgisk"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "pasta-noodles",
+    "classic-euro-dishes",
+    "world-flavors"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa79f390e8238019825d6ab",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez les choux de Bruxelles en deux, voire en quatre pour obtenir des morceaux de taille égale.\nFaites fondre une noix de beurre dans une casserole à feu moyen-vif et ajoutez-y les choux de Bruxelles. \nFaites-les colorer 4-5 min, puis mouillez à mi-hauteur. \nLaissez mijoter à feu moyen 6-8 min à couvert, ou jusqu'à ce qu'ils soient tendres à l'intérieur. Égouttez si besoin et réservez hors de la casserole."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, préparez le bouillon avec de l'eau chaude.\nCiselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la casserole des choux à chauffer à feu moyen-vif.\nAjoutez-y l'oignon et le chorizo, puis faites revenir 2-3 min.\nIncorporez l'orzo, l'ail et ½ cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût), puis faites cuire 1-2 min en mélangeant.\nDéglacez en versant ½ cs de vinaigre balsamique blanc (ou de riz) par personne dans la casserole. Versez le bouillon par-dessus et poivrez. Baissez le feu sur moyen-doux, couvrez et laissez cuire 13-15 min.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau en cours de cuisson s'il n'y en a plus et que l'orzo n'est pas encore cuit."
+    },
+    {
+      "index": 4,
+      "text": "Effeuillez et ciselez le persil.\nFaites chauffer un filet d’huile d’olive dans une petite poêle à feu moyen-vif.\nFaites-y dorer ¼ sachet de chapelure par personne et une pincée d'épices à l'italienne 2-5 min, ou jusqu'à ce qu'elle soit dorée. Coupez le feu et ajoutez le persil. Mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les choux de Bruxelles, la crème et les ⅔ du gouda à l'orzo. \nMélangez jusqu'à ce que le fromage fonde et lie le tout. Salez et poivrez. \n\nLE SAVIEZ-VOUS ? L'orzo est une variété de pâte dont le nom provient de sa forme, le mot « orzo » signifiant « orge » en italien."
+    },
+    {
+      "index": 6,
+      "text": "Servez l'orzo dans les assiettes.\nSaupoudrez du reste de gouda et de pangrattato."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:39:18+00:00",
+  "hellofreshUpdatedAt": "2026-09-17T08:03:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.233Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a3530274e4b173945bc7b38?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R227_W06_FR_RFR17170-2_Main_add_chopped_parsley_edit_high-154d89b9.jpg"
+}

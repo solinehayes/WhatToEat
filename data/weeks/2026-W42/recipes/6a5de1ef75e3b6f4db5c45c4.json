@@ -1,0 +1,177 @@
+{
+  "id": "6a5de1ef75e3b6f4db5c45c4",
+  "uuid": "3b260b2c-530c-4191-ae44-abb2ff196517",
+  "uniqueRecipeCode": "RFR51456-9",
+  "name": "Bowl de broccolinis braisés & couscous perlé",
+  "headline": "garni de labneh & salsa menthe-pistaches",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-broccolinis-braises-and-couscous-perle-6a5de1ef75e3b6f4db5c45c4",
+  "slug": "bowl-de-broccolinis-braises-and-couscous-perle",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "veggie",
+    "worldwide",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "wheat",
+    "gluten",
+    "pistachio",
+    "egg",
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Petit bol",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa0f350548a82de3e1b0572",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa80b4c24258ceb6cef14d7",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l’eau chaude.\nCiselez finement l’oignon.\nCoupez les broccolinis en tronçons de 2-3 cm."
+    },
+    {
+      "index": 2,
+      "text": "À feu moyen, faites fondre le beurre dans une casserole. Ajoutez les amandes effilées et ⅓ sachet d'épices africaines par personne.\nPortez à frémissement et réservez-le dans un petit bol pour le laisser infuser."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans la casserole utilisée précédemment pour le beurre. Faites-y revenir l'oignon 2-3 min à feu moyen-vif. Ajoutez le couscous perlé et, par personne : ¼ sachet de concentré de tomate et 1 cc de thym séché. Prolongez la cuisson de 1 min en remuant.\nVersez le bouillon, couvrez et laissez cuire 12-15 min à feu doux, puis égrainez le couscous perlé avec une fourchette.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau et prolongez la cuisson de quelques minutes si le couscous perlé n'est pas tout à fait cuit."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu vif et faites-y revenir le broccolini 2-3 min.\nAjoutez, par personne : 125 ml d'eau et 1 cc de thym séché. Baissez le feu sur doux et laissez le broccolini cuire à couvert 10-12 min, ou jusqu'à ce qu'il soit fondant."
+    },
+    {
+      "index": 5,
+      "text": "Effeuillez et ciselez le persil et la menthe.\nConcassez grossièrement les pistaches.\nDans un petit bol, mélangez le persil et la menthe ciselés, les pistaches, un généreux filet d'huile d'olive, du sel et du poivre."
+    },
+    {
+      "index": 6,
+      "text": "Une fois le couscous perlé cuit, versez le beurre infusé aux épices africaines sur le dessus et mélangez. \nServez le couscous perlé dans des assiettes creuses et garnissez avec les broccolini braisés.\nRépartissez le labneh sur le dessus.\nVersez la salsa de pistache sur le tout."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:03+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T00:52:35+00:00",
+  "archivedAt": "2026-10-03T10:22:23.751Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1ef75e3b6f4db5c45c4?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R211_W12_FR_RFR51456-4_Main_high-8c6c576b.jpg"
+}

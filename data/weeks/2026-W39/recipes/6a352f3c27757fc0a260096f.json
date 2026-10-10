@@ -1,0 +1,166 @@
+{
+  "id": "6a352f3c27757fc0a260096f",
+  "uuid": "03236d76-e0d9-4dba-a98e-727e7db54156",
+  "uniqueRecipeCode": "QNL29803929-51",
+  "name": "Wok de nouilles, poulet & cajous",
+  "headline": "avec du poireau & une sauce épicée javanaise",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/wok-de-nouilles-poulet-and-cajous-6a352f3c27757fc0a260096f",
+  "slug": "wok-de-nouilles-poulet-and-cajous",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "sesame",
+    "nuts",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole",
+    "Wok ou sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c3f683721c9a32b07c2",
+      "name": "Pâte épicée javanaise",
+      "type": "indonesian-spicy-paste",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l'ail (ou râpez-le) et râpez le gingembre avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nCiselez l'oignon.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nRecoupez le poulet en petits dés.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Portez une grande casserole d’eau à ébullition pour les nouilles.\nFaites chauffer un filet d’huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. Faites-y dorer le poulet 2 min.\nAjoutez l’ail, le poireau, l'oignon et le blanc de l'oignon nouveau. Poivrez et faites cuire 6-8 min.\nVersez la sauce asiatique, ¼ sachet de pâte javanaise (ça pique ! Dosez-la selon votre goût), le gingembre et la sauce soja. Mélangez bien.\n\nL'ASTUCE DU CHEF : Vous surveillez votre consommation de sel ? Dans ce cas, utilisez seulement la moitié de la sauce soja et veillez à ne pas trop saler le reste du plat."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites cuire 50 g de nouilles par personne 2-4 min dans la casserole d'eau bouillante. Ces nouilles peuvent coller un peu : déliez-les avec deux fourchettes.\nÉgouttez et rincez-les brièvement à l'eau froide pour éviter qu'elles ne collent entre elles, puis ajoutez-les au wok."
+    },
+    {
+      "index": 4,
+      "text": "Mélangez bien et faites sauter le tout à feu vif 1 min de plus.\nServez les nouilles et le contenu du wok dans les assiettes.\nParsemez du vert d'oignon nouveau et de noix de cajou concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:33:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-12T17:03:49+00:00",
+  "archivedAt": "2026-09-15T18:09:50.233Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3c27757fc0a260096f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R201_W04_FR_QNL29803929-43_Main_high-bdc4afa4.jpg"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "6a8864206c42830ac440da56",
+  "uuid": "2ee562f2-02b8-4e37-b7fc-e7f2d11dcc4a",
+  "uniqueRecipeCode": "QNL2084-63",
+  "name": "Tostadas tex-mex au bœuf & cheddar",
+  "headline": "avec de la salade & du maïs",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tostadas-tex-mex-au-boeuf-and-cheddar-6a8864206c42830ac440da56",
+  "slug": "tostadas-tex-mex-au-boeuf-and-cheddar",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "classic",
+    "family-friendly",
+    "quick",
+    "spicy",
+    "handhelds",
+    "latin-american-faves",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Spatule",
+    "Poêle",
+    "Saladier",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6882ccbdb6ffa7a20c3b50ce",
+      "name": "Mini tortillas",
+      "type": "mini-tortillas",
+      "amount": 8,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Ciselez finement l'oignon et l'ail.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir l'oignon 3-4 min. Ajoutez l'ail et ½ sachet d’épices mexicaines par personne (ça pique ! Dosez-les selon votre goût). Poursuivez la cuisson 1 min.\nAjoutez le bœuf et faites-le cuire 3 min en l'émiettant avec une spatule. Incorporez la chair de tomates, la moitié du maïs préalablement égoutté et du cheddar râpé. Laissez mijoter 4-5 min."
+    },
+    {
+      "index": 2,
+      "text": "En attendant, faites une vinaigrette en mélangeant la moutarde et le vinaigre de vin avec un filet d'huile d'olive dans un saladier. Salez et poivrez.\nCoupez la salade en lanières.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Placez les tortillas (comptez-en 3 par personne) sur une plaque recouverte de papier sulfurisé. Arrosez-les d'un filet d'huile d'olive, puis disposez la sauce tomate au bœuf par-dessus et saupoudrez du reste de cheddar râpé.\nEnfournez-les 4-6 min, ou jusqu'à ce qu'elles soient dorées et que le fromage soit fondu.\n\nL'ASTUCE DU CHEF : S'il vous reste des tortillas, coupez-les en triangles pour en faire des chips. Enfournez-les 4-5 min."
+    },
+    {
+      "index": 4,
+      "text": "Juste avant de servir, ajoutez la salade, le reste du maïs, du sel et du poivre au saladier. Mélangez délicatement.\nServez les tostadas dans les assiettes accompagnées de la salade.\n\nLE SAVIEZ-VOUS ? Littéralement, le terme « tostada » signifie « toasté ». Ce mot est utilisé au Mexique, à Cuba et même en Espagne pour désigner certains plats toastés."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-21T18:42:23+00:00",
+  "hellofreshUpdatedAt": "2026-09-27T15:33:55+00:00",
+  "archivedAt": "2026-09-27T16:26:10.774Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a8864206c42830ac440da56?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R228_W31_FR_QNL2084-47_Main_bg_edit_high-dbefdc5b.jpg"
+}

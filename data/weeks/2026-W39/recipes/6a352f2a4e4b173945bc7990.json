@@ -1,0 +1,169 @@
+{
+  "id": "6a352f2a4e4b173945bc7990",
+  "uuid": "5fd8b82c-b1a0-4735-b442-5df2c69a7029",
+  "uniqueRecipeCode": "RFR58065-6",
+  "name": "Chili con pleurotes & chips de tortilla",
+  "headline": "avec du cheddar & une sauce yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/chili-con-pleurotes-and-chips-de-tortilla-6a352f2a4e4b173945bc7990",
+  "slug": "chili-con-pleurotes-and-chips-de-tortilla",
+  "cuisines": [
+    "Tex-Mex"
+  ],
+  "tags": [
+    "veggie",
+    "healthy",
+    "extra-vegetables",
+    "spicy",
+    "world-flavors",
+    "pork-free",
+    "curries",
+    "source-of-fibre",
+    "new"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfedb9d07cd5d38d7c53",
+      "name": "Pleurotes",
+      "type": "oyster-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bffdb0da194777986456",
+      "name": "Haricots rouges",
+      "type": "red-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "696602cbcb804208c4a06f87",
+      "name": "Chips tortillas",
+      "type": "tortilla-chips",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCoupez l'oignon en demi-lunes. Ciselez l'ail.\nÉpluchez la carotte et coupez-la en petits dés.\nMettez de côté la moitié des pleurotes, puis hachez grossièrement le reste.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir la carotte, l'oignon et l'ail 3-5 min, ou jusqu'à ce qu'ils commencent à colorer."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez les pleurotes hachées, ainsi que les épices mexicaines (ça pique ! Dosez-les selon votre goût), puis mélangez et poursuivez la cuisson 1-2 min.\nPendant ce temps, égouttez les haricots rouges, rincez-les et égouttez-les à nouveau.\nVersez la chair de tomates, le bouillon et les haricots dans la sauteuse, avec ½ cc de sucre par personne, du sel et du poivre. \nRemuez, couvrez, puis laissez mijoter à feu doux 7-10 min, ou jusqu'à ce que les légumes soient tendres."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nDéchirez les pleurotes en petits morceaux avec vos mains.\nFaites-les revenir dans la poêle 4-5 min, ou jusqu'à ce qu'elles commencent à dorer.\nAjoutez la paprika fumée, puis poursuivez la cuisson 1-2 min, en remuant constamment.\nCoupez le feu, puis salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Servez le chili con pleurotes dans des bols ou des assiettes creuses.\nGarnissez des pleurotes sautées et 1 cs de yaourt à la grecque.\nSaupoudrez de cheddar râpé et accompagnez des chips de tortilla."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-06T13:36:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-01T16:15:33+00:00",
+  "archivedAt": "2026-09-15T18:09:49.936Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f2a4e4b173945bc7990?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R212_W39_FR_RFR58065-6main_high-78968b60.jpg"
+}

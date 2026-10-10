@@ -1,0 +1,167 @@
+{
+  "id": "6a35306327757fc0a2600bcb",
+  "uuid": "c19ff3da-f827-4602-8186-907371d67e5d",
+  "uniqueRecipeCode": "RFR58417-6",
+  "name": "La Chaleureuse : lentilles, butternut & poulet",
+  "headline": "avec une vinaigrette miel, moutarde & citron",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/la-chaleureuse-lentilles-butternut-and-poulet-6a35306327757fc0a2600bcb",
+  "slug": "la-chaleureuse-lentilles-butternut-and-poulet",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "high-protein",
+    "calorie-smart",
+    "new"
+  ],
+  "allergens": [
+    "mustard",
+    "cashew_nuts",
+    "pistachio",
+    "almonds",
+    "nuts",
+    "traces-of-wheat",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "maycontaintracesofallergens",
+    "traces-of-celery",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Poêle",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6a54ea24b47c93963c052716",
+      "name": "Lentilles précuites",
+      "type": "pre-cooked-lentils",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69a9b494540e60f740c8c1a7",
+      "name": "Sauce miel-moutarde",
+      "type": "honey-and-mustard-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "699381e028cd689c41ead6f7",
+      "name": "Mélange de noix & graines de courge",
+      "type": "mix-nuts-and-pumpkin-seeds",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C en chaleur tournante). \nÉgouttez les lentilles.\nÉpluchez le butternut et évidez-le, puis coupez-le en dés de 2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les dés de butternut avec un filet d'huile d'olive, du sel, du poivre et ⅓ sachet de thym séché. Placez-les sur un côté de la plaque.\nEnfournez 5-10 min. \nSortez la plaque du four et sur l'autre côté de la plaque, mélangez ⅓ des lentilles avec un petit filet d'huile d'olive, du sel et du poivre. Veillez à bien les étaler en une seule couche.\nEnfournez-les à nouveau 20-25 min en mélangeant à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, tamponnez le poulet avec de l'essuie-tout (voir L'ASTUCE).\nDans un bol, mélangez les dés de poulet avec du sel, du poivre et, par personne : ½ cc de cumin et ½ cc de thym séché."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites cuire le poulet 8-10 min, ou jusqu'à ce qu'il soit doré à l'extérieur et cuit à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nDans un saladier, mélanger une pincée de zeste de citron, la sauce moutarde-miel, un filet de jus de citron (selon votre goût) et une pincée de cumin. \nAjoutez les lentilles grillées, le reste des lentilles non grillées, les dés de butternut, la salade et mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade dans des assiettes creuses. \nAjoutez les dés de poulet grillé par-dessus. \nParsemez le tout du mélange de noix et graines."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-13T13:37:41+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:48+00:00",
+  "archivedAt": "2026-09-22T18:27:51.521Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35306327757fc0a2600bcb?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R251_W40_FR_RFR58417-6_main_edit3_high-4a481f08.jpg"
+}

@@ -1,0 +1,167 @@
+{
+  "id": "6a5de2086b1eaecd2e30dff9",
+  "uuid": "8a9624f7-40a7-451e-b122-c207d2b07ba7",
+  "uniqueRecipeCode": "RFR59560-19",
+  "name": "Chili con carne de Cyril Lignac",
+  "headline": "garni de crème & chips de tortillas",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/chili-con-carne-de-cyril-lignac-6a5de2086b1eaecd2e30dff9",
+  "slug": "chili-con-carne-de-cyril-lignac",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "quick-prep",
+    "latin-american-faves",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Spatule",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bffdb0da194777986456",
+      "name": "Haricots rouges",
+      "type": "red-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "696602cbcb804208c4a06f87",
+      "name": "Chips tortillas",
+      "type": "tortilla-chips",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude. \nCiselez finement l'ail et l'oignon. \nÉpépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noix de beurre dans une marmite à feu vif. Faites-y revenir l'ail et l'oignon 2-3 min. \nAjoutez le bœuf haché et faites-le revenir 4-5 min en l'émiettant avec une spatule, ou jusqu'à ce qu'il soit doré."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez la chair de tomates, le piment, le bouillon et, par personne : ½ sachet de cumin et ½ sachet de paprika fumé. Faites mijoter 5-7 min à feu moyen.\nEn attendant, égouttez les haricots rouges et le maïs. Ajoutez-les à la marmite et laissez mijoter 15-20 min."
+    },
+    {
+      "index": 4,
+      "text": "Disposez la crème dans un bol et les chips de tortillas dans un autre. \nServez le chili dans les assiettes. Présentez la crème et les chips de tortillas à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T12:16:59+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T07:38:48+00:00",
+  "archivedAt": "2026-10-03T10:22:24.061Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2086b1eaecd2e30dff9?country=FR&locale=fr-FR",
+  "imagePath": "/image/INTLBRAND-4752_HF-Recipecard-Image-Overlay-Chef-Partnership-xCL-8256x5504px_V3-5-dac365e0.jpg"
+}

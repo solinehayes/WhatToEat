@@ -1,0 +1,156 @@
+{
+  "id": "6a352f524e4b173945bc79c4",
+  "uuid": "7ade308f-e40f-44b7-a7b2-65b4f9030733",
+  "uniqueRecipeCode": "RFR20740-8",
+  "name": "Bavette dorée & tomates à la provençale",
+  "headline": "avec des haricots verts & une sauce moutarde",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bavette-doree-and-tomates-a-la-provencale-6a352f524e4b173945bc79c4",
+  "slug": "bavette-doree-and-tomates-a-la-provencale",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "coconut",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfeeb0da194777986421",
+      "name": "Haricots verts",
+      "type": "green-beans",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "644c60f3e915ac78ee7c6776",
+      "name": "Bavette de bœuf",
+      "type": "flank-steak",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Sortez la viande du réfrigérateur.\nPortez une grande casserole d'eau salée à ébullition pour les haricots verts.\nCiselez l'ail et coupez l’échalote en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les tomates en 2 dans l'épaisseur. Disposez-les (partie plate vers le haut) sur une plaque recouverte de papier sulfurisé. Parsemez-les d'ail et d'une pincée d'herbes de Provence. Arrosez d'un filet d'huile d'olive. Salez et poivrez.\nEnfournez les tomates 30-35 min, ou jusqu'à ce qu'elles soient bien dorées et cuites.\nÉqueutez les haricots verts (voir L'ASTUCE). Faites-les cuire 8-10 min à couvert, ou jusqu'à ce qu'ils soient tendres. Égouttez-les et réservez-les hors de la casserole.\n\nL'ASTUCE DU CHEF : Vous pouvez équeuter les haricots en les alignant et en les coupant au couteau."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la casserole des haricots verts à feu moyen-vif avec un filet d'huile d'olive. Faites cuire l'échalote 2-3 min, ou jusqu'à ce qu'elle soit fondante. \nAjoutez les haricots verts. Salez et poivrez, puis faites revenir 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Dans une poêle à feu moyen-vif, faites chauffer un filet d’huile d’olive.\nÉpongez la viande avec de l’essuie-tout, puis salez-la.\nLorsque l’huile est bien chaude, déposez délicatement les bavettes dans la poêle et faites-les dorer 2-3 min de chaque côté. Réservez-les dans une assiette recouverte d’aluminium jusqu’au service."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle de la viande à feu moyen et déglacez avec ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne pour détacher tous les sucs de cuisson collés au fond de la poêle.\nVersez la crème, émiettez le cube de bouillon, puis ajoutez, par personne : ½ cc de moutarde et 2 cs d'eau. Laissez réduire 3-5 min à feu moyen-doux, ou jusqu'à ce que la sauce ait épaissi et soit nappante."
+    },
+    {
+      "index": 6,
+      "text": "Servez les haricots verts et les tomates rôties dans les assiettes.\nCoupez la viande en tranches dans le sens inverse des fibres afin de conserver sa tendreté. Placez-la à côté, puis nappez-la de sauce à la moutarde."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:34:09+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:48:03+00:00",
+  "archivedAt": "2026-09-15T18:09:50.470Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f524e4b173945bc79c4?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R233_W39_FR_RFR20740-8main_edit_edit3_high-d54f434d.jpg"
+}

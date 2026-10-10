@@ -1,0 +1,151 @@
+{
+  "id": "6a352f834e4b173945bc7a43",
+  "uuid": "7dffcbf6-0235-4343-acb4-8ed71111c35c",
+  "uniqueRecipeCode": "QFR29803749-20",
+  "name": "Bagel express aux légumes du soleil & burrata",
+  "headline": "avec une crème de basilic & de l'origan",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez les bagels irrésistibles signés Maison Salesse. Fabriqués avec de la farine de blé 100% française, ces bagels ne contiennent aucun additif. Une vraie touche de qualité française à chaque bouchée !",
+  "url": "https://www.hellofresh.fr/recipes/bagel-express-aux-legumes-du-soleil-and-burrata-6a352f834e4b173945bc7a43",
+  "slug": "bagel-express-aux-legumes-du-soleil-and-burrata",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "super-quick",
+    "veggie",
+    "coconut",
+    "bestseller"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-walnuts",
+    "traces-of-almonds"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 10,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a4e70acfc37702f5b7b535c",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69411ca7351bdfaa40d7f62f",
+      "name": "Bagel",
+      "type": "bagel",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de grille-pain, préchauffez le four à 200°C (180°C chaleur tournante).\nCoupez la courgette en fines rondelles et l'oignon en fines demi-lunes.\nFaites chauffer un petit filet d’huile d’olive dans une sauteuse à feu moyen-vif, puis faites-y cuire la courgette, l'oignon et ¼ sachet d'origan séché par personne 5-6 min, ou jusqu’à ce que la courgette soit légèrement fondante. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les bagels en deux dans l’épaisseur. Enfournez-les 4-6 min sur une plaque recouverte de papier sulfurisé (ou toastez-les au grille-pain si vous en avez un).\nCoupez l'ail en deux et frottez les bagels toastés avec, afin qu'ils s'en imprègnent."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les tomates en deux, puis en fines rondelles (avec un couteau à dents, c'est plus facile).\nÉtalez la burrata sur chaque moitié des bagels. \nGarnissez l'une des moitiés d'un peu de courgette et d'oignon, quelques rondelles de tomates et feuilles de salade. Arrosez l'autre moitié de crème de basilic. \nRefermez le bagel."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette en mélangeant un filet d’huile d’olive avec du vinaigre balsamique dans un saladier. Ajoutez la salade, ainsi que le reste de tomates, de courgette et d'oignon. Mélangez.\nServez la salade dans les assiettes.\nPrésentez le bagel garni à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:40+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-15T18:09:50.913Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f834e4b173945bc7a43?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R230_W21_FR_QFR29803749-6_Main_edit_high-06313806.jpg"
+}

@@ -1,0 +1,199 @@
+{
+  "id": "6a5de1f16b1eaecd2e30dfae",
+  "uuid": "964c0cb8-2672-4509-a809-767971c8261d",
+  "uniqueRecipeCode": "RFR29804438-9",
+  "name": "Bun cha : boulettes de porc à la vietnamienne",
+  "headline": "avec des nouilles de riz & une sauce sucrée",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bun-cha-boulettes-de-porc-a-la-vietnamienne-6a5de1f16b1eaecd2e30dfae",
+  "slug": "bun-cha-boulettes-de-porc-a-la-vietnamienne",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "spicy",
+    "pasta-noodles",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "fish",
+    "peanuts",
+    "gluten",
+    "wheat",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-sesame",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "traces-of-barley"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Petit bol",
+    "Passoire",
+    "Bol",
+    "Poêle",
+    "Éplucheur"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b9d07cd5d38d7a09",
+      "name": "Coriandre et menthe",
+      "type": "fresh-coriander-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9ff0bad83fec55e3cd0000",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau à ébullition.\nRâpez l’ail et le gingembre (ça pique ! Dosez-le selon votre goût). Lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis pressez-en le jus dans un petit bol.\nCoupez la salade en fines lanières. Effeuillez et ciselez la menthe et la coriandre.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 2,
+      "text": "Dans la casserole d'eau bouillante,faites cuire les nouilles 5-10 min, ou jusqu'à ce qu'elles soient tendres (goûtez-les pour vérifier la cuisson).\nÉgouttez et rincez-les à l'eau froide pour éviter qu’elles ne collent entre elles.\nLaissez-les refroidir dans la casserole."
+    },
+    {
+      "index": 3,
+      "text": "Dans un petit bol, mélangez l'ail, le gingembre et, par personne : 1 cc de citronnelle moulue et 1 cc de sucre. \nDans un bol, mélangez la chair à saucisse avec la moitié de cette préparation.\nMélangez bien avec vos mains et façonnez 4-5 boulettes par personne en les aplatissant légèrement."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une poêle à feu moyen-vif.\nFaites-y revenir les boulettes 3-4 min de chaque côté, ou jusqu’à ce qu’elles soient bien grillées à l'extérieur et cuites à cœur (la chair ne doit plus être rosée).\n\nL'ASTUCE DU CHEF : Griller les boulettes apportera du croustillant et de la texture à ce plat !"
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, ajoutez au mélange de condiments dans le petit bol, par personne : 3 cs d’eau, ½ cs d’huile de tournesol, ½ cs de vinaigre balsamique blanc (ou de riz), 2 cc de jus de citron, 2 cc de sauce poisson et 1 cc de sucre. Salez et poivrez.\nÉpluchez et râpez la carotte avec une râpe à gros grains."
+    },
+    {
+      "index": 6,
+      "text": "Dans un saladier, mélanger les nouilles avec la salade, la carotte râpée et la sauce. Mélangez pour bien répartir la sauce, puis servez les nouilles dans des bols ou des assiettes creuses.\nRépartissez les boulettes de porc par-dessus. \nSaupoudrez d’herbes fraîches, de cacahuètes et d'oignons frits."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:06+00:00",
+  "hellofreshUpdatedAt": "2026-10-01T07:52:04+00:00",
+  "archivedAt": "2026-10-03T10:22:23.837Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1f16b1eaecd2e30dfae?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R227_W42_FR_RFR29804438-9_main_high-9505db2d.jpg"
+}

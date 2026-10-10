@@ -1,0 +1,169 @@
+{
+  "id": "6a352fd14e4b173945bc7aa3",
+  "uuid": "1566de46-7fac-4690-9d09-a27c6dbb3002",
+  "uniqueRecipeCode": "RFR34365-11",
+  "name": "Pois chiches, légumes rôtis & crème de chèvre",
+  "headline": "garni d'amandes, pickles d'oignon & menthe",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/pois-chiches-legumes-rotis-and-creme-de-chevre-6a352fd14e4b173945bc7aa3",
+  "slug": "pois-chiches-legumes-rotis-and-creme-de-chevre",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "tags": [
+    "quick-prep",
+    "spicy",
+    "healthy",
+    "extra-vegetables",
+    "veggie",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "peanuts",
+    "egg",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-nuts",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 0.75,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 0.25,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (180°C chaleur tournante). \nÉgouttez les pois chiches. \nÉpluchez, si vous préférez manger le butternut sans la peau, puis coupez-le en deux dans la longueur et évidez-le. Recoupez-le en tranches, puis en dés de 1½ cm environ. \nÉpluchez la carotte, puis coupez-la en biseaux de 1 cm d'épaisseur. \nCoupez l'oignon en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, placez le butternut, la carotte, la moitié de l'oignon et l'ail entier avec la peau. \nArrosez-les d'un filet d’huile d'olive, salez et saupoudrez-les de ¼ sachet d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne. Mélangez bien.\nEnfournez-les 30-35 min dans la partie haute du four. Remuez à mi-cuisson. Vérifiez la cuisson avec la pointe d'un couteau.\nLorsqu'il reste 5-10 min de cuisson, ajoutez les pois chiches et mélangez le tout."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, effeuillez les herbes fraîches et ciselez-en la moitié. \nPlacez le reste de l'oignon dans un bol, ajoutez une pincée de sel et de sucre, puis 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Mélangez bien et laissez reposer. Remuez de temps à autre.\nConcassez grossièrement les amandes.\nDans un autre bol, mélangez vigoureusement le labneh avec le chèvre et les herbes ciselées, 1 cs d'eau par personne, du sel et du poivre, ou jusqu'à ce que la sauce soit lisse et homogène."
+    },
+    {
+      "index": 4,
+      "text": "Une fois les légumes cuits, écrasez la gousse d'ail pour en sortir la pulpe et mélangez-la aux légumes. Rectifiez l'assaisonnement si besoin.\nDressez les légumes rôties et les pois chiches dans des assiettes creuses. Ajoutez la crème de chèvre par-dessus.\nParsemez le tout avec le reste d'herbe, d'oignons pickles et d'amandes concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:37:34+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:08+00:00",
+  "archivedAt": "2026-09-22T18:27:50.846Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fd14e4b173945bc7aa3?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R215_W44_FR_RFR34365-5_Main_high-e0c1ac9c.jpg"
+}

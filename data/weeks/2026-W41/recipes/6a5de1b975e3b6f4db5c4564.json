@@ -1,0 +1,155 @@
+{
+  "id": "6a5de1b975e3b6f4db5c4564",
+  "uuid": "93f81a4a-5e7e-4ed8-b602-d6070dd9cb44",
+  "uniqueRecipeCode": "RNL0910-19",
+  "name": "Lieu en habit de lard & haricots verts",
+  "headline": "avec des pommes de terre fondantes",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-en-habit-de-lard-and-haricots-verts-6a5de1b975e3b6f4db5c4564",
+  "slug": "lieu-en-habit-de-lard-and-haricots-verts",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "healthy",
+    "high-protein",
+    "air-fryer",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfeeb0da194777986421",
+      "name": "Haricots verts",
+      "type": "green-beans",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez ou épluchez les pommes de terre et découpez-les en fines tranches de 5 mm. Ciselez l'ail. Épluchez et coupez l'oignon en 8.\nSur une plaque recouverte de papier sulfurisé, mélangez les pommes de terre et l'oignon avec 1 cc d'origan séché par personne, la moitié de l'ail, un filet d'huile d'olive, du sel et du poivre."
+    },
+    {
+      "index": 2,
+      "text": "Répartissez les pommes de terre sur la plaque pour qu'elles ne se superposent pas (utilisez plusieurs plaques si vous êtes nombreux à table).\nEnfournez-les 30-35 min, ou jusqu’à ce qu'elles soient dorées et que la pointe d'un couteau y rentre facilement.\n\nMAKE IT AIRFRYER : Placez les pommes de terre dans le panier avec un filet d’huile, du sel et du poivre. Faites cuire 18-22 min à 180°C en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, portez une casserole d'eau à ébullition pour les haricots. Équeutez-les (voir L'ASTUCE) et coupez-les en deux.\nFaites-les cuire 8-10 min, ou jusqu'à ce qu'ils soient tendres. Égouttez-les et réservez-les sans couvercle. Si vous le souhaitez, ajoutez une noisette de beurre aux haricots. Poivrez.\n\nL'ASTUCE DU CHEF : Vous pouvez équeuter rapidement les haricots en les alignant et en les coupant au couteau."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, sur une planche, disposez les tranches de poitrine fumée les unes à côté des autres, de sorte qu’elles se chevauchent tout juste sur la longueur.\nDisposez le lieu perpendiculairement sur les tranches, saupoudrez-le d'une pincée d'origan séché et enroulez-le avec la poitrine fumée."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer une noix de beurre dans une poêle et faites-y cuire le lieu lardé 2-3 min de chaque côté à feu moyen-vif, ou jusqu’à ce qu’il soit cuit à cœur et que la poitrine fumée soit bien dorée. \nPoivrez et réservez à couvert dans une assiette recouverte d'aluminium.\n\nL'ASTUCE DU CHEF : Attention à ne pas saler le poisson, la poitrine fumée l'étant déjà."
+    },
+    {
+      "index": 6,
+      "text": "Remettez la poêle à feu moyen, ajoutez-y le reste de l'ail et, par personne : ½ cc de vinaigre balsamique, 2 cs d'eau et ½ cc de moutarde, mélangez un peu, ou jusqu'à ce que la sauce épaississe et soit homogène. \nServez le lieu lardé avec les pommes de terre et les haricots verts. Accompagnez le tout de sauce à la moutarde."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:11+00:00",
+  "hellofreshUpdatedAt": "2026-09-25T12:41:47+00:00",
+  "archivedAt": "2026-09-27T16:26:10.080Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1b975e3b6f4db5c4564?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R222_W31_FR_RNL0910-7_MAIN_high-6446f31e.jpg"
+}

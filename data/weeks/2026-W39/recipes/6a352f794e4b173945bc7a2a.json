@@ -1,0 +1,188 @@
+{
+  "id": "6a352f794e4b173945bc7a2a",
+  "uuid": "32c5edd7-809b-43c5-b3ad-0c261de0ad97",
+  "uniqueRecipeCode": "RFR29804181-19",
+  "name": "Bœuf doré à la tomate & aux épices orientales",
+  "headline": "avec du couscous perlé & du yaourt à la grecque",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/boeuf-dore-a-la-tomate-and-aux-epices-orientales-6a352f794e4b173945bc7a2a",
+  "slug": "boeuf-dore-a-la-tomate-and-aux-epices-orientales",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "high-protein",
+    "spicy",
+    "coconut",
+    "calorie-smart",
+    "bestseller"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff3b0da194777986433",
+      "name": "Tomate",
+      "type": "tomato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa80d120e8238019825fa30",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l’eau chaude.\nCoupez le concombre en rondelles et les tomates en gros dés. Ciselez l'ail et coupez l'oignon en fines demi-lunes. Épépinez et émincez le piment (ça pique ! Dosez-le selon votre goût). Ciselez la coriandre.\n\nLE SAVIEZ-VOUS ? La tige de la coriandre se mange et est d’ailleurs très savoureuse. Vous pouvez donc hacher entièrement cette herbe fraîche si vous le souhaitez."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir l'oignon 2-3 min.\nAjoutez l'ail, le piment et, par personne : ½ cc de sucre, 1 cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût), et 1 cc de concentré de tomates. Faites revenir le tout 1- 2 min."
+    },
+    {
+      "index": 3,
+      "text": "Baissez le feu, puis versez le bouillon, les ⅔ de la tomate, et le couscous perlé à la sauteuse.\nLaissez mijoter à feu doux et à couvert 14-18 min, en remuant régulièrement, ou jusqu’à ce que la majorité du bouillon soit absorbée (il doit en rester un peu), et que le couscous perlé soit juste cuit. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un bol, mélangez le concombre, le reste de la tomate ainsi que la moitié de la coriandre.\nAssaisonnez avec un filet d'huile d'olive et de vinaigre balsamique blanc (ou de riz) ainsi qu'une pincée d'épices du Moyen-Orient. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Peu de temps avant que le reste du repas ne soit prêt, faites chauffer un filet d'huile d'olive dans une poêle à feu vif.\nUne fois la sauteuse bien chaude, ajoutez le bœuf, salez et poivrez, et faites-le revenir 1-2 min, ou jusqu'à ce qu'il soit légèrement doré mais encore tendre.\nRéservez-le hors de la poêle dans une assiette, puis déglacez la poêle avec un filet d'eau pour récupérer les sucs.\nVersez le jus récupéré avec la viande."
+    },
+    {
+      "index": 6,
+      "text": "À 2-3 min de la fin de cuisson du couscous, remettez la viande dans la sauteuse et laissez réduire sans couvercle.\nVérifiez l'assaisonnement. Servez le couscous dans les assiettes. Garnissez avec une cuillère de yaourt et parsemez du reste de coriandre. Servez la salade de concombre à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-14T15:47:18+00:00",
+  "archivedAt": "2026-09-15T18:09:50.827Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f794e4b173945bc7a2a?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R225_W26_FR_RFR29804181-6_main_add_yoghurt_edit_high-4df4f164.jpg"
+}

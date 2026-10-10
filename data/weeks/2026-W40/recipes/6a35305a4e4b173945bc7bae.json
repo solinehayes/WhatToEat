@@ -1,0 +1,147 @@
+{
+  "id": "6a35305a4e4b173945bc7bae",
+  "uuid": "dbd07647-c1e9-48da-8524-7b11bac92012",
+  "uniqueRecipeCode": "QFR55874-6",
+  "name": "Quesadillas au bœuf & gouda fondant",
+  "headline": "avec du guacamole & des épices mexicaines",
+  "description": "Pour la rentrée, nous avons sélectionné des recettes pensées pour accompagner cette reprise en douceur. Des plats rapides pour les soirs pressés, des recettes gourmandes après une journée chargée, et des classiques simples qui mettront tout le monde d'accord.",
+  "url": "https://www.hellofresh.fr/recipes/quesadillas-au-boeuf-and-gouda-fondant-6a35305a4e4b173945bc7bae",
+  "slug": "quesadillas-au-boeuf-and-gouda-fondant",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "quick",
+    "family",
+    "spicy",
+    "new",
+    "back-to-school"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Spatule",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCiselez finement l'oignon. \nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nAjoutez l'oignon, le bœuf haché et, par personne : ⅓ sachet de concentré de tomate, ½ cc de sucre, 1 cs d'eau et 1 cc d'épices mexicaines (ça pique ! Dosez-les selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Faites revenir 5-6 min, ou jusqu'à ce que la viande soit bien grillée, en l'émiettant avec une spatule.\nDisposez les tortillas sur une plaque recouverte de papier sulfurisé. Répartissez le bœuf et le gouda râpé sur la moitié de leur surface.\nRepliez chaque tortilla en deux.\nBadigeonnez-les d'un filet d'huile d'olive et enfournez-les 5-8 min dans la partie haute du four, ou jusqu'à ce que les quesadillas soient dorées et le fromage fondu."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l’avocat en deux, ôtez-en le noyau, prélevez-en la chair avec une grosse cuillère et coupez-la en petits dés.\n\n\n\n\n\n\n\nDans un bol, mélangez la chair d'avocat avec un petit filet de vinaigre balsamique noir (selon votre goût) et ½ cc d'épices mexicaines par personne, du sel et du poivre. \n\nÉcrasez bien avec une fourchette pour faire un guacamole."
+    },
+    {
+      "index": 4,
+      "text": "Coupez chaque quesadilla en trois triangles. \nAjoutez dans chaque assiette les quesadillas, le guacamole par-dessus, et servez la salade sur le côté avec un filet d'huile d'olive et de vinaigre balsamique."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:40:47+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.524Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35305a4e4b173945bc7bae?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R248_W40_FR_QFR55874-6_main_high-9dbf4228.jpg"
+}

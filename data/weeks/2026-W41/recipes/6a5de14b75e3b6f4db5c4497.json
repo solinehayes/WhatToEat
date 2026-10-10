@@ -1,0 +1,153 @@
+{
+  "id": "6a5de14b75e3b6f4db5c4497",
+  "uuid": "759f1cbd-d8b0-40dc-b01c-4ea4bc4f455e",
+  "uniqueRecipeCode": "RFR16782-14",
+  "name": "Chausson mozza-olives façon calzone",
+  "headline": "avec une sauce tomate & de la salade",
+  "description": "Connaissez-vous les panzerotti, ces petits chaussons fourrés à la tomate et à la mozzarella, originaires de la région des Pouilles en Italie ? Contrairement à leur cousine la pizza calzone, ils sont frits la plupart du temps... Dégustez notre version garnie de mozzarella & olives. Quant à la cuisson, libre à vous de la faire au four, ou dans une généreuse dose d'huile. Buon appetito !",
+  "url": "https://www.hellofresh.fr/recipes/chausson-mozza-olives-facon-calzone-6a5de14b75e3b6f4db5c4497",
+  "slug": "chausson-mozza-olives-facon-calzone",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "veggie",
+    "world-flavors",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Poêle",
+    "Plaque de cuisson",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6503359232e9107c6db92035",
+      "name": "Pâte à pizza",
+      "type": "pizza-dough",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 0.75,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nConservez la pâte au réfrigérateur jusqu'à son utilisation.\nCoupez l'échalote en fines demi-lunes et les olives en morceaux. Ciselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une petite poêle à feu moyen-vif et ajoutez l'échalote. Faites-la revenir 1-2 min pour la faire dorer légèrement, puis incorporez l'ail et la chair de tomates.\nSalez légèrement et poivrez, puis prolongez la cuisson de 3-5 min, ou jusqu'à ce que la sauce épaississe."
+    },
+    {
+      "index": 3,
+      "text": "Sortez la pâte du réfrigérateur et étalez-la sur une plaque froide (gardez le papier cuisson fourni avec la pâte).\nPlacez la sauce sur une moitié de pâte en laissant un bord de 2 cm. \nAjoutez les olives par-dessus ainsi que la mozzarella râpée et le fromage râpé.\nMouillez légèrement les bordures de cette moitié, puis repliez l'autre partie de la pâte en deux pour former un gros demi-rond."
+    },
+    {
+      "index": 4,
+      "text": "Pincez les bords à la fourchette pour les souder.\nAvec un pinceau, badigeonnez la pâte avec un peu de lait.\nEnfournez le tout environ 20-25 min, ou jusqu'à ce que le chausson soit bien doré."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites une vinaigrette en mélangeant un filet d'huile d'olive avec du vinaigre balsamique dans un saladier. Salez et poivrez.\nCoupez la salade en lanières de 3 cm (voir L'ASTUCE).\nJuste avant de passer à table, ajoutez-la au saladier, puis mélangez bien.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Laissez refroidir le chausson quelques min, coupez-le en deux, puis servez-en une moitié par personne dans les assiettes.\nAccompagnez-le de la salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:50:20+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T15:18:48+00:00",
+  "archivedAt": "2026-09-27T16:26:03.807Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de14b75e3b6f4db5c4497?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R213_W10_FR_RFR16782-8_edits_Main_F1_high-67122abb.jpg"
+}

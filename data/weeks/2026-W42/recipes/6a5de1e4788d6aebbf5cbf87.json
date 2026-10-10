@@ -1,0 +1,161 @@
+{
+  "id": "6a5de1e4788d6aebbf5cbf87",
+  "uuid": "7fb24830-64d8-4bb2-a252-3aca3381414e",
+  "uniqueRecipeCode": "RFR59558-6",
+  "name": "Lahmacun : pizza turque au bœuf haché",
+  "headline": "avec des épices kebab & une sauce à l'ail",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/lahmacun-pizza-turque-au-boeuf-hache-6a5de1e4788d6aebbf5cbf87",
+  "slug": "lahmacun-pizza-turque-au-boeuf-hache",
+  "cuisines": [
+    "Turkish"
+  ],
+  "tags": [
+    "healthy",
+    "quick",
+    "easy-cleanup",
+    "worldwide",
+    "spicy",
+    "extra-vegetables",
+    "mediterranean",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "mustard",
+    "traces-of-wheat",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Spatule",
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69f354844c854ae4e2571344",
+      "name": "Pâte d'épices kebab",
+      "type": "kebab-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6abcbb05a887bbccc21bcb18",
+      "name": "Pain libanais",
+      "type": "lebanese-flatbread",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 3,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCiselez finement l'ail et la moitié de l'oignon.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif et faites-y revenir le bœuf haché, l'oignon ciselé et l'ail 4-5 min, ou jusqu'à ce qu'ils commencent à dorer. Utilisez une spatule pour émietter la viande."
+    },
+    {
+      "index": 2,
+      "text": "Dans la poêle, ajoutez le concentré de tomate, la pâte d'épices kebab (ça pique ! Dosez-les selon votre goût), 1 cs d'eau par personne, du sel et du poivre. Faites revenir encore 1-2 min, ou jusqu'à ce que la viande soit cuite.\nDéposez le pain libanais sur une plaque recouverte de papier sulfurisé.\nÉtalez le bœuf comme sur une pizza, en une couche fine et uniforme. Arrosez d'un filet d'huile d'olive."
+    },
+    {
+      "index": 3,
+      "text": "Faites griller les pizzas turques au four 2-3 min.\nCoupez l'oignon restant en fines demi-lunes.\nCoupez le concombre en bâtonnets de 1 cm.\nDétachez les feuilles de salade et coupez-les en deux dans le sens de la longueur.\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre de balsamique blanc (ou de riz) avec ¼ sachet d'origan séché par personne, du sel et du poivre.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les crudités au saladier et mélangez.\nDans un petit bol, mélangez l'aïoli avec, par personne : 1 cc de vinaigre et ¼ sachet d'origan séché, du sel et du poivre.\nServez les pizzas turques dans des assiettes.\nGarnissez-les de quelques crudités et arrosez-les de sauce.\nAccompagnez de la salade restante.\n\nL'ASTUCE DU CHEF : Vous pouvez rouler les pizzas turques en les enveloppant dans du papier d'aluminium ou du papier sulfurisé pour qu'elles soient plus faciles à manger."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:33+00:00",
+  "hellofreshUpdatedAt": "2026-09-30T07:32:47+00:00",
+  "archivedAt": "2026-10-03T10:22:23.653Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1e4788d6aebbf5cbf87?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R219_W42_FR_RFR59558-6_main_high-4796a61f.jpg"
+}

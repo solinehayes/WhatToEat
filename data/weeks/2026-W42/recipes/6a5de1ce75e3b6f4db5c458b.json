@@ -1,0 +1,170 @@
+{
+  "id": "6a5de1ce75e3b6f4db5c458b",
+  "uuid": "68042762-e114-427c-a5f8-fcdbd1a4ab5b",
+  "uniqueRecipeCode": "RFR29803933-14",
+  "name": "Curry de dinde & cajous à l'indienne",
+  "headline": "garni de lait de coco, gingembre & coriandre",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/curry-de-dinde-and-cajous-a-lindienne-6a5de1ce75e3b6f4db5c458b",
+  "slug": "curry-de-dinde-and-cajous-a-lindienne",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "worldwide",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Wok ou sauteuse avec couvercle",
+    "Râpe",
+    "Éplucheur",
+    "Passoire"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6807424136fada069711bb72",
+      "name": "Pâte épicée tikka masala",
+      "type": "tikka-masala-paste",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour le riz.\nCoupez la dinde en dés de 1½ cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un wok ou une sauteuse à feu moyen-vif. Ajoutez-y la moitié du beurre et de l'huile de tournesol, puis les dés de dinde. Salez et poivrez.\nFaites dorer la dinde 4-5 min, puis réservez-la à couvert dans une assiette. Conservez le wok ou la sauteuse pour l'étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, lavez bien votre planche, puis, ciselez finement l’ail et l’oignon.\nÉpluchez la carotte et coupez-la en fines demi-lunes (plus elles sont fines, plus elles cuiront vite).\nCiselez la coriandre."
+    },
+    {
+      "index": 4,
+      "text": "Faites cuire le riz 10-12 min dans la casserole, ou jusqu'à ce qu'il soit tendre, puis égouttez-le.\nRéservez à couvert jusqu'au service.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent."
+    },
+    {
+      "index": 5,
+      "text": "Remettez le wok ou la sauteuse à chauffer à feu moyen-vif. Ajoutez-y le reste du beurre et de l’huile de tournesol, ainsi que l’oignon, la purée de gingembre (ça pique ! Dosez-la selon votre goût), l’ail et les demi-lunes de carotte. Faites-les revenir 5-6 min.\nAjoutez le sucre et ¼ sachet de pâte tikka masala par personne (ça pique ! Dosez-le selon votre goût). Remuez un peu.\nVersez le lait de coco, puis mélangez bien.\nBaissez le feu, salez, poivrez, puis laissez mijoter 7-12 min à couvert."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez les dés de dinde au wok et faites cuire 1-2 min à découvert, ou jusqu’à ce qu'ils ne soient plus rosés à cœur, que la sauce soit nappante et la carotte fondante.\nGoûtez, puis salez et poivrez (selon votre goût) et versez un peu d'eau ou de bouillon si le curry est trop épais.\nServez le riz dans les assiettes et le curry par-dessus. Saupoudrez de coriandre et de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:32+00:00",
+  "hellofreshUpdatedAt": "2026-09-30T14:48:41+00:00",
+  "archivedAt": "2026-10-03T10:22:23.376Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1ce75e3b6f4db5c458b?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y23_R206_W17_FR_RFR29803933-1_Main_high-306cb4c6.jpg"
+}

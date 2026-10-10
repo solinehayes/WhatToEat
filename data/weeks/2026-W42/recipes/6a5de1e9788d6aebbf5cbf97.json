@@ -1,0 +1,144 @@
+{
+  "id": "6a5de1e9788d6aebbf5cbf97",
+  "uuid": "f9fb705f-65ed-4909-88c5-1f7c3652dd4f",
+  "uniqueRecipeCode": "RNL0661-91",
+  "name": "Orzotto crémeux des bois & fromage frais",
+  "headline": "garni d'origan, noix & graines de courge",
+  "description": "Le risotto traditionnel n'est pas forcément un plat rapide à préparer, mais cette recette revisitée l'est. Aujourd'hui, vous utilisez de l'orzo, un type de pâtes en forme de grains de riz, moins long à cuire, mais qui a la même consistance que le riz à risotto. Le fromage aux herbes apporte quant à lui le petit plus de gourmandise au plat ! Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/orzotto-cremeux-des-bois-and-fromage-frais-6a5de1e9788d6aebbf5cbf97",
+  "slug": "orzotto-cremeux-des-bois-and-fromage-frais",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "cashew_nuts",
+    "pistachio",
+    "almonds",
+    "nuts",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6aa79f5c0e8238019825d6d7",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "699381e028cd689c41ead6f7",
+      "name": "Mélange de noix & graines de courge",
+      "type": "mix-nuts-and-pumpkin-seeds",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l'ail et l'oignon.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre dans une casserole à feu moyen-doux. Faites-y revenir l'oignon et l'ail 2 min.\nAjoutez l'orzo et faites cuire 1 min.\nVersez le bouillon ainsi qu'une pincée d'origan séché (selon votre goût) et faites cuire le tout 12-15 min à couvert, ou jusqu'à ce que l'orzo soit tendre. Remuez régulièrement et versez éventuellement un peu d'eau si l'orzo s'assèche trop.\n\nLE SAVIEZ-VOUS ? L'orzo est une variété de pâte dont le nom provient de sa forme, le mot « orzo » signifiant « orge » en italien."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer une grande poêle à feu vif. Faites-y griller le mélange de noix et de graines de courge à sec jusqu'à ce qu'elles commencent à sauter.\nRéservez-les hors de la poêle (et gardez celle-ci pour l'étape suivante).\n\nLE SAVIEZ-VOUS ? Torréfier un aliment en le chauffant permet de lui retirer son humidité et ainsi de concentrer sa saveur."
+    },
+    {
+      "index": 4,
+      "text": "Faites fondre une noix de beurre dans la même poêle. Faites-y revenir les champignons 5-6 min à feu moyen-vif.\nTransférez les champignons dans la casserole d'orzo avec une pincée d'origan séché et le fromage frais aux herbes, puis laissez fondre en remuant. Salez et poivrez.\nServez l’orzo dans les assiettes. Saupoudrez des noix et des graines de courge."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:57+00:00",
+  "hellofreshUpdatedAt": "2026-09-29T22:38:17+00:00",
+  "archivedAt": "2026-10-03T10:22:23.733Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1e9788d6aebbf5cbf97?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R206_W51_FR_RNL0661-82_Main_edit_high-f462c5a1.jpg"
+}

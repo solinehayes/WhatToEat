@@ -1,0 +1,162 @@
+{
+  "id": "6a5de22b75e3b6f4db5c4641",
+  "uuid": "1206a448-c5a0-456e-bd8a-90804238f073",
+  "uniqueRecipeCode": "QFR58207-6",
+  "name": "La Delhi : paneer & pois chiches rôtis",
+  "headline": "avec une vinaigrette yaourt & abricot",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/la-delhi-paneer-and-pois-chiches-rotis-6a5de22b75e3b6f4db5c4641",
+  "slug": "la-delhi-paneer-and-pois-chiches-rotis",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "healthy",
+    "veggie",
+    "extra-vegetables",
+    "high-protein",
+    "spicy",
+    "quick",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Passoire",
+    "Râpe",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff9b0da19477798644a",
+      "name": "Garam masala",
+      "type": "garam-masala",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c16df6297bb5beef17a",
+      "name": "Panir",
+      "type": "paneer",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfc2b9d07cd5d38d7bc3",
+      "name": "Chutney d'abricots",
+      "type": "apricot-chutney",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (180°C chaleur tournante).\nÉgouttez les pois chiches et épongez-les avec de l’essuie-tout.\nCoupez l'oignon en fines demi-lunes.\nDisposez les oignons et les pois chiches sur une plaque recouverte de papier sulfurisé avec l'ail non pélé et arrosez-les avec un filet d’huile d’olive, ½ cc de garam masala (ça pique ! Dosez-le selon votre goût) par personne, du sel et du poivre, puis mélangez bien.\nEnfournez-les 20 min, ou jusqu’à ce que les pois chiches soient croquants et dorés. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez la salade en fines lanières.\nCoupez le concombre en dés de 5 mm.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nEffeuillez et ciselez la menthe.\nCoupez le paneer en dés de 1 cm.\nDans un saladier, ajoutez le yaourt, le chutney d'abricots, un filet d'huile d'olive, le gingembre et, par personne : ½ cc de vinaigre de riz (ou balsamique blanc), ½ cc de garam masala, du sel et du poivre."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive. Faites revenir le paneer 4-5 min, ou jusqu'à ce qu'il soit doré. Poivrez.\nÉcrasez la gousse d'ail afin d'en faire sortir la pulpe et mélangez-la aux légumes.\nJuste avant de servir, ajoutez dans le saladier les crudités, la menthe et les pois chiches rôtis. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans les assiettes creuses.\nGarnissez avec les dés de paneer."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:07:16+00:00",
+  "hellofreshUpdatedAt": "2026-09-28T18:41:10+00:00",
+  "archivedAt": "2026-10-03T10:22:24.437Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de22b75e3b6f4db5c4641?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R259_W42_FR_QFR58207-6_main_high-c1991ce7.jpg"
+}

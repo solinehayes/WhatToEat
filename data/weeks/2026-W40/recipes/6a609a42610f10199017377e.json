@@ -1,0 +1,165 @@
+{
+  "id": "6a609a42610f10199017377e",
+  "uuid": "26e4ed4b-26f3-424c-88ec-2b73ca689f4c",
+  "uniqueRecipeCode": "QFR59298-2",
+  "name": "Wraps Flash : saumon fumé, fromage & avocat",
+  "headline": "garnis de sauce yaourt aux herbes & crudités",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/wraps-flash-saumon-fume-fromage-and-avocat-6a609a42610f10199017377e",
+  "slug": "wraps-flash-saumon-fume-fromage-and-avocat",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "family-friendly",
+    "coconut",
+    "super-quick",
+    "handhelds",
+    "world-flavors",
+    "pork-free",
+    "new"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "mustard",
+    "wheat",
+    "gluten",
+    "fish",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 180°C (160°C chaleur tournante).\nCoupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines lanières.\nÉpluchez le concombre et coupez-le en bâtonnets de 6 cm de longueur et 1 cm d'épaisseur."
+    },
+    {
+      "index": 2,
+      "text": "Sortez les tortillas de leur sachet et enveloppez-les fermement dans une feuille de papier d’aluminium. Enfournez-les 3-5 min (voir L'ASTUCE). \nÉmiettez le fromage à la grecque. \n\nL'ASTUCE DU CHEF : Si vous avez un micro-ondes, percez le sachet en plastique des tortillas et faites-les chauffer 35-40 secondes avant de servir."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l'oignon en fines demi-lunes et la salade en fines lanières.\nEffeuillez l'aneth et ciselez-la ainsi que la ciboulette. \nDans un petit bol, mélangez les herbes ciselées, le yaourt à la grecque, l'aïoli, du poivre et, par personne: ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) et ½ cc de miel.\n\nL'ASTUCE DU CHEF : Ne salez pas la sauce au yaourt, le saumon et le fromage à la grecque l'étant déjà."
+    },
+    {
+      "index": 4,
+      "text": "Servez les tortillas à table et garnissez-les avec la sauce yaourt.\nAjoutez les concombres, l'oignon (vous le mangerez cru. Dosez selon votre goût), les lanières d'avocat, une tranche de saumon fumé par personne et un peu de fromage à la grecque. \nDisposez un peu de salade dans les wraps et présentez le reste à côté. Assaisonnez-la d'un filet d'huile d'olive et de sel. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-22T10:24:03+00:00",
+  "hellofreshUpdatedAt": "2026-09-21T18:41:51+00:00",
+  "archivedAt": "2026-09-22T18:27:51.835Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a609a42610f10199017377e?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R249_W40_FR_QFR59298-2_main_edit_high-fb3ee2e4.jpg"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "6a5de1f275e3b6f4db5c45cd",
+  "uuid": "2d64768c-77cc-48fc-bbe4-42b6031f7f22",
+  "uniqueRecipeCode": "RFR32774-14",
+  "name": "Pomme de terre garnie au chorizo & cheddar",
+  "headline": "avec de l'avocat & du maïs",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/pomme-de-terre-garnie-au-chorizo-and-cheddar-6a5de1f275e3b6f4db5c45cd",
+  "slug": "pomme-de-terre-garnie-au-chorizo-and-cheddar",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "classic-plates",
+    "world-flavors"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle",
+    "Bol",
+    "Grand bol",
+    "Saladier",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nLavez bien les pommes de terre et coupez-les en deux dans la longueur.\nMettez-les dans une casserole avec leur peau, mouillez à hauteur. Ajoutez du gros sel et portez l'eau à ébullition.\nFaites-les cuire 22-26 min à feu moyen-vif, ou jusqu'à ce qu'elles soient tendres à cœur et que la pointe d'un couteau y rentre facilement, puis égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Pendant qu'elles cuisent, coupez l'oignon en très fines demi-lunes, la salade en lanières et le citron en quartiers.\nEffeuillez et ciselez le persil. Égouttez le maïs.\nFaites chauffer une poêle à feu moyen-vif et à sec.\nAjoutez-y les dés de chorizo, faites-les revenir 1 min, puis incorporez ¾ de l'oignon et 2 cs d'eau par personne. Faites dorer le tout 5-6 min à feu moyen, ou jusqu'à ce que l'oignon soit fondant.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Dans un grand bol, mélangez la moitié du persil avec la quantité indiquée de maïs et le reste d'oignon. Ajoutez un généreux filet d'huile d'olive et 1 cc de vinaigre de cidre (ou vinaigre de vin rouge) par personne. Salez et poivrez. \nCoupez l'avocat en deux, retirez-en le noyau et coupez sa chair en dés, puis retirez-les avec une cuillère. Dans un second bol, écrasez les dés d'avocat (vous pouvez utiliser un mixeur plongeant si l'avocat est trop ferme) et mélangez-les avec quelques gouttes de jus de citron (selon votre goût), un filet d'huile d'olive, du sel et du poivre. Réservez les deux préparations au frais."
+    },
+    {
+      "index": 4,
+      "text": "Préchauffez le four sur le mode grill à 220°C.\nMélangez un filet d'huile d'olive et de vinaigre dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les pommes de terre sont cuites, placez les moitiés sur une plaque recouverte de papier sulfurisé, côté peau vers le bas.\nRépartissez le chorizo par-dessus.\nParsemez avec le cheddar et enfournez-les 5-8 min dans la partie haute du four, ou jusqu'à ce que le tout soit gratiné."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade et le maïs dans les assiettes.\nAjoutez les pommes de terre (2 moitiés par personne) à côté et garnissez-les de crème, d'avocat écrasé et du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:07+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T14:12:32+00:00",
+  "archivedAt": "2026-10-03T10:22:23.810Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1f275e3b6f4db5c45cd?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R220_W05_FR_RFR32774-8_Main_high-c55d8112.jpg"
+}

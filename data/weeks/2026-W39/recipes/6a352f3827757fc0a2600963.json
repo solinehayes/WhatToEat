@@ -1,0 +1,183 @@
+{
+  "id": "6a352f3827757fc0a2600963",
+  "uuid": "863c3030-765f-4cb6-a324-f2fdfa780e9f",
+  "uniqueRecipeCode": "RFR58372-6",
+  "name": "Lieu sauce miel-gingembre & haricots plats",
+  "headline": "avec une salade de concombre & du sésame",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-sauce-miel-gingembre-and-haricots-plats-6a352f3827757fc0a2600963",
+  "slug": "lieu-sauce-miel-gingembre-and-haricots-plats",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "calorie-smart",
+    "pescatarian",
+    "high-protein",
+    "spicy",
+    "new"
+  ],
+  "allergens": [
+    "sesame",
+    "mustard",
+    "soya",
+    "wheat",
+    "gluten",
+    "fish",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Casserole",
+    "Passoire",
+    "Bol",
+    "Wok ou sauteuse",
+    "Râpe"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfa5b0da19477798632d",
+      "name": "Haricots plats",
+      "type": "runner-beans",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "640f439a7bee82308d55128f",
+      "name": "Sauce miel-gingembre",
+      "type": "honey-and-ginger-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire. Égouttez-le bien.\nDans une casserole, ajoutez le riz, 150 ml d'eau par personne et une pincée de sel. Portez à ébullition, remuez une fois, couvrez et faites cuire à feu doux 15 min, ou jusqu'à ce qu'il soit tendre.\nRetirez du feu et laissez reposer à couvert 10 min. Égrenez le riz à la fourchette."
+    },
+    {
+      "index": 2,
+      "text": "Portez une autre casserole d'eau salée à ébullition.\nÉqueutez, puis coupez les haricots plats en tronçons de 3 cm.\nFaites cuire les haricots dans la casserole 8-10 min, ou jusqu'à ce qu'ils soient tendres. Égouttez-les et réservez-les."
+    },
+    {
+      "index": 3,
+      "text": "« Frappez » doucement le concombre avec un rouleau ou le fond d'une poêle plusieurs fois jusqu'à ce qu'il se fende. Coupez-le en dés d'environ 1 cm.\nAjoutez-le dans un bol avec la moitié de la sriracha (ça pique ! Dosez-la selon votre goût) et, par personne : 1 cc de sucre, 1 cc de vinaigre de riz, du sel et du poivre. Mélangez et laissez mariner.\n\nLE SAVIEZ-VOUS ? Frapper un concombre permet de libérer son eau et de créer des fissures qui retiennent mieux l'assaisonnement."
+    },
+    {
+      "index": 4,
+      "text": "Ciselez finement l'ail et l'oignon.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nFaites chauffer un wok ou sauteuse à feu moyen-vif avec un filet d'huile de tournesol. Faites revenir l'oignon 4-5 min.\nAjoutez les haricots plats, la moitié de l'ail et des graines de sésame, du sel et du poivre. Faites revenir 1-2 min.\nRéservez hors du wok. Gardez-le pour la prochaine étape."
+    },
+    {
+      "index": 5,
+      "text": "Dans un bol mélangez la sauce au miel-gingembre, le soja, le reste d'ail et de sriracha, le gingembre, un filet d'eau et ½ cc de vinaigre de riz par personne.\nÉpongez le lieu avec de l'essuie-tout.\nRemettez le wok à feu moyen-vif avec un filet d'huile de tournesol.\nFaites-y colorer le lieu 1-2 min de chaque côté, ou jusqu'à ce qu'il soit cuit à cœur.\nDéglacez-le avec la sauce 1-2 min. Ajoutez un filet d'eau si la sauce devient trop épaisse."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez le reste de graines de sésame avec le riz, puis servez-le dans les assiettes creuses.\nDisposez le lieu avec sa sauce d'un côté et les légumes sautés de l'autre.\nServez le concombre frappé dans un petit bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-25T09:53:08+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:55+00:00",
+  "archivedAt": "2026-09-15T18:09:50.125Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3827757fc0a2600963?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R220_W39_FR_RFR58372-6main_edit_high-a456ddcb.jpg"
+}

@@ -1,0 +1,173 @@
+{
+  "id": "6a5de1df788d6aebbf5cbf6d",
+  "uuid": "50685118-b70d-4d24-a047-58a125c937a4",
+  "uniqueRecipeCode": "RFR16631736-62",
+  "name": "Cabillaud & purée de lentilles corail au paprika",
+  "headline": "avec une tombée d'épinards & des amandes",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-and-puree-de-lentilles-corail-au-paprika-6a5de1df788d6aebbf5cbf6d",
+  "slug": "cabillaud-and-puree-de-lentilles-corail-au-paprika",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "air-fryer",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish",
+    "nuts",
+    "almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa3aaa4474eb88651819605",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec, par personne : 125 ml d'eau chaude et ¼ cube de bouillon. \nÉpluchez, puis coupez les carottes en demi-lunes de 5 mm. Ciselez finement l’oignon et l'ail.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une casserole à feu moyen-vif et faites-y revenir l'oignon, l'ail et les carottes 3-4 min. Salez et poivrez.\nAjoutez les lentilles et le bouillon. Faites cuire à couvert à feu moyen 15-20 min, ou jusqu'à ce que les lentilles et les carottes soient cuites."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un petit filet d'huile d'olive dans une grande poêle à feu moyen-vif.\nAprès avoir lavé les épinards, déchirez-les avec vos mains et faites-les cuire avec une pincée de zeste de citron 3-4 min en remuant, ou jusqu'à ce qu'ils réduisent. Salez et poivrez. Réservez-les hors de la poêle et gardez celle-ci pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Mélangez, par personne : ½ cs de farine, ½ cc de paprika fumé, du sel et du poivre dans une assiette. Tamponnez le cabillaud avec de l’essuie-tout, puis passez-le dans la farine et ôtez l’excédent en le secouant.\nFaites chauffer un filet d’huile d’olive dans la poêle à feu moyen-vif, puis ajoutez le poisson. Faites cuire 3-4 min de chaque côté, ou jusqu’à ce que la croûte soit dorée et la chair cuite à cœur.\n\nMAKE IT AIRFRYER : Placez le poisson avec la farine dans le panier avec un filet d’huile d’olive, du sel et du poivre. Faites cuire 8-10 min à 180°C, en le retournant à mi-cuisson."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les carottes et les lentilles cuites, mixez-les avec un mixeur plongeant jusqu'à obtenir la consistance d'une purée (voir L'ASTUCE).\nAjoutez, par personne : ½ cc de beurre et ½ cc de paprika fumé. Salez et poivrez. Réservez dans la casserole à couvert.\n\nL'ASTUCE DU CHEF : Si vous souhaitez une purée plus liquide, vous pouvez ajouter un filet d'eau."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée en base des assiettes.\nAjoutez les épinards et le cabillaud par-dessus.\nGarnissez d'amandes effilées et arrosez le tout de quelques gouttes de jus de citron (selon votre goût).\nAjustez l'assaisonnement si besoin."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:48+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T13:03:52+00:00",
+  "archivedAt": "2026-10-03T10:22:23.582Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1df788d6aebbf5cbf6d?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R219_W04_FR_RFR16631736-54_Main_high-9dbf260a.jpg"
+}

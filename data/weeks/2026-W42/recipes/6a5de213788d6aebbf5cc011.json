@@ -1,0 +1,171 @@
+{
+  "id": "6a5de213788d6aebbf5cc011",
+  "uuid": "c3603a5a-53a8-4eb7-96f8-09deeba8e8e9",
+  "uniqueRecipeCode": "RFR50718-8",
+  "name": "Porc pané au parmesan & purée de carotte",
+  "headline": "avec une fondue de poireau",
+  "description": "Chaque semaine, découvrez une nouvelle technique de chef à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/porc-pane-au-parmesan-and-puree-de-carotte-6a5de213788d6aebbf5cc011",
+  "slug": "porc-pane-au-parmesan-and-puree-de-carotte",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "bistrot",
+    "kids-fave",
+    "family-friendly",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Poêle",
+    "Râpe",
+    "Shallow Dish",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez les carottes et les pommes de terre, puis coupez-les en dés de 1-2 cm.\nPlacez-les dans une casserole, versez de l'eau à hauteur et salez.\nPortez à ébullition et faites cuire 15-17 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement.\nRéservez un peu d'eau de cuisson, puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nFaites chauffer une noisette de beurre dans une poêle à feu moyen-vif.Ajoutez-y le poireau ainsi que 1 cs d'eau par personne. Faites revenir 7-8 min, ou jusqu'à ce que le poireau soit fondant.\nDéglacez avec les ¾ de la crème et ½ cc de moutarde par personne. Salez et poivrez. Réservez les poireaux et conservez la poêle pour la suite."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, râpez le parmesan. \nPlacez la farine dans une première assiette creuse, l'œuf battu dans une seconde et, dans une troisième, mélangez la chapelure avec ½ cc de paprika fumé par personne et le parmesan, du sel et du poivre.\nPassez le porc dans la farine (en secouant l'excès), dans l'œuf, puis dans la chapelure, en pressant avec vos doigts pour la faire coller à la viande."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile de tournesol et une noix de beurre dans la poêle à feu moyen.\nAjoutez le porc pané et faites-le cuire 4-5 min sur un côté, puis 4-5 min de l'autre côté, ou jusqu'à ce qu'il soit doré et cuit à cœur.\nEn sortie de cuisson, assaisonnez la viande avec du sel et du poivre."
+    },
+    {
+      "index": 5,
+      "text": "Écrasez les pommes de terre et les carottes avec un presse-purée.\nAjoutez le reste de crème. Assaisonnez avec ½ cc de paprika fumé par personne, du sel et du poivre. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans les assiettes. Présentez la fondue de poireau par-dessus. \nAjoutez le porc croustillant à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:53:40+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T11:51:50+00:00",
+  "archivedAt": "2026-10-03T10:22:24.127Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de213788d6aebbf5cc011?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R242_W15_FR_RFR50718-3_Main_high-9c89f55f.jpg"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "6a5de1b66b1eaecd2e30df0c",
+  "uuid": "5d4b5992-983a-4ca2-9265-326e2d3f6aba",
+  "uniqueRecipeCode": "QNL2200-55",
+  "name": "Cosy spaghetti aux lardons fumés & poireau",
+  "headline": "avec une sauce crème au pesto de champignons",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/cosy-spaghetti-aux-lardons-fumes-and-poireau-6a5de1b66b1eaecd2e30df0c",
+  "slug": "cosy-spaghetti-aux-lardons-fumes-and-poireau",
+  "cuisines": [
+    "European"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "child-friendly",
+    "pasta-noodles",
+    "classic-euro-dishes",
+    "world-flavors"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "cashew_nuts",
+    "sulphites",
+    "nuts",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "674663f0fb7a3ff84744c54e",
+      "name": "Spaghetti",
+      "type": "spaghetti",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nLavez bien le poireau, puis coupez-le en fines rondelles.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en quartiers (voir L'ASTUCE).\nCiselez l’ail.\n\nL'ASTUCE DU CHEF : Pour nettoyer les champignons, privilégiez de l'essuie-tout ou une brosse dure plutôt que de les rincer à l'eau, ce qui les rend spongieux et leur fera perdre du goût."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les spaghetti 9-11 min dans la casserole d'eau bouillante.\nÉgouttez-les et réservez-les pour l'étape suivante. Réserver ¼ louche d'eau de cuisson par personne.\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes permettra d'apporter du liant à votre sauce grâce à l'amidon qu'elle contient."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer une sauteuse à sec à feu moyen-vif. Faites-y revenir les lardons, le poireau, les champignons et l’ail 6-8 min.\nAjoutez les pâtes, le pesto de champignons et la crème. \nRemuez bien et faites chauffer 1-2 min, ou jusqu'à ce que le tout soit bien mélangé et les pâtes crémeuses."
+    },
+    {
+      "index": 4,
+      "text": "Goûtez et ajustez l'assaisonnement (attention à ne pas vous brûler).\nServez aussitôt les pâtes au poireau et lardons dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:07+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T00:54:05+00:00",
+  "archivedAt": "2026-09-27T16:26:10.086Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1b66b1eaecd2e30df0c?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R241_W17_FR_QNL2200-48_Main_QC_high-d440005d.jpg"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "6a352f3f27757fc0a2600976",
+  "uuid": "3459c0b2-998e-4de6-b7fe-f8285cbcf7f5",
+  "uniqueRecipeCode": "QFR21483-10",
+  "name": "Lieu & dahl de lentilles corail au curry rouge",
+  "headline": "garni de courgette, noix de cajou & coriandre",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-and-dahl-de-lentilles-corail-au-curry-rouge-6a352f3f27757fc0a2600976",
+  "slug": "lieu-and-dahl-de-lentilles-corail-au-curry-rouge",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "pan-asian-plates",
+    "pork-free",
+    "curries",
+    "cuisine-spotlight"
+  ],
+  "allergens": [
+    "fish",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa3aa4638e0591044bd4728",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCoupez l'oignon et la courgette en fines demi-lunes de 5 mm.\nFaites chauffer un filet d'huile de tournesol dans une casserole à feu vif. Faites-y colorer l'oignon, la courgette et ajoutez, par personne : ¼ sachet de concentré de tomates, ⅓ sachet de gingembre et ½ cc de curry rouge (ça pique ! Dosez-les selon votre goût). Remuez 2-3 min."
+    },
+    {
+      "index": 2,
+      "text": "Râpez l'ail par-dessus (ou ciselez et ajoutez-le).\nAjoutez 1 cc de vinaigre balsamique blanc (ou de riz) par personne, puis les lentilles, le lait de coco (secouez-le au préalable) et le bouillon. Poivrez.\nPortez à ébullition, puis baissez le feu sur moyen, couvrez et laissez cuire 13-15 min, ou jusqu'à ce que les lentilles soient cuites et que le bouillon soit absorbé. Ôtez le couvercle à mi-cuisson.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau en cours de cuisson s'il n'y en a plus et que les lentilles ne sont pas encore cuites."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, épongez le poisson avec un essuie-tout. \nFaites fondre une généreuse noix de beurre avec ½ cc de curry rouge par personne dans une poêle à feu moyen-vif.\nFaites-y cuire le poisson 2-3 min de chaque côté en l'arrosant du beurre épicé, ou jusqu'à ce qu'il soit bien coloré et cuit à cœur. Salez légèrement et poivrez.\nConservez le beurre dans la poêle pour le service s'il en reste."
+    },
+    {
+      "index": 4,
+      "text": "Servez le dahl dans des assiettes creuses.\nAjoutez le poisson par-dessus. Arrosez du beurre de cuisson s'il vous en reste.\nSaupoudrez de noix de cajou concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:33:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T10:38:07+00:00",
+  "archivedAt": "2026-09-15T18:09:50.197Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f3f27757fc0a2600976?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R224_W20_FR_QFR21483-4_Main_high-9dbc054a.jpg"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "6a35300c4e4b173945bc7b07",
+  "uuid": "e941940c-4029-4e25-9b02-49932ccf66bd",
+  "uniqueRecipeCode": "RFR29803843-41",
+  "name": "Poulet rôti & cheddar à la mexicaine",
+  "headline": "avec de la patate douce & une sauce yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-roti-and-cheddar-a-la-mexicaine-6a35300c4e4b173945bc7b07",
+  "slug": "poulet-roti-and-cheddar-a-la-mexicaine",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "quick-prep",
+    "spicy",
+    "worldwide",
+    "classic-plates",
+    "latin-american-faves",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Passoire",
+    "Bol",
+    "Râpe",
+    "Petit bol"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bffdb0da194777986456",
+      "name": "Haricots rouges",
+      "type": "red-beans",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nCiselez finement l'oignon et l'ail. Épluchez et coupez la patate douce en petits dés de 1 cm. Disposez la patate douce et les oignons dans un plat à four. Salez, poivrez et ajoutez un filet d'huile d'olive.\nFaites deux entailles sur les cuisses de poulet (une au niveau du haut de cuisse et l'autre sur le pilon). Salez.  \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande sauteuse à feu moyen-vif. Ajoutez-y les cuisses de poulet et faites-les revenir 5-6 min de tous les côtés, ou jusqu'à ce qu'elles soient légèrement dorées.\nDisposez-les sur une plaque recouverte de papier sulfurisé. Arrosez-les d’huile d’olive et saupoudrez-les avec 1 cc d’épices mexicaines par personne (ça pique ! Dosez-les selon votre goût).\nEnfournez le poulet et le plat avec les légumes 30-40 min."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, égouttez ¼ paquet de haricots rouges par personne.\nMélangez les quantités indiquées de chair de tomates et de haricots rouges avec la cassonade, l’ail et 1 cc d’épices mexicaines par personne dans un bol. Ajoutez un filet d'eau (environ 1 cs par personne), puis salez et poivrez légèrement.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers. Effeuillez et ciselez le persil. \nDans un bol, mélangez le yaourt avec une pincée de zestes de citron (selon votre goût) et le persil. Salez et poivrez, puis réservez au réfrigérateur."
+    },
+    {
+      "index": 4,
+      "text": "Au bout de 30-35 min de cuisson, sortez le plat du four et mélangez la sauce aux haricots avec les légumes. Saupoudrez de cheddar. Enfournez 8-12 min de plus, ou jusqu'à ce que le poulet soit doré, cuit à cœur et que la pointe d’un couteau rentre facilement dans la patate douce.\nServez le poulet, les légumes rôtis ainsi que leur sauce dans les assiettes. Présentez la crema à côté et arrosez le tout de quelques gouttes de jus de citron si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:38:45+00:00",
+  "hellofreshUpdatedAt": "2026-08-26T12:28:38+00:00",
+  "archivedAt": "2026-09-22T18:27:51.071Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35300c4e4b173945bc7b07?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R228_W45_FR_RFR29803843-32_Mainhigh-3c684c98.jpg"
+}

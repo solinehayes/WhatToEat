@@ -1,0 +1,153 @@
+{
+  "id": "6a5de1c16b1eaecd2e30df21",
+  "uuid": "1ee2fa77-b9af-47de-8c4a-5bdeaf4780d1",
+  "uniqueRecipeCode": "PFR16549-31",
+  "name": "Saumon, crème d'estragon & broccolini poché",
+  "headline": "avec des pommes de terre rôties au paprika",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/saumon-creme-destragon-and-broccolini-poche-6a5de1c16b1eaecd2e30df21",
+  "slug": "saumon-creme-destragon-and-broccolini-poche",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "sulphites",
+    "fish",
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6462c7f58c393b044d7447c9",
+      "name": "Paprika en poudre",
+      "type": "mild-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfd8b0da1947779863d8",
+      "name": "Estragon",
+      "type": "tarragon",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Lavez bien les pommes de terre et coupez-les en dés de 2 cm. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive et ½ sachet de paprika par personne. Salez et poivrez. Enfournez-les immédiatement 16-20 min dans la partie haute du four. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, portez une casserole d'eau salée à ébullition pour le broccolini.\nCiselez l’ail et l’échalote.\nCoupez le broccolini en deux dans la longueur.\nEffeuillez et ciselez l’estragon."
+    },
+    {
+      "index": 3,
+      "text": "Faites précuire le broccolini 3-5 min dans la casserole d'eau bouillante. Il doit rester un peu ferme à ce stade. \nÉgouttez-le et rincez-le à l'eau froide. Réservez-le dans la casserole, ajoutez l'ail et un filet d'huile d'olive. Salez, poivrez et mélangez.\nEssuyez le saumon avec de l’essuie-tout. Salez et poivrez-le."
+    },
+    {
+      "index": 4,
+      "text": "Faites fondre le beurre dans une poêle à feu moyen-vif. Faites-y dorer le saumon 1-2 min côté peau, puis 1-2 min côté chair. Il sera encore rosé et finira de cuire au four.\nUne fois les pommes de terre cuites, placez le broccolini et le saumon à côté (ou sur une autre plaque si vous êtes plus de 2 à table). Enfournez le tout 4-8 min, ou jusqu’à ce que le saumon soit cuit à cœur et le broccolini fondant.\n\nL'ASTUCE DU CHEF : Ajustez la cuisson du saumon selon votre goût : pour un saumon moins rosé, prolongez-la."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle du saumon avec les sucs de cuisson à feu moyen-vif. Faites-y revenir l’échalote 1-3 min en remuant. \nDéglacez avec ½ cs de vinaigre balsamique blanc (ou de riz)  par personne. Remuez environ 1-2 min, ou jusqu’à évaporation totale.\nBaissez le feu. Ajoutez la crème. Faites réduire 3-5 min en remuant, ou jusqu'à ce que la crème ait épaissi. Salez, poivrez et saupoudrez l’estragon."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pommes de terre au paprika dans les assiettes.\nPlacez le broccolini et le saumon à côté. Nappez le poisson de sauce à l’estragon."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:17+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T10:47:51+00:00",
+  "archivedAt": "2026-09-27T16:26:10.635Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1c16b1eaecd2e30df21?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R292_W36_FR_PFR16549-10_Main_edit_high-c99bf004.jpg"
+}

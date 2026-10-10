@@ -1,0 +1,150 @@
+{
+  "id": "6a352f7127757fc0a2600a08",
+  "uuid": "32ac385c-3cc1-423f-ab49-17600b2e91ac",
+  "uniqueRecipeCode": "QFR20514-14",
+  "name": "Lieu doré, purée & tomates cerises confites",
+  "headline": "avec du thym & des olives Kalamata",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-dore-puree-and-tomates-cerises-confites-6a352f7127757fc0a2600a08",
+  "slug": "lieu-dore-puree-and-tomates-cerises-confites",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "calorie-smart",
+    "healthy",
+    "pescatarian",
+    "bestseller"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1cb9d07cd5d38d796e",
+      "name": "Tomates cerises",
+      "type": "cherry-tomatoes",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCiselez l'ail et coupez l'oignon en 8 quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Répartissez la quantité indiquée de tomates cerises et d'oignons dans un grand plat à four.\nAjoutez un filet de vinaigre balsamique noir, d'huile d'olive, du sel et du poivre.\nEnfournez le tout 25 min."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, épluchez les pommes de terre et coupez-les en dés. Placez-les dans une casserole et ajoutez de l'eau salée à hauteur. Portez à ébullition, puis faites cuire à couvert 12-15 min, ou jusqu’à ce que la pointe d’un couteau rentre facilement dans les pommes de terre. \nÉgouttez-les en conservant un peu d'eau de cuisson, puis réservez-les à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Épongez le lieu avec de l’essuie-tout. \nAu bout de 25 min de cuisson des légumes, faites de la place dans le plat à four. Placez-y les filets de lieu. Saupoudrez-les de ½ cc de thym séché par personne (selon votre goût) ainsi que de l’ail et arrosez-les d’un filet d’huile d’olive. Répartissez quelques olives dans le plat, autour du poisson. Ajoutez à nouveau un filet d’huile d’olive sur le tout, du sel et du poivre. \nEnfournez-le 15-20 min, ou jusqu’à ce que le poisson soit cuit à cœur et les tomates légèrement fendues."
+    },
+    {
+      "index": 5,
+      "text": "Réduisez les pommes de terre en purée avec un presse-purée. Ajoutez une noix de beurre par personne (voir L'ASTUCE) et un filet de lait ou d'eau de cuisson pour l'onctuosité.\nSaupoudrez ½ cc de thym séché par personne (selon votre goût) à la purée. Salez, poivrez et mélangez. \n\nL'ASTUCE DU CHEF : Vous pouvez ajouter plus de beurre si vous le souhaitez, cela sera plus gourmand !"
+    },
+    {
+      "index": 6,
+      "text": "Disposez la purée au milieu des assiettes.\nServez le lieu et les légumes par-dessus, puis arrosez le tout du jus des tomates.\nAjustez l'assaisonnement selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:35:07+00:00",
+  "hellofreshUpdatedAt": "2026-08-19T11:42:59+00:00",
+  "archivedAt": "2026-09-15T18:09:50.824Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f7127757fc0a2600a08?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R216_W36_FR_QFR20514-8main_balanced_edit_high-be558269.jpg"
+}

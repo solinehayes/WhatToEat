@@ -1,0 +1,179 @@
+{
+  "id": "6a5de1ff788d6aebbf5cbfdd",
+  "uuid": "b08a7059-4c1d-42ac-97d7-c0976592c50e",
+  "uniqueRecipeCode": "RFR33378-12",
+  "name": "Filet mignon & linguine façon Romanoff",
+  "headline": "avec du fromage râpé, du poireau & du romarin",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-and-linguine-facon-romanoff-6a5de1ff788d6aebbf5cbfdd",
+  "slug": "filet-mignon-and-linguine-facon-romanoff",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-lupin",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf54b0da194777986216",
+      "name": "Romarin",
+      "type": "rosemary",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nPortez une grande casserole d’eau à ébullition pour les pâtes.\nCiselez finement l'oignon et l'ail. Coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noix de beurre dans une sauteuse à moyen-feu vif.\nFaites-y colorer le filet mignon sur chaque côté, 3-4 min. Salez et poivrez.\nPlacez-le dans un plat à four et enfournez-le 10-15 min, ou jusqu'à ce qu'il soit cuit à cœur. Conservez les sucs de cuisson dans la poêle.\nBaissez le feu de la sauteuse sur moyen-doux, ajoutez-y un filet d'huile d'olive avec le poireau, l'oignon et le romarin. Versez un filet d'eau et couvrez. Laissez-les cuire doucement 8-10 min.\n\nL'ASTUCE DU CHEF : Vous pouvez conserver le romarin pour la décoration du plat à la fin."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole.\nRéservez un peu d'eau de cuisson (l'équivalent de ¼ louche par personne), puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez l'ail et, par personne : ⅓ sachet de concentré de tomates et ½ sachet de paprika fumé à la sauteuse, et poursuivez la cuisson 1 min.\nVersez la crème et, par personne : ½ cc de sucre et ¼ cube de bouillon émietté."
+    },
+    {
+      "index": 5,
+      "text": "Rétirez la branche de romarin, puis ajoutez la moitié du fromage, l'eau de cuisson réservée et les pâtes à la sauteuse.\nFaites-les mijoter 2-3 min, ou jusqu'à ce que la sauce enrobe les pâtes.\nCoupez le filet mignon en tranches."
+    },
+    {
+      "index": 6,
+      "text": "Servez les linguine en sauce dans des assiettes creuses.\nParsemez du reste de fromage et disposez les tranches de filet mignon par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:53+00:00",
+  "hellofreshUpdatedAt": "2026-09-09T11:51:48+00:00",
+  "archivedAt": "2026-10-03T10:22:23.979Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1ff788d6aebbf5cbfdd?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R235_W42_FR_RFR33378-12_main_edit_high-4a15c282.jpg"
+}

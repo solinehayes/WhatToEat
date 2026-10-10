@@ -1,0 +1,198 @@
+{
+  "id": "6a35303e66e2e6a02a0d2f19",
+  "uuid": "877e4d6d-0e1c-4cca-a642-68c74b7243b8",
+  "uniqueRecipeCode": "QFR59147-21",
+  "name": "Tacos de poulet à la taïwanaise de Cyril Lignac",
+  "headline": "avec une mayo-sriracha & une salade croquante",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/tacos-de-poulet-a-la-taiwanaise-de-cyril-lignac-6a35303e66e2e6a02a0d2f19",
+  "slug": "tacos-de-poulet-a-la-taiwanaise-de-cyril-lignac",
+  "cuisines": [
+    "Taiwanese"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "build-your-own-plate",
+    "egg-free",
+    "bestseller"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Rouleau à pâtisserie",
+    "Film plastique",
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Petit bol",
+    "Poêle",
+    "Shallow Dish",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 0.5,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69b98437d378378da7aba693",
+      "name": "Épices à la chinoise",
+      "type": "chinese-five-spice",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 1,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6882ccbdb6ffa7a20c3b50ce",
+      "name": "Mini tortillas",
+      "type": "mini-tortillas",
+      "amount": 8,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51213a0a0603e5708dcbb",
+      "name": "Miel",
+      "type": "miel-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 8,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 200°C (180°C chaleur tournante). Recouvrez les poulet d'un film étirable et aplatissez-les pour les affiner en les « frappant » avec un rouleau à pâtisserie ou avec la paume de votre main. Coupez chaque filet en 4 aiguillettes.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Râpez le gingembre (ça pique ! Dosez-le selon le goût) et l'ail avec une râpe fine, puis placez-les dans un bol.\nAjoutez-y, par personne : ½ sachet d'épices à la chinoise, 1 cs de sauce soja, 1 cc de vinaigre de riz, 1 cc de miel et du poivre.\nMélangez les aiguilettes de poulet avec la marinade.\nLaissez le poulet mariner au frais jusqu'à l'étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Épluchez et râpez la carotte avec une râpe à gros grains. Lavez les radis et équeutez-les, puis coupez-les en rondelles (ou en quartiers si vous êtes nombreux).\nEffeuillez la salade et coupez les feuilles en deux dans la longueur. Réservez 3 morceaux de salade par personne. Placez le reste de salade, la carotte râpée et les radis dans un saladier.\nDans un petit bol, mélangez la mayonnaise et la sriracha (ça pique ! Dosez-la selon votre goût)."
+    },
+    {
+      "index": 4,
+      "text": "Dans une assiette creuse, mélangez la farine avec du sel (voir L'ASTUCE). Dans une deuxième assiette, battez l'œuf.\nFaites chauffer un fond d’huile de tournesol dans une grande poêle à feu moyen-vif.\nCouvrez une assiette d’essuie-tout pour y déposer le poulet après cuisson.\n\nL'ASTUCE DU CHEF : Utilisez une bonne quantité de farine pour enrober généreusement le poulet. Si vous en avez, utilisez de la maïzena : il sera encore plus croustillant !"
+    },
+    {
+      "index": 5,
+      "text": "Commencez cette étape dès que l'huile dans la poêle est bien chaude.\nTrempez le poulet dans l'œuf, puis dans la farine jusqu'à ce qu'il en soit uniformément recouvert, puis mettez-le délicatement dans la poêle (attention à ne pas vous brûler !).\nFaites cuire chaque aiguillette de poulet 3-4 min de chaque côté, ou jusqu'à ce qu'elle soit cuite à cœur. Réservez-les sur de l'essuie-tout.\nDans le saladier, mélangez un filet d'huile, de vinaigre de riz et le reste de sauce soja."
+    },
+    {
+      "index": 6,
+      "text": "Enveloppez les tortillas dans de l'aluminium. Enfournez-les 3-4 min (voir L'ASTUCE).\nÉtalez la sauce mayo-sriracha sur les tortillas. Répartissez la salade réservée et le poulet par-dessus. Servez les crudités à côté.\n\nL'ASTUCE DU CHEF : Si vous avez un micro-ondes, percez le sachet en plastique des tortillas et faites-les chauffer 35-40 secondes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-22T11:15:20+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T13:07:06+00:00",
+  "archivedAt": "2026-09-22T18:27:51.303Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a35303e66e2e6a02a0d2f19?country=FR&locale=fr-FR",
+  "imagePath": "/image/INTLBRAND-4752_HF-Recipecard-Image-Overlay-Chef-Partnership-xCL-8256x5504px_V3-1-5b652f9a.jpg"
+}

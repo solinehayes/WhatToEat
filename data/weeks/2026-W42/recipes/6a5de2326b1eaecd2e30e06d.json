@@ -1,0 +1,154 @@
+{
+  "id": "6a5de2326b1eaecd2e30e06d",
+  "uuid": "80f16cba-0db7-4ad1-bfcc-8289b388b7d3",
+  "uniqueRecipeCode": "PFR29804035-13",
+  "name": "Saumon rôti & salsa kiwi-avocat-coriandre",
+  "headline": "avec du potimarron & une crema",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/saumon-roti-and-salsa-kiwi-avocat-coriandre-6a5de2326b1eaecd2e30e06d",
+  "slug": "saumon-roti-and-salsa-kiwi-avocat-coriandre",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "carb-smart",
+    "pescatarian",
+    "spicy",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "latin-american-faves",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "fish"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Râpe"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabc8d948dfe781c7871563",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67647faf0d25660579f3f1e3",
+      "name": "Kiwi",
+      "type": "kiwi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Pelez le potimarron avec un couteau ou un éplucheur. Évidez-le, puis coupez-le en dés de 2 cm. Coupez l'oignon en 8. \nSur une plaque recouverte de papier sulfurisé, mélangez le potimarron et l'oignon avec un filet d’huile d’olive, du sel, du poivre et 1 cc d’épices mexicaines par personne (ça pique ! Dosez-les selon votre goût). Enfournez-les 20-25 min, ou jusqu'à ce que le potimarron soit tendre. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Effeuillez la coriandre.\nÉpluchez et coupez le kiwi en petits dés.\nCoupez l’avocat en deux, retirez le noyau et taillez la chair en petits dés.\nÉpépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût).\nMettez tous ces ingrédients dans un bol. Arrosez d’un filet d’huile d’olive, salez et poivrez. Mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nDans un autre bol, mélangez le labneh avec une pincée de zestes (selon votre goût) et quelques gouttes de jus de citron si vous le souhaitez. Salez et poivrez. Réservez au frais jusqu'au service.\n\nL'ASTUCE DU CHEF : Vous pouvez aussi presser quelques gouttes de jus de citron dans la salsa à l'avocat."
+    },
+    {
+      "index": 4,
+      "text": "Placez le saumon sur une autre plaque recouverte de papier sulfurisé.\nSur chaque filet, versez 1 cc d’huile d’olive et ½ cc d’épices mexicaines par personne. Massez-les bien pour répartir la marinade."
+    },
+    {
+      "index": 5,
+      "text": "Enfournez le saumon les 8-10 min restantes du temps de cuisson du potimarron.\nLe poisson est cuit lorsqu’il se défait à la fourchette et n’est plus rose foncé à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Servez les légumes et le saumon rôtis dans les assiettes.\nGarnissez-les d'une généreuse quantité de salsa et de crema. Présentez les quartiers de citron restants à côté afin que chacun puisse en presser quelques gouttes sur son plat."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:11+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T08:36:35+00:00",
+  "archivedAt": "2026-10-03T10:22:24.541Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2326b1eaecd2e30e06d?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R291_W05_FR_PFR29804035-8_Main_F1_high-4d458279.jpg"
+}

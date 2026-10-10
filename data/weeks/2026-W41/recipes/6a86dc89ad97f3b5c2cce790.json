@@ -1,0 +1,158 @@
+{
+  "id": "6a86dc89ad97f3b5c2cce790",
+  "uuid": "4d51b2dc-a150-475f-a4d5-aa751f3bf2d9",
+  "uniqueRecipeCode": "QFR20891-12",
+  "name": "Bowl « vite fait bien fait » crevettes & avocat",
+  "headline": "garni de sauce aïoli & croûtons au thym",
+  "description": "Ingrédient à la une dans votre Box ! Vous dégusterez des petits pains de Maison Salesse, boulangers depuis plusieurs générations. Fabriqués avec des matières premières de qualité et en circuit court, Maison Salesse garantit des petits pains savoureux et 100% origine France.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-vite-fait-bien-fait-crevettes-and-avocat-6a86dc89ad97f3b5c2cce790",
+  "slug": "bowl-vite-fait-bien-fait-crevettes-and-avocat",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "super-quick",
+    "dinner-bowls",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "crustaceans",
+    "egg",
+    "mustard",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier",
+    "Petit bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez les petits pains en dés de 1 cm pour en faire des croûtons. Épluchez et coupez la gousse d'ail en deux.\nFaites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Ajoutez-y l'ail, les dés de pain et ⅓ sachet de thym séché par personne. Faites revenir le tout 6-8 min, ou jusqu'à ce que les croûtons soient bien dorés."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines tranches ou en dés.\nCoupez le concombre en fines rondelles et le citron en quartiers.\nÉpongez les crevettes avec de l'essuie-tout.\nLorsque les croûtons sont prêts, réservez-les hors de la poêle et retirez l'ail.\nFaites à nouveau chauffer la poêle à feu vif avec un filet d'huile d'olive. Faites-y dorer les crevettes 3-4 min. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Dans un petit bol, mélangez l'aïoli avec ⅓ sachet de paprika fumé par personne et quelques gouttes de jus de citron (selon votre goût).\nFaites une vinaigrette en mélangeant, par personne : 1½ cs d'huile d'olive, 1 cs de jus de citron (selon votre goût), 1 cc de moutarde, du sel et du poivre dans un saladier. Au moment de servir, ajoutez la salade, l'avocat et le concombre et mélangez à nouveau."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans les assiettes.\nPlacez les crevettes et les croûtons par-dessus.\nArrosez la sauce à l'aïoli sur l'ensemble de la salade ou servez-la dans un petit pot à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-20T10:52:59+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T13:10:22+00:00",
+  "archivedAt": "2026-09-27T16:26:10.787Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a86dc89ad97f3b5c2cce790?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R229_W45_FR_QFR20891-9_edit_Main_high-6aca5e08.jpg"
+}

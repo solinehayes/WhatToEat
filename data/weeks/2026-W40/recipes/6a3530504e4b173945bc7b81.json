@@ -1,0 +1,149 @@
+{
+  "id": "6a3530504e4b173945bc7b81",
+  "uuid": "6d7d425b-9551-428d-b99f-4faa2bdf3ca1",
+  "uniqueRecipeCode": "RFR57449-13",
+  "name": "Gnocchi sauce fourme d’Ambert AOP & portobellos",
+  "headline": "avec des noisettes grillées & de la salade",
+  "description": "La fourme d'Ambert possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Fabriqué depuis le Moyen Âge, la fourme d'Ambert a conquis les cœurs depuis des années. Par ses arômes légers et fruités, ce fromage est décrit comme le plus doux des fromages bleus.",
+  "url": "https://www.hellofresh.fr/recipes/gnocchi-sauce-fourme-dambert-aop-and-portobellos-6a3530504e4b173945bc7b81",
+  "slug": "gnocchi-sauce-fourme-dambert-aop-and-portobellos",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "super-quick",
+    "certified-regional-product",
+    "bestseller"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "nuts",
+    "hazelnuts",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Essuie-tout",
+    "Poêle avec couvercle",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "697397062460c72e4c6d7854",
+      "name": "Fourme d'Ambert AOP",
+      "type": "fourme-dambert",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez les portobellos avec un essuie-tout humide, coupez-les en deux puis en fines tranches.\nCiselez finement l'oignon et l'ail.\nCoupez la fourme d'Ambert en petits dés."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Ajoutez-y les gnocchi, 2 cs d'eau par personne ainsi que du sel et du poivre. Couvrez et faites-les revenir 2-3 min. Ôtez le couvercle et faites cuire 1-2 min de plus sans couvercle. Remuez souvent. Réservez-les hors de la poêle.\nDans la poêle des gnocchi, faites chauffer un filet d'huile d'olive à feu moyen-vif. Ajoutez les portobellos, l'oignon et l'ail et faites revenir 7-8 min. \nPendant ce temps, concassez les noisettes."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez les portobellos avec 1 cc de vinaigre balsamique noir.\nVersez la crème et les dés de fourme d'Ambert dans la poêle. Couvrez 2-3 min pour faire fondre le fromage.\nAjoutez les gnocchi et mélangez 3-4 min, ou jusqu'à ce que le fromage soit fondu et que la préparation soit homogène.\nSalez légèrement et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette en mélangeant la moutarde avec un filet d'huile d'olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade au saladier. Mélangez, puis servez-la dans les assiettes.\nPrésentez les gnocchi en sauce à côté.\nSaupoudrez de noisettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:40:33+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:42+00:00",
+  "archivedAt": "2026-09-22T18:27:51.449Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a3530504e4b173945bc7b81?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R262_W30_FR_RFR57449-3main_high-a1285915.jpg"
+}

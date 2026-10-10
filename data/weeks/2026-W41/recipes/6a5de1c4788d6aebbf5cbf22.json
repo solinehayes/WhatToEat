@@ -1,0 +1,179 @@
+{
+  "id": "6a5de1c4788d6aebbf5cbf22",
+  "uuid": "ce98507b-3ac7-4f30-a1a5-f300fe19f3db",
+  "uniqueRecipeCode": "PFR43005-7",
+  "name": "Dahl au poulet & samossas au bœuf",
+  "headline": "garni de noix de cajou & coriandre",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/dahl-au-poulet-and-samossas-au-boeuf-6a5de1c4788d6aebbf5cbf22",
+  "slug": "dahl-au-poulet-and-samossas-au-boeuf",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "spicy",
+    "pan-asian-plates",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "gluten",
+    "soya",
+    "egg",
+    "wheat",
+    "nuts",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-fish",
+    "traces-of-almonds",
+    "traces-of-crustaceans",
+    "traces-of-nuts",
+    "traces-of-peanuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Wok ou sauteuse avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa0f473d83fec55e3cd236f",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a1eee00a731a775df521af9",
+      "name": "Samossas bœuf",
+      "type": "beef-samossas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l’oignon et l'ail. Épluchez et coupez la carotte en petits dés de 1 cm.\nRecoupez le poulet en plus petits dés si nécessaire.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol à feu moyen-vif dans un wok ou une sauteuse. Faites-y revenir la moitié de l'oignon ainsi que la carotte 3-4 min.\nAjoutez l'ail et ¼ sachet de curry par personne (ça pique ! Dosez-le selon votre goût). Remuez et faites cuire 2 min de plus.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent. Ajoutez-le ainsi que le bouillon à la sauteuse et portez à ébullition."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les lentilles au wok. Salez légèrement, poivrez et couvrez. Baissez le feu sur doux et faites cuire 18-20 min, ou jusqu'à ce qu'elles soient tendres.\nPendant ce temps, ciselez finement la coriandre. Coupez le citron en quartiers."
+    },
+    {
+      "index": 4,
+      "text": "Placez les samossas sur une plaque recouverte de papier sulfurisé.\nEnfournez-les dans la partie haute du four 12-14 min, ou jusqu'à ce qu'ils soient bien dorés et croustillants."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, faites chauffer un filet d'huile de tournesol dans une poêle à feu moyen-vif. Ajoutez-y les dés de poulet, le reste d'oignon ainsi que ¼ sachet de curry par personne. Salez et poivrez.\nFaites revenir le tout 5-6 min de tous les côtés, ou jusqu'à ce que les dés soient cuits à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Lorsque le dahl est prêt, ajustez l'assaisonnement en poivre et sel et pressez quelques gouttes de jus de citron.\nServez-le dans des assiettes creuses. Parsemez-le de coriandre et de noix de cajou. Placez le poulet et les samossas autour du dahl, avec la sauce aigre-douce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:09:06+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T09:48:40+00:00",
+  "archivedAt": "2026-09-27T16:26:10.760Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1c4788d6aebbf5cbf22?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R290_W04_FR_PFR43005-2_Main_surcharge_edit_high-10f3e242.jpg"
+}

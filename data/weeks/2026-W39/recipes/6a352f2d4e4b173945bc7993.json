@@ -1,0 +1,173 @@
+{
+  "id": "6a352f2d4e4b173945bc7993",
+  "uuid": "8cd9d0ce-36ab-41e5-88d0-d6605f0bb9d2",
+  "uniqueRecipeCode": "QFR21909-28",
+  "name": "Boulgour façon pilaf, chèvre frais & courgette",
+  "headline": "garni de sauce labneh, champis & pistaches",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/boulgour-facon-pilaf-chevre-frais-and-courgette-6a352f2d4e4b173945bc7993",
+  "slug": "boulgour-facon-pilaf-chevre-frais-and-courgette",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "spicy",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "pistachio",
+    "nuts",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Petit bol",
+    "Poêle",
+    "Bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa3a5dc474eb886518191b3",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0c",
+      "name": "Courgette",
+      "type": "zucchini",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693c131b353e00bd89ba0246",
+      "name": "Champignons de Paris émincés",
+      "type": "white-mushrooms-sliced",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nDans une casserole à feu moyen, faites fondre le beurre avec ½ sachet d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût) 1-2 min. Conservez la casserole pour l'étape suivante et réservez le beurre aux épices dans un petit bol pour le laisser infuser.\n\nL'ASTUCE DU CHEF : Si le beurre se solidifie avant de dresser, réchauffez-le quelques secondes au micro-ondes."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail. Faites chauffer un filet d’huile d’olive à feu moyen-vif dans la casserole utilisée pour le beurre aux épices. Ajoutez le boulgour et l’ail, puis remuez 1 min. \nVersez le bouillon, portez à ébullition, couvrez et laissez cuire le boulgour 15-17 min à feu moyen-doux, ou jusqu'à ce qu'il soit tendre.\n\nL'ASTUCE DU CHEF : Le bouillon doit être complètement absorbé. Ajoutez de l'eau en cours de cuisson si nécessaire."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la courgette en fines demi-lunes de 5 mm. \nFaites chauffer un filet d'huile d'olive dans une poêle à feu vif. Faites-y revenir la courgette et les champignons avec du sel et du poivre 5-7 min, ou jusqu'à ce que l'eau des champignons se soit évaporée et que les légumes soient dorés.\nRéservez-les dans la poêle jusqu'au service.\nEffeuillez et ciselez les herbes. Émiettez le chèvre frais."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le labneh avec un filet d'huile d'olive, ½ cc de vinaigre de vin rouge (ou vinaigre de cidre), du sel et du poivre.\nLorsque le boulgour est cuit, versez-y la moitié des herbes et du beurre aux épices, mélangez. Rectifiez l'assaisonnement en sel et en poivre.\nServez le boulgour dans les assiettes. Disposez les légumes par-dessus. Parsemez de chèvre frais, arrosez-le du reste de beurre aux épices et de sauce labneh. Saupoudrez de pistaches et du reste d'herbes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:32:38+00:00",
+  "hellofreshUpdatedAt": "2026-09-12T13:50:40+00:00",
+  "archivedAt": "2026-09-15T18:09:50.047Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f2d4e4b173945bc7993?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R215_W24_FR_QFR21909-1_Main_high-dc1f4549.jpg"
+}

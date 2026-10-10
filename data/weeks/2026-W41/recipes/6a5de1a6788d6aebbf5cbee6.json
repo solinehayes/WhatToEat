@@ -1,0 +1,168 @@
+{
+  "id": "6a5de1a6788d6aebbf5cbee6",
+  "uuid": "9504440c-49b5-4ecb-af84-88d29c15d76b",
+  "uniqueRecipeCode": "RFR46426-11",
+  "name": "Velouté de céleri, lardons & cerfeuil",
+  "headline": "avec une tartine de fromage frais & du thym",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-celeri-lardons-and-cerfeuil-6a5de1a6788d6aebbf5cbee6",
+  "slug": "veloute-de-celeri-lardons-and-cerfeuil",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "healthy",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "celery",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Poêle",
+    "Mixeur plongeant",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6571fb0a5f16c7f6c6784fe3",
+      "name": "Dés de céleri-rave",
+      "type": "diced-celeriac",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab9",
+      "name": "Cerfeuil",
+      "type": "chervil",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 3,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 190°C (170°C chaleur tournante).\nÉpluchez la carotte et les pommes de terre. Coupez-les en dés de 1 cm. \nCiselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une marmite ou une grande casserole à feu moyen-vif. Faites-y revenir les lardons 3-4 min, ou jusqu'à ce qu'ils soient bien grillés. Réservez-les jusqu'à l'étape 6. \n\n\nIncorporez l'oignon, l'ail et faites-les revenir 1-2 min.\n\n\nAjoutez-y la carotte, les pommes de terre et le céleri-rave. Prolongez la cuisson de 3-4 min. Couvrez d'eau à hauteur.\n\n\nÉmiettez le cube de bouillon par-dessus, râpez un peu de noix de muscade (selon votre goût) et ¼ sachet de thym séché par personne. Laissez mijoter à couvert 25-30 min à feu moyen, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ciselez le cerfeuil.\nCoupez ½ tranche de pain par personne en petits croûtons de 5 mm environ. \n\nFaites chauffer une poêle à sec à feu moyen-vif et faites-y revenir les croûtons 3-4 min, ou jusqu’à ce que l’ensemble soit bien doré."
+    },
+    {
+      "index": 4,
+      "text": "Une fois les légumes cuits, mixez-les avec un mixeur plongeant jusqu'à l'obtention d'une texture veloutée.\nRectifiez l'assaisonnement si nécessaire.\n\nL'ASTUCE DU CHEF : N'hésitez pas à ajouter un peu d'eau ou de lait pour obtenir la texture de velouté que vous désirez."
+    },
+    {
+      "index": 5,
+      "text": "Enfournez les tranches de pain restantes sur une plaque recouverte de papier sulfurisé (voir L'ASTUCE). Enfournez-les 4-5 min, ou jusqu'à ce qu'elles soient croustillantes et dorées.\nÉtalez un peu de fromage frais aux herbes sur les tranches de pain grillées.\n\nL'ASTUCE DU CHEF : Utilisez un grille-pain si vous en avez un."
+    },
+    {
+      "index": 6,
+      "text": "Servez la soupe dans des assiettes creuses ou des bols. Parsemez les lardons, les croûtons et le cerfeuil ciselé.\nAccompagnez de tartines au fromage frais aux herbes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:51:51+00:00",
+  "hellofreshUpdatedAt": "2026-09-24T07:58:25+00:00",
+  "archivedAt": "2026-09-27T16:26:09.817Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1a6788d6aebbf5cbee6?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R231_W06_FR_RFR46426-7_Main_bread-toasted_edit_high-1073ecc4.jpg"
+}

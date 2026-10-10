@@ -1,0 +1,174 @@
+{
+  "id": "6a5de1dd6b1eaecd2e30df83",
+  "uuid": "c60e439f-711b-4e15-947c-4ed4b8907201",
+  "uniqueRecipeCode": "RFR46657-9",
+  "name": "Poêlée aux marrons, courge & purée de carotte",
+  "headline": "avec un granola amandes-pécan",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/poelee-aux-marrons-courge-and-puree-de-carotte-6a5de1dd6b1eaecd2e30df83",
+  "slug": "poelee-aux-marrons-courge-and-puree-de-carotte",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "pecan_nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Presse-purée",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64f199da71b62ce128332348",
+      "name": "Marrons",
+      "type": "chestnuts",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "68b56f8464e0f866f5dab86a",
+      "name": "Noix de pécan concassées",
+      "type": "pecan-nut-halves",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nCoupez le butternut en deux dans l'épaisseur, épluchez-le, puis évidez-le. Coupez-le en fines rondelles de 5 mm de large.\nSur une plaque recouverte de papier sulfurisé, mélange-le avec ¼ sachet de thym séché par personne, un filet d’huile d’olive, du sel et du poivre. \nEnfournez-le 25-30 min, ou jusqu’à ce qu'il soit fondant et bien grillé."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'oignon et l'ail. \nÉpluchez et coupez les carottes en demi-lunes. \nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les carottes dans une casserole et versez de l'eau à hauteur. Émiettez le cube de bouillon par-dessus, portez à ébullition.\nFaites cuire 17-20 min, ou jusqu'à ce que la pointe d'un couteau rentre facilement. Égouttez, puis écrasez le tout avec un presse-purée ou une fourchette. Ajoutez-y ½ cc de beurre par personne. Salez et poivrez. Réservez à couvert."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, coupez les marrons en deux.\nDans une poêle, faites chauffer un filet d'huile d'olive à feu moyen. \nFaites-y revenir l'oignon 3-4 min.\nAjoutez-y la quantité indiquée de marrons, l'ail et 1 cc de miel par personne. Faites revenir 5-7 min, ou jusqu'à ce que les marrons soient cuits et bien grillés et que les oignons soient fondants."
+    },
+    {
+      "index": 5,
+      "text": "Dans un bol mélangez les noix de pécan, les amandes avec ½ cc de miel par personne ainsi qu'un généreux filet d'huile d'olive. Salez et poivrez. \nAjoutez le mélange à côté du butternut et enfournez le tout 4-6 min, ou jusqu'à ce que le granola soit légèrement doré."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée de carottes dans des assiettes.\nServez le butternut rôtis sur le côté et présentez les marrons grillés par-dessus.\nSaupoudrez de persil et du granola."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:52:46+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T14:11:47+00:00",
+  "archivedAt": "2026-10-03T10:22:23.567Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1dd6b1eaecd2e30df83?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R212_W07_FR_RFR46657-4_Main_remove-the-skin-from-the-butternut-_edit_high-2dfd3ea1.jpg"
+}

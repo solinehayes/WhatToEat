@@ -1,0 +1,144 @@
+{
+  "id": "6a352fce4e4b173945bc7a99",
+  "uuid": "10e0e116-af55-4352-bbd1-9585b58a27df",
+  "uniqueRecipeCode": "QNL0058-93",
+  "name": "Farfalle au pesto de champignons & persil",
+  "headline": "avec du pecorino AOP & de la salade",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le pesto utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/farfalle-au-pesto-de-champignons-and-persil-6a352fce4e4b173945bc7a99",
+  "slug": "farfalle-au-pesto-de-champignons-and-persil",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "cashew_nuts",
+    "sulphites",
+    "nuts",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa7a07d0e8238019825d84f",
+      "name": "Farfalle",
+      "type": "farfalle",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition. Faites-y cuire les farfalle 7-9 min à couvert. Égouttez-les, puis réservez-les.\nCiselez l'échalote et l'ail.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en quatre ou six pour les plus gros."
+    },
+    {
+      "index": 2,
+      "text": "Dans un wok ou une sauteuse, faites chauffer un filet d'huile d'olive à feu moyen-vif et faites-y revenir l'échalote et l'ail 1-2 min.\nAjoutez les champignons et faites-les cuire 5-7 min à feu moyen-vif.\nVersez le pesto de champignons et la crème. Prolongez la cuisson de 1-2 min à feu moyen."
+    },
+    {
+      "index": 3,
+      "text": "Déchirez grossièrement la salade avec vos mains.\nEffeuillez et ciselez le persil.\nAjoutez les farfalle aux champignons dans le wok ou la sauteuse. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez la salade dans les assiettes (ou séparément dans des bols si vous préférez) et placez les farfalle aux champignons par-dessus.\nSaupoudrez de pecorino râpé et de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:37:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:48+00:00",
+  "archivedAt": "2026-09-22T18:27:50.766Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fce4e4b173945bc7a99?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R213_W16_FR_QNL0058-68_Main_high-6f3a3f89.jpg"
+}

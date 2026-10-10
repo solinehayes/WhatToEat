@@ -1,0 +1,175 @@
+{
+  "id": "6a5de1e975e3b6f4db5c45b9",
+  "uuid": "fe7def48-16ab-40df-9e06-36bf5aaa6c3d",
+  "uniqueRecipeCode": "RFR59633-6",
+  "name": "Hot dog façon Currywurst & salade à la pomme",
+  "headline": "avec une saucisse de Toulouse & du persil",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/hot-dog-facon-currywurst-and-salade-a-la-pomme-6a5de1e975e3b6f4db5c45b9",
+  "slug": "hot-dog-facon-currywurst-and-salade-a-la-pomme",
+  "cuisines": [
+    "German"
+  ],
+  "tags": [
+    "spicy",
+    "super-quick",
+    "handhelds",
+    "classic-euro-dishes",
+    "world-flavors"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "egg",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-celery",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Poêle",
+    "Casserole",
+    "Petit bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "690e0ccc79e2c370e49286b0",
+      "name": "Pain à hot-dog",
+      "type": "brioche-hot-dog-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64e611c42d4763a07ee94806",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez votre beurre du réfrigérateur. \nCoupez les saucisses en tronçons d'environ 2 cm.\nDans une poêle, faites chauffer un filet d'huile d'olive. Faites griller les saucisses 3-4 min en les retournant régulièrement (elles ne doivent pas être cuites complètement, elles finiront leur cuisson dans la sauce). Réservez-les et conservez la poêle pour l'étape 3. \nPendant ce temps, ciselez finement l'oignon, l'ail et le persil."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une casserole à feu moyen-vif. Faites revenir le concentré de tomate avec ½ sachet de curry (ça pique ! Dosez-le selon votre goût) par personne et l'oignon 2-3 min. \nIncorporez le ketchup et, par personne : ½ cs de vinaigre balsamique noir, ½ cc de miel et 75 ml d'eau chaude. Salez, poivrez et mélangez. \nAjoutez les saucisses et laissez mijoter jusqu'au service (la saucisse doit être cuite à cœur)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, mélangez dans un petit bol 1 cc de beurre par personne avec l'ail et le persil. \nIncisez les pains dans la longueur sans les couper en deux. Ouvrez-les et étalez le beurre à l'ail et persil sur l'intérieur des pains. \nDans la poêle des saucisses, faites dorer les pains, face intérieure contre la poêle 2-3 min, ou jusqu'à ce qu'ils soient bien dorés.\nCoupez la salade en grosses lanières.\nCoupez la pomme en deux, ôtez-en le trognon, puis coupez-la en fins quartiers."
+    },
+    {
+      "index": 4,
+      "text": "Disposez les tronçons de saucisse dans chaque pain et couvrez-les de la sauce au curry. \nMélangez la salade et les quartiers de pomme.\nServez les sandwichs dans les assiettes avec la salade à côté. Assaisonnez-la avec du sel, du poivre et un filet d'huile d'olive et de vinaigre balsamique. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:09:26+00:00",
+  "hellofreshUpdatedAt": "2026-09-17T14:23:59+00:00",
+  "archivedAt": "2026-10-03T10:22:23.658Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de1e975e3b6f4db5c45b9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R222_W42_FR_RFR59633-6_main_high-dbf5b337.jpg"
+}

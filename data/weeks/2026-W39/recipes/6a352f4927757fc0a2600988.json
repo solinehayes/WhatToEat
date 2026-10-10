@@ -1,0 +1,142 @@
+{
+  "id": "6a352f4927757fc0a2600988",
+  "uuid": "a554709e-559a-439b-b644-8a466382d031",
+  "uniqueRecipeCode": "QFR20343-68",
+  "name": "Penne aux crevettes & pesto rosso",
+  "headline": "garnies d'origan & poivron mariné",
+  "description": "Ingrédient à la une dans votre Box ! Aujourd’hui, cuisinez avec nos poivrons grillés. Originaires des Pouilles et séchés sous le soleil méditerranéen, ces poivrons grillés apportent une touche ensoleillée et authentique à ce plat.",
+  "url": "https://www.hellofresh.fr/recipes/penne-aux-crevettes-and-pesto-rosso-6a352f4927757fc0a2600988",
+  "slug": "penne-aux-crevettes-and-pesto-rosso",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "pescatarian",
+    "bestseller"
+  ],
+  "allergens": [
+    "crustaceans",
+    "wheat",
+    "gluten",
+    "sulphites",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Essuie-tout",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeeb9d07cd5d38d7c55",
+      "name": "Poivrons grillés",
+      "type": "grilled-peppers",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f651d75e3b6f4db5c88ad",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pâtes (voir L'ASTUCE).\nCiselez ou râpez l'ail. \nRincez, égouttez et coupez les poivrons grillés en lanières.\nÉpongez les crevettes avec de l'essuie-tout.\n\nL'ASTUCE DU CHEF : Utilisez une bouilloire si vous en avez une ou un couvercle pour que l'eau bouille plus vite."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les pâtes 10-12 min dans la casserole d'eau bouillante. \nGardez ¼ louche d'eau de cuisson par personne, puis égouttez-les.\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes permettra d'apporter du liant à votre sauce grâce à l'amidon qu'elle contient."
+    },
+    {
+      "index": 3,
+      "text": "2-3 min après avoir lancé la cuisson des pâtes, faites chauffer un généreux filet d'huile d'olive dans une grande sauteuse à feu moyen-vif. \nFaites-y dorer les crevettes 3-4 min. \nAjoutez l'ail, ¼ sachet d'origan séché par personne et les poivrons grillés. Prolongez la cuisson de 2-3 min, ou jusqu'à ce que les crevettes soient cuites au cœur.\nVersez le pesto rosso, les pâtes et l'eau de cuisson réservée. Salez et poivrez, puis mélangez 2 min."
+    },
+    {
+      "index": 4,
+      "text": "Disposez les pâtes aux crevettes dans les assiettes. \nParsemez-les de fromage râpé.\nDisposez un petit tas de salade par-dessus au centre, et arrosez-le d'un petit filet de vinaigre balsamique noir (voir L'ASTUCE).\nMélangez bien avant de déguster.\n\nL'ASTUCE DU CHEF : Si vous n'aimez pas la salade chaude, servez-la dans des bols à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:33:45+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T12:49:47+00:00",
+  "archivedAt": "2026-09-15T18:09:50.383Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352f4927757fc0a2600988?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R214_W23_FR_QFR20343-1_edit_Main_high-4c6e9849.jpg"
+}

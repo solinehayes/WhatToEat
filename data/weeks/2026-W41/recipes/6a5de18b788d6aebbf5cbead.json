@@ -1,0 +1,179 @@
+{
+  "id": "6a5de18b788d6aebbf5cbead",
+  "uuid": "480cfb04-549e-4482-988f-21444df308d1",
+  "uniqueRecipeCode": "RFR34654-11",
+  "name": "Paupiette de veau & sauce moutarde crémeuse",
+  "headline": "avec des champis au thym & du riz",
+  "description": "Notre veau est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/paupiette-de-veau-and-sauce-moutarde-cremeuse-6a5de18b788d6aebbf5cbead",
+  "slug": "paupiette-de-veau-and-sauce-moutarde-cremeuse",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "healthy",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Sauteuse avec couvercle",
+    "Plat à four",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073cb8683721c9a32b07fc",
+      "name": "Paupiette de veau",
+      "type": "veal-paupiette",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693c131b353e00bd89ba0246",
+      "name": "Champignons de Paris émincés",
+      "type": "white-mushrooms-sliced",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y dorer les paupiettes 1 bonne min sur toutes leurs faces (soit environ 6-7 min au total), puis coupez le feu, réservez les paupiettes et gardez leur sauteuse avec les sucs de cuisson de côté pour l'étape 3."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et coupez la carotte en fines demi-lunes.\nCiselez l'échalote et l'ail.\nDisposez les paupiettes dans un plat à four et enfournez-les 20-25 min, ou jusqu'à ce qu'elles soient cuites à cœur."
+    },
+    {
+      "index": 3,
+      "text": "Faites à nouveau chauffer la sauteuse des paupiettes à feu vif (avec un petit filet d'huile d'olive si besoin).\nFaites-y colorer la carotte, l'échalote et les champignons 3-5 min.\nBaissez le feu sur moyen-vif, et déglacez la sauteuse avec ½ cc de vinaigre de vin rouge (ou vinaigre de cidre).\nAjoutez l'ail et, par personne : ¼ sachet de thym séché et ½ cc de farine. Mélangez, puis émiettez ¼ cube de bouillon par personne au-dessus. Versez de l'eau chaude à hauteur."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez le laurier dans la sauteuse, portez à ébullition, puis laissez cuire 20-25 min à feu moyen-vif, ou jusqu’à ce que la carotte soit fondante et la sauce épaisse (voir L'ASTUCE).\nPortez une casserole d’eau salée à ébullition et faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez le riz et réservez-le à couvert.\n\nL'ASTUCE DU CHEF : Prolongez la cuisson de quelques minutes si la sauce est trop liquide. Au contraire, si elle est trop épaisse, ajoutez un petit filet d'eau."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les légumes sont cuits, ôtez le laurier, puis ajoutez la crème et ½ cc de moutarde par personne à la sauteuse. Mélangez.\nÔtez les paupiettes du plat à four et versez leur jus de cuisson dans la sauteuse des légumes. Mélangez à nouveau. Rectifiez l'assaisonnement selon votre goût."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nPar-dessus, disposez les paupiettes et répartissez les légumes en sauce par-dessus. Pour un bon équilibre des saveurs, vous pouvez déguster un peu de tous les éléments à chaque bouchée."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:51:24+00:00",
+  "hellofreshUpdatedAt": "2026-09-15T07:16:57+00:00",
+  "archivedAt": "2026-09-27T16:26:08.238Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de18b788d6aebbf5cbead?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R219_W43_FR_RFR34654-4_edit_Main_high-c6ee5c80.jpg"
+}

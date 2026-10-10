@@ -1,0 +1,140 @@
+{
+  "id": "6a5de22f6b1eaecd2e30e06b",
+  "uuid": "8d943469-604d-4f8f-bcc1-062bb4a1109f",
+  "uniqueRecipeCode": "PFR59710-6",
+  "name": "Pizza saumon fumé & stracciatella à la truffe",
+  "headline": "avec une fondue de poireau & de l'aneth",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/pizza-saumon-fume-and-stracciatella-a-la-truffe-6a5de22f6b1eaecd2e30e06b",
+  "slug": "pizza-saumon-fume-and-stracciatella-a-la-truffe",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "mediterranean",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "fish",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Bol",
+    "Râpe",
+    "Plaque de cuisson"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64bfce72a7c1f8a1e13bf741",
+      "name": "Burrata à la truffe",
+      "type": "truffle-burrata",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6503359232e9107c6db92035",
+      "name": "Pâte à pizza",
+      "type": "pizza-dough",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !  \nPréchauffez le four à 200°C (180°C chaleur tournante).\nLaissez la pâte au réfrigérateur jusqu'à son utilisation.\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer ½ cs de beurre par personne à feu moyen-vif dans une poêle.\nAjoutez le poireau et faites-le cuire 1-2 min, ou jusqu'à ce qu'il commence à dorer.\nVersez un filet d’eau (environ 25 ml par personne), salez, poivrez et laissez cuire encore 4-5 min à couvert en remuant régulièrement, jusqu'à ce qu'il soit fondant."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ajoutez la burrata dans un bol, puis déchirez-la en plus petits morceaux avec 2 fourchettes.\nVersez-y 1 cs de crème par personne, du sel, du poivre, puis mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Coupez l'oignon en fines rondelles, puis séparez les anneaux.\nRâpez l'ail (ou ciselez-le très finement).\nDans un autre bol, mélangez le reste de la crème avec l'ail, du sel et du poivre."
+    },
+    {
+      "index": 5,
+      "text": "Déroulez les pâtes à pizza et leur papier sulfurisé sur des plaques de cuisson.\nÉtalez la crème à l'ail par-dessus, en laissant un bord de 1 cm.\nRépartissez la fondue de poireau, puis les anneaux d'oignon par-dessus.\nEnfournez les pizzas 15-18 min, ou jusqu'à ce que la pâte soit bien cuite (soulevez-la légèrement pour vérifier la cuisson en dessous) et les oignons dorés."
+    },
+    {
+      "index": 6,
+      "text": "Effeuillez l'aneth, puis déchirez-la grossièrement avec vos mains.\nDéchirez les tranches de saumon fumé en plus petits morceaux.\nUne fois les pizzas cuites, répartissez le saumon et la stracciatella maison, puis saupoudrez d'aneth. Coupez les pizzas en parts et servez-les dans les assiettes. Dégustez sans attendre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:39+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T08:31:19+00:00",
+  "archivedAt": "2026-10-03T10:22:24.444Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de22f6b1eaecd2e30e06b?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R291_W42_FR_PFR59710-6_main_puffed_edges_edit_high-707209c3.jpg"
+}

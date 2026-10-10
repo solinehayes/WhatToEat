@@ -1,0 +1,179 @@
+{
+  "id": "6a352fb127757fc0a2600a80",
+  "uuid": "a06457f5-3d79-4adb-8ff9-740e80489394",
+  "uniqueRecipeCode": "RFR45717-9",
+  "name": "Velouté de navet & curry à l'indienne",
+  "headline": "avec un naan persillé",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-navet-and-curry-a-lindienne-6a352fb127757fc0a2600a80",
+  "slug": "veloute-de-navet-and-curry-a-lindienne",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "healthy",
+    "veggie",
+    "worldwide",
+    "extra-vegetables",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "spicy"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "milk",
+    "gluten",
+    "wheat",
+    "nuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62c",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). \nCiselez finement l'oignon et l'ail.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nÉpluchez la carotte et coupez-la en quatre dans l'épaisseur, puis en dés de 1 cm.\nÉpluchez et coupez les navets et les pommes de terre en dés de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une marmite à feu moyen-vif. Faites-y revenir ⅔ de l'ail, le gingembre et l'oignon 2-3 min. \nAjoutez le navet, la carotte, les pommes de terre, ⅓ sachet de curry par personne (ça pique ! Dosez-le selon votre goût) et faites revenir 1 min. \nMouillez à hauteur avec de l'eau. Émiettez ¼ cube de bouillon par-dessus. \nPortez à ébullition et laissez cuire à feu moyen et à couvert 22-25 min, ou jusqu’à ce que les légumes soient cuits et fondants."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ciselez le persil très finement.\nDans un bol, mélangez la moitié du persil avec un petit filet d'huile d'olive, le reste d'ail (vous le mangez cru ! dosez selon votre goût), du sel et du poivre."
+    },
+    {
+      "index": 4,
+      "text": "5 min avant que les légumes soient cuits, placez les naans sur une plaque recouverte de papier sulfurisé et humidifiez-les légèrement avec un peu d’eau.\nRépartissez la moitié de l'huile au persil sur les naans et enfournez-les 3-5 min."
+    },
+    {
+      "index": 5,
+      "text": "Une fois leur cuisson terminée, mixez les légumes avec un mixeur plongeant jusqu'à obtenir une consistance lisse (voir L'ASTUCE). \nAjoutez la crème, mélangez bien. Salez et poivrez. \nCoupez les naans en 2. \n\nL'ASTUCE DU CHEF : Ajoutez un filet d'eau si vous trouvez la soupe trop épaisse."
+    },
+    {
+      "index": 6,
+      "text": "Versez la soupe dans des assiettes creuses. \nArrosez-la du reste de l'huile au persil et ajoutez les noix de cajou par-dessus. \nServez avec deux moitiés de naan aux herbes par personne."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-06-19T12:36:48+00:00",
+  "hellofreshUpdatedAt": "2026-09-12T14:33:39+00:00",
+  "archivedAt": "2026-09-22T18:27:50.641Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352fb127757fc0a2600a80?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R227_W46_FR_RFR45717-4_Main_2_high-7e97f61c.jpg"
+}
