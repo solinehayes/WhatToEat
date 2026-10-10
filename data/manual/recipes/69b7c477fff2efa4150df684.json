@@ -1,0 +1,211 @@
+{
+  "id": "69b7c477fff2efa4150df684",
+  "uuid": "9f8a7a21-72b6-4369-9cfb-8cbc3ec24db6",
+  "uniqueRecipeCode": "RFR57250-6",
+  "name": "Wok Me Up : nouilles & aubergines miso-sésame",
+  "headline": "avec de la sriracha & des cacahuètes",
+  "description": "Et ça part sur une collab avec Whoogy’s ! Créateur food incontournable sur les réseaux, Whoogy’s propose une cuisine décomplexée, généreuse et toujours pleine de goût. Avec HelloFresh, il a créé des recettes à son image : des associations qui claquent, des tips qui font la diff’ et un petit twist qui rend chaque recette unique. Allez, on enfile casquette et tablier, et on se fait plaisir. À chaque bouchée. Tout l’été.",
+  "url": "https://www.hellofresh.fr/recipes/whoogys-wok-de-nouilles-and-aubergines-au-miso-69b7c477fff2efa4150df684",
+  "slug": "whoogys-wok-de-nouilles-and-aubergines-au-miso",
+  "imagePath": "/image/INTLBRAND-2083_Menu_Recipe_Overlays_W21_W22_206_Nouilles_aubergines_miso_8256x5504-3856b3cc.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "veggie",
+    "egg-free",
+    "spicy",
+    "lto",
+    "worldwide",
+    "new",
+    "bestseller",
+    "child-friendly",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "summer-weeks",
+    "coconut"
+  ],
+  "allergens": [
+    "wheat",
+    "soya",
+    "gluten",
+    "sesame",
+    "peanuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-brazil_nuts",
+    "traces-of-sesame",
+    "traces-of-pecan_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-almonds",
+    "traces-of-pistachio",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia"
+  ],
+  "utensils": [
+    "Wok ou sauteuse avec couvercle",
+    "Petit bol",
+    "Passoire",
+    "Casserole avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8eb9d07cd5d38d7b13",
+      "name": "Aubergine",
+      "type": "aubergine",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073c44683721c9a32b07c3",
+      "name": "Miso blanc",
+      "type": "miso-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69c660171f98ec4533c597f3",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6827489bc4a648afcacfa4c8",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Coupez l’aubergine en dés de 1 cm\nCiselez l’ail.\nCiselez le blanc et le vert des oignons nouveaux séparément.\n\nL’ASTUCE DE WHOOGY’S : Vous pouvez éplucher l’aubergine si vous préférez une texture plus fondante."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer 1 cs d’huile de tournesol par personne à feu moyen-vif dans un wok ou une sauteuse.\nAjoutez-y le blanc d'oignon nouveau et les aubergines. Faites-les cuire 15-20 min à couvert avec 1 cs d'eau par personne, ou jusqu’à ce qu’elles soient dorées et fondantes. Remuez régulièrement. \n\nL'ASTUCE DE WHOOGY'S : Utilisez 2 sauteuses si vous êtes nombreux. Les aubergines cuiront mieux et seront plus dorées."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, dans un petit bol, mélangez le miso, la sauce soja, la sriracha (attention, ça pique !), la sauce hoisin, l'huile de sésame, l'ail, ainsi que 1 cc de miel par personne.\nAjoutez la moitié des graines de sésame. Mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Portez une casserole d'eau à ébullition avec ¼ cube de bouillon par personne. Faites cuire les nouilles 4-7 min, ou jusqu'à ce qu'elles soient cuites (goûtez-les pour vérifier la cuisson). \nRéserver 1 louche d'eau de cuisson par personne. \nÉgouttez-les et réservez-les sans couvercle pour la suite.\n\nL’ASTUCE DE WHOOGY'S : Gardez l’eau de cuisson permettra à la sauce de bien enrober les nouilles."
+    },
+    {
+      "index": 5,
+      "text": "Déglacez les aubergines avec la marinade, ajoutez les nouilles et l&#39;eau de cuisson réservée. Faites sauter le tout 1-2 min à feu vif ou jusqu&#39;à ce que les nouilles soient nappées de sauce. \nEn parallèle, versez un filet d&#39;huile de tournesol dans une poêle et faites cuire un œuf au plat par personne 2-3 min, ou jusqu&#39;à ce que le blanc soit opaque. Salez et poivrez.\nConcassez les cacahuètes."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le citron en quartiers. Servez le wok de nouilles aux aubergines dans les assiettes. Disposez l’œuf au plat par-dessus. Saupoudrez de vert d'oignon nouveau.\nServez ¼ de citron dans chaque assiette et arrosez d'un filet de jus. On finit avec un déluge de cacahuètes et du reste des graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-03-16T08:51:03+00:00",
+  "hellofreshUpdatedAt": "2026-09-28T23:58:44+00:00",
+  "archivedAt": "2026-10-10T13:14:41.444Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/69b7c477fff2efa4150df684?country=FR&locale=fr-FR",
+  "season": "ete"
+}

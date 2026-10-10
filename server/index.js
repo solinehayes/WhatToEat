@@ -76,10 +76,11 @@ app.post(
   '/api/archive/recipes',
   wrap(async (req, res) => {
     const url = req.body && req.body.url;
+    const season = req.body && req.body.season;
     if (typeof url !== 'string' || !url.trim()) {
       return res.status(400).json({ error: 'Body must be { url: "https://www.hellofresh.fr/recipes/…" }.' });
     }
-    res.json(await saveRecipeFromUrl(url));
+    res.json(await saveRecipeFromUrl(url, season));
   })
 );
 

@@ -109,13 +109,24 @@ function isoWeekToMonday(week) {
   return monday.toISOString().slice(0, 10);
 }
 
-/** Meteorological season (France / northern hemisphere) for an ISO week. */
-function seasonOf(week) {
-  const month = Number(isoWeekToMonday(week).slice(5, 7));
+const SEASONS = ['hiver', 'printemps', 'ete', 'automne'];
+
+/** Meteorological season (France / northern hemisphere) for a 1..12 month. */
+function seasonOfMonth(month) {
   if (month === 12 || month <= 2) return 'hiver';
   if (month <= 5) return 'printemps';
   if (month <= 8) return 'ete';
   return 'automne';
+}
+
+/** Season for an ISO week. */
+function seasonOf(week) {
+  return seasonOfMonth(Number(isoWeekToMonday(week).slice(5, 7)));
+}
+
+/** Season of the current date — the default for a hand-saved recipe. */
+function currentSeason() {
+  return seasonOfMonth(new Date().getMonth() + 1);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -355,30 +366,47 @@ function recipeIdFromUrl(input) {
 
 /**
  * Save one recipe from its HelloFresh URL into `data/manual/` (any recipe, not
- * only the current menu). If it's already archived (in a week or by hand),
- * nothing is fetched.
+ * only the current menu). Hand-saved recipes don't belong to a menu week, so a
+ * season is tagged on them (for the season filter); `season` defaults to the
+ * current one when missing/invalid. If it's already archived (in a week or by
+ * hand), nothing is fetched — but a season-less hand-saved recipe is backfilled.
  *
- * @returns {Promise<{id:string, week:string, name:string, alreadySaved:boolean, imageError?:string}>}
+ * @param {string} input HelloFresh recipe URL (or bare id)
+ * @param {string} [season] one of hiver|printemps|ete|automne
+ * @returns {Promise<{id:string, week:string, name:string, season:string|null, alreadySaved:boolean, imageError?:string}>}
  */
-async function saveRecipeFromUrl(input) {
+async function saveRecipeFromUrl(input, season) {
   const id = recipeIdFromUrl(input);
   if (!id) {
     throw new UpstreamError('Not a HelloFresh recipe URL (expected …/recipes/<name>-<id>).', 400);
   }
+  const wanted = SEASONS.includes(season) ? season : currentSeason();
 
   const existing = readArchivedRecipe(id);
   if (existing) {
-    return { id, week: existing.week, name: existing.name, alreadySaved: true };
+    // Re-pasting an already-saved recipe doesn't re-fetch it, but a hand-saved
+    // recipe tagged before seasons existed gets the chosen season backfilled.
+    let saved = existing.season || null;
+    if (existing.week === MANUAL && !saved) {
+      const file = recipeFile(MANUAL, id);
+      const rec = readJson(file);
+      rec.season = wanted;
+      writeJson(file, rec);
+      recipesCache = null;
+      saved = wanted;
+    }
+    return { id, week: existing.week, name: existing.name, season: saved, alreadySaved: true };
   }
 
   const raw = await fetchRecipeRaw(id);
   const recipe = normalizeRecipe(raw);
+  recipe.season = wanted;
   const file = recipeFile(MANUAL, id);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   writeJson(file, recipe);
   recipesCache = null;
 
-  const res = { id, week: MANUAL, name: recipe.name, alreadySaved: false };
+  const res = { id, week: MANUAL, name: recipe.name, season: wanted, alreadySaved: false };
   try {
     await ensureImage(MANUAL, id);
   } catch (err) {
@@ -521,7 +549,7 @@ function listArchivedRecipes() {
     const tags = rec.tags || [];
     data.push({
       week: MANUAL,
-      season: null,
+      season: rec.season || null,
       month: null,
       weekStart: null,
       addedAt: rec.archivedAt || null,
@@ -569,7 +597,9 @@ function readArchivedRecipe(id, week) {
     return {
       ...recipe,
       week: w,
-      season: meta.season || null,
+      // Weeks carry the season in menu.json; hand-saved recipes carry it on the
+      // recipe itself (they have no menu.json).
+      season: meta.season || recipe.season || null,
       weekStart: meta.weekStart || null,
       addedAt: w === MANUAL ? recipe.archivedAt || null : null,
     };

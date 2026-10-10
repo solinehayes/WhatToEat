@@ -30,6 +30,23 @@ export function formatSeason(season) {
   return SEASON_LABEL[season] || season || '';
 }
 
+/** Seasons in calendar order, as [value, label] — for <select> options. */
+export const SEASON_OPTIONS = [
+  ['printemps', SEASON_LABEL.printemps],
+  ['ete', SEASON_LABEL.ete],
+  ['automne', SEASON_LABEL.automne],
+  ['hiver', SEASON_LABEL.hiver],
+];
+
+/** Season of the current date (northern hemisphere) — default when saving. */
+export function currentSeason() {
+  const month = new Date().getMonth() + 1;
+  if (month === 12 || month <= 2) return 'hiver';
+  if (month <= 5) return 'printemps';
+  if (month <= 8) return 'ete';
+  return 'automne';
+}
+
 /** lower-case, accents stripped — for case/accent-insensitive search. */
 export function foldText(str) {
   return String(str || '')
@@ -41,13 +58,14 @@ export function foldText(str) {
 /** Where an archived recipe comes from: its menu week, or the day it was added by URL. */
 export function formatArchiveOrigin(recipe) {
   if (recipe.week === 'manual') {
-    if (!recipe.addedAt) return 'Ajoutée depuis un lien';
+    const season = recipe.season ? ` · ${formatSeason(recipe.season)}` : '';
+    if (!recipe.addedAt) return `Ajoutée depuis un lien${season}`;
     const day = new Date(recipe.addedAt).toLocaleDateString('fr-FR', {
       day: 'numeric',
       month: 'short',
       year: 'numeric',
     });
-    return `Ajoutée le ${day}`;
+    return `Ajoutée le ${day}${season}`;
   }
   return `${formatWeek(recipe.week)} · ${formatSeason(recipe.season)}`;
 }

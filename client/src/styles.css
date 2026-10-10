@@ -746,6 +746,14 @@ img {
   background: var(--card);
 }
 
+.saveform__select {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  background: var(--card);
+}
+
 .saveform__error {
   flex-basis: 100%;
   margin: 0;

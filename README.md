@@ -47,7 +47,7 @@ Node proxy does it:
 | `GET /api/archive/status` | `{ archivedWeeks: ["2026-W38", …] }` — which weeks are already saved locally (see **Recipe archive** below). |
 | `GET /api/archive/weeks` | `{ weeks: [{ week, season, month, weekStart, recipeCount }] }` for the saved-recipes page filters. |
 | `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid, with its `rating`. Recipes saved from a link have `week: "manual"`. Cached until a week is (re-)archived. |
-| `POST /api/archive/recipes` | `{ url }` → saves any HelloFresh recipe from its link (`…/recipes/<name>-<id>`) into `data/manual/`. Returns `{ id, week, name, alreadySaved }`. |
+| `POST /api/archive/recipes` | `{ url, season? }` → saves any HelloFresh recipe from its link (`…/recipes/<name>-<id>`) into `data/manual/`, tagged with `season` (one of `hiver\|printemps\|ete\|automne`, defaults to the current season). Returns `{ id, week, name, season, alreadySaved }`. |
 | `PUT /api/archive/ratings/:id` | `{ rating: "star" \| "down" \| null }` — rate an archived recipe. |
 | `GET /api/archive/images/<week>/<id>.jpg` | The archived main image of a recipe (served from disk; `<week>` can be `manual`). |
 | `GET /api/archive/recipes/:id?week=<w>` | The full archived recipe (ingredients + steps) for the detail view. `id` must be 24 hex chars; `week` must be `YYYY-Www`. |
@@ -78,7 +78,8 @@ data/weeks/2026-W38/
 ```
 
 Recipes saved by hand from a link go to `data/manual/recipes/` + `data/manual/images/`
-(same file format, no `menu.json`). Ratings live in `data/ratings.json`
+(same file format, no `menu.json`). Having no menu week, they carry their own
+`season` field (chosen when saved) so the season filter can reach them. Ratings live in `data/ratings.json`
 (`{ "<id>": "star" | "down" }`, one per recipe, shared by every week it appeared in).
 
 Ingredients are stored **for 2 servings** only; scale for other counts.

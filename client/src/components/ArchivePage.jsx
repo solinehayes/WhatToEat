@@ -1,17 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { getArchivedWeeks, getArchivedRecipes, setRecipeRating } from '../api.js';
-import { formatWeek, foldText } from '../lib/format.js';
+import { formatWeek, foldText, SEASON_OPTIONS } from '../lib/format.js';
 import ArchiveCard from './ArchiveCard.jsx';
 import ArchiveRecipeDetail from './ArchiveRecipeDetail.jsx';
 import SaveRecipeForm from './SaveRecipeForm.jsx';
 
-const SEASONS = [
-  ['all', 'Toutes saisons'],
-  ['printemps', 'Printemps'],
-  ['ete', 'Été'],
-  ['automne', 'Automne'],
-  ['hiver', 'Hiver'],
-];
+const SEASONS = [['all', 'Toutes saisons'], ...SEASON_OPTIONS];
 
 export default function ArchivePage() {
   const [status, setStatus] = useState('loading'); // loading | ready | error

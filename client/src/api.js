@@ -44,12 +44,12 @@ export function getShoppingList(items) {
   });
 }
 
-/** Save one recipe from its HelloFresh URL into the archive. */
-export function saveRecipeFromUrl(url) {
+/** Save one recipe from its HelloFresh URL into the archive, tagged with a season. */
+export function saveRecipeFromUrl(url, season) {
   return request('/api/archive/recipes', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ url }),
+    body: JSON.stringify({ url, season }),
   });
 }
 
