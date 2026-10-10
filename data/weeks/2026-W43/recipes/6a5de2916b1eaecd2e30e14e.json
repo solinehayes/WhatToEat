@@ -1,0 +1,171 @@
+{
+  "id": "6a5de2916b1eaecd2e30e14e",
+  "uuid": "ffe1cac9-4f16-49a3-9092-d6a5cc175dbe",
+  "uniqueRecipeCode": "RFR58787-5",
+  "name": "La Chicon : bacon, endives & gouda au cumin",
+  "headline": "garnie de pommes, noix & citron",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/la-chicon-bacon-endives-and-gouda-au-cumin-6a5de2916b1eaecd2e30e14e",
+  "slug": "la-chicon-bacon-endives-and-gouda-au-cumin",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "dinner-bowls",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "mustard",
+    "walnuts",
+    "nuts",
+    "traces-of-celery",
+    "traces-of-sulphites",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-pecan_nuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64e611c42d4763a07ee94806",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf49b0da1947779861ee",
+      "name": "Endive",
+      "type": "chicory",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69bda01de0e4e3eb76a0053d",
+      "name": "Gouda au cumin",
+      "type": "gouda-with-cumin",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f66c66b1eaecd2e3124c3",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 220°C (200°C en chaleur tournante). \nÉpluchez les pommes de terre et coupez-les en dés d’environ 2 cm. \nPlacez-les sur un côté d'une plaque recouverte de papier sulfurisé. Mélangez-les avec un filet d'huile d'olive, du sel et du poivre. \nSéparez les tranches de poitrine fumée et disposez-les de l'autre côté de la plaque."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez le tout 8-10 min, ou jusqu'à ce que les tranches de poitrine fumée soient bien croustillantes.\nRetirez-les de la plaque, puis renfournez les pommes de terre 20-25 min, ou jusqu'à ce qu'elles soient bien dorées."
+    },
+    {
+      "index": 3,
+      "text": "Coupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en tranches.\nCoupez l'endive en deux dans l'épaisseur, ôtez la partie dure et amère de la base en y prélevant un cône, puis découpez-la en demi-lunes.\nCiselez l'échalote. \nCoupez le gouda en dés d'environ 1 cm.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de vos endives soient légèrement abîmées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine.\nDans un saladier, mélangez la mayonnaise, les zestes de citron (selon le goût) et, par personne : ⅓ cc de cumin, ½ cc de moutarde, le jus de ¼ citron et ½ cc d'huile d'olive.\nSalez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Coupez les tranches de poitrine fumée en morceaux avec un couteau. \nAjoutez les pommes de terre, l'échalote (vous la mangerez crue ; dosez selon votre goût) et l'endive dans le saladier avec la vinaigrette, puis mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade dans des assiettes creuses. \nParsemez chaque assiette de noix, de dés de gouda et de poitrine grillée."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:09:27+00:00",
+  "hellofreshUpdatedAt": "2026-09-29T06:34:25+00:00",
+  "archivedAt": "2026-10-10T08:39:06.349Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2916b1eaecd2e30e14e?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R244_W43_FR_RFR58787-5_main_high-768f2b6e.jpg"
+}

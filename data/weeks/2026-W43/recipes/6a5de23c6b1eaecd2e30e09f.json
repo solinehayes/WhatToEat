@@ -1,0 +1,178 @@
+{
+  "id": "6a5de23c6b1eaecd2e30e09f",
+  "uuid": "80391fdd-1dfb-4811-9f8b-9443d2ab72a2",
+  "uniqueRecipeCode": "RFR46441-6",
+  "name": "Comme un parmentier aux crevettes & céleri rave",
+  "headline": "avec du cheddar & du persil",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/comme-un-parmentier-aux-crevettes-and-celeri-rave-6a5de23c6b1eaecd2e30e09f",
+  "slug": "comme-un-parmentier-aux-crevettes-and-celeri-rave",
+  "cuisines": [
+    "British"
+  ],
+  "tags": [
+    "family-friendly",
+    "pescatarian",
+    "classic-plates",
+    "classic-euro-dishes",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "celery",
+    "crustaceans",
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Poêle",
+    "Presse-purée",
+    "Passoire",
+    "Plat à four"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 40,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6571fb0a5f16c7f6c6784fe3",
+      "name": "Dés de céleri-rave",
+      "type": "diced-celeriac",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez les pommes de terre en dés de 1½ cm. Mettez-les et le céleri-rave dans une casserole et versez de l’eau à hauteur.\nAjoutez ¼ cube de bouillon de légumes par personne. Portez à ébullition et faites cuire 18-20 min, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'ail et l'oignon.\nEffeuillez, puis ciselez le persil\nÉpluchez la carotte et coupez-la en fines demi-lunes.\nÉpongez les crevettes avec de l’essuie-tout et coupez-les en 2."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nAjoutez l'oignon, la carotte et l'ail et faites revenir 5-7 min. \nIncorporez les crevettes et faites-les dorer 3-4 min.\nRéduisez le feu à moyen, versez la crème, une pincée de thym séché (selon le goût) et la moutarde. Laissez réduire 1-2 min, ou jusqu'à ce que la sauce soit épaisse. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Réservez ¼ louche d’eau de cuisson des légumes par personne. Égouttez-les et réservez-les dans la casserole.\nÉcrasez les pommes de terre et le céleri-rave au presse-purée avec un filet de lait, l’eau de cuisson réservée.\nMélangez avec le persil et ½ cc de thym séché par personne. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Dans un plat à four, répartissez la sauce aux crevettes.\nÉtalez la purée par-dessus et saupoudrez de cheddar.\nEnfournez 7-10 min dans la partie haute du four, ou jusqu'à ce que le parmentier soit bien coloré."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le parmentier de crevettes en parts. \nServez-les dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:33+00:00",
+  "hellofreshUpdatedAt": "2026-10-01T14:50:39+00:00",
+  "archivedAt": "2026-10-10T08:39:05.601Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de23c6b1eaecd2e30e09f?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R206_W43_FR_RFR46441-6_main_high-f1a04434.jpg"
+}

@@ -1,0 +1,176 @@
+{
+  "id": "6a5de26475e3b6f4db5c46fe",
+  "uuid": "ebc0c2e0-cef6-4c5e-9883-70d9aede72d4",
+  "uniqueRecipeCode": "RNL29804559-64",
+  "name": "Chakchouka au chèvre frais & paprika",
+  "headline": "avec des œufs & un pain chaud",
+  "description": "Ingrédient à la une dans votre Box ! Aujourd’hui, cuisinez avec nos poivrons grillés. Originaires des Pouilles et séchés sous le soleil méditerranéen, ces poivrons grillés apportent une touche ensoleillé et authentique à ce plat.",
+  "url": "https://www.hellofresh.fr/recipes/chakchouka-au-chevre-frais-and-paprika-6a5de26475e3b6f4db5c46fe",
+  "slug": "chakchouka-au-chevre-frais-and-paprika",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "egg-free",
+    "family-friendly",
+    "spicy",
+    "veggie",
+    "worldwide",
+    "mediterranean",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "sulphites",
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Wok ou sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeeb9d07cd5d38d7c55",
+      "name": "Poivrons grillés",
+      "type": "grilled-peppers",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6462c7f58c393b044d7447c9",
+      "name": "Paprika en poudre",
+      "type": "mild-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n’avez pas de grille-pain, préchauffez le four à 200°C (180°C chaleur tournante).\nCiselez finement l'ail et l'oignon. Effeuillez et hachez le persil.\nÉpépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût). Égouttez et rincez les poivrons grillés, puis coupez-les en fines lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive dans un wok ou une sauteuse et faites-y revenir l’oignon, l’ail, le piment et les poivrons grillés 2 min à feu moyen-vif.\nAjoutez-y ¼ sachet de paprika par personne, la chair de tomates et la moitié du persil. Incorporez ½ cc de sucre par personne pour casser l'acidité de la tomate."
+    },
+    {
+      "index": 3,
+      "text": "Versez 30 ml d’eau par personne sur le contenu du wok et émiettez le cube de bouillon au-dessus.\nPortez à ébullition tout en remuant, puis laissez mijoter 5 min à couvert à feu moyen-vif. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Pour chaque œuf, faites un petit cratère dans le mélange de légumes, puis cassez-le. Salez et poivrez.\nÉmiettez le chèvre frais sur l’ensemble, couvrez et laissez les œufs cuire 5-6 min.\nLorsqu'il reste 3 min de cuisson, retirez le couvercle et augmentez un peu le feu pour faire évaporer l’excédent d’eau."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, placez les petits pains sur une grille ou toastez-les au grille-pain.\nEnfournez-les environ 5 min, ou jusqu’à ce qu’ils soient dorés."
+    },
+    {
+      "index": 6,
+      "text": "Servez la chakchouka dans les assiettes.\nGarnissez du reste de persil et présentez le pain en accompagnement."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:00+00:00",
+  "hellofreshUpdatedAt": "2026-09-28T17:14:01+00:00",
+  "archivedAt": "2026-10-10T08:39:05.940Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de26475e3b6f4db5c46fe?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R203_W14_FR_RNL29804559-58_Main_4_high-ea2fa585.jpg"
+}

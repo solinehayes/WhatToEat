@@ -1,0 +1,147 @@
+{
+  "id": "6a5de296788d6aebbf5cc15d",
+  "uuid": "253969b4-1aaa-4f03-8311-3e333eb73bd3",
+  "uniqueRecipeCode": "RFR33963-19",
+  "name": "Dinde sauce chipotle piquante & crispy potatoes",
+  "headline": "avec des champignons de Paris",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-sauce-chipotle-piquante-and-crispy-potatoes-6a5de296788d6aebbf5cc15d",
+  "slug": "dinde-sauce-chipotle-piquante-and-crispy-potatoes",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "spicy",
+    "high-protein",
+    "healthy",
+    "calorie-smart",
+    "worldwide",
+    "air-fryer",
+    "world-flavors",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Poêle",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "66b212bfa1293bffe8e015e9",
+      "name": "Sauce chipotle au piment",
+      "type": "chipotle-paste",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en 4.\nCiselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien ou épluchez les pommes de terre, puis coupez-les en potatoes de 1 cm de large. Placez-les sur une plaque recouverte de papier sulfurisé.\nArrosez-les d'un filet d’huile d'olive, salez et poivrez-les. Mélangez bien.\nEnfournez-les 25-35 min dans la partie haute du four, ou jusqu’à ce qu’elles soient dorées et croustillantes. Remuez à mi-cuisson.\n\nMAKE IT AIRFRYER : Placez les potatoes dans le panier de cuisson avec un filet d’huile d’olive, du sel et du poivre. Faites cuire 25-30 min à 180°C, en secouant le panier toutes les 5-6 min pour une cuisson uniforme et bien dorée."
+    },
+    {
+      "index": 3,
+      "text": "15 min avant la fin de cuisson des potatoes, faites chauffer une poêle à feu moyen avec un filet d'huile d'olive et faites-y revenir les champignons 5-6 min en remuant régulièrement.\nAjoutez l'ail et faites revenir le tout 1-2 min, ou jusqu'à ce que les champignons soient dorés. Réservez à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer un petit filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nAjoutez-y l'oignon et les dés de dinde et faites-les cuire 4-5 min, ou jusqu'à ce que les dés de dinde soient cuits à cœur. \nDéglacez avec quelques gouttes de vinaigre balsamique blanc (ou de riz)."
+    },
+    {
+      "index": 5,
+      "text": "Baissez le feu de la sauteuse à doux et ajoutez, par personne : ½ cc de farine, ¼ sachet de sauce chipotle (ça pique ! Dosez-la selon le goût), 30 ml de crème et 1 cs d'eau. \nMélangez le tout jusqu'à ce que la sauce soit homogène et nappante. \nRectifiez l'assaisonnement si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Servez la dinde en sauce dans les assiettes. \nDisposez les champignons et les potatoes sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:50+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:05:27+00:00",
+  "archivedAt": "2026-10-10T08:39:06.366Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de296788d6aebbf5cc15d?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R232_W47_FR_RFR33963-4_Main_high-0955cb53.jpg"
+}

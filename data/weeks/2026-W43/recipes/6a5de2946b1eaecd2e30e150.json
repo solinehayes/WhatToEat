@@ -1,0 +1,171 @@
+{
+  "id": "6a5de2946b1eaecd2e30e150",
+  "uuid": "8f34fe27-b356-4ef4-9c38-bbd8fe1fd6d3",
+  "uniqueRecipeCode": "QFR59631-10",
+  "name": "Croque express au chorizo, romarin & cheddar",
+  "headline": "avec une salade de concombre & maïs",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/croque-express-au-chorizo-romarin-and-cheddar-6a5de2946b1eaecd2e30e150",
+  "slug": "croque-express-au-chorizo-romarin-and-cheddar",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "handhelds",
+    "world-flavors"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Bol",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ac3986cb835e5174eb6ff65",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDans une poêle froide, déposez les dés de chorizo. Faites-les revenir à feu moyen-vif 3-4 min, ou jusqu'à ce qu'ils soient dorés.\nPendant ce temps, coupez les oignons en fines demi-lunes.\nAjoutez les oignons et le romarin (selon le goût) dans la poêle. Faites-les revenir 3-4 min."
+    },
+    {
+      "index": 2,
+      "text": "Déglacez avec ½ cs de vinaigre balsamique noir par personne. \nAjoutez 1 cc de miel par personne, poivrez, mélangez et laissez cuire à couvert et à feu doux 3-4 min en remuant de temps en temps.\nUne fois la cuisson terminée, réservez le mélange dans un bol et conservez la poêle pour l'étape 4."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en fines demi-lunes.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nÉgouttez le maïs.\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel, du poivre et, par personne : ⅓ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût), une pincée de zeste et le jus de ¼ citron.\nAjoutez le concombre, le maïs, mélangez et laissez mariner jusqu'au moment de servir."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez le mélange d'oignons et de chorizo sur une tranche de pain par personne. \nAjoutez par-dessus le fromage, puis refermez avec les tranches restantes. \nFaites chauffer la poêle des oignons à feu moyen-vif avec un filet d'huile de tournesol. Faites griller les croques 2-3 min de chaque côté, ou jusqu'à ce qu'ils soient bien dorés, en appuyant bien dessus avec une spatule. \nServez les croques dans les assiettes avec la salade sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:37+00:00",
+  "hellofreshUpdatedAt": "2026-10-05T12:31:07+00:00",
+  "archivedAt": "2026-10-10T08:39:06.340Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2946b1eaecd2e30e150?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R245_W43_FR_QFR59631-10_main_high-0f7e053c.jpg"
+}

@@ -1,0 +1,188 @@
+{
+  "id": "6a5de2636b1eaecd2e30e100",
+  "uuid": "cbe83dd9-0130-4e4b-9ded-b6894db41e76",
+  "uniqueRecipeCode": "RFR52466-7",
+  "name": "Bowl de boulgour aux crevettes & sauce passion",
+  "headline": "avec des cacahuètes & des radis croquants",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-boulgour-aux-crevettes-and-sauce-passion-6a5de2636b1eaecd2e30e100",
+  "slug": "bowl-de-boulgour-aux-crevettes-and-sauce-passion",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "worldwide",
+    "quick",
+    "spicy",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "soya",
+    "sesame",
+    "crustaceans",
+    "peanuts",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-cashew_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-nuts",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Bol",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 1,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "6aa3a6789900d230832dc7c3",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff0b0da194777986425",
+      "name": "Fruit de la passion",
+      "type": "passion-fruit",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a9fdf1fd83fec55e3ccf7b9",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon en très fines demi-lunes. \nRâpez le gingembre (ça pique ! Dosez-le selon votre goût), avec la peau si vous le souhaitez."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et taillez la carotte en ruban avec un économe. \nLavez les radis et équeutez-les, puis coupez-les en rondelles (voir L'ASTUCE).\nPréparez le bouillon avec, par personne : ¼ cube de bouillon et 150 ml d'eau chaude. \n\nL'ASTUCE DU CHEF : Si vous êtes plus de deux à table, coupez les radis en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Faites revenir l'oignon dans une casserole à feu moyen-vif avec un filet d'huile d'olive 2-3 min, ajoutez le boulgour et ¼ sachet de curcuma par personne (selon votre goût) et faites revenir le tout 1-2 min en remuant.\nVersez le bouillon sur le boulgour, portez à ébullition, puis couvrez, baissez le feu sur doux et laissez mijoter 10-12 min, ou jusqu'à ce que le bouillon soit absorbé. Égrainez-le à la fourchette et réservez-le sans couvercle."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les fruits de la passion en deux pour en extraire le jus. Avec une passoire ou un tamis, filtrez le jus du fruit de la passion pour ne garder que le jus. Réservez les graines pour le dressage si vous le souhaitez. \nDans un bol, versez le jus de fruit de la passion, l'huile de sésame, la sauce soja et 2 cs d'huile d'olive par personne. Mélangez activement. \n\nLE SAVIEZ-VOUS ? Le fruit de la passion est mûr lorsque sa peau commence à se friper."
+    },
+    {
+      "index": 5,
+      "text": "Épongez les crevettes avec de l’essuie-tout.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif, faites-y revenir les crevettes et le gingembre râpé 4-5 min en remuant régulièrement. Salez et poivrez.\n\nLE SAVIEZ-VOUS ? La sauce ponzu est une sauce japonaise à base de jus d'agrumes, souvent agrémentée de sauce soja et de divers autres ingrédients pour créer un équilibre parfait entre acidité, salinité et umami."
+    },
+    {
+      "index": 6,
+      "text": "Servez le boulgour dans des assiettes creuses. \nDisposez les crevettes, les rubans de carottes et les rondelles de radis en cercle par-dessus. \nArrosez de sauce ponzu à la passion. Parsemez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:59+00:00",
+  "hellofreshUpdatedAt": "2026-10-01T14:55:08+00:00",
+  "archivedAt": "2026-10-10T08:39:05.945Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2636b1eaecd2e30e100?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R203_W35_FR_RFR52466-2main_high-b2edba01.jpg"
+}

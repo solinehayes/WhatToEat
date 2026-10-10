@@ -1,0 +1,153 @@
+{
+  "id": "6a5de2cf6b1eaecd2e30e1e0",
+  "uuid": "e4d3c058-a8f4-4ae4-8f36-d1d4d3a31f98",
+  "uniqueRecipeCode": "PFR59952-6",
+  "name": "Sandwich au canard & sauce BBQ à la chinoise",
+  "headline": "avec des frites croustillantes & un coleslaw",
+  "description": "Notre canard est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/sandwich-au-canard-and-sauce-bbq-a-la-chinoise-6a5de2cf6b1eaecd2e30e1e0",
+  "slug": "sandwich-au-canard-and-sauce-bbq-a-la-chinoise",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "street-food",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "egg",
+    "mustard",
+    "gluten",
+    "wheat",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Poêle",
+    "Bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf83b9d07cd5d38d7aee",
+      "name": "Filet de canard",
+      "type": "duck-breast",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69b98437d378378da7aba693",
+      "name": "Épices à la chinoise",
+      "type": "chinese-five-spice",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6940257b1101204cae752cc2",
+      "name": "Demi-baguette",
+      "type": "demi-baguette",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre et coupez-les en frites d’environ 1 cm d’épaisseur. Répartissez-les sur une plaque recouverte de papier sulfurisé, arrosez-les d'un filet d'huile d'olive et mélangez.\nEnfournez-les 30-35 min, ou jusqu'à ce qu'elles soient dorées et que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 2,
+      "text": "À l'aide d'un couteau, incisez des croisillons dans le gras des filets de canard sans couper la chair. Salez et poivrez chaque face.\nPlacez les filets côté peau dans une poêle froide. Montez le feu sur moyen-vif et faites cuire 6-7 min côté peau, ou jusqu'à ce que le gras ait bien fondu et soit bien doré. \nRetournez les filets côté chair et poursuivez la cuisson 5-6 min. \nPlacez-les dans du papier aluminium jusqu'à l'étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, mélangez la sauce hoisin et, par personne : ½ cc de vinaigre balsamique noir et ½ cc d'épices à la chinoise. \nCoupez le concombre en deux dans l'épaisseur et retirez-en les graines avec une cuillère, puis coupez-le en fines demi-lunes.\nCiselez finement le blanc et le vert de l'oignon nouveau. \nDans un deuxième bol, mélangez le concombre, l'oignon nouveau, la mayonnaise, du sel et du poivre"
+    },
+    {
+      "index": 4,
+      "text": "Lorsqu'il reste 5 min de cuisson aux pommes de terre, enfournez les baguettes jusqu'à ce qu'elles soient légèrement dorées.\nCoupez-les en deux dans la longueur."
+    },
+    {
+      "index": 5,
+      "text": "Sortez les filets de canard du papier aluminium, puis coupez-les en tranches fines.\nSur les pains du bas, disposez les tranches de canard. \nAjoutez par-dessus la sauce barbecue à la chinoise, puis un peu du mélange de concombre et d’oignon nouveau. \nFormez les sandwichs en refermant avec les pains du haut."
+    },
+    {
+      "index": 6,
+      "text": "Servez les sandwichs dans des assiettes avec les frites à côté. \nPlacez le reste du coleslaw dans les assiettes ou dans un bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:09:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-19T15:28:10+00:00",
+  "archivedAt": "2026-10-10T08:39:06.775Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2cf6b1eaecd2e30e1e0?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R294_W43_FR_PFR59952-6_main_high-b4e2e702.jpg"
+}

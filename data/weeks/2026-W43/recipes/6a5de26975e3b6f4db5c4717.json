@@ -1,0 +1,195 @@
+{
+  "id": "6a5de26975e3b6f4db5c4717",
+  "uuid": "e7162173-3849-4b03-9324-28413c8a98ed",
+  "uniqueRecipeCode": "RFR29804567-65",
+  "name": "Spicy Bibimbap : porc haché, miso & sésame",
+  "headline": "garni de sauce sucrée, piment & concombre",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-bibimbap-porc-hache-miso-and-sesame-6a5de26975e3b6f4db5c4717",
+  "slug": "spicy-bibimbap-porc-hache-miso-and-sesame",
+  "cuisines": [
+    "Coréenne"
+  ],
+  "tags": [
+    "egg-free",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "sesame",
+    "wheat",
+    "soya",
+    "gluten",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Petit bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c44683721c9a32b07c3",
+      "name": "Miso blanc",
+      "type": "miso-paste",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a3a911e4e4b173945bd693d",
+      "name": "Farce au porc",
+      "type": "pork-stuffing",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. \nÉgouttez-le, puis mélangez-y la moitié de l’huile de sésame ainsi que ½ cs de vinaigre de riz (ou balsamique blanc) par personne. Poivrez-le puis réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Râpez l’ail (ou ciselez-le). Ciselez séparément le blanc et le vert de l’oignon nouveau.\nÉpépinez et ciselez le piment. Râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-les selon votre goût).\nÉpluchez et râpez ¼ de carotte par personne.\nCoupez le concombre en fines demi-lunes.\nDans un bol, mélangez un filet d’huile de tournesol et de vinaigre de riz (ou balsamique blanc) avec la moitié du piment, du sel et du poivre. Ajoutez la carotte, mélangez et réservez jusqu'au dressage."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, mélangez les graines de sésame et, par personne : ½ cc de sucre, ½ cc de miso et ½ cs de vinaigre de riz (ou balsamique blanc). Ajoutez le concombre, mélangez bien et réservez.\nDans un petit bol, mélangez la sauce asiatique sucrée avec le reste de l'huile de sésame ainsi que la moitié de l’ail et du gingembre."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle à sec et à feu vif. Faites-y revenir la farce au porc en l’émiettant avec le reste de l’ail, du gingembre et du piment 3-5 min, ou jusqu’à ce que la viande soit dorée. \nÀ feu moyen-vif, ajoutez le blanc de l’oignon nouveau, et, par personne : 1 cs de sauce et ½ cc de miso. Faites revenir 2-3 min de plus. Réservez hors de la poêle, mais conservez celle-ci pour l'étape suivante."
+    },
+    {
+      "index": 5,
+      "text": "Dans la même poêle à feu moyen, faites chauffer un filet d’huile de tournesol et cassez-y les œufs.\nSalez, poivrez et faites cuire les œufs au plat 3-4 min."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols ou des assiettes creuses. Disposez la carotte, le concombre et la viande en cercle sur le riz. Placez l’œuf au plat au centre. Saupoudrez du vert de l’oignon nouveau et nappez de la sauce restante.\nMélangez le tout pour que le riz soit imbibé de sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:06+00:00",
+  "hellofreshUpdatedAt": "2026-10-08T07:47:22+00:00",
+  "archivedAt": "2026-10-10T08:39:06.016Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de26975e3b6f4db5c4717?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R238_W24_FR_RFR29804567-50_MAIN_10_high-84bb7bda.jpg"
+}

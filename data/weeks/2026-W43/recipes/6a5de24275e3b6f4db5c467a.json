@@ -1,0 +1,192 @@
+{
+  "id": "6a5de24275e3b6f4db5c467a",
+  "uuid": "cbed4b73-b830-4599-9943-b0b848fb0450",
+  "uniqueRecipeCode": "RFR20161717-39",
+  "name": "Bo bun vietnamien au bœuf sauté",
+  "headline": "avec des nouilles de riz & des cacahuètes",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bo-bun-vietnamien-au-boeuf-saute-6a5de24275e3b6f4db5c467a",
+  "slug": "bo-bun-vietnamien-au-boeuf-saute",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "build-your-own-feast",
+    "family-friendly",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "fish",
+    "peanuts",
+    "sesame",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts"
+  ],
+  "utensils": [
+    "Bol",
+    "Casserole",
+    "Passoire",
+    "Râpe",
+    "Éplucheur",
+    "Petit bol",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b9d07cd5d38d7a09",
+      "name": "Coriandre et menthe",
+      "type": "fresh-coriander-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdf9050d85bbd02ecf6ff",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau salée à ébullition pour les nouilles.\nCiselez finement l'ail et l'échalote.\nCoupez les émincés de bœuf en petits morceaux.\nDans un bol, mélangez la moitié de l’ail, l'échalote et, par personne : ½ cc de citronnelle moulue, ½ cs de sauce poisson et ½ cc de cassonade. Ajoutez la viande, mélangez bien et réservez au frais."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire 50 g de nouilles par personne 5-10 min, ou jusqu'à ce qu'elles soient cuites (goûtez-les pour vérifier la cuisson).\nÉgouttez-les et passez-les sous l'eau froide (voir L'ASTUCE).\nPendant ce temps, épluchez et râpez la carotte.\n\nL'ASTUCE DU CHEF : Les nouilles du Bò bún se mangent traditionnellement froides. Si vous les préférez tièdes, ne les rincez pas à l’eau froide."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en deux dans l'épaisseur. Évidez-le avec une cuillère, puis coupez-le en demi-lunes.\nEffeuillez et ciselez la coriandre et la menthe.\nConcassez les cacahuètes.\n\nL'ASTUCE DU CHEF : Pour ciseler la menthe comme un(e) pro, empilez les feuilles et enroulez-les sur elles-mêmes pour former un rouleau, puis taillez-les finement au couteau."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez le reste d’ail avec la sauce poisson.\nAjoutez l’huile de sésame, le vinaigre balsamique blanc (ou de riz), 1 cc de cassonade par personne et un généreux filet d’eau. Mélangez.\nPlacez la carotte et le concombre dans deux bols différents. Salez et poivrez, puis arrosez chaque bol avec ⅓ de la sauce. Mélangez bien."
+    },
+    {
+      "index": 5,
+      "text": "Juste avant de servir, faites chauffer un filet d’huile de tournesol à feu vif dans un wok ou une sauteuse.\nFaites-y revenir le bœuf et sa marinade 3-4 min, ou jusqu’à ce qu’il soit doré et légèrement caramélisé.\n\nL'ASTUCE DU CHEF : Pour qu’il reste tendre, ne cuisez pas le bœuf trop longtemps et faites-le revenir 1 min de plus seulement si vous l’aimez bien cuit."
+    },
+    {
+      "index": 6,
+      "text": "Versez les nouilles dans des bols ou des assiettes creuses. Arrosez-les avec le ⅓ de sauce restante.\nPlacez par-dessus le concombre, la carotte et le bœuf.\nSaupoudrez de cacahuètes et d'herbes ciselées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:28+00:00",
+  "hellofreshUpdatedAt": "2026-10-09T09:34:38+00:00",
+  "archivedAt": "2026-10-10T08:39:05.693Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de24275e3b6f4db5c467a?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R238_W13_FR_RFR20161717-31_Main_high-9c78bf78.jpg"
+}

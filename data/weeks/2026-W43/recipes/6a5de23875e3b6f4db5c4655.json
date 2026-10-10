@@ -1,0 +1,158 @@
+{
+  "id": "6a5de23875e3b6f4db5c4655",
+  "uuid": "0f3ba347-715f-4107-8a2c-3c2599b26845",
+  "uniqueRecipeCode": "RFR31840-26",
+  "name": "Poulet doré, grenade & beurre aux épices",
+  "headline": "avec des champignons & une sauce yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-dore-grenade-and-beurre-aux-epices-6a5de23875e3b6f4db5c4655",
+  "slug": "poulet-dore-grenade-and-beurre-aux-epices",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Casserole avec couvercle",
+    "Petit bol",
+    "Passoire"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y dorer le poulet 5-6 min côté peau. Réservez la sauteuse pour l’étape 2. \nDisposez le poulet sur une plaque recouverte de papier sulfurisé. Salez, poivrez et enfournez 30-35 min, ou jusqu’à ce qu’il soit cuit à cœur."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau à ébullition avec ¼ cube de bouillon par personne.\nCiselez l'ail.\nFaites chauffer une noix de beurre dans la sauteuse du poulet à feu moyen. Faites-y revenir l'ail et 1 cc d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût) 1-2 min. Réservez dans un bol et conservez la sauteuse pour l'étape suivante.\n\nL'ASTUCE DU CHEF : Si le beurre se solidifie avant de dresser, réchauffez-le quelques secondes au micro-ondes."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, faites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nCoupez l'oignon en fines demi-lunes.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches. \nFaites chauffer un filet d'huile d'olive dans la sauteuse du poulet à feu moyen-vif.\nFaites-y revenir l'oignon, les champignons et 1 cc d'épices du Moyen-Orient par personne 5-8 min."
+    },
+    {
+      "index": 4,
+      "text": "Baissez le feu à moyen et faites-les cuire 3-4 min de plus, ou jusqu'à ce que l'oignon soit bien caramélisé et que les champignons aient rendu toute leur eau. Salez et poivrez.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 5,
+      "text": "Coupez la grenade en 2, puis en 4 et retirez-en les graines (faites-le au-dessus de l'évier pour ne pas vous tacher). \nPrélevez une vingtaine de graines par personne (vous pourrez en rajouter par la suite).\nDans un petit bol, mélangez le yaourt avec la moitié du persil, un filet d'huile d'olive, du sel et du poivre. \nMélangez au riz : le reste du persil et la moitié du beurre aux épices."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. Disposez l'oignon et les champignons grillés par-dessus, puis les cuisses de poulet.\nParsemez de graines de grenade et arrosez le tout du reste de beurre aux épices et de sauce yaourt."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:17+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T13:15:10+00:00",
+  "archivedAt": "2026-10-10T08:39:05.520Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de23875e3b6f4db5c4655?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R220_W03_FR_RFR31840-1_MAIN_8_high-369c02f3.jpg"
+}

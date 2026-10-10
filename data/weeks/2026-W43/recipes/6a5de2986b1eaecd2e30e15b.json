@@ -1,0 +1,195 @@
+{
+  "id": "6a5de2986b1eaecd2e30e15b",
+  "uuid": "202cd671-f6e4-4db2-811f-ea30c4ab45ac",
+  "uniqueRecipeCode": "RFR44992-12",
+  "name": "Bowl freekeh, raisins & courge rôtie",
+  "headline": "garni de fromage à la grecque & épinards",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-freekeh-raisins-and-courge-rotie-6a5de2986b1eaecd2e30e15b",
+  "slug": "bowl-freekeh-raisins-and-courge-rotie",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "veggie",
+    "spicy",
+    "air-fryer",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "spelt",
+    "gluten",
+    "nuts",
+    "pecan_nuts",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-soya",
+    "traces-of-gluten",
+    "traces-of-khorasan",
+    "traces-of-kamut",
+    "traces-of-mustard",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-rye",
+    "traces-of-barley",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Bol",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "689e845a83f90c073abb3ec8",
+      "name": "Freekeh",
+      "type": "freekeh",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "68b56f8464e0f866f5dab86a",
+      "name": "Noix de pécan concassées",
+      "type": "pecan-nut-halves",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d67683721c9a32b083c",
+      "name": "Raisins secs Sultanines",
+      "type": "sultana-raisins",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (180°C chaleur tournante). \nPelez le butternut avec un couteau ou un éplucheur. Évidez-le, puis coupez-le en dés 1½ cm environ. \nCoupez la moitié de l'oignon en fines demi-lunes. Mettez-les dans un bol avec une pincée de sel et 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Mélangez et laissez reposer. Remuez de temps à autre.\nCoupez le reste de l'oignon en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, disposez le butternut, les quartiers d'oignon et la gousse d'ail entière. \nArrosez les légumes d'un filet d’huile d'olive, salez et saupoudrez avec 1 cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne. Mélangez bien.\nEnfournez-les 30-35 min dans la partie haute du four. Remuez à mi-cuisson. Vérifiez la cuisson avec la pointe d'un couteau.\n\nMAKE IT AIRFRYER : Placez les légumes dans le panier avec un filet d’huile d’olive, ½ cc d’épices du Moyen-Orient, du sel et du poivre. Faites cuire 18-20 min à 180 °C, en secouant à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Portez une casserole d'eau salée à ébullition pour le freekeh.\nRincez le freekeh, puis ajoutez-le dans la casserole d'eau bouillante et faites-le cuire 30-35 min. Égouttez-le et réservez-le jusqu'à l'étape 5. \n\nLE SAVIEZ-VOUS ? Le freekeh garde une texture croquante (al dente) même lorsqu'il est bien cuit."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer une noix de beurre dans une poêle à feu moyen.\nFaites-y revenir les noix de pécan et 1 cc d'épices du Moyen-Orient par personne 4-5 min, ou jusqu'à ce qu'elles soient dorées. Réservez hors de la poêle et conservez-la pour la suite.\nVersez un léger filet d'huile, et après avoir lavé les épinards, faites-les revenir 3 min à feu moyen-vif, ou jusqu’à ce qu'ils flétrissent et que l'eau se soit évaporée."
+    },
+    {
+      "index": 5,
+      "text": "Émiettez le fromage à la grecque dans un bol.\nMélangez le yaourt avec du sel et du poivre. \nEffeuillez et ciselez le persil.\nAjoutez le freekeh et les légumes grillés aux épinards. Pressez la pulpe de la gousse d'ail. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le freekeh dans des assiettes creuses. \nAjoutez la sauce au yaourt par-dessus, puis le fromage à la grecque émietté. \nParsemez de noix de pécan et de persil.\nRépartissez les oignons pickles."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:52+00:00",
+  "hellofreshUpdatedAt": "2026-10-10T00:45:29+00:00",
+  "archivedAt": "2026-10-10T08:39:06.445Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2986b1eaecd2e30e15b?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R213_W41_FR_RFR44992-2_Main_high-e12260cc.jpg"
+}

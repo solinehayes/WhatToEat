@@ -1,0 +1,195 @@
+{
+  "id": "6a5de2ca788d6aebbf5cc1c9",
+  "uuid": "cc429b72-0ac3-40fc-b571-d66fc28c6d13",
+  "uniqueRecipeCode": "RFR29803824-8",
+  "name": "Gua bao : crevettes dorées & sauce satay",
+  "headline": "avec une salade aigre-douce de crudités",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/gua-bao-crevettes-dorees-and-sauce-satay-6a5de2ca788d6aebbf5cc1c9",
+  "slug": "gua-bao-crevettes-dorees-and-sauce-satay",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "spicy",
+    "egg-free",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "peanuts",
+    "sesame",
+    "crustaceans",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Saladier",
+    "Bol",
+    "Râpe",
+    "Shallow Dish",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073bc6df6297bb5beef132",
+      "name": "Crevettes",
+      "type": "shrimp",
+      "amount": 260,
+      "unit": "g"
+    },
+    {
+      "id": "64073c7d9c6d10cd16eab6d4",
+      "name": "Pain bao",
+      "type": "bao-bun",
+      "amount": 6,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez la carotte, puis taillez-la en rubans avec un éplucheur (ou râpez-la si vous êtes plus de 2 à table)\nCoupez le concombre en fines demi-lunes.\nDans un saladier, mélangez la moitié de la sauce soja et, par personne : 1 cc de sucre et 1 cs de vinaigre balsamique blanc (ou de riz).\nAjoutez le concombre et la carotte, puis mélangez et réservez au frais."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nEffeuillez la coriandre.\nPour la sauce, dans un bol, mélangez le beurre de cacahuète, l'ail (vous le mangez cru ! Dosez-le selon votre goût), le gingembre, l'huile de sésame, un filet d'huile de tournesol, le reste de la sauce soja et, par personne : 1 cc de vinaigre balsamique blanc (ou de riz), 1 cc de sucre et 1 cs d'eau. Mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Dans une assiette creuse, mélangez la farine avec du sel. \nDans une deuxième assiette, battez l'œuf. \nDans une troisième, mélangez la chapelure panko avec une bonne pincée de sel et de poivre.\nÉpongez les crevettes avec de l'essuie-tout. Trempez successivement chaque crevette dans la farine, puis dans l'œuf, et enfin dans la chapelure."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer 1-2 mm d’huile de tournesol dans une poêle à feu moyen-vif. Couvrez une assiette d’essuie-tout pour y déposer les crevettes après cuisson. \nLorsque l’huile est chaude, faites revenir les crevettes 4-5 min de chaque côté, ou jusqu’à ce qu’elles soient bien dorées. Réservez-les sur l’essuie-tout, salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Percez le sachet des pains bao.\nFaites-les réchauffer au micro-ondes 30-45 secondes.\n\nL'ASTUCE DU CHEF : Si vous n'avez pas de micro-ondes, sortez les pains bao de leur sachet et badigeonnez-les d'eau. Enveloppez-les individuellement dans du papier sulfurisé et enfournez-les 4-5 min à 160°C (140°C chaleur tournante). Vous pouvez également les huiler légèrement."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la sauce sur les pains bao (comptez-en 3 par personne).\nGarnissez-les avec les crevettes croustillantes, quelques morceaux de légumes et un peu de coriandre. \nDéposez les baos dans les assiettes. Ajoutez les légumes restants en salade à côté avec le reste de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:43+00:00",
+  "hellofreshUpdatedAt": "2026-10-05T11:22:34+00:00",
+  "archivedAt": "2026-10-10T08:39:06.671Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2ca788d6aebbf5cc1c9?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R290_W08_FR_RFR29803824-3_Main_high-c48c8e20.jpg"
+}

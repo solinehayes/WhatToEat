@@ -1,0 +1,139 @@
+{
+  "id": "6a5de24075e3b6f4db5c4672",
+  "uuid": "2bc9e103-9965-4e1a-9a83-eb15c86f1763",
+  "uniqueRecipeCode": "RFR16571-68",
+  "name": "Rigatoni pesto verde, épinards & burrata",
+  "headline": "avec des pignons de pin",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le pesto utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-pesto-verde-epinards-and-burrata-6a5de24075e3b6f4db5c4672",
+  "slug": "rigatoni-pesto-verde-epinards-and-burrata",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "cashew_nuts",
+    "milk",
+    "nuts",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Râpe",
+    "Poêle",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa79d7c24258ceb6ceef250",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6421532320d75c77facda436",
+      "name": "Pesto au basilic et cajous",
+      "type": "green-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition et faites-y cuire les rigatoni 11-13 min.\nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez les pâtes et réservez-les.\nPendant ce temps, ciselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers. \nLavez bien et égouttez les épinards.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nFaites-y revenir l'ail et l'oignon 4-5 min.\nDéchirez bien les épinards avec les mains au-dessus de la poêle (ou coupez-les grossièrement au couteau) et laissez-les réduire 3-4 min en remuant, ou jusqu'à ce qu'ils aient rendu leur eau et qu'elle se soit évaporée. \nRéservez les légumes dans la poêle, hors du feu."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les pâtes à la poêle ainsi que l'eau de cuisson réservée. \nIncorporez le pesto et, par personne : une pincée de zestes et quelques gouttes de jus de citron (selon votre goût). \nAssaisonnez avec du sel et du poivre. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes au pesto dans des assiettes creuses.\nÉgouttez la burrata et coupez-la en deux. Placez ½ burrata par personne par-dessus. Assaisonnez-la de sel et de poivre. \nGarnissez de pignons de pin.\n\nL'ASTUCE DU CHEF : Mélangez la burrata avec les pâtes au moment de déguster pour obtenir une sauce extra crémeuse !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-10-08T07:57:00+00:00",
+  "archivedAt": "2026-10-10T08:39:05.593Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de24075e3b6f4db5c4672?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R211_W36_FR_RFR16571-55_Main_high-365851f9.jpg"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "6a5de23e6b1eaecd2e30e0a3",
+  "uuid": "6e0e639f-eb8c-40a4-a8de-8f40408bf804",
+  "uniqueRecipeCode": "RFR19827-43",
+  "name": "Poulet façon Korean Fried Chicken",
+  "headline": "avec du sésame & de la sauce soja",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-facon-korean-fried-chicken-6a5de23e6b1eaecd2e30e0a3",
+  "slug": "poulet-facon-korean-fried-chicken",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "gluten",
+    "wheat",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition pour le riz.\nRâpez le gingembre (ça pique ! Dosez-le selon votre goût).\nCoupez le concombre en deux dans l'épaisseur, épépinez-le, puis coupez-le en demi-lunes.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nCoupez les filets de poulet en 3 aiguillettes."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz 12-15 min dans la casserole d'eau bouillante, ou jusqu'à ce qu'il soit tendre. Égouttez-le, puis réservez-le dans la casserole. \nAjoutez-y l'huile de sésame et une pincée de gingembre. Mélangez bien. Salez et poivrez.\nRéservez à couvert jusqu'au service.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, versez 1 cc de vinaigre balsamique blanc (ou de riz) par personne et les ¾ de la sauce soja. Salez et poivrez. \nAjoutez-y le concombre, la carotte et mélangez bien. Réservez.\nDans une assiette creuse, versez la farine. Dans une deuxième assiette, mélangez la chapelure panko avec du sel et du poivre.\nDans une dernière assiette, battez l'œuf.\nTrempez le poulet dans la farine, dans l’œuf, puis dans la chapelure jusqu'à ce qu'il en soit uniformément recouvert."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un fond d’huile de tournesol dans une grande poêle à feu moyen-vif (voir L'ASTUCE). Couvrez une assiette d’essuie-tout pour y déposer le poulet après cuisson.\nFaites-le cuire 3-4 min de chaque côté dans l’huile bien chaude, ou jusqu'à ce qu'il soit cuit à cœur. Réservez-le sur de l'essuie-tout.\n\nL'ASTUCE DU CHEF : Pour vérifier que l'huile est à bonne température, jetez-y un petit peu de chapelure. Si elle dore, l'huile est prête."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, dans un petit bol, ajoutez le ketchup, la moitié des graines de sésame avec le reste de la sauce soja et, par personne : ½ cs d'eau froide, ½ cc de vinaigre balsamique blanc (ou de riz) et ½ cc de miel.\nMélangez jusqu'à obtenir une sauce homogène."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans les assiettes. Disposez les tenders de poulet ainsi que les légumes par-dessus. Garnissez avec une pincée de graines de sésame.  \nServez la sauce à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:23+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T00:50:20+00:00",
+  "archivedAt": "2026-10-10T08:39:05.604Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de23e6b1eaecd2e30e0a3?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R209_W27_FR_RFR19827-24_Main_high-0c3a8ff9.jpg"
+}

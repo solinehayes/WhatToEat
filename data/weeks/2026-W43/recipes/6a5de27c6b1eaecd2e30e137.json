@@ -1,0 +1,152 @@
+{
+  "id": "6a5de27c6b1eaecd2e30e137",
+  "uuid": "b9876209-ce1b-4031-9da7-848638745342",
+  "uniqueRecipeCode": "QFR29804429-7",
+  "name": "Salade d'orzo, saumon fumé & avocat",
+  "headline": "avec une sauce yaourt à l'aneth & au citron",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/salade-dorzo-saumon-fume-and-avocat-6a5de27c6b1eaecd2e30e137",
+  "slug": "salade-dorzo-saumon-fume-and-avocat",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "super-quick",
+    "dinner-bowls",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "fish",
+    "milk",
+    "nuts",
+    "walnuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-pecan_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-walnuts",
+    "traces-of-macadamia",
+    "traces-of-sesame",
+    "traces-of-almonds"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa79f4f87970cc2cf3bcdf4",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f65b76b1eaecd2e3122c1",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez 200 ml d'eau par personne à ébullition dans une casserole (voir L'ASTUCE).\nFaites-y cuire l'orzo 10-12 min à feu moyen-doux et à couvert. Remuez souvent. Versez éventuellement un peu d'eau si l'orzo accroche.\nUne fois cuit, rincez-le à l'eau froide, puis égouttez-le.\n\nL'ASTUCE DU CHEF : Un simple couvercle sur la casserole permet d'économiser 30 % d'énergie, voire 70 % pour les liquides."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l’avocat en deux et retirez-en le noyau. Prélevez la chair avec une cuillère, puis coupez-la en fines lanières.\nCoupez le citron en quartiers.\nEffeuillez et ciselez l’aneth."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le saumon fumé en lanières.\nDans un saladier, mélangez la moutarde, le yaourt à la grecque et l’aneth avec un filet de jus de citron (selon votre goût) et d’huile d’olive. Versez 1 cs d'eau par personne. Salez et poivrez.\nAjoutez l'orzo refroidi, la salade, le saumon fumé et l'avocat.\nMélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade dans les assiettes. Saupoudrez-la de noix concassées.\nPrésentez les quartiers de citron restants à côté pour que chacun puisse en presser quelques gouttes (selon le goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:24+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T12:42:41+00:00",
+  "archivedAt": "2026-10-10T08:39:06.113Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de27c6b1eaecd2e30e137?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R234_W43_FR_QFR29804429-7_main_edit_high-186e0c26.jpg"
+}

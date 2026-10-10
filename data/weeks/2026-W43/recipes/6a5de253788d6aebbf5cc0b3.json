@@ -1,0 +1,205 @@
+{
+  "id": "6a5de253788d6aebbf5cc0b3",
+  "uuid": "f5ab058e-3ce3-49df-ac1e-ef0551c8cac6",
+  "uniqueRecipeCode": "RFR45567-9",
+  "name": "Crevettes & brocoli poêlés à l'indonésienne",
+  "headline": "avec du riz & des cacahuètes",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/crevettes-and-brocoli-poeles-a-lindonesienne-6a5de253788d6aebbf5cc0b3",
+  "slug": "crevettes-and-brocoli-poeles-a-lindonesienne",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "pescatarian",
+    "spicy",
+    "extra-vegetables",
+    "healthy",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "sesame",
+    "crustaceans",
+    "soya",
+    "gluten",
+    "wheat",
+    "peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c3f683721c9a32b07c2",
+      "name": "Pâte épicée javanaise",
+      "type": "indonesian-spicy-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "6a9fe22c548a82de3e1ae07f",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau à ébullition.\nCoupez les bouquets de brocoli en fleurettes et les tiges en morceaux de taille égale. \nÉpluchez et coupez la carotte en biseaux. \nFaites cuire le brocoli et la carotte 6-8 min dans l’eau bouillante, ou jusqu'à ce qu'ils soient fondants. Égouttez-les et conservez la casserole pour cuire le riz."
+    },
+    {
+      "index": 2,
+      "text": "Préparez le bouillon avec, par personne : ⅛ cube de bouillon et 100 ml d'eau chaude. \nCiselez l’ail. Râpez le gingembre (ça pique ! Dosez-le selon votre goût).\nÉpluchez et coupez l'oignon en 8 quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Portez à nouveau de l’eau à ébullition dans la casserole de l'étape 1 et faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le. Versez la moitié de l'huile de sésame et une noisette de beurre et réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Épongez les crevettes avec de l’essuie-tout.\nFaites chauffer une poêle avec un filet d'huile d'olive à feu moyen-vif et faites colorer les crevettes 2-3 min. \nRéservez-les dans une assiette."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle à chauffer avec le reste de l'huile de sésame et faites sauter les légumes avec l'oignon 5-6 min.\nAjoutez ⅓ sachet de concentré de tomates par personne et faites revenir 1-2 min de plus. \nIncorporez en fin de cuisson les crevettes, l'ail, le gingembre, le bouillon et, par personne : ½ sachet de pâte épicée javanaise (ça pique ! Dosez-la selon votre goût), ½ cc de sucre et 10 ml de sauce soja et faites revenir 2-3 min, ou jusqu'à ce que la sauce soit nappante."
+    },
+    {
+      "index": 6,
+      "text": "Concassez les cacahuètes. \nDans une assiette, servez le riz sur le côté et le wok de crevettes de l'autre. \nParsemez le tout de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-10-01T14:53:55+00:00",
+  "archivedAt": "2026-10-10T08:39:05.772Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de253788d6aebbf5cc0b3?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R218_W50_FR_RFR45567-4_Main_high-15e7535d.jpg"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "6a5de29e788d6aebbf5cc166",
+  "uuid": "9fbe3459-10e5-4c17-900e-ce8b3493e70f",
+  "uniqueRecipeCode": "QFR29804008-77",
+  "name": "Linguine chorizo & crème à l'espagnole",
+  "headline": "avec des noix, du fromage & des épinards",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-chorizo-and-creme-a-lespagnole-6a5de29e788d6aebbf5cc166",
+  "slug": "linguine-chorizo-and-creme-a-lespagnole",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-peanuts",
+    "traces-of-macadamia",
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f64ff788d6aebbf5cfc0e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau à ébullition pour les linguine. Émiettez le cube de bouillon par-dessus.\nCiselez finement l'ail et l'oignon.\nLavez les épinards.\nFaites cuire les linguine 8-10 min dans la casserole d'eau bouillante. Conservez ¼ louche d'eau de cuisson par personne, puis égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une grande poêle à sec à feu vif et faites-y colorer le chorizo et les noix avec ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) 3-4 min, ou jusqu'à ce qu'ils soient croustillants.\nTransférez la garniture dans un petit bol et gardez la poêle, avec les sucs de cuisson du chorizo, pour l'étape 3."
+    },
+    {
+      "index": 3,
+      "text": "Dans la poêle réservée, faites revenir l'ail et l'oignon 3-4 min (voir L'ASTUCE).\nVersez la crème et mélangez bien. Laissez cuire 3-5 min de plus, ou jusqu'à ce que la sauce réduise.\nAjoutez progressivement les épinards dans la poêle, poignée par poignée, jusqu'à ce qu'ils soient flétris. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Si la poêle manque de matière grasse et que les légumes attachent trop, ajoutez une noix de beurre."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les linguine et l'eau de cuisson réservée à la sauce crémeuse ainsi que la plupart de la garniture de noix et chorizo. Mélangez délicatement.\nServez les pâtes dans les assiettes et saupoudrez-les avec le reste des noix, de chorizo et du fromage râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:59+00:00",
+  "hellofreshUpdatedAt": "2026-09-20T10:17:57+00:00",
+  "archivedAt": "2026-10-10T08:39:06.443Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de29e788d6aebbf5cc166?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R215_W18_FR_QFR29804008-11_Main_high-ab44227f.jpg"
+}

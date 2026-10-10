@@ -1,0 +1,200 @@
+{
+  "id": "6a5de252788d6aebbf5cc0aa",
+  "uuid": "53a66189-a635-4533-94a4-6680a34c0765",
+  "uniqueRecipeCode": "RFR57452-7",
+  "name": "Croque champis & béchamel à la fourme d'Ambert",
+  "headline": "avec une salade pommes-noix",
+  "description": "Chaque semaine, découvrez une nouvelle technique de chef à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/croque-champis-and-bechamel-a-la-fourme-dambert-6a5de252788d6aebbf5cc0aa",
+  "slug": "croque-champis-and-bechamel-a-la-fourme-dambert",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "certified-regional-product",
+    "veggie",
+    "bistrot",
+    "handhelds",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "nuts",
+    "walnuts",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-celery",
+    "traces-of-sulphites",
+    "traces-of-almonds",
+    "traces-of-pistachio",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-pecan_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Poêle",
+    "Casserole",
+    "Fouet",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67acb6ea188b832ab6841b4e",
+      "name": "Assaisonnement ail et herbes",
+      "type": "garlic-and-herb-seasoning",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697397062460c72e4c6d7854",
+      "name": "Fourme d'Ambert AOP",
+      "type": "fourme-dambert",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64e611c42d4763a07ee94806",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f62e2788d6aebbf5cf94b",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches. Ciselez l'oignon.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif et faites-y cuire les champignons et l'oignon 7-8 min avec ⅓ sachet d'assaisonnement ail et herbes par personne. Salez, poivrez et remuez. Déglacez avec 1 cc de vinaigre balsamique noir par personne."
+    },
+    {
+      "index": 2,
+      "text": "Coupez la fourme d'Ambert en dés. \nDans une casserole, ajoutez à feu moyen, par personne : 10 g de beurre et 10 g de farine, puis faites cuire le tout 2-3 min en remuant. Réduisez le feu et versez ⅓ du lait. Remuez vigoureusement avec un fouet.\nLorsque le lait est entièrement absorbé, répétez l’opération avec le reste du lait. Augmentez le feu et laissez cuire doucement 5-6 min afin que la sauce épaississe. Ajoutez la fourme d'Ambert et mélangez bien jusqu'à ce qu'elle soit complètement incorporée. Râpez un peu de noix de muscade dedans selon votre goût et rectifiez l'assaisonnement en sel et poivre."
+    },
+    {
+      "index": 3,
+      "text": "Étalez ½ cc de moutarde sur chacune des tranches (selon votre goût).\nAjoutez par-dessus les champignons, puis 2 ou 3 cs de béchamel pour chaque croque (gardez un peu de crème pour le dessus des croques).\nAssemblez les tranches aux champignons avec les tranches restantes pour former un croque par personne.\nÉtalez 1 ou 2 cs de béchamel sur chaque croque.\n\nL'ASTUCE DU CHEF : S'il vous reste des champignons, ajoutez-les à la salade."
+    },
+    {
+      "index": 4,
+      "text": "Déposez les croques sur une plaque recouverte de papier sulfurisé. \nEnfournez-les 6-8 min dans la partie haute du four, ou jusqu’à ce que le fromage gratine.\n\nL'ASTUCE DU CHEF : Prolongez la cuisson des croques de quelques minutes en mode grill si vous les aimez bien gratinés. Attention cependant à bien surveiller qu'ils ne brûlent pas !"
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, coupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en fines tranches.\nFaites une vinaigrette en mélangeant un filet de vinaigre balsamique et d’huile d’olive dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade, la pomme et les noix concassées dans le saladier. Mélangez au moment de servir."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les croques en 2 dans la diagonale.\nServez les 2 moitiés par personne avec la salade dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-10-06T06:21:08+00:00",
+  "archivedAt": "2026-10-10T08:39:05.774Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de252788d6aebbf5cc0aa?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R213_W31_FR_RFR57452-2main_high-d18e1752.jpg"
+}

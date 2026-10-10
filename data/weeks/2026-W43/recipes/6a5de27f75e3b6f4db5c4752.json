@@ -1,0 +1,171 @@
+{
+  "id": "6a5de27f75e3b6f4db5c4752",
+  "uuid": "148e04a1-f8c2-49ca-9641-c2b6474876d7",
+  "uniqueRecipeCode": "RFR49088-7",
+  "name": "Paupiettes de veau & mijoté de lentilles",
+  "headline": "avec de la sauge, du laurier & des épinards",
+  "description": "Notre veau est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/paupiettes-de-veau-and-mijote-de-lentilles-6a5de27f75e3b6f4db5c4752",
+  "slug": "paupiettes-de-veau-and-mijote-de-lentilles",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "ineligible-for-recommendation",
+    "regional-specialty",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plat à four",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cb8683721c9a32b07fc",
+      "name": "Paupiette de veau",
+      "type": "veal-paupiette",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCiselez finement l'oignon et l'ail.\nÉpluchez et coupez la carotte en fines demi-lunes (comptez-en ¼ par personne).\nEffeuillez et ciselez la sauge."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande casserole ou une marmite à feu moyen-vif. Faites-y dorer les paupiettes 1 min sur toutes leurs faces (soit environ 6-7 min au total) puis coupez le feu, réservez les paupiettes et gardez leur sauteuse avec les sucs de cuisson de côté. \nDisposez les paupiettes dans un plat à four, ajoutez la moitié de la sauge, un filet d'huile d'olive, du sel et du poivre. Enfournez-les 20-25 min, ou jusqu'à ce qu'elles soient cuites à cœur."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre 1 cc de beurre par personne dans la marmite des paupiettes. Faites-y revenir l'oignon et la carotte 3-5 min.\nAjoutez l'ail, le reste de la sauge et poursuivez la cuisson 1 min."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les lentilles et le laurier, puis versez, par personne : 225 ml d’eau froide, ¼ cube de bouillon émietté et ¼ sachet de thym séché (selon votre goût) dans la marmite. \nCouvrez et laissez cuire 35-50 min à feu doux, ou jusqu'à ce que les lentilles soient cuites. Vérifiez la cuisson en les goûtant (attention à ne pas vous brûler).\n\nL'ASTUCE DU CHEF : Versez de l'eau aux lentilles en cours de cuisson si besoin. Veillez à ce qu'elles n'accrochent pas."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les lentilles sont cuites (elles doivent être fondantes), s'il reste de l'eau de cuisson aux lentilles, égouttez-les. Retirez le laurier. \nDéchirez les épinards par-dessus, ajoutez la moitié de la crème, puis mélangez le tout 1-2 min, ou jusqu'à ce que les épinards commencent à flétrir. \nDans le plat à four des paupiettes, versez le reste de la crème et mélangez bien pour obtenir une sauce."
+    },
+    {
+      "index": 6,
+      "text": "Servez les lentilles dans les assiettes.\nServez les paupiettes à la sauge par-dessus. \nAjustez l'assaisonnement en poivre selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:07:18+00:00",
+  "hellofreshUpdatedAt": "2026-10-05T11:18:03+00:00",
+  "archivedAt": "2026-10-10T08:39:06.184Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de27f75e3b6f4db5c4752?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R236_W43_FR_RFR49088-7_main_high-16479549.jpg"
+}

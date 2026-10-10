@@ -1,0 +1,163 @@
+{
+  "id": "6a5de25e788d6aebbf5cc0de",
+  "uuid": "a28f75e5-fdcd-4142-b17c-697e571b3753",
+  "uniqueRecipeCode": "QFR29804054-40",
+  "name": "Cheesy quesadillas dinde & maïs",
+  "headline": "avec des épices mexicaines & de la salade",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cheesy-quesadillas-dinde-and-mais-6a5de25e788d6aebbf5cc0de",
+  "slug": "cheesy-quesadillas-dinde-and-mais",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "quick",
+    "spicy",
+    "family-friendly",
+    "handhelds",
+    "latin-american-faves",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 200°C (180°C chaleur tournante).\nCiselez l'ail.\nCoupez l’oignon en fines demi-lunes. Égouttez le maïs. Coupez la dinde en plus petits dés.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu vif. Faites-y revenir l’oignon 2-3 min. \nAjoutez les dés de dinde et faites-les cuire 2-3 min avec l'ail et ½ sachet d’épices mexicaines par personne (ça pique ! Dosez-les selon votre goût), ou jusqu'à ce que la dinde soit cuite à cœur."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez la chair de tomates et, par personne :  35 g de maïs (conservez le reste pour l'étape suivante) et ½ cc de sucre à la poêle. \nMélangez et laissez mijoter 2-3 min.\nDisposez les tortillas sur une plaque recouverte de papier sulfurisé. \nRépartissez la viande sur la moitié de leur surface. Parsemez de gouda, puis repliez chaque tortilla en deux."
+    },
+    {
+      "index": 3,
+      "text": "Badigeonnez les quesadillas d’un filet d’huile d’olive, enfournez-les 8-10 min et retournez à mi-cuisson. Le fromage doit être bien fondu et les quesadillas dorées. \nPendant ce temps, faites une vinaigrette en mélangeant un filet d’huile d’olive et vinaigre de vin avec de la moutarde, du sel et du poivre dans un saladier.\nCoupez la salade en lanières.\nAjoutez la salade et le reste du maïs au moment de servir et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les quesadillas en 2 et servez-les dans les assiettes.\nAjoutez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:55+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T13:15:13+00:00",
+  "archivedAt": "2026-10-10T08:39:05.954Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de25e788d6aebbf5cc0de?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R220_W06_FR_QFR29804054-19_Main_high-b4f1de1d.jpg"
+}

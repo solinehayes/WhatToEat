@@ -1,0 +1,166 @@
+{
+  "id": "6a5de2cc6b1eaecd2e30e1cf",
+  "uuid": "ba1fef43-0750-4291-af65-38525dee1f28",
+  "uniqueRecipeCode": "PFR15929-34",
+  "name": "Le Fondant : bœuf grillé & sa sauce secrète",
+  "headline": "avec du cheddar & des crispy potatoes",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/le-fondant-boeuf-grille-and-sa-sauce-secrete-6a5de2cc6b1eaecd2e30e1cf",
+  "slug": "le-fondant-boeuf-grille-and-sa-sauce-secrete",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "street-food",
+    "air-fryer",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Bol",
+    "Poêle avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683e41d55a41964b9c02e91a",
+      "name": "Pain burger brioché graines",
+      "type": "seeded-brioche-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfd8b0da1947779863d8",
+      "name": "Estragon",
+      "type": "tarragon",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante). Lavez et coupez les pommes de terre en potatoes de 1 cm. Tamponnez-les avec de l’essuie-tout pour qu'elles soient croustillantes après cuisson.\n\nMAKE IT AIRFRYER : Placez les potatoes dans le panier avec un filet d’huile d’olive, du sel et du poivre. Faites cuire 25-30 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les potatoes avec un filet d’huile d’olive, du sel et du poivre.\nEnfournez-les 25-28 min, ou jusqu’à ce qu'elles soient dorées et tendres."
+    },
+    {
+      "index": 3,
+      "text": "Dans une petite casserole à feu vif, faites chauffer par personne : ½ cc de sucre, ½ cs de vinaigre balsamique blanc ou de riz, ½ cs d'eau et une pincée de sel. Portez à ébullition, puis coupez le feu.\nPendant ce temps, coupez la quantité d'échalote indiquée en fines rondelles, puis ajoutez-les dans la casserole et réservez. Coupez ½ salade par personne en fines lanières.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de vos endives soient légèrement abîmées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le bœuf haché, du sel et du poivre. Avec vos mains, façonnez la viande en steaks hachés (un par personne) de 1,5-2 cm d'épaisseur.\nLorsqu'il reste environ 10 min de cuisson aux potatoes, faites chauffer une poêle avec un filet d'huile d'olive à feu moyen-vif. Faites-y dorer les steaks  2-3 min de chaque côté. Placez un peu de cheddar sur chaque steak. Versez 1 cs d’eau à côté de la viande et couvrez aussitôt. Coupez le feu et réservez."
+    },
+    {
+      "index": 5,
+      "text": "Enfournez les pains burgers 4-5 min à côté des potatoes.\nPendant ce temps, effeuillez et ciselez finement l'estragon.\nRéalisez la sauce : dans un petit bol, mélangez la mayonnaise, la moutarde, un peu d'estragon (selon votre goût) et les pickles d'échalote (sans leur liquide)."
+    },
+    {
+      "index": 6,
+      "text": "Étalez un peu de sauce mayo-estragon sur les deux faces du pain. Ajoutez un peu de salade en lanières, placez un steak recouvert de cheddar par-dessus et refermez le burger.\nServez le reste de salade (assaisonnez-la avec un peu d'huile d'olive et de vinaigre), le burger ainsi que les potatoes dans les assiettes. Présentez le reste de la sauce à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:45+00:00",
+  "hellofreshUpdatedAt": "2026-10-05T11:22:34+00:00",
+  "archivedAt": "2026-10-10T08:39:06.670Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2cc6b1eaecd2e30e1cf?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R291_W08_FR_PFR15929-26_Main_F1_surcharge_edit_high-35d2873e.jpg"
+}

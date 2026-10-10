@@ -1,0 +1,162 @@
+{
+  "id": "6a5de23675e3b6f4db5c464c",
+  "uuid": "bc27c3ea-32b7-46e3-80b9-9742c77d40ec",
+  "uniqueRecipeCode": "RFR58749-8",
+  "name": "Mijoté piquant de lentilles aux tomates séchées",
+  "headline": "garni de grana padano, épinards & piri-piri",
+  "description": "Ingrédient à la une dans votre Box ! Les copeaux de grana padano AOP offrent une qualité exceptionnelle avec leur label AOP. 100% d'origine italienne, ils apportent une touche authentique et savoureuse à ce plat. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/mijote-piquant-de-lentilles-aux-tomates-sechees-6a5de23675e3b6f4db5c464c",
+  "slug": "mijote-piquant-de-lentilles-aux-tomates-sechees",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "one-pot",
+    "veggie",
+    "spicy",
+    "extra-vegetables",
+    "under-650-calories",
+    "healthy",
+    "mediterranean",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition. \nBaissez le feu de la casserole à moyen et ajoutez-y les lentilles. \nFaites cuire les lentilles 30-35 min, ou jusqu'à ce que leur texture soit fondante.\nUne fois les lentilles cuites, égouttez-les et rincez-les à l'eau froide."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, préparez le bouillon avec de l'eau chaude.\nCiselez finement l’oignon et l’ail.\nCoupez les tomates séchées en fines lanières."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre dans une casserole à feu moyen-vif. Faites-y revenir l'oignon 5-6 min, ou jusqu'à ce qu'il soit translucide. \nAjoutez l'ail, le concentré de tomates et faites revenir 1 min de plus."
+    },
+    {
+      "index": 4,
+      "text": "Déglacez en versant ½ cs de vinaigre balsamique blanc (ou de riz) par personne dans la casserole. \nAjoutez le bouillon et la quantité indiquée de crème et laissez mijoter 3-4 min, ou jusqu'à ce que la sauce épaississe légèrement."
+    },
+    {
+      "index": 5,
+      "text": "Après avoir lavé les épinards, déchirez-les grossièrement avec vos mains par-dessus de la casserole et laissez réduire en remuant.\nAjoutez ⅓ sachet de piri-piri (ça pique ! Dosez-les selon votre goût), les tomates séchées, la moitié du grana padano et les lentilles.\nMélangez jusqu'à ce que le fromage fonde et lie le tout. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Disposez les lentilles dans des assiettes creuses.\nGarnissez avec le reste des copeaux de grana padano."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:14+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T13:15:10+00:00",
+  "archivedAt": "2026-10-10T08:39:05.503Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de23675e3b6f4db5c464c?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R218_W36_FR_RFR58749-3main_high-8f36e2e6.jpg"
+}

@@ -1,0 +1,192 @@
+{
+  "id": "6a5de2b075e3b6f4db5c4786",
+  "uuid": "1439992d-e067-45be-9304-e37af640c7e6",
+  "uniqueRecipeCode": "QFR29803755-75",
+  "name": "La Fraîche : poulet, nouilles & sauce satay",
+  "headline": "garnie de graines de sésame & coriandre",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/la-fraiche-poulet-nouilles-and-sauce-satay-6a5de2b075e3b6f4db5c4786",
+  "slug": "la-fraiche-poulet-nouilles-and-sauce-satay",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "calorie-smart",
+    "healthy",
+    "high-protein",
+    "quick",
+    "spicy",
+    "worldwide",
+    "under-650-calories",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "peanuts",
+    "sesame",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Poêle",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition pour les nouilles. \nRâpez l'ail et le gingembre, puis épépinez et ciselez le piment (ça pique ! Dosez-les selon votre goût). Ciselez la coriandre. Épluchez et taillez la carotte en rubans avec un éplucheur (vous pouvez aussi la râper si vous le préférez). Coupez le concombre en deux dans l'épaisseur, retirez-en les graines avec une cuillère, puis coupez-le en demi-lunes.\nRecoupez le poulet en plus petits dés si nécessaire."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une poêle à feu moyen-vif avec un filet d’huile de tournesol. Faites-y revenir le poulet, le piment, la moitié de l'ail et du gingembre 3-5 min. \nPoivrez et ajoutez la moitié de la sauce soja. Faites revenir 2-3 min de plus, ou jusqu’à ce que le poulet soit opaque et cuit à cœur.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire 50 g de nouilles par personne 2-3 min dans la casserole. Égouttez-les et rincez-les à l’eau froide pour qu’elles ne collent pas entre elles.\nDans un saladier, mélangez le beurre de cacahuètes (selon votre goût) avec un généreux filet d'huile de tournesol, l'huile de sésame, le vinaigre balsamique blanc (ou de riz) et la cassonade. Ajoutez le reste d’ail, de gingembre et de sauce soja et un filet d'eau pour fluidifier la sauce. Mélangez.\n\nL'ASTUCE DU CHEF : Vous pouvez aussi laisser les nouilles tiédir si vous préférez manger ce plat chaud."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les nouilles à la sauce avec la carotte, le concombre et la moitié des graines de sésame. Salez, poivrez et mélangez délicatement.\nServez la salade dans des bols ou des assiettes creuses. Placez le poulet par-dessus.\nSaupoudrez avec la coriandre et le reste de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:17+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T12:41:56+00:00",
+  "archivedAt": "2026-10-10T08:39:06.521Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2b075e3b6f4db5c4786?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R217_W32_FR_QFR29803755-36_Main_high-12bf5c9f.jpg"
+}

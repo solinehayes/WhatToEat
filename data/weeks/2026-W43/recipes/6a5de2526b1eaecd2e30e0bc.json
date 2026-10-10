@@ -1,0 +1,196 @@
+{
+  "id": "6a5de2526b1eaecd2e30e0bc",
+  "uuid": "d86907db-da1d-4133-a4db-d2b16a72d3db",
+  "uniqueRecipeCode": "RFR16868-40",
+  "name": "Bibimbap de tofu, sriracha épicée & cacahuètes",
+  "headline": "avec du miso, du concombre & une sauce sucrée",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/bibimbap-de-tofu-sriracha-epicee-and-cacahuetes-6a5de2526b1eaecd2e30e0bc",
+  "slug": "bibimbap-de-tofu-sriracha-epicee-and-cacahuetes",
+  "cuisines": [
+    "Coréenne"
+  ],
+  "tags": [
+    "egg-free",
+    "spicy",
+    "veggie",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "sesame",
+    "wheat",
+    "gluten",
+    "peanuts",
+    "traces-of-walnuts",
+    "traces-of-hazelnuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-almonds",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Saladier",
+    "Petit bol",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c44683721c9a32b07c3",
+      "name": "Miso blanc",
+      "type": "miso-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fef30d83fec55e3ccfeb2",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition pour le riz.\nÉgouttez le tofu et coupez-le en petits dés de 1 cm. Épongez-les avec un essuie-tout.\nRâpez l’ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nÉpluchez et râpez la carotte."
+    },
+    {
+      "index": 2,
+      "text": "Dans un petit bol, réalisez la sauce en mélangeant la sauce sriracha (ça pique ! Dosez-la selon votre goût), l'huile de sésame, le miso, l'ail, la sauce asiatique sucrée, la moitié du gingembre et un filet d'eau (votre sauce doit avoir la consistance d'une vinaigrette).\nPlacez la moitié de cette sauce dans un saladier avec le tofu. Poivrez, mélangez et réservez en remuant de temps à autre."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire le riz 12-14 min dans l'eau bouillante, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le, mélangez-le avec le reste du gingembre, 1 cc de vinaigre balsamique blanc (ou de riz) par personne et réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Coupez le concombre en fines demi-lunes.\nDans deux petits bols, versez dans chacun et, par personne : 1 cs de vinaigre balsamique blanc (ou de riz), ½ cc de sucre, du sel et du poivre. Ajoutez la carotte râpée dans l'un et le concombre dans l'autre. Mélangez.\nLaissez mariner jusqu'au dressage.\n\nL'ASTUCE DU CHEF : Vous pouvez aussi mélanger les crudités ensemble pour avoir moins de vaisselle !"
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un généreux filet d'huile de tournesol dans une poêle à feu moyen-vif. Ajoutez le tofu et sa marinade et faites-le dorer sur toutes ses faces 7-8 min, ou jusqu'à ce qu'il soit légèrement caramélisé, puis réservez-le hors de la poêle.\nToujours dans la même poêle, à feu moyen, faites chauffer un petit filet d'huile de tournesol et cassez les œufs au-dessus en veillant à ne pas avoir de coquille dans la poêle.\nSalez, poivrez et faites cuire les œufs au plat 3-4 min."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses, puis disposez les légumes et le tofu en cercle par-dessus.\nAjoutez l’œuf au plat au centre et saupoudrez de cacahuètes. Versez la sauce sur le tout. \nAjustez l'assaisonnement selon votre goût.\nMélangez au moment de déguster pour que le riz soit imbibé de sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-09-22T16:50:43+00:00",
+  "archivedAt": "2026-10-10T08:39:05.768Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2526b1eaecd2e30e0bc?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R213_W40_FR_RFR16868-29_Main_F1high-b9da158f.jpg"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "6a5de25c788d6aebbf5cc0d6",
+  "uuid": "97249f83-8b9b-418a-94d6-89eaa7383b27",
+  "uniqueRecipeCode": "QFR29958-10",
+  "name": "Mijoté de porc aux petits pois & paprika fumé",
+  "headline": "avec de la crème & des herbes de Provence",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/mijote-de-porc-aux-petits-pois-and-paprika-fume-6a5de25c788d6aebbf5cc0d6",
+  "slug": "mijote-de-porc-aux-petits-pois-and-paprika-fume",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "regional-specialty",
+    "curries"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf68af4af6d531d50b96",
+      "name": "Petits pois en conserve",
+      "type": "canned-peas",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc4df6297bb5beef12e",
+      "name": "Émincés de porc marinés à la mexicaine",
+      "type": "mexican-marinated-pork-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire. Égouttez-le bien.\nDans une casserole, ajoutez le riz, 150 ml d'eau par personne et une pincée de sel. Portez à ébullition, remuez une fois, couvrez et faites cuire à feu doux 15 min.Retirez du feu et laissez reposer à couvert 10 min. Égrenez le riz à la fourchette."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l’oignon et l’ail. Épluchez et coupez la carotte en fines demi-lunes.\nÉgouttez les petits pois.\nFaites chauffer un généreux filet d'huile d'olive dans une marmite ou une grande casserole à feu moyen-vif. \nAjoutez-y l'oignon, l'ail, la carotte et, par personne : 2 cs d'eau, ¼ sachet de paprika fumé et ¼ sachet d'herbes de Provence. Faites-les revenir 10-12 min à couvert, en remuant régulièrement.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez dans la marmite, par personne : ¼ sachet de concentré de tomates et ½ cc de cassonade. Remuez 1 min, puis baissez le feu à doux et versez la crème ainsi que ¼ cube de bouillon par personne et les petits pois. \nLaissez mijoter 4-5 min, ou jusqu'à ce que la sauce épaississe légèrement. Remuez de temps à autre (si la sauce réduit trop, versez un filet d'eau)."
+    },
+    {
+      "index": 4,
+      "text": "En parallèle, faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y dorer la viande 4-5 min, coupez le feu et déglacez avec 1 cs d'eau par personne.\nAjoutez la viande et ses sucs de cuisson dans la marmite, remuez 1 min. Rectifiez l'assaisonnement en sel et poivre.\nServez le riz dans les assiettes et placez le mijoté au porc par-dessus.\nSaupoudrez le tout de persil ciselé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:54+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T12:44:58+00:00",
+  "archivedAt": "2026-10-10T08:39:05.848Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de25c788d6aebbf5cc0d6?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R226_W50_FR_QFR29958-1_MAINhigh-2e58e62b.jpg"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "6a5de270788d6aebbf5cc10c",
+  "uuid": "7384149d-581e-419b-a65f-a7628602f03c",
+  "uniqueRecipeCode": "QFR17518-73",
+  "name": "Nouilles sautées curry-coco à la dinde",
+  "headline": "avec de l'oignon nouveau & du gingembre",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-sautees-curry-coco-a-la-dinde-6a5de270788d6aebbf5cc10c",
+  "slug": "nouilles-sautees-curry-coco-a-la-dinde",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "one-pot",
+    "quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez et coupez la carotte en très fines demi-lunes de 5 mm ou en rubans. Coupez l'oignon en fines demi-lunes.\nCiselez le blanc et le vert de l'oignon nouveau séparément. Ciselez l'ail (ou râpez-le) et râpez finement le gingembre (ça pique ! Dosez-le selon votre goût). \nCoupez la dinde en dés de 1 cm. Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une grande sauteuse à bords hauts ou une marmite à feu moyen-vif. Ajoutez-y la dinde.\nFaites-la dorer 2-3 min. Réservez-la hors de la sauteuse (elle ne doit pas être tout à fait cuite à ce stade).\nRemettez la sauteuse sur le feu, incorporez l'oignon, le blanc de l'oignon nouveau, la carotte, l'ail, le gingembre et ½ sachet de curry par personne (ça pique ! Dosez-le selon votre goût), puis faites-les revenir 1 min."
+    },
+    {
+      "index": 3,
+      "text": "Versez 175 ml d'eau par personne et le lait de coco dans la sauteuse. Émiettez ¼ cube de bouillon par personne par-dessus. \nPortez à ébullition, puis ajoutez les nouilles. \nCouvrez et faites cuire 2-3 min à feu moyen. Retirez le couvercle, ajoutez la dinde.\nProlongez la cuisson de 3-4 min, ou jusqu'à ce que les nouilles soient cuites, que la dinde soit cuite à cœur et que la sauce soit épaisse et crémeuse. Versez un peu plus d'eau si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Servez les nouilles au curry dans des assiettes creuses.\nParsemez de vert d'oignon nouveau. Dégustez sans tarder : les nouilles absorbent une partie de la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:13+00:00",
+  "hellofreshUpdatedAt": "2026-09-18T00:47:19+00:00",
+  "archivedAt": "2026-10-10T08:39:06.026Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de270788d6aebbf5cc10c?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R227_W34_FR_QFR17518-44_Main_high-2d1bb40f.jpg"
+}

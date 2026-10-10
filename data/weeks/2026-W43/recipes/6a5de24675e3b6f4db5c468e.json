@@ -1,0 +1,148 @@
+{
+  "id": "6a5de24675e3b6f4db5c468e",
+  "uuid": "fd793f64-49bd-4486-a055-f890a49a7257",
+  "uniqueRecipeCode": "RFR15539-42",
+  "name": "Casarecce forestières saveur truffe & burrata",
+  "headline": "avec des champignons de Paris & du persil",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/casarecce-forestieres-saveur-truffe-and-burrata-6a5de24675e3b6f4db5c468e",
+  "slug": "casarecce-forestieres-saveur-truffe-and-burrata",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa3ab4238e0591044bd480c",
+      "name": "Casarecce",
+      "type": "casarecce",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition avec le cube de bouillon pour les pâtes.\nPendant ce temps, nettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nCiselez l'ail.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez les casarecce dans la casserole d'eau bouillante et faites-les cuire 7-9 min.\nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer le beurre dans une sauteuse à feu moyen-vif. Ajoutez-y l'ail et les champignons.\nFaites-les cuire 7-9 min, puis déglacez avec quelques gouttes de vinaigre balsamique blanc (ou de riz).\nIncorporez la moitié du persil et poursuivez la cuisson 2-3 min, ou jusqu'à ce que les champignons soient fondants et dorés."
+    },
+    {
+      "index": 4,
+      "text": "Égouttez la burrata.\nCoupez-la en morceaux."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les casarecce cuites, incorporez-les à la sauteuse des champignons avec l’eau de cuisson réservée et la crème. \nRemuez énergiquement 2-3 min, ou jusqu'à obtenir une sauce bien enrobante. Salez et poivrez.\nVersez la moitié de l'huile saveur truffe, mélangez rapidement."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes dans des assiettes creuses.\nGarnissez avec l'équivalent de ½ burrata par personne dans chaque assiette.\nSaupoudrez du reste de persil et répartissez le reste d'huile saveur truffe. Salez et poivrez. \nMélangez bien avant de déguster pour que l'ensemble du plat soit bien crémeux."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:31+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T12:44:58+00:00",
+  "archivedAt": "2026-10-10T08:39:05.678Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de24675e3b6f4db5c468e?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R216_W19_FR_RFR15539-25_Main_2_edit_high-b16770e4.jpg"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "6a5de2bf788d6aebbf5cc1b1",
+  "uuid": "6090cca2-065c-4a3b-b32b-0bfd4b95c205",
+  "uniqueRecipeCode": "RFR60528-5",
+  "name": "La Crétoise : thon, grenailles & broccolini",
+  "headline": "garnie de fromage frais, olives & aneth",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/la-cretoise-thon-grenailles-and-broccolini-6a5de2bf788d6aebbf5cc1b1",
+  "slug": "la-cretoise-thon-grenailles-and-broccolini",
+  "cuisines": [
+    "Grecque"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "quick",
+    "pescatarian",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d’eau salée à ébullition.\nLavez les grenailles, puis coupez-les en 2, voire en 4 pour les plus grosses.\n\nL'ASTUCE DU CHEF : Vous pouvez équeuter rapidement les haricots en les alignant et en les coupant au couteau."
+    },
+    {
+      "index": 2,
+      "text": "Baissez le feu sur moyen, ajoutez les grenailles, couvrez et laissez cuire 7-8 min.\nAjoutez les broccolinis et prolongez la cuisson de 8-9 min, ou jusqu'à ce que les grenailles et les broccolinis soient tendres. Égouttez, rincez à l’eau froide et réservez le tout sans couvercle.\n\nL'ASTUCE DU CHEF : Pour contrôler la cuisson des pommes de terre, utilisez la pointe d'un couteau. Si elle s'enfonce sans forcer, les pommes de terre sont cuites."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ciselez l'échalote très finement (vous l'utiliserez crue, dosez-la selon votre goût).\nPressez le jus de ½ citron, puis coupez le reste en quartiers.\nCiselez l'aneth. Hachez la quantité indiquée d'olives."
+    },
+    {
+      "index": 4,
+      "text": "Égouttez le thon, puis émiettez-le avec une fourchette pour pouvoir le mélanger plus facilement par la suite.\nÉmiettez le fromage à la grecque."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, mélangez le jus de citron (selon votre goût), un filet d'huile d'olive et ½ cc de moutarde par personne. Salez et poivrez.\nAjoutez au saladier : les grenailles, les broccolinis, les olives, le fromage, l’échalote (selon votre goût) et le thon."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez l’aneth et ⅓ sachet d'origan séché par personne.\nMélangez une dernière fois, puis servez la salade dans des assiettes creuses.\nPlacez les quartiers de citron restants à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:32+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:04:42+00:00",
+  "archivedAt": "2026-10-10T08:39:06.592Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2bf788d6aebbf5cc1b1?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R258_W43_FR_RFR60528-5_main_remove_tuna_piece_edit_high-318423ce.jpg"
+}

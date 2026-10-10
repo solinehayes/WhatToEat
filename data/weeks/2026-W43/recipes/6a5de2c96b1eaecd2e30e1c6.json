@@ -1,0 +1,206 @@
+{
+  "id": "6a5de2c96b1eaecd2e30e1c6",
+  "uuid": "b601a374-c4c8-4f32-86c9-c1350b5cb2f6",
+  "uniqueRecipeCode": "PFR60442-6",
+  "name": "Lasagne alla bolognese au bœuf & porc haché",
+  "headline": "+1 portion par personne pour le lendemain",
+  "description": "Dans cette recette, on double les portions : cuisinez un plat en grande quantité et gardez les restes pour les jours suivants. Résultat ? Un gain de temps précieux la semaine. Au menu aujourd'hui : lasagne alla bolognese.",
+  "url": "https://www.hellofresh.fr/recipes/lasagne-alla-bolognese-au-boeuf-and-porc-hache-6a5de2c96b1eaecd2e30e1c6",
+  "slug": "lasagne-alla-bolognese-au-boeuf-and-porc-hache",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "classic-plates",
+    "mediterranean"
+  ],
+  "allergens": [
+    "egg",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Bol",
+    "Spatule",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Casserole",
+    "Fouet",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69411c91351bdfaa40d7f5ae",
+      "name": "Feuilles de lasagne fraîches",
+      "type": "lasagna-sheets",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "63e51215a0a0603e5708dcbd",
+      "name": "Eau",
+      "type": "eau-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l’oignon et l’ail.\nÉpluchez et coupez les carottes en très petits dés. Plus les dés sont petits, plus votre sauce sera fondante.\n\nL'ASTUCE DU CHEF : Si vous avez un hachoir électrique, mettez-y tous les légumes grossièrement prédécoupés, puis hachez-les finement jusqu'à obtenir des morceaux réguliers."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une marmite ou une grande casserole à feu moyen-vif.\nAjoutez le bœuf haché et la chair à saucisse, puis faites revenir 3-4 min à feu vif en l'émiettant avec une spatule, puis réservez dans un bol.\nRemettez la marmite à feu moyen-vif avec un filet d'huile d’olive et ajoutez-y les légumes. Couvrez et faites-les revenir 6-8 min. Salez et poivrez.\nRemuez de temps à autre, puis déglacez avec un petit filet de vinaigre de vin rouge (ou vinaigre de cidre)."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le sucre, le laurier, l'origan séché, la chair de tomate et la viande réservée à la marmite. Versez la quantité indiquée d'eau, puis mélangez.\nLaissez mijoter 14-18 min à feu moyen, ou jusqu'à ce que les légumes soient presque fondants et la sauce réduite. Remuez de temps à autre.\nPendant ce temps, préchauffez le four à 200°C (180°C chaleur tournante) et passez à l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Dans une casserole, faites fondre le beurre à feu moyen, puis ajoutez la farine. Faites cuire la farine 2-3 min en remuant. Réduisez le feu et ajoutez ⅓ du lait. Remuez constamment au fouet (voir L'ASTUCE).\nLorsqu'il est entièrement absorbé, répétez l’opération avec le reste du lait. Augmentez le feu et laissez frémir 3-4 min, ou jusqu'à ce que la sauce épaississe.\n\nL'ASTUCE DU CHEF : Les quantités sont indiquées dans la table à gauche. Ajoutez un peu plus de lait si la béchamel est trop épaisse."
+    },
+    {
+      "index": 5,
+      "text": "Versez une petite couche de sauce bolognaise dans un plat à four et recouvrez de feuilles de lasagne. Versez à nouveau de la sauce, une couche de béchamel et saupoudrez d'un peu de fromage râpé.\nRépétez cette opération jusqu'à épuisement des ingrédients et terminez par une couche de béchamel saupoudrée de fromage.\nEnfournez-le 20-25 min, ou jusqu’à ce que la pointe d'un couteau rentre facilement dans les pâtes et que le tout soit bien gratiné."
+    },
+    {
+      "index": 6,
+      "text": "En attendant, faites une vinaigrette en mélangeant un filet d’huile d’olive avec du vinaigre dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade et mélangez. Servez les lasagnes dans les assiettes avec la salade.\n\nL'ASTUCE DU CHEF: Pour une lasagne de 4 portions, utilisez un plat à four d'environ 30 × 20 cm."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:41+00:00",
+  "hellofreshUpdatedAt": "2026-10-08T08:08:51+00:00",
+  "archivedAt": "2026-10-10T08:39:06.695Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2c96b1eaecd2e30e1c6?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R290_W43_FR_PFR60442-6_main_high-7e8378f5.jpg"
+}

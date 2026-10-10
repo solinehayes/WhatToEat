@@ -1,0 +1,180 @@
+{
+  "id": "6a5de2556b1eaecd2e30e0de",
+  "uuid": "804e83e1-aaf2-415e-9419-0b5589994938",
+  "uniqueRecipeCode": "RFR32965-22",
+  "name": "Keftas de bœuf & semoule aux épices",
+  "headline": "avec des épinards & une sauce yaourt",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/keftas-de-boeuf-and-semoule-aux-epices-6a5de2556b1eaecd2e30e0de",
+  "slug": "keftas-de-boeuf-and-semoule-aux-epices",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "high-protein",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Râpe",
+    "Saladier",
+    "Poêle",
+    "Casserole avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51235a0a0603e5708dcc8",
+      "name": "Cube de bouillon de bœuf",
+      "type": "cube-de-bouillon-de-boeuf-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez et coupez la carotte en fines demi-lunes. Ciselez finement l'oignon.\nFaites chauffer un petit filet d'huile d'olive dans une grande sauteuse à feu moyen. Faites-y revenir la carotte et les ⅔ de l'oignon (gardez le reste pour les keftas) 10-15 min avec un filet d'eau à couvert, ou jusqu'à ce que les carottes commencent à devenir fondantes."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail. Effeuillez et ciselez la menthe.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nDans un saladier, mélangez le bœuf avec le reste d'oignon, la moitié de l'ail, ⅓ de la menthe, ½ cc d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût), une pincée de zestes de citron, du sel, du poivre et un petit filet de lait.\nFormez 3 boulettes allongées et légèrement aplaties par personne. Tassez-les bien."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un petit filet d'huile de tournesol dans une petite poêle à feu moyen-vif.\nFaites-y revenir les keftas 4-5 min de chaque côté, ou jusqu'à ce qu'elles soient cuites à cœur (conservez le jus de cuisson).\n\nL'ASTUCE DU CHEF : Si vous ne faites pas attention aux calories, ajoutez un filet d'huile d'olive au cours de la cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Au bout de 10-15 min de cuisson des légumes, ajoutez-y le reste de l'ail, ⅓ de la menthe et 1 cc d'épices du Moyen-Orient par personne.\nAprès avoir lavé les épinards, déchirez-les avec vos mains par-dessus. Versez 1-2 cs d'eau par personne. Baissez le feu sur doux, couvrez et faites cuire 8-10 min. Salez et poivrez.\nPendant ce temps, dans une casserole, ajoutez, par personne : ¼ cube de bouillon et 100 ml d'eau. Portez à ébullition à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Retirez le bouillon du feu et ajoutez-y la semoule. Mélangez.\nCouvrez et laissez reposer jusqu'à ce qu'elle gonfle et que toute l'eau ait été absorbée.\nÉgrainez-la avec une fourchette, et assaisonnez-la avec le jus de cuisson des keftas, quelques gouttes de jus de citron (selon votre goût), le reste de la menthe, du sel et du poivre."
+    },
+    {
+      "index": 6,
+      "text": "Dans un petit bol, mélangez le yaourt avec quelques gouttes de jus de citron et une pincée de zestes (selon votre goût), du sel, du poivre et un petit filet d'eau.\nServez la semoule dans des assiettes creuses. Disposez les légumes par-dessus, puis les keftas. Arrosez le tout de sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:46+00:00",
+  "hellofreshUpdatedAt": "2026-10-08T13:25:54+00:00",
+  "archivedAt": "2026-10-10T08:39:05.865Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2556b1eaecd2e30e0de?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R232_W49_FR_RFR32965-1_edit_Main_high-21574868.jpg"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "6a5de28d75e3b6f4db5c4757",
+  "uuid": "7274d9ad-fce6-4298-aad9-62550c149807",
+  "uniqueRecipeCode": "QFR18957-84",
+  "name": "Rigatoni bacon, bleu & ciboulette",
+  "headline": "avec des noix concassées",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-bacon-bleu-and-ciboulette-6a5de28d75e3b6f4db5c4757",
+  "slug": "rigatoni-bacon-bleu-and-ciboulette",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "pasta-noodles",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "nuts",
+    "walnuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-sesame",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be5df6297bb5beef151",
+      "name": "Fromage bleu",
+      "type": "blue-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa79db924258ceb6ceef290",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a5f63a375e3b6f4db5c8732",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l'oignon et la ciboulette.\nCoupez le bleu en dés et enlevez la croûte si nécessaire (ainsi, il fondra mieux dans la sauce).\nCoupez les tranches de poitrine fumée en 3 lanières de taille égale."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les rigatoni 11-13 min dans la casserole d'eau bouillante.\nPendant ce temps, faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Ajoutez-y l'oignon, les lanières de poitrine fumée et faites-les revenir 4-5 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le bleu et la crème dans la sauteuse. Mélangez 2-3 min à feu moyen, ou jusqu'à ce que le fromage soit bien fondu, puis réservez à couvert. \nRéservez ¼ louche d'eau de cuisson des pâtes par personne, puis égouttez-les.\nMélangez les pâtes, la ciboulette et l'eau de cuisson réservée à la sauteuse. Salez, poivrez et remuez 1-2 min, ou jusqu'à ce que la sauce soit nappante."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes en sauce dans les assiettes.\nSaupoudrez de noix concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:42+00:00",
+  "hellofreshUpdatedAt": "2026-09-27T16:17:50+00:00",
+  "archivedAt": "2026-10-10T08:39:06.271Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de28d75e3b6f4db5c4757?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y24_R201_W43_FR_QFR18957-9_chives_edit_Main_-2high-1560cd5f.jpg"
+}

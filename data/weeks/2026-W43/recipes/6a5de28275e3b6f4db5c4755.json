@@ -1,0 +1,184 @@
+{
+  "id": "6a5de28275e3b6f4db5c4755",
+  "uuid": "291cc40b-1c4c-4ec6-b878-5e0e0e5a9b41",
+  "uniqueRecipeCode": "RFR54521-6",
+  "name": "Tartelettes fines au thon & oignons grillés",
+  "headline": "avec du fromage râpé, de la crème & du thym",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/tartelettes-fines-au-thon-and-oignons-grilles-6a5de28275e3b6f4db5c4755",
+  "slug": "tartelettes-fines-au-thon-and-oignons-grilles",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "pescatarian",
+    "family-friendly",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "fish"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Passoire",
+    "Petit bol",
+    "Râpe",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nDisposez la pâte sur une plaque recouverte de papier sulfurisé, puis coupez-la en quatre parts (vous utiliserez ½ pâte par personne). Piquez-les avec une fourchette.\nEnfournez-les à blanc 3-5 min, puis réservez-les hors du four."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail.\nCoupez l'oignon en fines demi-lunes.\nÉgouttez le thon, puis émiettez-le avec une fourchette.\nDans un bol, ajoutez l'oignon et, par personne : ½ cs vinaigre balsamique noir et ½ cc de sucre. Salez et poivrez.\nMélangez et laissez mariner.\nDans un petit bol, mélangez la crème avec ⅓ sachet de thym séché par personne."
+    },
+    {
+      "index": 3,
+      "text": "Étalez la crème au centre de la pâte, en laissant un bord d’environ 1 cm. \nRépartissez le thon et les oignons marinés par-dessus. Saupoudrez de fromage râpé.\nEnfournez 14-16 min, ou jusqu’à ce que la pâte soit dorée."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez le concombre en fines demi-lunes.\nCoupez la salade en fines lanières.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nEffeuillez, puis ciselez l'aneth.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique, une pointe de moutarde, la moitié de l'aneth, du sel et du poivre. \nJuste avant de servir, ajoutez les légumes, puis mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez deux tartelettes de thon par personne dans des assiettes. Garnissez avec le reste d'aneth.\nAjoutez les crudités à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:07:31+00:00",
+  "hellofreshUpdatedAt": "2026-10-08T05:46:11+00:00",
+  "archivedAt": "2026-10-10T08:39:06.186Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de28275e3b6f4db5c4755?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R237_W43_FR_RFR54521-6_main_edit_high-08cc94c1.jpg"
+}

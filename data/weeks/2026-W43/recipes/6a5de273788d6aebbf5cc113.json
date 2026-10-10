@@ -1,0 +1,149 @@
+{
+  "id": "6a5de273788d6aebbf5cc113",
+  "uuid": "e7c37007-d934-4e53-8ba7-9f5bcf47e222",
+  "uniqueRecipeCode": "QFR29052-18",
+  "name": "Farfalle express, lardons fumés & petits pois",
+  "headline": "avec du fromage frais aux herbes",
+  "description": "Découvrez le plaisir des lardons fumés issus de la filière bien-être, sans nitrite ! D'origine France et bénéficiant de conditions d'élevages plus respectueuses de l'environnement et du bien-être animal, cette viande utilisée pour nos lardons bénéficie d'un goût délicat et unique.",
+  "url": "https://www.hellofresh.fr/recipes/farfalle-express-lardons-fumes-and-petits-pois-6a5de273788d6aebbf5cc113",
+  "slug": "farfalle-express-lardons-fumes-and-petits-pois",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "super-quick",
+    "spicy",
+    "pasta-noodles",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "685eae07fa95d35ec9724aa0",
+      "name": "Farfalle tricolores",
+      "type": "fiocchi-tricolore",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf68af4af6d531d50b96",
+      "name": "Petits pois en conserve",
+      "type": "canned-peas",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. Faites cuire les farfalle 7-9 min, puis égouttez-les. Réservez-les sans couvercle.\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes. Ciselez finement l'ail.\nÉgouttez les petits pois. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noisette de beurre dans une poêle à feu moyen-vif.\nFaites-y revenir les lardons 3-4 min, ou jusqu'à ce qu'ils soient grillés.\nAjoutez le poireau et l'ail et prolongez la cuisson de 2-3 min. Versez 1 cs d'eau et faites revenir 4-6 min à couvert, ou jusqu'à ce que le poireau soit fondant. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les pâtes dans la poêle avec le poireau et versez la crème, le fromage frais aux herbes et les petits pois (voir L'ASTUCE). \nIncorporez, par personne : ¼ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût), une pincée de zeste de citron, quelques gouttes de jus de citron et ½ cc de moutarde. Mélangez 3-4 min, ou jusqu'à ce que la préparation soit homogène.\n\nL'ASTUCE DU CHEF : Versez un filet d'eau si la sauce est trop épaisse."
+    },
+    {
+      "index": 4,
+      "text": "Servez les farfalle dans des assiettes creuses. \nRectifiez l'assaisonnement avec du sel et du poivre selon le goût. \nDégustez sans attendre !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:16+00:00",
+  "hellofreshUpdatedAt": "2026-09-16T13:15:14+00:00",
+  "archivedAt": "2026-10-10T08:39:06.109Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de273788d6aebbf5cc113?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R237_W02_FR_QFR29052-6_edit_express_Main_high-f42128ff.jpg"
+}

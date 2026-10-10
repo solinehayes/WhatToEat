@@ -1,0 +1,166 @@
+{
+  "id": "6a5de24475e3b6f4db5c4683",
+  "uuid": "1f7b63a6-bdbd-4377-8e82-61ab6f113aad",
+  "uniqueRecipeCode": "RFR29804447-50",
+  "name": "Risotto verde de couscous perlé, pesto & mozza",
+  "headline": "garni de pecorino AOP, épinards & amandes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage et le pesto utilisés dans ce plat contiennent de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/risotto-verde-de-couscous-perle-pesto-and-mozza-6a5de24475e3b6f4db5c4683",
+  "slug": "risotto-verde-de-couscous-perle-pesto-and-mozza",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "veggie",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "nuts",
+    "almonds",
+    "cashew_nuts",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa80d1e24258ceb6cef1626",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6421532320d75c77facda436",
+      "name": "Pesto au basilic et cajous",
+      "type": "green-pesto",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l’oignon et l’ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre le beurre dans une casserole à feu moyen-vif. Faites-y revenir l’oignon 2-3 min.\nAjoutez le couscous perlé et l'ail à la casserole et remuez 1 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le vinaigre balsamique blanc (ou du vin blanc si vous en avez) et, par personne : ¼ cube de bouillon et 200 ml d'eau chaude.\nPortez à ébullition, puis couvrez, baissez le feu sur moyen-doux et laissez mijoter 14-20 min, ou jusqu’à absorption totale du bouillon. Remuez régulièrement. Le couscous perlé devrait être tout juste cuit.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le couscous n'est pas cuit."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer une poêle à sec et à feu moyen-vif. Faites-y torréfier les amandes effilées 2-4 min, ou jusqu’à ce qu’elles dorent légèrement. \nAprès avoir lavé les épinards, gardez-en quelques feuilles (6-8 par personne) pour le service, puis déchirez grossièrement les autres avec vos mains."
+    },
+    {
+      "index": 5,
+      "text": "Au bout des 20 min de cuisson du couscous perlé, augmentez le feu sur moyen et ajoutez les épinards à la casserole.  Poivrez et mélangez 3-5 min, ou jusqu’à ce que les épinards flétrissent (voir L'ASTUCE). \nHors du feu, ajoutez la quantité indiquée de pesto et le pecorino. Mélangez bien.\n\nL'ASTUCE DU CHEF : Veillez à ne pas trop saler le plat, le pecorino et le pesto l'étant déjà."
+    },
+    {
+      "index": 6,
+      "text": "Servez le risotto de couscous perlé dans des bols ou des assiettes creuses. Répartissez le reste d'épinards par-dessus. \nTamponnez la mozzarella avec de l'essuie-tout pour en retirer l'excédent d'eau, puis déchirez-la en morceaux et placez-les sur le risotto de couscous perlé. Poivrez et arrosez d’un filet d’huile d’olive si vous le souhaitez. Saupoudrez le tout d’amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:54:29+00:00",
+  "hellofreshUpdatedAt": "2026-09-28T08:55:16+00:00",
+  "archivedAt": "2026-10-10T08:39:05.690Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de24475e3b6f4db5c4683?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R214_W39_FR_RFR29804447-41_Main_high-6000bef1.jpg"
+}

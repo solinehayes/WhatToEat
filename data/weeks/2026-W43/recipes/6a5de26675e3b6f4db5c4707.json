@@ -1,0 +1,160 @@
+{
+  "id": "6a5de26675e3b6f4db5c4707",
+  "uuid": "a5c2120d-7291-44c5-95b9-227c1210446c",
+  "uniqueRecipeCode": "RFR29804493-52",
+  "name": "Soupe chorizo-lentilles à l'espagnole",
+  "headline": "avec des épinards & du fromage frais",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-chorizo-lentilles-a-lespagnole-6a5de26675e3b6f4db5c4707",
+  "slug": "soupe-chorizo-lentilles-a-lespagnole",
+  "cuisines": [
+    "Espagnole"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "quick",
+    "spicy",
+    "classic-plates",
+    "mediterranean"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Marmite à soupe ou grande casserole avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa3aacc38e0591044bd479f",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). \nPréparez le bouillon avec, par personne : ¼ cube de bouillon de légumes et 350 ml d'eau chaude. Ciselez l’oignon et l’ail. \nFaites chauffer une marmite à feu moyen-vif à sec. Faites-y revenir le chorizo 2 min. Ajoutez l’oignon, l'ail et, par personne : ½ cc de sucre, ⅓ sachet de concentré de tomates et ½ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût), puis prolongez la cuisson de 1 min."
+    },
+    {
+      "index": 2,
+      "text": "À feu moyen, ajoutez les lentilles corail et le bouillon. Poivrez et mélangez. Faites mijoter 8-12 min à couvert, ou jusqu’à ce que les lentilles soient cuites. Remuez régulièrement pour qu’elles n’accrochent pas.\nPendant ce temps, coupez les tortillas en 8 triangles (comme des parts de pizza). Placez-les sur une plaque recouverte de papier sulfurisé, arrosez-les d'huile d'olive, salez légèrement, poivrez et mélangez pour les enrober (vous pouvez aussi utiliser un pinceau).\nEnfournez-les 7-9 min, ou jusqu'à ce qu'elles soient dorées et croustillantes."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, effeuillez et ciselez le persil. \nLavez bien les épinards, puis ajoutez-les à la marmite.\nProlongez la cuisson de 1-2 min sans couvercle, ou jusqu'à ce qu'ils soient flétris. Écrasez légèrement les lentilles avec une fourchette pour obtenir une consistance plus épaisse.\n\nL'ASTUCE DU CHEF : Si vous souhaitez une soupe plus liquide, ajoutez un peu plus de bouillon."
+    },
+    {
+      "index": 4,
+      "text": "Servez la soupe dans des assiettes creuses. Ajoutez une cuillerée de fromage frais par-dessus. \nSaupoudrez de persil.\nServez avec les chips de tortillas."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:55:02+00:00",
+  "hellofreshUpdatedAt": "2026-10-03T12:44:58+00:00",
+  "archivedAt": "2026-10-10T08:39:06.025Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de26675e3b6f4db5c4707?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y25_R204_W52_FR_RFR29804493-42_edit_dollop_Main_high-b4280efc.jpg"
+}
