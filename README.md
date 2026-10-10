@@ -47,6 +47,7 @@ Node proxy does it:
 | `GET /api/archive/status` | `{ archivedWeeks: ["2026-W38", …] }` — which weeks are already saved locally (see **Recipe archive** below). |
 | `GET /api/archive/weeks` | `{ weeks: [{ week, season, month, weekStart, recipeCount }] }` for the saved-recipes page filters. |
 | `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid. Cached until a week is (re-)archived. |
+| `GET /api/archive/images/<week>/<id>.jpg` | The archived main image of a recipe (served from disk). |
 | `GET /api/archive/recipes/:id?week=<w>` | The full archived recipe (ingredients + steps) for the detail view. `id` must be 24 hex chars; `week` must be `YYYY-Www`. |
 
 Only the **current** week is available — HelloFresh serves just the live week to
@@ -70,11 +71,15 @@ data/weeks/2026-W38/
   menu.json              # week metadata (weekStart, month, season) + ordered courses
   recipes/<id>.json      # one recipe: name, ingredients (for 2 servings), steps (text),
                          # tags, allergens, utensils, times, HelloFresh timestamps
+  images/<id>.jpg        # the recipe's main image, 480px JPEG (~30 KB)
   menu.partial.json      # only if some recipes failed — retried on the next run
 ```
 
 Ingredients are stored **for 2 servings** only; scale for other counts.
-Nutrition and step HTML are not kept.
+Only the main image is kept (no step or ingredient images); nutrition and step
+HTML are not kept either. A failed image download doesn't make the week partial —
+`npm run archive -- --images` downloads every missing image, for all archived
+weeks (HelloFresh still serves old recipes by id).
 
 `menu.json` presence = "this week is archived". Each carries `season`
 (`hiver` / `printemps` / `ete` / `automne`), `month` and `weekStart`, so the
@@ -84,15 +89,16 @@ archive can later be filtered by time of year.
 npm run archive                 # current week, skip if already done
 npm run archive -- --force      # re-fetch and overwrite
 npm run archive -- --week 2026-W38 --concurrency 4
+npm run archive -- --images     # download missing images for every archived week
 ```
 
-Size: a trimmed recipe is ~4–6 KB, a full week ~0.3 MB, roughly **15–20 MB per
-year**.
+Size: a trimmed recipe is ~4–6 KB and its image ~30 KB, so a full week is ~2.5 MB,
+roughly **130 MB per year**.
 
 ### Browsing the archive
 
 The **"Recettes sauvegardées"** tab in the app lists every saved recipe
-(image-free cards, one per week it appeared in) with name search and
+(one card per week it appeared in, with its saved image) with name search and
 Végétarien+Poisson / season / week filters. Click a card for the ingredients
 (for 2) and steps.
 

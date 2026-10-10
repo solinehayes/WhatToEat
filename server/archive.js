@@ -9,6 +9,7 @@
  *   menu.json           week metadata + ordered course list (its presence = "archived")
  *   menu.partial.json   written instead of menu.json when some recipes failed
  *   recipes/<id>.json   one trimmed recipe (name / ingredients / steps ...)
+ *   images/<id>.jpg     the recipe's main image (480px JPEG); optional
  *
  * Relocate the whole archive with the RECIPEES_DATA_DIR env var.
  */
@@ -18,6 +19,8 @@ const path = require('path');
 const {
   fetchMenu,
   fetchRecipeRaw,
+  fetchArchiveImage,
+  imagePathOf,
   parseDuration,
   UpstreamError,
 } = require('./hellofresh');
@@ -38,6 +41,14 @@ function weekDir(week) {
 
 function menuPath(week) {
   return path.join(weekDir(week), 'menu.json');
+}
+
+function recipeFile(week, id) {
+  return path.join(weekDir(week), 'recipes', `${id}.json`);
+}
+
+function imageFile(week, id) {
+  return path.join(weekDir(week), 'images', `${id}.jpg`);
 }
 
 function isWeekArchived(week) {
@@ -156,6 +167,7 @@ function normalizeRecipe(raw) {
       raw.canonicalLink ||
       (raw.slug ? `https://www.hellofresh.fr/recipes/${raw.slug}-${id}` : null),
     slug: raw.slug || null,
+    imagePath: imagePathOf(raw),
     cuisines: names(raw.cuisines),
     tags: types(raw.tags),
     allergens: types(raw.allergens),
@@ -191,11 +203,36 @@ async function inBatches(items, size, worker) {
 }
 
 /**
+ * Download a recipe's main image next to its JSON, unless already there.
+ * Recipes archived before images were kept have no `imagePath`: it is looked up
+ * again from the recipe API and saved into the JSON. Returns true if written.
+ */
+async function ensureImage(week, id, { force = false } = {}) {
+  const target = imageFile(week, id);
+  if (!force && fs.existsSync(target)) return false;
+
+  const file = recipeFile(week, id);
+  const rec = readJson(file);
+  if (rec.imagePath === undefined) {
+    rec.imagePath = imagePathOf(await fetchRecipeRaw(id));
+    writeJson(file, rec);
+  }
+  if (!rec.imagePath) return false;
+
+  const data = await fetchArchiveImage(rec.imagePath);
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  // Write then rename, so an interrupted download never looks archived.
+  fs.writeFileSync(`${target}.tmp`, data);
+  fs.renameSync(`${target}.tmp`, target);
+  return true;
+}
+
+/**
  * Snapshot a week's menu + every recipe to disk.
  *
  * @param {string} week ISO week id; must equal the current live week
  * @param {{ force?: boolean, concurrency?: number }} [opts]
- * @returns {Promise<{week:string, skipped?:boolean, recipeCount?:number, written?:number, failed?:Array}>}
+ * @returns {Promise<{week:string, skipped?:boolean, recipeCount?:number, written?:number, failed?:Array, images?:number, imagesFailed?:Array}>}
  */
 async function archiveWeek(week, opts = {}) {
   const { force = false, concurrency = 4 } = opts;
@@ -216,17 +253,27 @@ async function archiveWeek(week, opts = {}) {
   fs.mkdirSync(recipesDir, { recursive: true });
 
   const failed = [];
+  const imagesFailed = [];
   let written = 0;
+  let images = 0;
 
   await inBatches(menu.recipes, concurrency, async (r) => {
     const file = path.join(recipesDir, `${r.id}.json`);
-    if (!force && fs.existsSync(file)) return;
+    if (force || !fs.existsSync(file)) {
+      try {
+        const raw = await fetchRecipeRaw(r.id);
+        writeJson(file, normalizeRecipe(raw));
+        written += 1;
+      } catch (err) {
+        failed.push({ id: r.id, name: r.name, error: err.message });
+        return;
+      }
+    }
+    // A missing image doesn't make the week partial; `--images` retries it.
     try {
-      const raw = await fetchRecipeRaw(r.id);
-      writeJson(file, normalizeRecipe(raw));
-      written += 1;
+      if (await ensureImage(activeWeek, r.id, { force })) images += 1;
     } catch (err) {
-      failed.push({ id: r.id, name: r.name, error: err.message });
+      imagesFailed.push({ id: r.id, name: r.name, error: err.message });
     }
   });
 
@@ -259,7 +306,44 @@ async function archiveWeek(week, opts = {}) {
     writeJson(partialPath, menuDoc);
   }
 
-  return { week: activeWeek, recipeCount: menu.recipes.length, written, failed };
+  return {
+    week: activeWeek,
+    recipeCount: menu.recipes.length,
+    written,
+    failed,
+    images,
+    imagesFailed,
+  };
+}
+
+/**
+ * Download the missing main images of every archived week (past weeks too —
+ * HelloFresh still serves old recipes and images by id).
+ *
+ * @returns {Promise<{checked:number, written:number, failed:Array}>}
+ */
+async function archiveMissingImages(opts = {}) {
+  const { concurrency = 4 } = opts;
+  const todo = [];
+  for (const week of listArchivedWeeks()) {
+    const menu = readJson(menuPath(week));
+    for (const c of menu.courses || []) {
+      if (fs.existsSync(recipeFile(week, c.id)) && !fs.existsSync(imageFile(week, c.id))) {
+        todo.push({ week, id: c.id, name: c.name });
+      }
+    }
+  }
+
+  const failed = [];
+  let written = 0;
+  await inBatches(todo, concurrency, async (t) => {
+    try {
+      if (await ensureImage(t.week, t.id)) written += 1;
+    } catch (err) {
+      failed.push({ ...t, error: err.message });
+    }
+  });
+  return { checked: todo.length, written, failed };
 }
 
 /* -------------------------------------------------------------------------- */
@@ -294,14 +378,16 @@ let recipesCache = null; // { key, data }
  */
 function listArchivedRecipes() {
   const weeks = listArchivedWeeks();
+  const mtime = (file) => {
+    try {
+      return fs.statSync(file).mtimeMs;
+    } catch {
+      return 0;
+    }
+  };
+  // The images dir mtime changes when a backfill adds files to it.
   const key = weeks
-    .map((w) => {
-      try {
-        return `${w}:${fs.statSync(menuPath(w)).mtimeMs}`;
-      } catch {
-        return `${w}:0`;
-      }
-    })
+    .map((w) => `${w}:${mtime(menuPath(w))}:${mtime(path.join(weekDir(w), 'images'))}`)
     .join('|');
   if (recipesCache && recipesCache.key === key) return recipesCache.data;
 
@@ -316,7 +402,7 @@ function listArchivedRecipes() {
     for (const course of menu.courses || []) {
       let rec = {};
       try {
-        rec = readJson(path.join(weekDir(week), 'recipes', `${course.id}.json`));
+        rec = readJson(recipeFile(week, course.id));
       } catch {
         // partial week / missing file — fall back to the course fields
       }
@@ -331,6 +417,9 @@ function listArchivedRecipes() {
         headline: rec.headline || '',
         slug: rec.slug || course.slug || null,
         url: rec.url || null,
+        image: fs.existsSync(imageFile(week, course.id))
+          ? `/api/archive/images/${week}/${course.id}.jpg`
+          : null,
         tags: rec.tags || course.tags || [],
         isVeggie: course.isVeggie,
         isFish: course.isFish,
@@ -353,7 +442,7 @@ function listArchivedRecipes() {
 function readArchivedRecipe(id, week) {
   const candidates = week ? [week] : listArchivedWeeks().slice().reverse();
   for (const w of candidates) {
-    const file = path.join(weekDir(w), 'recipes', `${id}.json`);
+    const file = recipeFile(w, id);
     if (!fs.existsSync(file)) continue;
     const recipe = readJson(file);
     let meta = {};
@@ -384,8 +473,10 @@ function archiveCurrentWeekInBackground(week) {
   archiveWeek(week)
     .then((res) => {
       if (res.skipped) return;
-      const msg = `[archive] ${res.week}: ${res.written} recipe(s) written`;
-      console.log(res.failed && res.failed.length ? `${msg}, ${res.failed.length} failed (menu.partial.json)` : msg);
+      let msg = `[archive] ${res.week}: ${res.written} recipe(s), ${res.images} image(s) written`;
+      if (res.failed.length) msg += `, ${res.failed.length} recipe(s) failed (menu.partial.json)`;
+      if (res.imagesFailed.length) msg += `, ${res.imagesFailed.length} image(s) failed`;
+      console.log(msg);
     })
     .catch((err) => console.error('[archive] failed:', err.message))
     .finally(() => {
@@ -396,6 +487,7 @@ function archiveCurrentWeekInBackground(week) {
 module.exports = {
   dataDir,
   weekDir,
+  imageFile,
   isWeekArchived,
   listArchivedWeeks,
   listArchivedWeekMeta,
@@ -405,5 +497,6 @@ module.exports = {
   seasonOf,
   normalizeRecipe,
   archiveWeek,
+  archiveMissingImages,
   archiveCurrentWeekInBackground,
 };

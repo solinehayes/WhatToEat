@@ -151,5 +151,6 @@
   "hellofreshCreatedAt": "2026-06-19T12:30:30+00:00",
   "hellofreshUpdatedAt": "2026-08-17T04:52:18+00:00",
   "archivedAt": "2026-09-09T21:46:22.703Z",
-  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352efe4e4b173945bc78fa?country=FR&locale=fr-FR"
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a352efe4e4b173945bc78fa?country=FR&locale=fr-FR",
+  "imagePath": "/image/HF_Y26_R214_W28_FR_RFR56691-2_main_high-ffc77b01.jpg"
 }

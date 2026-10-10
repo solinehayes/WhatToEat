@@ -15,6 +15,7 @@ const {
   listArchivedWeekMeta,
   listArchivedRecipes,
   readArchivedRecipe,
+  imageFile,
 } = require('./archive');
 
 const app = express();
@@ -77,6 +78,18 @@ app.get('/api/archive/recipes/:id', (req, res) => {
     return res.status(404).json({ error: 'Recipe not in the archive.' });
   }
   res.json(recipe);
+});
+
+app.get('/api/archive/images/:week/:file', (req, res) => {
+  const { week, file } = req.params;
+  const m = /^([a-f0-9]{24})\.jpg$/i.exec(file);
+  if (!m || !/^\d{4}-W\d{2}$/.test(week)) {
+    return res.status(400).json({ error: 'Invalid image path.' });
+  }
+  res.set('Cache-Control', 'public, max-age=31536000, immutable');
+  res.sendFile(path.resolve(imageFile(week, m[1])), (err) => {
+    if (err && !res.headersSent) res.status(404).json({ error: 'Image not in the archive.' });
+  });
 });
 
 app.get(

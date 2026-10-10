@@ -14,6 +14,9 @@ const MEDIA_BASE = 'https://media.hellofresh.com';
 const CARD_TRANSFORM = 'w_640,q_auto,f_auto,c_limit,fl_lossy';
 const THUMB_TRANSFORM = 'w_256,q_auto,f_auto,c_fill,h_192';
 const INGREDIENT_TRANSFORM = 'w_128,q_auto,f_auto';
+// Archived copy of a recipe's main image: forced JPEG so the file extension is
+// stable, ~25 KB at this width.
+const ARCHIVE_IMAGE_TRANSFORM = 'w_480,q_auto,f_jpg,c_limit';
 
 function imagePathOf(obj) {
   if (!obj) return null;
@@ -269,6 +272,23 @@ function shapeRecipe(raw, id, servings) {
   };
 }
 
+/** Download a recipe's main image (JPEG) for the archive. Returns a Buffer. */
+async function fetchArchiveImage(imagePath) {
+  const url = mediaUrl(imagePath, ARCHIVE_IMAGE_TRANSFORM);
+  if (!url) throw new UpstreamError('Recipe has no image.', 404);
+  let res;
+  try {
+    res = await fetch(url, { headers: BROWSER_HEADERS });
+  } catch (err) {
+    throw new UpstreamError('Network error reaching HelloFresh media: ' + err.message);
+  }
+  const type = res.headers.get('content-type') || '';
+  if (!res.ok || !type.startsWith('image/')) {
+    throw new UpstreamError(`HelloFresh media returned HTTP ${res.status} (${type}) for ${imagePath}.`);
+  }
+  return res.buffer();
+}
+
 /** Full recipe reduced to what the UI needs, for `servings` people (default 2). */
 async function getRecipe(id, servings = DEFAULT_SERVINGS) {
   const raw = await getRawRecipe(id);
@@ -377,5 +397,7 @@ module.exports = {
   // lower-level, used by the archive
   fetchMenu,
   fetchRecipeRaw,
+  fetchArchiveImage,
+  imagePathOf,
   parseDuration,
 };
