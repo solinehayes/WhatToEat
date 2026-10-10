@@ -17,10 +17,12 @@ const {
   readArchivedRecipe,
   imageFile,
 } = require('./archive');
+const { RATINGS, readRatings, setRating } = require('./ratings');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
 const MAX_RECIPES = 15;
+const RECIPE_ID = /^[a-f0-9]{24}$/i;
 
 app.use(express.json());
 
@@ -29,7 +31,7 @@ app.use(express.json());
 app.use((req, res, next) => {
   res.set('Access-Control-Allow-Origin', '*');
   res.set('Access-Control-Allow-Headers', 'Content-Type');
-  res.set('Access-Control-Allow-Methods', 'GET,POST,OPTIONS');
+  res.set('Access-Control-Allow-Methods', 'GET,POST,PUT,OPTIONS');
   if (req.method === 'OPTIONS') return res.sendStatus(204);
   next();
 });
@@ -61,13 +63,31 @@ app.get('/api/archive/weeks', (req, res) => {
 });
 
 app.get('/api/archive/recipes', (req, res) => {
-  res.json({ recipes: listArchivedRecipes() });
+  const ratings = readRatings();
+  res.json({
+    recipes: listArchivedRecipes().map((r) => ({ ...r, rating: ratings[r.id] || null })),
+  });
+});
+
+app.put('/api/archive/ratings/:id', (req, res) => {
+  const { id } = req.params;
+  const rating = req.body ? req.body.rating : undefined;
+  if (!RECIPE_ID.test(id)) {
+    return res.status(400).json({ error: 'Invalid recipe id.' });
+  }
+  if (rating !== null && !RATINGS.includes(rating)) {
+    return res.status(400).json({ error: `rating must be one of ${RATINGS.join(', ')} or null.` });
+  }
+  if (!readArchivedRecipe(id)) {
+    return res.status(404).json({ error: 'Recipe not in the archive.' });
+  }
+  res.json({ id, rating: setRating(id, rating) });
 });
 
 app.get('/api/archive/recipes/:id', (req, res) => {
   const { id } = req.params;
   const { week } = req.query;
-  if (!/^[a-f0-9]{24}$/i.test(id)) {
+  if (!RECIPE_ID.test(id)) {
     return res.status(400).json({ error: 'Invalid recipe id.' });
   }
   if (week != null && !/^\d{4}-W\d{2}$/.test(week)) {

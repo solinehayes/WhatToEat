@@ -43,3 +43,12 @@ export function getShoppingList(items) {
     body: JSON.stringify({ items }),
   });
 }
+
+/** @param {'star' | 'down' | null} rating */
+export function setRecipeRating(id, rating) {
+  return request(`/api/archive/ratings/${encodeURIComponent(id)}`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ rating }),
+  });
+}

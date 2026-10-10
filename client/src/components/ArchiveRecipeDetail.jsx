@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import { getArchivedRecipe } from '../api.js';
 import { formatAmount, formatWeek, formatSeason } from '../lib/format.js';
+import RatingButtons from './RatingButtons.jsx';
 
 function ingredientQty(ing) {
   if (ing.amount == null) return ing.unit || '';
   return `${formatAmount(ing.amount)} ${ing.unit || ''}`.trim();
 }
 
-export default function ArchiveRecipeDetail({ id, week, onBack }) {
+export default function ArchiveRecipeDetail({ id, week, rating, onRate, onBack }) {
   const [state, setState] = useState('loading'); // loading | ready | error
   const [recipe, setRecipe] = useState(null);
   const [error, setError] = useState(null);
@@ -37,19 +38,22 @@ export default function ArchiveRecipeDetail({ id, week, onBack }) {
         <button type="button" className="linkbtn" onClick={onBack}>
           ← Retour aux recettes sauvegardées
         </button>
-        {recipe && recipe.url && (
+        {recipe && (
           <div className="listhead__actions">
+            <RatingButtons rating={rating} onRate={onRate} />
             <button type="button" className="btn" onClick={() => window.print()}>
               Imprimer
             </button>
-            <a
-              className="btn"
-              href={recipe.url}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Voir sur HelloFresh ↗
-            </a>
+            {recipe.url && (
+              <a
+                className="btn"
+                href={recipe.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Voir sur HelloFresh ↗
+              </a>
+            )}
           </div>
         )}
       </div>

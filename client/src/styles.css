@@ -6,6 +6,7 @@
   --ink: #20201f;
   --muted: #6b6b6b;
   --line: #e6e6e6;
+  --star: #e3a008;
   --bg: #f6f5f2;
   --card: #ffffff;
   --radius: 12px;
@@ -588,20 +589,15 @@ img {
 }
 
 .archivecard {
+  position: relative;
   display: flex;
   flex-direction: column;
-  width: 100%;
-  text-align: left;
   border: 2px solid transparent;
   background: var(--card);
   border-radius: var(--radius);
   overflow: hidden;
-  padding: 0;
-  cursor: pointer;
-  font: inherit;
-  color: inherit;
   box-shadow: var(--shadow);
-  transition: transform 0.12s ease, border-color 0.12s ease;
+  transition: transform 0.12s ease, border-color 0.12s ease, opacity 0.12s ease;
 }
 
 .archivecard:hover {
@@ -609,9 +605,42 @@ img {
   border-color: var(--line);
 }
 
-.archivecard:focus-visible {
+.archivecard--star,
+.archivecard--star:hover {
+  border-color: var(--star);
+}
+
+.archivecard--down {
+  opacity: 0.55;
+}
+
+.archivecard--down:hover {
+  opacity: 1;
+}
+
+.archivecard__open {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.archivecard__open:focus-visible {
   outline: 3px solid var(--lime);
-  outline-offset: 2px;
+  outline-offset: -3px;
+}
+
+.archivecard__rating {
+  position: absolute;
+  top: 8px;
+  right: 8px;
 }
 
 .archivecard__media {
@@ -657,6 +686,74 @@ img {
 
 .archivecard__week {
   margin-left: auto;
+}
+
+/* ---------- rating (★ / 👎) ---------- */
+.rating {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.rating__btn {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.rating__btn--down {
+  filter: grayscale(1);
+  opacity: 0.7;
+}
+
+.rating__btn--star.is-on {
+  color: var(--star);
+  border-color: var(--star);
+}
+
+.rating__btn--down.is-on {
+  filter: none;
+  opacity: 1;
+  border-color: var(--ink);
+}
+
+.rating__btn:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 1px;
+}
+
+/* ---------- flash message ---------- */
+.flash {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #f2f8f3;
+  border: 1px solid #cfe5d5;
+  font-size: 0.92rem;
+}
+
+.flash--error {
+  background: #fdf3f3;
+  border-color: #e7b4b4;
+}
+
+.flash__close {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  font-size: 1.2rem;
+  line-height: 1;
+  color: var(--muted);
+  cursor: pointer;
 }
 
 /* ---------- recipe detail ---------- */

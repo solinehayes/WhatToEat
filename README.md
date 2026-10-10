@@ -46,7 +46,8 @@ Node proxy does it:
 | `POST /api/shopping-list` | `{ items: [{ id, servings }, ...] }` → fetches each recipe at its own serving count and aggregates ingredients by type, summing amounts per unit. Pantry staples are split into their own section. (Legacy `{ ids: [...] }` still works, defaulting to 2 servings.) |
 | `GET /api/archive/status` | `{ archivedWeeks: ["2026-W38", …] }` — which weeks are already saved locally (see **Recipe archive** below). |
 | `GET /api/archive/weeks` | `{ weeks: [{ week, season, month, weekStart, recipeCount }] }` for the saved-recipes page filters. |
-| `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid. Cached until a week is (re-)archived. |
+| `GET /api/archive/recipes` | `{ recipes: [...] }` — one entry per saved (week, recipe), enough for the grid, with its `rating`. Cached until a week is (re-)archived. |
+| `PUT /api/archive/ratings/:id` | `{ rating: "star" \| "down" \| null }` — rate an archived recipe. |
 | `GET /api/archive/images/<week>/<id>.jpg` | The archived main image of a recipe (served from disk). |
 | `GET /api/archive/recipes/:id?week=<w>` | The full archived recipe (ingredients + steps) for the detail view. `id` must be 24 hex chars; `week` must be `YYYY-Www`. |
 
@@ -75,6 +76,9 @@ data/weeks/2026-W38/
   menu.partial.json      # only if some recipes failed — retried on the next run
 ```
 
+Ratings live in `data/ratings.json`
+(`{ "<id>": "star" | "down" }`, one per recipe, shared by every week it appeared in).
+
 Ingredients are stored **for 2 servings** only; scale for other counts.
 Only the main image is kept (no step or ingredient images); nutrition and step
 HTML are not kept either. A failed image download doesn't make the week partial —
@@ -99,8 +103,11 @@ roughly **130 MB per year**.
 
 The **"Recettes sauvegardées"** tab in the app lists every saved recipe
 (one card per week it appeared in, with its saved image) with name search and
-Végétarien+Poisson / season / week filters. Click a card for the ingredients
-(for 2) and steps.
+Végétarien+Poisson / ★ Favorites / Sans 👎 / season / week filters. Click a card
+for the ingredients (for 2) and steps.
+
+- **Rate** a recipe with ★ (favorite) or 👎 on its card or detail page; click
+  again to clear. 👎 cards are dimmed; "★ Favorites" shows only starred ones.
 
 ## Tuning
 
