@@ -1,0 +1,157 @@
+{
+  "id": "6a72e8b3ebec54be3cd9b587",
+  "uuid": "dc1656a2-fff0-4f80-830a-53833191289f",
+  "uniqueRecipeCode": "RFR29803834-12",
+  "name": "Rigatoni au confit de canard & champignons",
+  "headline": "avec du parmesan AOP & une sauce tomate",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-au-confit-de-canard-and-champignons-6a72e8b3ebec54be3cd9b587",
+  "slug": "rigatoni-au-confit-de-canard-and-champignons",
+  "imagePath": "/image/HF_Y26_R291_W15_FR_RFR29803834-4_Main_high-a3c684f1.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "spicy",
+    "ineligible-for-recommendation",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Casserole",
+    "Passoire",
+    "Râpe"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa79bfe24258ceb6ceef035",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCiselez très finement l'ail et l’oignon. Coupez les champignons en lanières.\n\nL'ASTUCE DU CHEF : Si vous coupez l'oignon trop gros, il ne sera pas complètement fondant à la fin de sa cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Disposez la chair de tomates ainsi que l’oignon, l’ail et les champignons dans un grand plat à four. Saupoudrez, par personne : ¼ sachet d’épices à l’italienne (ça pique ! Dosez-les selon votre goût) et ½ cc de sucre. Versez un petit filet d’huile d’olive par-dessus. Salez, poivrez et mélangez le tout.\nPlacez les cuisses de confit de canard par-dessus.\nEnfournez-les 20-25 min, ou jusqu’à ce que la peau du canard soit dorée et la sauce tomate légèrement épaisse. Retournez les cuisses à mi-cuisson.\n\nL'ASTUCE DU CHEF : S'il y a trop de gras autour de la cuisse, retirez-en !"
+    },
+    {
+      "index": 3,
+      "text": "10 min après avoir enfourné les différents éléments, portez une grande casserole d’eau salée à ébullition pour les rigatoni et faites-les cuire 12-14 min.\nConservez une louche d’eau de cuisson, puis égouttez-les.\nPendant ce temps, effeuillez et ciselez le persil."
+    },
+    {
+      "index": 4,
+      "text": "Une fois bien grillé, effilochez le canard dans le plat, puis retirez l'os. Pour ce faire, utilisez deux fourchettes.\nRâpez le parmesan."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les pâtes dans le plat, un peu d’eau de cuisson si la sauce est trop épaisse (mais assurez-vous de doser l'eau avec parcimonie pour avoir une sauce onctueuse et pas trop liquide) et la moitié du parmesan.\nMélangez le tout."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes dans les assiettes.\nSaupoudrez du reste de fromage râpé, du persil et salez et poivrez selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:32+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:26+00:00",
+  "archivedAt": "2026-11-01T14:23:56.322Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8b3ebec54be3cd9b587?country=FR&locale=fr-FR"
+}

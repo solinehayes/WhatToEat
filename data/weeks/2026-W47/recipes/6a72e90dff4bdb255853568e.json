@@ -1,0 +1,167 @@
+{
+  "id": "6a72e90dff4bdb255853568e",
+  "uuid": "b2918b13-8f12-4aee-9b63-78ce5741b44f",
+  "uniqueRecipeCode": "QFR20334-57",
+  "name": "Les fameuses pâtes carbo à la française",
+  "headline": "avec des lardons & un pangrattato",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/les-fameuses-pates-carbo-a-la-francaise-6a72e90dff4bdb255853568e",
+  "slug": "les-fameuses-pates-carbo-a-la-francaise",
+  "imagePath": "/image/HF_Y26_R204_W11_FR_QFR20334-45_Main_high-d560c7ec.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "pasta-noodles",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "walnuts",
+    "nuts",
+    "milk",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Bol",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "674663f0fb7a3ff84744c54e",
+      "name": "Spaghetti",
+      "type": "spaghetti",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition avec ¼ cube de bouillon par personne pour les pâtes.\nCiselez finement l'ail et l'oignon. Effeuillez et ciselez le persil.\nFaites cuire les spaghetti 9-11 min. Égouttez-les en conservant un peu d'eau de cuisson (comptez-en ½ louche par personne) et réservez-les sans couvercle.\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes permettra d'apporter du liant à votre sauce grâce à l'amidon qu'elle contient."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre avec un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y dorer 10 g de chapelure par personne et les noix 4-5 min.\nSalez, poivrez, ajoutez le persil et mélangez. Réservez dans un bol.\n\nLE SAVIEZ-VOUS ? Le pangrattato est une préparation italienne, à base de chapelure et d’huile d’olive, utilisée pour apporter du croustillant et de la saveur aux plats."
+    },
+    {
+      "index": 3,
+      "text": "Faites à nouveau chauffer la sauteuse à feu moyen-vif. Faites-y revenir les lardons, l'oignon et l’ail 6-8 min.\nAjoutez-y les pâtes, la crème, l'eau de cuisson réservée ainsi que la moitié du pecorino. \nRemuez bien et faites chauffer 1-2 min, ou jusqu'à ce que le tout soit bien mélangé et que les pâtes soient crémeuses."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes carbo dans les assiettes.\nSaupoudrez du reste de pecorino et de pangrattato (selon votre goût).\nDégustez sans trop attendre, tant que les pâtes sont bien crémeuses !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:02+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T10:50:51+00:00",
+  "archivedAt": "2026-11-09T07:53:29.868Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e90dff4bdb255853568e?country=FR&locale=fr-FR"
+}

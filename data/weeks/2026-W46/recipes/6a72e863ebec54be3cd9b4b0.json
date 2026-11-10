@@ -1,0 +1,178 @@
+{
+  "id": "6a72e863ebec54be3cd9b4b0",
+  "uuid": "ffc06ed3-87f6-43b0-8d61-b5d863a2908a",
+  "uniqueRecipeCode": "RFR53267-9",
+  "name": "La Piquante : freekeh, labneh & harissa",
+  "headline": "avec du concombre & des tomates séchées",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/la-piquante-freekeh-labneh-and-harissa-6a72e863ebec54be3cd9b4b0",
+  "slug": "la-piquante-freekeh-labneh-and-harissa",
+  "imagePath": "/image/HF_Y26_R219_W13_FR_RFR53267-2_Main_high-10d0f19d.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "healthy",
+    "calorie-smart",
+    "spicy",
+    "veggie"
+  ],
+  "allergens": [
+    "spelt",
+    "gluten",
+    "egg",
+    "milk",
+    "traces-of-soya",
+    "traces-of-gluten",
+    "traces-of-khorasan",
+    "traces-of-kamut",
+    "traces-of-mustard",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-rye",
+    "traces-of-barley",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle",
+    "Petit bol",
+    "Mixeur plongeant",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "689e845a83f90c073abb3ec8",
+      "name": "Freekeh",
+      "type": "freekeh",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6985ede360fdaa1d8555f96e",
+      "name": "Harissa",
+      "type": "harissa-paste",
+      "amount": 0.5,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le freekeh.\nPortez une casserole d'eau à ébullition. Émiettez ¼ cube de bouillon par personne au-dessus. Faites-y cuire le freekeh 25-30 min à couvert.\n\nL'ASTUCE DU CHEF : Le freekeh garde une texture croquante (al dente) même lorsqu'il est bien cuit."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l'oignon en fines demi-lunes.\nCoupez le concombre en fines demi-lunes.\nÉgouttez et rincez les tomates séchées, puis coupez-les en dés.\nEffeuillez et ciselez finement le persil.\nCiselez l'ail."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans une poêle à feu moyen. Faites-y cuire l’oignon 6-8 min, ou jusqu’à ce qu’il soit tendre. \nAjoutez l'ail et ½ cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne. Mélangez bien et faites cuire 2-3 min de plus."
+    },
+    {
+      "index": 4,
+      "text": "Dans un récipient à bords hauts, ajoutez les tomates séchées, la moitié du persil, un filet d'huile d'olive et, par personne : ½ cc de harissa (ça pique! Dosez-la selon votre goût), 1 cs de labneh et ½ cc de miel. Salez et poivrez. \nMixez avec un mixeur plongeant jusqu’à obtenir une sauce homogène.\nDans un petit bol, mélangez le reste de labneh et de persil avec ½ cc d'épices du Moyen-Orient par personne. Salez et poivrez.\nLorsque le freekeh est cuit, égouttez-le et passez-le brièvement sous l'eau froide, puis égouttez-le à nouveau."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, ajoutez la sauce de tomates séchées, le freekeh, le concombre, l'oignon et la salade.\nMélangez bien. Rectifiez l'assaisonnement si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Disposez la salade dans des assiettes creuses.\nVersez la sauce labneh par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:12+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:19+00:00",
+  "archivedAt": "2026-11-01T14:23:44.996Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e863ebec54be3cd9b4b0?country=FR&locale=fr-FR"
+}

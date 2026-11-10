@@ -1,0 +1,161 @@
+{
+  "id": "6a72e868ebec54be3cd9b4b9",
+  "uuid": "33456571-6c46-403c-a063-9f06e3fc3c78",
+  "uniqueRecipeCode": "RFR43972-12",
+  "name": "Hachis au bœuf & purée de lentilles corail",
+  "headline": "avec des herbes de Provence & des champignons",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/hachis-au-boeuf-and-puree-de-lentilles-corail-6a72e868ebec54be3cd9b4b9",
+  "slug": "hachis-au-boeuf-and-puree-de-lentilles-corail",
+  "imagePath": "/image/HF_Y25_R220_W48_FR_RFR43972-3_Main_high-529d962b.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "extra-vegetables",
+    "calorie-smart",
+    "high-protein",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Spatule",
+    "Poêle",
+    "Mixeur plongeant",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6aa3a98538e0591044bd4696",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPréparez le bouillon avec, par personne : 125 ml d'eau chaude et ¼ cube de bouillon. \nÉpluchez, puis coupez les carottes en demi-lunes de 5 mm. Ciselez finement l’oignon et l'ail. Nettoyez les champignons avec un essuie-tout humide, puis coupez-les en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une casserole à feu moyen-vif et faites-y revenir l'oignon, l'ail et les carottes 3-4 min. Salez et poivrez.\nAjoutez les lentilles et le bouillon. Faites cuire à couvert à feu moyen 15-20 min, ou jusqu'à ce que les lentilles et carottes soient cuites.\n\nL'ASTUCE DU CHEF : Si les carottes ne sont pas cuites alors qu'il n'y a plus de liquide, rajoutez un peu d'eau ou de bouillon à la casserole."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un petit filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y revenir les champignons et la viande hachée 4-5 min, émiettez-la bien avec une spatule.\nAjoutez, par personne : ¼ sachet de concentré de tomates et ⅓ sachet d'herbes de Provence. Faites revenir 1-2 min de plus. \nSalez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Une fois les carottes et les lentilles cuites, mixez-les avec un mixeur plongeant jusqu'à obtenir la consistance d'une purée (voir L'ASTUCE).\nSalez et poivrez. Réservez dans la casserole à couvert.\n\nL'ASTUCE DU CHEF : Ajoutez un peu de bouillon ou d'eau pour obtenir une consistance plus lisse."
+    },
+    {
+      "index": 5,
+      "text": "Dans un plat à four, répartissez la farce au bœuf.\nÉtalez la purée aux lentilles par-dessus.\nEnfournez-la 8-10 min dans la partie haute du four, ou jusqu'à ce que la purée soit légèrement dorée.\nEn attendant, préparez une vinaigrette en mélangeant un petit filet d'huile d'olive et de vinaigre balsamique dans un saladier. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la salade en fines lanières. Juste avant de servir, ajoutez-la au saladier et mélangez.  \nCoupez le hachis en parts pour qu'il refroidisse plus vite. Servez-les dans les assiettes. Présentez la salade à côté. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:17+00:00",
+  "hellofreshUpdatedAt": "2026-10-13T11:45:00+00:00",
+  "archivedAt": "2026-11-01T14:23:45.366Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e868ebec54be3cd9b4b9?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "6a72e8d2e4ad299a8781e9b8",
+  "uuid": "630ade4c-b5f7-4e2e-a941-e880d8177c8f",
+  "uniqueRecipeCode": "RFR58206-4",
+  "name": "Barramundi & sauce vierge à l'orange du bistro",
+  "headline": "avec une salade d'endive",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/barramundi-and-sauce-vierge-a-lorange-du-bistro-6a72e8d2e4ad299a8781e9b8",
+  "slug": "barramundi-and-sauce-vierge-a-lorange-du-bistro",
+  "imagePath": "/image/HF_Y26_R234_W34_FR_RFR58206-2main_high-202fbf6c.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "pescatarian",
+    "healthy",
+    "high-protein",
+    "calorie-smart",
+    "extra-vegetables",
+    "season-autumn",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "fish",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Saladier",
+    "Poêle",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf49b0da1947779861ee",
+      "name": "Endive",
+      "type": "chicory",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6944095a35efa043add8e6df",
+      "name": "Filet de barramundi",
+      "type": "salted-barramundi",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre, puis coupez-les en fines rondelles de 1-2 mm.\nDisposez-les sur une plaque recouverte de papier sulfurisé, et mélangez-les avec un filet d'huile d'olive et 1 cc d'origan séché par personne. Salez, poivrez et enfournez 20-30 min, ou jusqu'à ce qu'elles soient croustillantes."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail et l'échalote.\nEffeuillez et ciselez le persil.\nÉpluchez et coupez la moitié des oranges en petits dés. Pressez le jus des autres moitiés.\nDans un bol, ajoutez le persil, un filet d'huile d'olive, le jus d'orange, une pincée d'ail et d'échalote (vous les mangez crus ! Dosez selon le goût), du sel et du poivre. Mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l'endive en deux dans l'épaisseur et ôtez la partie dure et amère de la base en y prélevant un cône (voir L'ASTUCE). \nCoupez les feuilles en deux dans la longueur. \nDans un saladier, versez la moitié de la sauce vierge d'orange, ½ cc de vinaigre balsamique noir par personne, puis ajoutez les quartiers d'orange. Laissez mariner.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de vos endives soient légèrement abîmées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Épongez les filets de barramundi avec de l'essuie-tout, puis salez, poivrez et assaisonnez avec ½ cc d'origan séché par personne.\nFaites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive.\nFaites-y cuire le barramundi 5-6 min côté peau, puis 3-4 min côté chair avec le reste d'ail, ou jusqu'à ce qu'il soit cuit à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Juste avant de servir, ajoutez la salade et les feuilles d'endive dans le saladier.\nMélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez le barramundi dans les assiettes. Arrosez avec le reste de la sauce vierge à l'orange.\nMettez la salade d'endive d'un côté et les rondelles de pommes de terre de l'autre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:54:06+00:00",
+  "archivedAt": "2026-11-09T07:53:17.512Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8d2e4ad299a8781e9b8?country=FR&locale=fr-FR"
+}

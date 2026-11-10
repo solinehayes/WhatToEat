@@ -1,0 +1,187 @@
+{
+  "id": "6a72e8cee4ad299a8781e9ad",
+  "uuid": "d08ac83b-374b-4075-9e42-5ed149e82a0e",
+  "uniqueRecipeCode": "RFR58068-7",
+  "name": "Panzanella automnale : butternut & focaccia",
+  "headline": "garnie de grana padano, lentilles & romarin",
+  "description": "Ingrédient à la une dans votre Box ! Les copeaux de grana padano AOP offrent une qualité exceptionnelle avec leur label AOP. 100% d'origine italienne, ils apportent une touche authentique et savoureuse à ce plat. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/panzanella-automnale-butternut-and-focaccia-6a72e8cee4ad299a8781e9ad",
+  "slug": "panzanella-automnale-butternut-and-focaccia",
+  "imagePath": "/image/HF_Y26_R213_W47_FR_RFR58068-7_main_swap_shelled_pistachios_edit_high-7dec6fae.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "healthy",
+    "veggie",
+    "extra-vegetables",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "mustard",
+    "milk",
+    "egg",
+    "cashew_nuts",
+    "pistachio",
+    "almonds",
+    "nuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-khorasan",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-gluten",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-walnuts",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ac398649df5191f31629e07",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69aae6d5540e60f740cbf67a",
+      "name": "Focaccia",
+      "type": "focaccia",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3aa576593a398866c9c8ae",
+      "name": "Lentilles précuites",
+      "type": "pre-cooked-lentils",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69a9b494540e60f740c8c1a7",
+      "name": "Sauce miel-moutarde",
+      "type": "honey-and-mustard-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "699381e028cd689c41ead6f7",
+      "name": "Mélange de noix & graines de courge",
+      "type": "mix-nuts-and-pumpkin-seeds",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). \nÉpluchez le butternut et évidez-le, puis coupez-le en dés de 2-3 cm.\n\nLE SAVIEZ-VOUS ? La Panzanella est une salade toscane où le pain est la star ! Des cubes de pain grillés sont mélangés aux légumes de saison et aux ingrédients du moment pour s’imprégner de leurs saveurs. C’est la recette idéale pour transformer ce que l’on a sous la main en un plat complet et croquant."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez le butternut et l’ail (non pelé) avec un filet d’huile d’olive et ½ cc de romarin par personne, de sel et de poivre.\nEnfournez le butternut 20-25 min, ou jusqu’à ce qu’il soit légèrement doré et tendre.\n\nL’ASTUCE DU CHEF : Vous n’aimez pas les oignons crus ? Hachez-les grossièrement et faites-les cuire au four avec le butternut."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la focaccia en dés de 1 cm.\nFaites chauffer une poêle à sec à feu moyen-vif. Faites-y toaster les dés de focaccia 4-5 min de tous les côtés, ou jusqu’à ce qu’ils soient dorés et croustillants.\nMélangez les croûtons avec ½ cc de romarin par personne (selon votre goût), du sel et du poivre.\n\nL’ASTUCE DU CHEF : Pour gagner du temps, toastez la focaccia au grille-pain puis coupez-la en dés."
+    },
+    {
+      "index": 4,
+      "text": "Coupez l’oignon en fines demi-lunes.\nÉgouttez les lentilles et rincez-les sous l’eau froide.\nFaites une vinaigrette dans un saladier en mélangeant la sauce miel-moutarde avec un filet d’huile d’olive et de vinaigre balsamique, du sel et du poivre.\nAjoutez les oignons et les lentilles au saladier, puis mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les légumes cuits, écrasez la gousse d’ail afin d’en faire sortir la pulpe, puis enlevez sa peau. Écrasez-la avec une fourchette et mélangez-la au butternut.\nAu moment de servir, ajoutez la salade, les croutons de focaccia et le butternut rôti au saladier, puis remuez délicatement."
+    },
+    {
+      "index": 6,
+      "text": "Servez la panzanella dans des assiettes creuses. \nSaupoudrez de grana padano et de mélange de noix et graines."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-31T13:17:05+00:00",
+  "hellofreshUpdatedAt": "2026-11-04T16:28:25+00:00",
+  "archivedAt": "2026-11-09T07:53:17.525Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8cee4ad299a8781e9ad?country=FR&locale=fr-FR"
+}

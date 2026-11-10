@@ -1,0 +1,157 @@
+{
+  "id": "6a72e856e4ad299a8781e864",
+  "uuid": "8cb381a7-09e2-4f41-8064-7f33aa027b30",
+  "uniqueRecipeCode": "RFR18840-4",
+  "name": "Tenders de poisson & purée de petits pois",
+  "headline": "avec des potatoes & une mayonnaise à l'aneth",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/tenders-de-poisson-and-puree-de-petits-pois-6a72e856e4ad299a8781e864",
+  "slug": "tenders-de-poisson-and-puree-de-petits-pois",
+  "imagePath": "/image/HF_Y26_R208_W28_FR_RFR18840-2_main_mashed_peas_edit_high-3a1f1612.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "classic",
+    "pescatarian",
+    "air-fryer",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "wheat",
+    "gluten",
+    "fish",
+    "soya"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Saladier",
+    "Petit bol",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a0ef8aeab504c4de2b52347",
+      "name": "Poisson pané",
+      "type": "fish-burger-breaded",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCiselez l’ail. Lavez, puis coupez les pommes de terre en potatoes de 1 cm. Essuyez-les avec de l’essuie-tout pour qu'elles soient croustillantes.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec la moitié de l'ail et un filet d’huile d’olive. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez les potatoes 20-25 min, ou jusqu’à ce qu'elles soient dorées (voir l'ASTUCE).\nPendant ce temps, coupez le citron en quartiers. \nEffeuillez, puis ciselez l'aneth.\n\nMAKE IT AIRFRYER : Placez les potatoes dans le panier de cuisson avec un filet d’huile d’olive, du sel et du poivre. Faites cuire 22-28 min à 180°C, en secouant le panier toutes les 5-6 min pour qu'elles soient dorées."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste 10 min de cuisson aux pommes de terre, faites chauffer une noix de beurre et un filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y cuire le poisson pané 3 min de chaque côté, ou jusqu'à ce qu'il soit joliment doré."
+    },
+    {
+      "index": 4,
+      "text": "Mélangez la mayonnaise, l'aneth et le jus de ¼ citron par personne dans un petit bol. Salez et poivrez.\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Dans une autre poêle, faites chauffer une nouvelle noix de beurre à feu moyen-vif. \nAjoutez le reste de l'ail, les petits pois et un filet d'eau. Laissez cuire à couvert 2-3 min en remuant bien. \nRetirez du feu et faites fondre 1 cc de beurre par personne.\nMettez les petits pois dans un récipient à bords hauts avec le jus de ¼ citron par personne, du sel et du poivre. Réduisez le tout avec un mixeur plongeant jusqu’à obtenir une purée."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le poisson pané en trois bâtonnets. \nServez-les dans les assiettes. \nPrésenter la purée de petits pois dans un petit bol à côté. \nServez avec les potatoes, la salade et la mayonnaise à l'aneth."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:37:59+00:00",
+  "hellofreshUpdatedAt": "2026-10-26T10:08:26+00:00",
+  "archivedAt": "2026-11-01T14:23:43.383Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e856e4ad299a8781e864?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "6a72e879ff4bdb255853551a",
+  "uuid": "6df17927-edd7-4a64-abad-03724c5214ca",
+  "uniqueRecipeCode": "RFR56601-3",
+  "name": "Fajitas au bœuf haché & sauce mayo-avocat",
+  "headline": "avec des pickles d'oignon & du fromage frais",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/fajitas-au-boeuf-hache-and-sauce-mayo-avocat-6a72e879ff4bdb255853551a",
+  "slug": "fajitas-au-boeuf-hache-and-sauce-mayo-avocat",
+  "imagePath": "/image/HF_Y26_R225_W46_FR_RFR56601-3_main_high-a42b69fc.jpg",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "build-your-own-feast"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "egg",
+    "mustard",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Spatule",
+    "Wok ou sauteuse",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 180°C (160°C chaleur tournante) si vous n'avez pas de micro-ondes.\nLavez bien le citron, prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nCoupez l'oignon en demi-lunes. Placez-en la moitié dans un bol.\nAjoutez-y, par personne : le jus de ¼ citron et 1 cc de vinaigre de vin rouge (ou vinaigre de cidre). Salez, mélangez et laissez reposer. Remuez de temps à autre."
+    },
+    {
+      "index": 2,
+      "text": "Émiettez le fromage à la grecque avec vos mains ou une fourchette.\nCoupez l’avocat en deux, retirez la peau et le noyau, puis taillez la moitié de la chair en tranches (gardez l'autre pour la sauce).\nEffeuillez et ciselez la coriandre.\nCoupez la salade en fines lanières.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir le reste de l'oignon 2-3 min, ou jusqu’à ce qu'il soit translucide.\nAjoutez le bœuf et ½ sachet d'épices mexicaines par personne (ça pique ! Dosez-les selon votre goût). Faites revenir le tout 4-5 min de plus en émiettant bien la viande avec une spatule.\nDéglacez avec un petit filet d'eau. Laissez réduire 2-3 min. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Sortez les tortillas de leur sachet et enveloppez-les dans de l’aluminium.\nEnfournez-les 3-5 min.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, percez le sachet en plastique des tortillas et faites-les chauffer 35-40 secondes."
+    },
+    {
+      "index": 5,
+      "text": "Dans un récipient à bords hauts, ajoutez la mayonnaise, le reste d’avocat, une pincée de zestes de citron (selon votre goût), la moitié de la coriandre, du sel et du poivre. \nMixez avec un mixeur plongeant. Réservez. \n\nL'ASTUCE DU CHEF : Si vous n'avez pas de mixeur plongeant, vous pouvez écraser le tout avec une fourchette et mélanger."
+    },
+    {
+      "index": 6,
+      "text": "Disposez les tortillas sur les assiettes.\nServez dans différents bols les pickles d'oignon, le fromage à la grecque, l'avocat, le bœuf, le reste de coriandre, la salade et la sauce mayo-avocat pour que chacun puisse garnir ses fajitas à table."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:33+00:00",
+  "hellofreshUpdatedAt": "2026-10-29T09:25:28+00:00",
+  "archivedAt": "2026-11-01T14:23:48.508Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e879ff4bdb255853551a?country=FR&locale=fr-FR"
+}

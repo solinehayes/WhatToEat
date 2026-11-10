@@ -1,0 +1,179 @@
+{
+  "id": "6a5de2ea788d6aebbf5cc22a",
+  "uuid": "ae4ff33b-6ace-4493-a930-11dea9229a6c",
+  "uniqueRecipeCode": "RFR29804334-48",
+  "name": "Tartines champis & crème aux herbes",
+  "headline": "avec un œuf & des épices à l'italienne",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/tartines-champis-and-creme-aux-herbes-6a5de2ea788d6aebbf5cc22a",
+  "slug": "tartines-champis-and-creme-aux-herbes",
+  "imagePath": "/image/HF_Y25_R215_W16_FR_RFR29804334-36_edit_egg_Main_add-cucumber-in-the-salad_edit_high-e4a55515.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "spicy",
+    "veggie",
+    "quick",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfa4b0da19477798632c",
+      "name": "Persil plat et ciboulette",
+      "type": "flat-leaf-parsley-and-fresh-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 3,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de grille-pain, préchauffez le four à 210°C sur le mode grill.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nCiselez finement l'ail et l'oignon. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nCoupez le concombre en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y revenir l'oignon 2-3 min. \nAjoutez l'ail, les champignons et ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût).\nFaites revenir le tout 4-5 min, ou jusqu'à ce que les champignons soient légèrement dorés. Hors du feu, assaisonnez-les avec quelques gouttes de jus de citron (selon votre goût), salez et poivrez.\nPendant ce temps, effeuillez le persil et ciselez-le avec la ciboulette.\nRéservez la poêle pour l'étape 4."
+    },
+    {
+      "index": 3,
+      "text": "Toastez 1½ tranches de pain par personne avec un grille-pain ou enfournez-les 4-5 min sur une grille, ou jusqu’à ce qu’elles soient légèrement dorées.\nDans un petit bol, ajoutez le mascarpone, une pincée de zestes de citron, la crème, les herbes ciselées, un petit filet d'huile d'olive, du sel et du poivre. Mélangez bien.\nFaites une vinaigrette en mélangeant une pointe de moutarde avec un filet de vinaigre balsamique et d'huile d'olive dans un saladier. Salez, poivrez et mélangez. \nJuste avant de servir, ajoutez la salade et le concombre, puis mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer la poêle de l'étape 2 à feu moyen-vif (ajoutez un petit filet d'huile d'olive si besoin).\nCassez-y un œuf par personne et faites-les cuire au plat 4-5 min, ou jusqu'à ce que le blanc soit opaque. Salez et poivrez.\nCoupez les tranches de pain grillé en deux. Étalez un peu de crème aux herbes sur chaque tranche de pain. Mettez les champignons par-dessus et disposez un œuf par assiette.\nServez les tartines dans les assiettes accompagnées de la salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:14+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T08:23:57+00:00",
+  "archivedAt": "2026-10-21T17:31:46.551Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2ea788d6aebbf5cc22a?country=FR&locale=fr-FR"
+}

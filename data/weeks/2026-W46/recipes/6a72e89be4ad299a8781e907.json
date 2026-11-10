@@ -1,0 +1,160 @@
+{
+  "id": "6a72e89be4ad299a8781e907",
+  "uuid": "54f18ea4-e2ad-4d13-8943-6a427eb3add3",
+  "uniqueRecipeCode": "QFR60763-4",
+  "name": "Coquillettes à la crème d'épinards & mortadelle",
+  "headline": "avec des pistaches & du fromage râpé",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/coquillettes-a-la-creme-depinards-and-mortadelle-6a72e89be4ad299a8781e907",
+  "slug": "coquillettes-a-la-creme-depinards-and-mortadelle",
+  "imagePath": "/image/HF_Y26_R250_W48_FR_QFR60763-5_main_high-4e914238.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "family-friendly",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "pistachio",
+    "nuts",
+    "milk",
+    "traces-of-egg",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Sauteuse",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabea1457d6feb9ca0b3789",
+      "name": "Coquillettes",
+      "type": "coquillettes",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6968ac1ed936c3797e0f6827",
+      "name": "Mortadelle",
+      "type": "mortadella",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nFaites-y cuire les coquillettes 8-10 min. Égouttez-les et réservez-les.\nCiselez finement l'ail et l'oignon.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nDéchirez la mortadelle avec vos mains.\nConcassez les pistaches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif avec un filet d'huile d'olive.\nFaites-y revenir l'oignon et l'ail 4-5 min. Après avoir lavé les épinards, déchirez-les grossièrement à la main au-dessus de la sauteuse. Faites revenir 2-3 min de plus."
+    },
+    {
+      "index": 3,
+      "text": "Mettez les légumes dans un récipient à bord haut avec la crème, la crème de basilic, la moitié du fromage et, par personne : une pincée de zeste et le jus de ¼ citron (selon le goût).\nSalez et poivrez, puis réduisez avec un mixeur plongeant jusqu’à obtenir une sauce lisse.\nAjoutez la sauce dans la casserole avec les pâtes et faites revenir 2-3 min, ou jusqu'à ce que la sauce enrobe bien les pâtes."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez la salade dans des assiettes creuses (ou dans un bol si vous n'aimez pas le mélange chaud-froid).\nServez les pâtes par-dessus.\nGarnissez avec la mortadelle, les pistaches et le reste de fromage."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-09T01:34:29+00:00",
+  "hellofreshUpdatedAt": "2026-10-18T19:19:34+00:00",
+  "archivedAt": "2026-11-01T14:23:54.851Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e89be4ad299a8781e907?country=FR&locale=fr-FR"
+}

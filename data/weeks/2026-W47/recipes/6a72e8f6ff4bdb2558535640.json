@@ -1,0 +1,187 @@
+{
+  "id": "6a72e8f6ff4bdb2558535640",
+  "uuid": "0e2e8b25-de66-4452-9892-6fc6acc64243",
+  "uniqueRecipeCode": "RFR57555-3",
+  "name": "Truite & lentilles aux saveurs du Moyen-Orient",
+  "headline": "avec du navet & une sauce yaourt-tahini",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/truite-and-lentilles-aux-saveurs-du-moyen-orient-6a72e8f6ff4bdb2558535640",
+  "slug": "truite-and-lentilles-aux-saveurs-du-moyen-orient",
+  "imagePath": "/image/HF_Y26_R235_W47_FR_RFR57555-3_main_add_flaked_almonds_edit_high-26c28ac4.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "high-protein",
+    "extra-vegetables",
+    "low-carb",
+    "spicy",
+    "pescatarian"
+  ],
+  "allergens": [
+    "fish",
+    "sesame",
+    "milk",
+    "egg",
+    "nuts",
+    "almonds",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-khorasan",
+    "traces-of-kamut",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-gluten",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Sauteuse avec couvercle",
+    "Poêle avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3aa576593a398866c9c8ae",
+      "name": "Lentilles précuites",
+      "type": "pre-cooked-lentils",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "699504981d69a6906de01bd9",
+      "name": "Filet de truite avec peau",
+      "type": "skin-on-trout",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69f695d5913dcc8e71de85d8",
+      "name": "Sauce yaourt-tahini",
+      "type": "yoghurt-tahini-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nÉpluchez et coupez le navet en très fins quartiers.\nCiselez l'ail.\nÉgouttez les lentilles et rincez-les sous l'eau froide."
+    },
+    {
+      "index": 2,
+      "text": "Dans une grande sauteuse, faites fondre une noix de beurre à feu moyen-vif. Ajoutez-y le navet et faites-le colorer 5-6 min. \nIncorporez la moitié de l'ail et 1 cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne. Faites revenir 1-2 min.\nVersez le bouillon, couvrez et poursuivez la cuisson à feu moyen 14-18 min, ou jusqu'à ce que le navet soit fondant."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez l'oignon en fines demi-lunes.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen. Faites-y revenir l'oignon 3-4 min.\nBaissez le feu à doux, ajoutez le reste de l'ail et, par personne : ½ cc d'épices du Moyen-Orient, ⅓ sachet de concentré de tomates et 1-2 cs d'eau. Salez et laissez cuire à couvert 8-10 min, ou jusqu'à ce que l'oignon soit caramélisé."
+    },
+    {
+      "index": 4,
+      "text": "Effeuillez et ciselez le persil.\nAjoutez les lentilles aux oignons confits, puis mélangez bien 1 min. Réservez à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nSalez et poivrez la truite, puis disposez-la dans la poêle, le côté peau vers le bas.\nFaites-les dorer 4-5 min, puis retournez-les et prolongez la cuisson de 2-3 min, ou jusqu’à ce que la chair soit opaque et que la truite soit cuite à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Servez les lentilles dans les assiettes creuses.\nDisposez la truite par-dessus et arrosez avec la sauce yaourt-tahini.\nMettez le navet braisé à côté.\nSaupoudrez de persil et d’amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-31T16:03:08+00:00",
+  "hellofreshUpdatedAt": "2026-10-22T14:15:26+00:00",
+  "archivedAt": "2026-11-09T07:53:25.329Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8f6ff4bdb2558535640?country=FR&locale=fr-FR"
+}

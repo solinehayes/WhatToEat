@@ -1,0 +1,163 @@
+{
+  "id": "6a72e922ff4bdb25585356da",
+  "uuid": "93de52b5-b236-4df8-b1be-d04d826d79cb",
+  "uniqueRecipeCode": "PFR30678-13",
+  "name": "Le Secret Burger : bœuf & sa sauce mystère",
+  "headline": "avec du cheddar & des crispy potatoes",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/le-secret-burger-boeuf-and-sa-sauce-mystere-6a72e922ff4bdb25585356da",
+  "slug": "le-secret-burger-boeuf-and-sa-sauce-mystere",
+  "imagePath": "/image/HF_Y26_R292_W15_FR_PFR30678-7_Main_high-f7eff2e3.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "street-food",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Bol",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683e41d55a41964b9c02e91a",
+      "name": "Pain burger brioché graines",
+      "type": "seeded-brioche-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab9",
+      "name": "Cerfeuil",
+      "type": "chervil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez et coupez les pommes de terre en potatoes de 1 cm. Tamponnez-les avec de l’essuie-tout pour qu’elles soient croustillantes après cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d’huile d’olive, du sel et du poivre.\nEnfournez-les 25-28 min, ou jusqu’à ce qu’elles soient dorées et fondantes."
+    },
+    {
+      "index": 3,
+      "text": "Dans une petite casserole à feu vif, faites chauffer, par personne : ½ cc de sucre, ½ cs de vinaigre balsamique blanc (ou de riz), ½ cs d’eau et une pincée de sel. Portez à ébullition, puis coupez le feu.\nCoupez l’échalote en fines rondelles, puis ajoutez-les dans la casserole et réservez. Coupez la salade en fines lanières.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le bœuf haché, du sel et du poivre. Façonnez la viande en steaks hachés (1 par personne) de 1½-2 cm d’épaisseur.\nFaites chauffer une poêle avec un filet d’huile d’olive à feu moyen-vif.\nFaites-y cuire les steaks 5-6 min de chaque côté, ou jusqu’à ce que la viande soit cuite à cœur.\nPlacez un peu de cheddar sur chaque steak. Ajoutez 1 cs d’eau à côté de la viande et couvrez aussitôt. Coupez le feu et réservez."
+    },
+    {
+      "index": 5,
+      "text": "Enfournez les pains burgers 4-5 min à côté des potatoes.\nPendant ce temps, effeuillez et ciselez finement le cerfeuil.\nRéalisez la sauce : dans un second bol, mélangez la mayonnaise, ½ cc de moutarde par personne, un peu de cerfeuil (selon votre goût) et les pickles d’échalote (sans leur marinade)."
+    },
+    {
+      "index": 6,
+      "text": "Étalez un peu de sauce mayo-cerfeuil sur les deux faces du pain (gardez-en pour les potatoes). Ajoutez un peu de salade, placez un steak par-dessus et refermez le burger.\nServez le reste de salade dans les assiettes avec un peu d’huile d’olive et de vinaigre balsamique. Ajoutez-y le reste de cerfeuil si vous en avez encore. Disposez le burger ainsi que les potatoes à côté, avec le reste de la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:22+00:00",
+  "hellofreshUpdatedAt": "2026-11-05T09:10:59+00:00",
+  "archivedAt": "2026-11-09T07:53:34.279Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e922ff4bdb25585356da?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "6a72e85fff4bdb25585354ce",
+  "uuid": "eec9bbba-9144-4b35-b30c-7d5b89b3ec1a",
+  "uniqueRecipeCode": "RFR29803859-45",
+  "name": "Tartine au four : camembert, pomme & oignon",
+  "headline": "avec des noisettes, du thym & une salade",
+  "description": "Ingrédient à la une dans votre Box ! Vous allez cuisiner un camembert origine France proposé par Fromage Gourmet, entreprise de fromagers affineurs depuis 1978. Leur expérience assure une sélection de qualité afin de sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/tartine-au-four-camembert-pomme-and-oignon-6a72e85fff4bdb25585354ce",
+  "slug": "tartine-au-four-camembert-pomme-and-oignon",
+  "imagePath": "/image/HF_Y25_R215_W40_FR_RFR29803859-35_Mainhigh-8d643a0b.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick-prep",
+    "veggie",
+    "regional-product",
+    "certified-regional-product",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "hazelnuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1ee1d77fe6809080e3675",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6940257b1101204cae752cc2",
+      "name": "Demi-baguette",
+      "type": "demi-baguette",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c209c6d10cd16eab69d",
+      "name": "Camembert",
+      "type": "french-camembert",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 180°C (160°C chaleur tournante).\nCoupez l'oignon en fines demi-lunes.\nCoupez les pommes en deux, ôtez-en le trognon, puis coupez-les en fins quartiers.\n\nL'ASTUCE DU CHEF : Épluchez les pommes si vous voulez obtenir une texture plus fondante."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre dans une poêle à feu moyen-vif. Faites-y revenir l’oignon et les ⅔ des pommes 3-6 min (gardez-en quelques quartiers pour l'étape 5). \nDéglacez avec ½ cs de vinaigre balsamique noir par personne.\nAjoutez, par personne : ⅓ sachet de thym séché, ½ cc de moutarde et 1 cc de miel (selon votre goût). Couvrez et laissez confire à feu moyen-doux 6-8 min. Remuez de temps à autre. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, épluchez l'ail. Coupez la demi-baguette en deux dans l'épaisseur. Frottez un peu de la gousse d'ail épluchée sur l'ensemble du pain.\nPlacez les demi-baguettes sur une plaque recouverte de papier sulfurisé et enfournez-les 3-5 min pour qu'elles commencent à griller.\nCiselez le reste d'ail et ajoutez-le à la poêle avec l'oignon. Coupez le camembert en fines tranches.\nConcassez les noisettes."
+    },
+    {
+      "index": 4,
+      "text": "Étalez l'oignon et les pommes cuites comme base sur les demi-baguettes, puis répartissez les tranches de camembert par-dessus.\nEnfournez-les à nouveau 5-8 min, ou jusqu'à ce que le fromage soit fondu.\nEn attendant, ciselez la ciboulette."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, faites une vinaigrette en mélangeant une pointe de moutarde avec un filet de vinaigre balsamique et d'huile d'olive. Ajoutez ½ cc de miel par personne, salez et poivrez.\nJuste avant de servir saupoudrez la moitié de la ciboulette, la salade, le reste de pommes et la moitié des noisettes. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la tartine et la salade dans les assiettes.\nGarnissez avec le reste de noisettes et de ciboulette."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:08+00:00",
+  "hellofreshUpdatedAt": "2026-10-16T09:28:28+00:00",
+  "archivedAt": "2026-11-01T14:23:43.643Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e85fff4bdb25585354ce?country=FR&locale=fr-FR"
+}

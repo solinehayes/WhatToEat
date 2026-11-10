@@ -1,0 +1,196 @@
+{
+  "id": "6a5de2e7788d6aebbf5cc223",
+  "uuid": "6335743d-e6d8-48d5-9229-b646186b20ff",
+  "uniqueRecipeCode": "QFR29804832-49",
+  "name": "Buddha bowl de boulettes veggie, gomasio & riz",
+  "headline": "avec des crudités aigres-douces & du sésame",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/buddha-bowl-de-boulettes-veggie-gomasio-and-riz-6a5de2e7788d6aebbf5cc223",
+  "slug": "buddha-bowl-de-boulettes-veggie-gomasio-and-riz",
+  "imagePath": "/image/HF_Y25_R209_W16_FR_QFR29804832-26_Main_croquettes_edit_high-fc3d00f2.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "spicy",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "soya",
+    "wheat",
+    "sesame",
+    "egg",
+    "mustard",
+    "traces-of-egg",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-barley",
+    "traces-of-oats",
+    "traces-of-milk",
+    "traces-of-molluscs",
+    "traces-of-fish",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole avec couvercle",
+    "Bol",
+    "Casserole"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "688ab5e0b6ffa7a20c3c33c6",
+      "name": "Boulettes thaï",
+      "type": "veggie-thai-spiced-balls",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb4df6297bb5beef10c",
+      "name": "Gomasio",
+      "type": "gomasio",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 210°C (190°C chaleur tournante). \nPlacez les boulettes thaï sur une plaque recouverte de papier sulfurisé. Enfournez-les directement 12-15 min, ou jusqu’à ce qu’elles soient dorées. \nRâpez l’ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nÉmincez le blanc et le vert de l'oignon nouveau séparément. Coupez le concombre en fines rondelles."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive dans une casserole à feu moyen-vif. Ajoutez-y l'ail et le blanc de l'oignon nouveau. Faites cuire 1-2 min. Versez le riz, 200 ml d'eau chaude par personne et les morceaux de gingembre.\nIncorporez-y, par personne : ¼ sachet de citronnelle moulue (selon votre goût) et ¼ cube de bouillon de légumes. Portez à ébullition. Baissez le feu et faites cuire le riz 10-12 min à couvert et à feu moyen-doux, ou jusqu’à absorption complète du liquide. Ajoutez un peu d'eau si le riz n'est pas tout à fait cuit.\nRetirez la casserole du feu et réservez à couvert jusqu’au service."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, mélangez l'huile de sésame et la mayonnaise avec, par personne : ½ cc de sucre avec un filet de vinaigre balsamique blanc (ou de riz). Ajoutez le mélange de carotte-chou au bol et mélangez 3-4 min pour attendrir le mélange. Salez et poivrez.  Réservez au frais jusqu'au service. \nDans un deuxième bol, mélangez le concombre avec le vinaigre balsamique blanc (ou de riz) ainsi que ½ cc de sucre par personne. Laissez-le mariner en remuant de temps en temps. \nFaites chauffer la sauce asiatique sucrée avec 50 ml d'eau par personne dans une petite casserole à feu moyen-vif. Émiettez-y le reste du cube de bouillon et laissez réduire 3-4 min."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des assiettes creuses. \nDisposez les boulettes thaï sur le riz. Garnissez avec la sauce asiatique sucrée et le vert de l'oignon nouveau (selon votre goût). \nServez les crudités et le concombre à côté du riz (ou séparément si vous n'aimez pas le chaud-froid). \nParsemez le concombre de gomasio."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:13+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:28+00:00",
+  "archivedAt": "2026-10-21T17:31:46.557Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2e7788d6aebbf5cc223?country=FR&locale=fr-FR"
+}

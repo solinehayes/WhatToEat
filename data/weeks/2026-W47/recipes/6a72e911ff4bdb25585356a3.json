@@ -1,0 +1,154 @@
+{
+  "id": "6a72e911ff4bdb25585356a3",
+  "uuid": "25514b76-d220-481f-8d52-f8b4a559968c",
+  "uniqueRecipeCode": "QFR19219-59",
+  "name": "Taquitos porc haché, guacamole & gouda",
+  "headline": "garnis d'épices mexicaines & pickles d'oignon",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/taquitos-porc-hache-guacamole-and-gouda-6a72e911ff4bdb25585356a3",
+  "slug": "taquitos-porc-hache-guacamole-and-gouda",
+  "imagePath": "/image/HF_Y26_R235_W12_FR_QFR19219-48_Main_2_high-32a6034b.jpg",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Spatule",
+    "Sauteuse",
+    "Bol",
+    "Petit bol",
+    "Plat à four",
+    "Râpe"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "646b26f622f7f34e1f95d047",
+      "name": "Guacamole",
+      "type": "guacamole",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C sur le mode grill. \nCoupez l'oignon en très fines demi-lunes. Ciselez l'ail.\nFaites chauffer une sauteuse à feu moyen-vif, à sec. Ajoutez-y la chair à saucisse, les ⅔ de l'oignon, l'ail et 1 cc d'épices mexicaines par personne (ça pique ! Dosez-les selon votre goût).\nFaites dorer 3-4 min en émiettant la viande avec une spatule pour en faire de petits morceaux."
+    },
+    {
+      "index": 2,
+      "text": "Versez la chair de tomates à la sauteuse et prolongez la cuisson de 2-3 min, ou jusqu'à ce que la sauce ait bien épaissi. Salez et poivrez. \nPendant ce temps, mélangez le guacamole avec ½ cc d'épices mexicaines par personne dans un bol. \nDans un petit bol, ajoutez le reste d'oignon, 1 cs d'eau, une pincée de sel et 1 cc de vinaigre de vin rouge (ou de vinaigre de cidre) par personne. Mélangez bien et laissez mariner."
+    },
+    {
+      "index": 3,
+      "text": "Une fois la farce à la saucisse prête, disposez-en un peu au bas d'une première tortilla (formez une ligne de farce).\nRoulez fermement la tortilla sur elle-même et disposez-la dans un plat à four, côté ouverture vers le bas. \nRépétez l'opération avec les autres tortillas (comptez-en 2 par personne), puis badigeonnez-les d'un peu d'huile d'olive et saupoudrez-les de gouda.\nEnfournez-les 8-10 min, ou jusqu'à ce qu'elles soient bien dorées."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, épluchez et râpez la carotte avec une râpe à gros grains.\nDans un saladier, mélangez la salade avec la carotte râpée. Assaisonnez avec un peu de vinaigre de vin, un filet d'huile d'olive, du sel et du poivre. \nPlacez les taquitos à côté.\nAgrémentez-les du guacamole et de quelques pickles d'oignon."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:06+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:47+00:00",
+  "archivedAt": "2026-11-09T07:53:31.262Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e911ff4bdb25585356a3?country=FR&locale=fr-FR"
+}

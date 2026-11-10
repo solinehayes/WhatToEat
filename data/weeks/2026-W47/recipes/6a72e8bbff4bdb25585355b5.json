@@ -1,0 +1,161 @@
+{
+  "id": "6a72e8bbff4bdb25585355b5",
+  "uuid": "e2102b61-ca6a-4e38-9a66-38485397c6b7",
+  "uniqueRecipeCode": "QFR20161925-15",
+  "name": "Curry vert thaï au tofu & cacahuètes",
+  "headline": "avec du lait de coco & de la coriandre",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/curry-vert-thai-au-tofu-and-cacahuetes-6a72e8bbff4bdb25585355b5",
+  "slug": "curry-vert-thai-au-tofu-and-cacahuetes",
+  "imagePath": "/image/HF_Y26_R210_W26_FR_QFR20161925-5_main_high-c69b97a3.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "veggie",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "soya",
+    "peanuts",
+    "gluten",
+    "wheat",
+    "traces-of-almonds",
+    "traces-of-pecan_nuts",
+    "traces-of-macadamia",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Wok ou sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6a9ff17dd83fec55e3cd009a",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c013b0da19477798649e",
+      "name": "Curry vert",
+      "type": "green-curry-spices",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPlacez la quantité indiquée de tofu entre quelques feuilles d’essuie-tout et posez une assiette par-dessus pour le presser 4-5 min. Coupez-le en dés de 1-2 cm.\nPortez une casserole d’eau salée à ébullition pour le riz.\nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût). \nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nAprès avoir lavé le poireau, coupez-le en quatre dans l'épaisseur, puis ciselez-le finement."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz 12-14 min. Égouttez-le et réservez-le.\nPendant ce temps, faites chauffer un filet d'huile de tournesol à feu moyen-vif dans un wok ou une sauteuse.\nFaites-y revenir le tofu, la moitié de l'ail et du gingembre 3-5 min, ou jusqu'à ce qu'ils dorent légèrement. Réservez hors du wok.\nRemettez le wok à feu moyen-vif et faites-y revenir le poireau 4-6 min. Salez et poivrez.\nEffeuillez et ciselez la coriandre."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le reste de gingembre et d'ail, et, par personne : ½ sachet de sauce soja et 1 cc de curry au wok (ça pique ! Dosez-le selon votre goût). Mélangez.\nÀ feu moyen, versez 100 ml d'eau par personne. Couvrez et faites mijoter 3-5 min.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nAjoutez-le avec le tofu et la moitié de la coriandre au wok. Faites réchauffer 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Concassez les cacahuètes.\nServez le riz dans les assiettes et disposez le contenu du wok par-dessus.\nGarnissez avec les zestes de citron, les cacahuètes, le reste de coriandre et quelques gouttes de jus de citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:41+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:48:34+00:00",
+  "archivedAt": "2026-11-09T07:53:12.883Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8bbff4bdb25585355b5?country=FR&locale=fr-FR"
+}

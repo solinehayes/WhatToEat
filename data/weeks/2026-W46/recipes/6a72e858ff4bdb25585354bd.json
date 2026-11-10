@@ -1,0 +1,191 @@
+{
+  "id": "6a72e858ff4bdb25585354bd",
+  "uuid": "38c5976e-5f14-4f25-b2c2-a5e19272a9c7",
+  "uniqueRecipeCode": "RFR58959-5",
+  "name": "Cutlet de porc pané au sésame & riz-gingembre",
+  "headline": "avec du broccolini sauté à la sauce soja",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cutlet-de-porc-pane-au-sesame-and-riz-gingembre-6a72e858ff4bdb25585354bd",
+  "slug": "cutlet-de-porc-pane-au-sesame-and-riz-gingembre",
+  "imagePath": "/image/HF_Y26_R207_W46_FR_RFR58959-5_main_high-a929e483.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "worldwide",
+    "spicy",
+    "family-friendly",
+    "classic-plates",
+    "pan-asian-plates",
+    "egg-free"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "sesame",
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Bol",
+    "Éplucheur",
+    "Shallow Dish",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67ce2e07849ab09a45ce4b3e",
+      "name": "Sauce soja au sésame",
+      "type": "sesame-soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. \nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nFaites cuire le riz dans l'eau bouillante 12-14 min, ou jusqu'à ce qu'il soit tendre. \nÉgouttez-le, remettez-le dans la casserole, puis ajoutez une pointe de gingembre et une petite noix de beurre. Mélangez, puis réservez le riz à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail. \nÉpluchez la carotte et coupez-la en fines demi-lunes.\nCoupez les bouquets de broccolini en fleurettes et les tiges en morceaux.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nDans un bol, mélangez la mayonnaise avec la moitié de la sauce soja au sésame."
+    },
+    {
+      "index": 3,
+      "text": "Dans une assiette creuse, mélangez la farine avec du sel. Dans une deuxième assiette, battez l'œuf et dans une troisième, mélangez les graines de sésame avec la chapelure panko et une bonne pincée de sel et de poivre.\nTrempez successivement les tranches de carré de porc dans la farine, puis dans l'œuf et enfin dans la chapelure, en veillant à ce qu'elles soient entièrement recouvertes."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une sauteuse à feu moyen-vif. \nFaites-y revenir la carotte, le broccolini et le blanc de l'oignon nouveau 5-6 min, ou jusqu'à ce qu'ils soient dorés.\nAjoutez l'ail, un filet d'eau, puis couvrez. Faites cuire le tout encore 2-3 min, ou jusqu'à ce que les légumes soient tendres.\nDécouvrez, versez le reste de la sauce soja au sésame, mélangez, puis transférez dans une assiette et couvrez."
+    },
+    {
+      "index": 5,
+      "text": "Essuyez la sauteuse des légumes, remettez-la à feu moyen-vif et ajoutez assez d'huile de tournesol pour couvrir le fond.\nUne fois l'huile bien chaude, placez le porc pané et faites-le cuire 2-3 min de chaque côté, ou jusqu'à ce qu'il soit doré et cuit à cœur. Transférez sur une assiette recouverte d'essuie-tout pour absorber l'excès d'huile.\n\nMAKE IT AIRFRYER : Placez le porc pané dans le panier avec de l’huile d’olive. Faites cuire 15-18 min à 180°C. Retournez à mi-cuisson pour qu’il soit doré et croustillant."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le porc en lanières.\nDéposez le riz dans des bols ou des assiettes creuses.\nServez les légumes et le porc par-dessus.\nArrosez de mayonnaise asiatique et soupoudrez le vert d'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-24T09:45:04+00:00",
+  "hellofreshUpdatedAt": "2026-10-29T09:15:08+00:00",
+  "archivedAt": "2026-11-01T14:23:43.402Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e858ff4bdb25585354bd?country=FR&locale=fr-FR"
+}

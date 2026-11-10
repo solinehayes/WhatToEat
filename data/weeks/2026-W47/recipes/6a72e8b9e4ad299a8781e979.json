@@ -1,0 +1,160 @@
+{
+  "id": "6a72e8b9e4ad299a8781e979",
+  "uuid": "7f7565a1-2fef-42e6-9803-674ce71d6711",
+  "uniqueRecipeCode": "QFR52872-13",
+  "name": "Porc haché sauce soja & riz à la coréenne",
+  "headline": "avec de la sriracha & une salade de concombre",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/porc-hache-sauce-soja-and-riz-a-la-coreenne-6a72e8b9e4ad299a8781e979",
+  "slug": "porc-hache-sauce-soja-and-riz-a-la-coreenne",
+  "imagePath": "/image/HF_Y26_R221_W09_FR_QFR52872-4_edit_MAIN_F1_high-71124728.jpg",
+  "cuisines": [
+    "Coréenne"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "quick",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "season-summer",
+    "season-winter",
+    "season-spring",
+    "season-autumn"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "egg",
+    "mustard"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Spatule",
+    "Sauteuse",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6a3a911e4e4b173945bd693d",
+      "name": "Farce au porc",
+      "type": "pork-stuffing",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites cuire le riz dans la casserole 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le, assaisonnez-le avec une noix de beurre, du sel et du poivre. Réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez le concombre en fines demi-lunes.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nDans un bol, ajoutez le concombre, la carotte, le gingembre, ½ cc de vinaigre par personne, du sel et du poivre. Mélangez et réservez."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif. Faites-y cuire la farce au porc 4-5 min en l'émiettant avec le dos d'une spatule. \nAjoutez les ⅔ de la sauce soja, la sriracha (ça pique ! Dosez-la selon votre goût) et ½ cc de sucre par personne. Faites revenir 1-2 min, ou jusqu'à ce que la sauce devienne légèrement sirupeuse. Salez légèrement et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Mélangez la mayonnaise avec le reste de la sauce soja dans un petit bol. \nServez le riz dans des assiettes creuses. Servez le porc à la coréenne par-dessus. Présentez la salade de concombre à côté.\nRépartissez la mayo au soja par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:38+00:00",
+  "hellofreshUpdatedAt": "2026-11-04T15:38:43+00:00",
+  "archivedAt": "2026-11-09T07:53:12.884Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8b9e4ad299a8781e979?country=FR&locale=fr-FR"
+}

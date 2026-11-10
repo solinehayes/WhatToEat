@@ -1,0 +1,173 @@
+{
+  "id": "6a72e907ff4bdb2558535681",
+  "uuid": "b42115ad-291d-473c-b95e-4124bef6af85",
+  "uniqueRecipeCode": "RFR32645-14",
+  "name": "Escalope de dinde grillée & purée à la carotte",
+  "headline": "avec des petits pois aux oignons & du persil",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/escalope-de-dinde-grillee-and-puree-a-la-carotte-6a72e907ff4bdb2558535681",
+  "slug": "escalope-de-dinde-grillee-and-puree-a-la-carotte",
+  "imagePath": "/image/HF_Y25_R230_W46_FR_RFR32645-3_edit_Main_5_high-6cd83c8e.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "healthy",
+    "high-protein",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfa4b0da19477798632c",
+      "name": "Persil plat et ciboulette",
+      "type": "flat-leaf-parsley-and-fresh-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez 200 g de pommes de terre par personne et la carotte, puis coupez-les en dés de 1½ cm.\nPlacez-les dans une casserole, versez de l’eau à hauteur et salez généreusement.\nPortez à ébullition et faites cuire 15-17 min, ou jusqu’à ce que la pointe d’un couteau y rentre facilement.\nRéservez un peu d’eau de cuisson, puis égouttez-les et réservez-les à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l’oignon en fines demi-lunes.\nCiselez l’ail.\nEffeuillez le persil et ciselez-le ainsi que la ciboulette (séparément)."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une grande poêle à feu moyen-vif avec un généreux filet d’huile d’olive.\nFaites-y cuire la dinde 4-6 min de chaque côté avec l’oignon, ou jusqu’à ce que la dinde soit dorée à l’extérieur et cuite à cœur (voir L’ASTUCE). Salez et poivrez, puis réservez-la jusqu’au service dans une assiette recouverte d’aluminium (conservez l’oignon dans la poêle).\n\nL’ASTUCE DU CHEF : Le temps de cuisson dépend de l’épaisseur des filets. Poursuivez la cuisson de quelques minutes si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Baissez le feu de la poêle sur moyen. Ajoutez l’ail, remuez 1 min, puis déglacez en versant la crème et, par personne : ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) et 1 cs d’eau.\nIncorporez les petits pois et, par personne : ⅓ sachet de thym séché, ½ cc de moutarde et ¼ cube de bouillon émietté. Poivrez et mélangez.\nLaissez réduire 2-3 min, ou jusqu’à ce que la sauce épaississe.\n\nL’ASTUCE DU CHEF : Ajoutez un petit peu plus d’eau si la sauce réduit trop."
+    },
+    {
+      "index": 5,
+      "text": "Écrasez les pommes de terre et la carotte avec un presse-purée.\nAjoutez une noix de beurre, l’eau de cuisson réservée pour l’onctuosité et la ciboulette. Salez, poivrez et mélangez.\n\nL’ASTUCE DU CHEF : Ajoutez un filet de lait si vous ne comptez pas les calories."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la dinde en tranches.\nServez la purée dans les assiettes.\nAjoutez la dinde tranchée par-dessus, ainsi que la sauce aux oignons et petits pois tout autour.\nParsemez le tout de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:56+00:00",
+  "hellofreshUpdatedAt": "2026-11-05T09:00:38+00:00",
+  "archivedAt": "2026-11-09T07:53:29.863Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e907ff4bdb2558535681?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "6a5de2e86b1eaecd2e30e216",
+  "uuid": "9bfe0498-8328-4871-b527-a81c931f43ba",
+  "uniqueRecipeCode": "RFR58297-11",
+  "name": "Chou rouge & crème de pois chiches au zaatar",
+  "headline": "garni de pistaches, paprika & pain libanais",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/chou-rouge-and-creme-de-pois-chiches-au-zaatar-6a5de2e86b1eaecd2e30e216",
+  "slug": "chou-rouge-and-creme-de-pois-chiches-au-zaatar",
+  "imagePath": "/image/HF_Y26_R214_W37_FR_RFR58297-6main_high-f05eaaf6.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "healthy",
+    "veggie",
+    "worldwide",
+    "extra-vegetables",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "sesame",
+    "egg",
+    "gluten",
+    "wheat",
+    "pistachio",
+    "nuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Passoire",
+    "Petit bol",
+    "Bol",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "69c17d13814691069108b584",
+      "name": "Chou rouge",
+      "type": "red-cabbage",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bf2683721c9a32b078e",
+      "name": "Zaatar",
+      "type": "zaatar",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6ad8ac0113fac478e91b6d8b",
+      "name": "Pain libanais",
+      "type": "lebanese-flatbread",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCoupez le chou en tranches de 1 cm d'épaisseur, en gardant les feuilles accrochées au pied. Comptez 2-3 tranches par personne.\nPlacez le chou sur une plaque recouverte de papier sulfurisé, arrosez-le d'un filet d'huile d'olive, puis salez et poivrez. Enfournez-le 20 min, ou jusqu'à ce qu'il commence à dorer."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nCiselez l'ail.\nÉgouttez bien les pois chiches, rincez-les à l'eau, puis égouttez-les de nouveau et séchez-les avec de l'essuie-tout.\nEffeuillez et ciselez grossièrement les herbes.\nÉmiettez le fromage à la grecque."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, mélangez la moitié des pois chiches avec l'ail, le zaatar, la moitié du paprika fumé, un filet d'huile d'olive, du sel et du poivre.\nAprès 20 min de cuisson du chou, répartissez les pois chiches sur la plaque (utilisez une deuxième plaque si vous êtes nombreux à table).\nParsemez le chou du fromage à la grecque, puis arrosez-le du miel.\nRemettez dans la partie haute du four et faites cuire 10-15 min, ou jusqu'à ce que les pois chiches soient dorés et le chou gratiné."
+    },
+    {
+      "index": 4,
+      "text": "Versez le reste des pois chiches dans un bol à bords hauts, avec le labneh et, par personne : une pincée de zeste et le jus de ¼ citron.\nSalez et poivrez, puis mixez au mixeur plongeant jusqu'à obtenir une crème lisse. Ajoutez un filet d'eau pour une crème plus fluide, si besoin. Reservez."
+    },
+    {
+      "index": 5,
+      "text": "Sortez le pain libanais de son sachet, arrosez-le de quelques gouttes d'eau et enveloppez-le fermement dans du papier d’aluminium. Enfournez-les 1-2 min.\nConcassez les pistaches.\n\nL'ASTUCE DU CHEF : Frappez directement le sachet fermé avec une cuillère en bois ou le dos d'un couteau pour émietter les noix."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la crème de labneh sur les assiettes. Déposez le chou gratiné par-dessus, puis les pois chiches. Garnissez d'herbes fraîches, de pistaches, d'une pincée de zeste et de quelques gouttes de jus de citron (selon votre goût).\nSaupoudrez le plat d'une pincée de paprika fumé et accompagnez du pain libanais."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-21T15:08:41+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T12:12:15+00:00",
+  "archivedAt": "2026-10-21T17:31:46.569Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2e86b1eaecd2e30e216?country=FR&locale=fr-FR"
+}

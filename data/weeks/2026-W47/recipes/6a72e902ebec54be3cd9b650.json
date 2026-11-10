@@ -1,0 +1,176 @@
+{
+  "id": "6a72e902ebec54be3cd9b650",
+  "uuid": "61bd47f8-272e-4c48-9134-76de3e419c8a",
+  "uniqueRecipeCode": "RFR57505-4",
+  "name": "Soupe épicée : nouilles soba, tofu & pleurotes",
+  "headline": "avec du pak choï & de la sriracha",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-epicee-nouilles-soba-tofu-and-pleurotes-6a72e902ebec54be3cd9b650",
+  "slug": "soupe-epicee-nouilles-soba-tofu-and-pleurotes",
+  "imagePath": "/image/HF_Y26_R244_W47_FR_RFR57505-4_main_high-cb62bd59.jpg",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "plant-based",
+    "worldwide",
+    "season-spring",
+    "season-summer",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "traces-of-oats",
+    "traces-of-egg",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Essuie-tout",
+    "Bol",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad0c385a36577c915d17199",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "699491b38daf59f464c1daaf",
+      "name": "Pâte Pho vietnamienne",
+      "type": "vietnamese-pho-paste",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfedb9d07cd5d38d7c53",
+      "name": "Pleurotes",
+      "type": "oyster-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "689a87039643892dc8fc7bd6",
+      "name": "Nouilles soba",
+      "type": "soba-noodles",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement ou râpez l’ail.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCiselez le blanc et le vert de l’oignon nouveau séparément. Épluchez la carotte et coupez-la en fines rondelles. Coupez le pak choï en 8 quartiers (ou en 4 s’il est petit), en gardant les feuilles accrochées au pied.\nPortez une casserole d’eau salée à ébullition pour les nouilles."
+    },
+    {
+      "index": 2,
+      "text": "Placez la quantité indiquée de tofu entre quelques feuilles d’essuie-tout et posez une assiette par-dessus pour le presser.\nFaites chauffer un filet d’huile de tournesol dans une marmite à feu moyen-vif. Faites-y revenir le blanc de l’oignon nouveau, la carotte et la moitié de l’ail 3-4 min avec une petite pincée de sel.\nAjoutez la pâte Pho à la vietnamienne, la moitié de la sauce soja et 300 ml d’eau par personne. Baissez le feu à moyen, couvrez et laissez mijoter 15-20 min, ou jusqu’à ce que les carottes soient tendres."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le tofu en dés de 1-2 cm.\nCoupez les grandes pleurotes en deux.\nDans un bol, mélangez un filet d’huile de tournesol avec le reste de l’ail, l’autre moitié de la sauce soja et, par personne : ½ cc de miel et quelques gouttes de sriracha (ça pique ! Dosez-la selon votre goût).\nAjoutez-y le tofu et les pleurotes, mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif.\nPlacez-y les quartiers de pak choï et faites-les griller 2-3 min de tous les côtés, ou jusqu’à ce qu’ils soient dorés. Réservez-les dans une assiette.\nRemettez la sauteuse sur le feu et faites cuire le tofu et les pleurotes avec leur marinade 5-7 min, en remuant régulièrement, ou jusqu’à ce qu’ils soient fondants. Versez un filet d’eau si la sauce accroche."
+    },
+    {
+      "index": 5,
+      "text": "Faites cuire 75 g (ou ¼ sachet) de nouilles soba par personne 3-4 min (voir L’ASTUCE) dans la casserole.\nÉgouttez-les, rincez-les à l’eau froide et remettez-les dans la casserole avec un petit filet d’huile de tournesol pour qu’elles ne collent pas entre elles.\n\nL’ASTUCE DU CHEF : Vous recevez plus de nouilles que nécessaire : veillez à utiliser la quantité indiquée, sinon le plat risque d’être plus sec et déséquilibré en sauce et en saveurs."
+    },
+    {
+      "index": 6,
+      "text": "Déposez les nouilles soba dans des assiettes creuses ou dans des bols. Déposez le pak choï, le tofu et les pleurotes par-dessus.\nVersez le bouillon avec les carottes et garnissez du vert de l’oignon nouveau et du reste de la sriracha selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:51+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T10:04:52+00:00",
+  "archivedAt": "2026-11-09T07:53:28.251Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e902ebec54be3cd9b650?country=FR&locale=fr-FR"
+}

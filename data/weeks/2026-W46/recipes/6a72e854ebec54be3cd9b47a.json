@@ -1,0 +1,159 @@
+{
+  "id": "6a72e854ebec54be3cd9b47a",
+  "uuid": "089d3029-de7a-4252-b1a9-15f979017293",
+  "uniqueRecipeCode": "RFR29804431-22",
+  "name": "Soupe onctueuse de poireaux & chorizo grillé",
+  "headline": "garnie de croûtons & fromage frais",
+  "description": "Ingrédient à la une dans votre Box ! Vous dégusterez des petits pains de Maison Salesse, boulangers depuis plusieurs générations. Fabriqués avec des matières premières de qualité et en circuit court, Maison Salesse garantit des petits pains savoureux et 100% origine France.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-onctueuse-de-poireaux-and-chorizo-grille-6a72e854ebec54be3cd9b47a",
+  "slug": "soupe-onctueuse-de-poireaux-and-chorizo-grille",
+  "imagePath": "/image/HF_Y24_R210_W11_FR_RFR29804431-2_Main_high-05cd7706.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-macadamia",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-pistachio",
+    "traces-of-sulphites",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Poêle",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 0.5,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez et coupez environ 60 g de pommes de terre par personne en dés de 1-2 cm. \nCiselez l’ail. \nCoupez les poireaux en deux dans l'épaisseur, lavez-les bien, puis coupez-les grossièrement en demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une marmite ou une grande casserole à feu moyen-vif. \nFaites-y revenir les poireaux, les pommes de terre et l’ail 2-3 min."
+    },
+    {
+      "index": 3,
+      "text": "Couvrez les légumes d'eau à hauteur et émiettez le cube de bouillon au-dessus.\nPortez à ébullition, puis baissez le feu sur moyen-vif et faites mijoter 15-25 min à couvert, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez le petit pain en dés de 1 cm. \nFaites-les revenir dans une poêle à sec 3-5 min à feu moyen-vif.\nAjoutez les dés de chorizo et les noix, puis faites cuire 2-4 min de plus, ou jusqu'à ce que les croûtons et le chorizo soient dorés et croustillants."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les légumes cuits, ajoutez un généreux filet de lait à la marmite et les ⅔ du fromage frais aux herbes (gardez le reste pour le dressage).\nMixez le tout avec un mixeur plongeant jusqu’à obtenir une consistance lisse. Poivrez. \nVersez un peu d’eau ou de lait si la soupe est trop épaisse."
+    },
+    {
+      "index": 6,
+      "text": "Servez la soupe dans des assiettes creuses. \nSaupoudrez le tout de chorizo, de croûtons et du reste de fromage frais aux herbes. Rectifiez l'assaisonnement en sel et poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:37:57+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:17+00:00",
+  "archivedAt": "2026-11-01T14:23:43.395Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e854ebec54be3cd9b47a?country=FR&locale=fr-FR"
+}

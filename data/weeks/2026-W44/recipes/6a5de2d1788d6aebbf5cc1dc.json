@@ -1,0 +1,139 @@
+{
+  "id": "6a5de2d1788d6aebbf5cc1dc",
+  "uuid": "80b2d3ce-1796-4955-88ce-85dd67142798",
+  "uniqueRecipeCode": "QFR29804303-76",
+  "name": "Rigatoni sauce au bleu, épinards & champignons",
+  "headline": "avec des noix croquantes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-sauce-au-bleu-epinards-and-champignons-6a5de2d1788d6aebbf5cc1dc",
+  "slug": "rigatoni-sauce-au-bleu-epinards-and-champignons",
+  "imagePath": "/image/HF_Y25_R210_W48_FR_QFR29804303-65_Main_high-ebfe8e1e.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "nuts",
+    "walnuts",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-peanuts",
+    "traces-of-almonds",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-pecan_nuts",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be5df6297bb5beef151",
+      "name": "Fromage bleu",
+      "type": "blue-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa79dc80e8238019825d4aa",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "693c131b353e00bd89ba0246",
+      "name": "Champignons de Paris émincés",
+      "type": "white-mushrooms-sliced",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a5f6410788d6aebbf5cfac9",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nCiselez l'échalote. Lavez bien, puis coupez 50 g d'épinards par personne en lanières.\nCoupez le bleu en dés si nécessaire (ainsi, il fondra mieux dans la sauce)."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les rigatoni 11-13 min dans la casserole.\nPendant ce temps, faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nAjoutez-y l'échalote et les champignons et faites-les revenir 4-5 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les épinards (s'ils sont trop volumineux, incorporez-les progressivement, poignée par poignée), le bleu, la crème et la moitié des noix à la sauteuse. Mélangez 2-3 min à feu moyen, ou jusqu'à ce que le fromage soit bien fondu.\nRéservez ¼ louche d'eau de cuisson des pâtes par personne, puis égouttez-les.\nIncorporez les pâtes et l'eau de cuisson réservée à la sauteuse. Salez, poivrez et remuez 1-2 min, ou jusqu'à ce que la sauce soit nappante."
+    },
+    {
+      "index": 4,
+      "text": "Servez les rigatoni en sauce dans les assiettes.\nSaupoudrez du reste de noix."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:50+00:00",
+  "hellofreshUpdatedAt": "2026-10-10T15:00:02+00:00",
+  "archivedAt": "2026-10-21T17:31:43.374Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2d1788d6aebbf5cc1dc?country=FR&locale=fr-FR"
+}

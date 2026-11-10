@@ -1,0 +1,151 @@
+{
+  "id": "6a72e865e4ad299a8781e88c",
+  "uuid": "3b6a6f76-a4db-4d11-8c2a-3250533ee7ba",
+  "uniqueRecipeCode": "RFR60572-3",
+  "name": "Velouté de potimarron, carotte & marrons",
+  "headline": "avec des croûtons à l’ail & au thym",
+  "description": "Ingrédient à la une dans votre Box ! Vous dégusterez des petits pains de Maison Salesse, boulangers depuis plusieurs générations. Fabriqués avec des matières premières de qualité, Maison Salesse garantit des petits pains savoureux et 100% origine France.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-potimarron-carotte-and-marrons-6a72e865e4ad299a8781e88c",
+  "slug": "veloute-de-potimarron-carotte-and-marrons",
+  "imagePath": "/image/HF_Y26_R215_W46_FR_RFR60572-3_main_high-992a3a6a.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "healthy",
+    "extra-vegetables"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabc92e57d6feb9ca0b289a",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64f199da71b62ce128332348",
+      "name": "Marrons",
+      "type": "chestnuts",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 210°C (190°C en chaleur tournante).\nÉpluchez le potimarron et évidez-le, puis coupez-le en dés de 2 cm.\nCoupez l'oignon en fines demi-lunes.\nÉpluchez la carotte et coupez-la en fines demi-lunes.\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Dans une marmite, faites chauffer un généreux filet d'huile d'olive à feu moyen-vif. \nAjoutez-y l'oignon et faites-le revenir 3-4 min, ou jusqu'à ce qu'il soit translucide. \nIncorporez la carotte, le potimarron, ¾ des marrons, la moitié de l'ail et une pincée de thym séché. Continuez la cuisson 6-8 min, ou jusqu'à ce que les légumes commencent à colorer."
+    },
+    {
+      "index": 3,
+      "text": "Émiettez ¼ cube de bouillon par personne, et ajoutez du poivre et une pincée de sel dans la marmite.\nVersez de l'eau à hauteur des légumes. \nPortez à faible ébullition, puis laissez mijoter 20-25 min à couvert, ou jusqu'à ce que l'ensemble des légumes soit cuit et tendre (vous ne devez sentir aucune résistance en les piquant avec un couteau)."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez les petits pains en dés de 1 cm. \nMélangez-les dans un bol avec un filet d'huile d'olive, le reste d'ail, du sel, du poivre et ½ cc de thym séché par personne. \nRépartissez-les sur un côté d'une plaque recouverte de papier sulfurisé. \nSur l'autre côté de la plaque, émiettez grossièrement le reste des marrons. \nEnfournez-les 8-10 min, ou jusqu'à ce que les croûtons soient dorés et croustillants."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les légumes sont cuits, ajoutez la crème dans la marmite. \nMixez l'ensemble jusqu'à obtenir une texture lisse. Si la texture est trop épaisse, versez un peu d'eau jusqu'à obtenir la texture souhaitée. Si elle est trop liquide, remettez la marmite à feu moyen quelques instants. \nGoutez, puis rectifiez l'assaisonnement en sel et en poivre, si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Servez le velouté dans des bols ou des assiettes creuses. \nGarnissez de croûtons et de brisures de marron grillé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-24T12:11:52+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:19+00:00",
+  "archivedAt": "2026-11-01T14:23:44.992Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e865e4ad299a8781e88c?country=FR&locale=fr-FR"
+}

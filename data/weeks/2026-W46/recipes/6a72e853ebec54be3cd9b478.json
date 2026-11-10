@@ -1,0 +1,163 @@
+{
+  "id": "6a72e853ebec54be3cd9b478",
+  "uuid": "886958f3-b8dc-4cdf-9d09-2dc02cecc32f",
+  "uniqueRecipeCode": "QFR60574-3",
+  "name": "Tajine sucré-salé de poulet aux amandes",
+  "headline": "garni de pommes de terre & abricots séchés",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tajine-sucre-sale-de-poulet-aux-amandes-6a72e853ebec54be3cd9b478",
+  "slug": "tajine-sucre-sale-de-poulet-aux-amandes",
+  "imagePath": "/image/HF_Y26_R204_W46_FR_QFR60574-3_main_high-0d01ebec.jpg",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "easy-cleanup",
+    "family-friendly"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa0f3f1548a82de3e1b061c",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69f34bd261fd142127349583",
+      "name": "Pâte pour tajine",
+      "type": "tagine-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbfdf6297bb5beef123",
+      "name": "Morceaux d'abricots secs",
+      "type": "pieces-of-dried-apricots",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nÉpluchez les pommes de terre et coupez-les en dés de 2 cm.\nÉpluchez les carottes et coupez-les en demi-lunes de 5 mm.\nFaites cuire les légumes dans la casserole 6-8 min, ou jusqu'à ce qu'ils soient fondants. Égouttez-les, puis réservez-les.\nPréparez le bouillon avec de l'eau chaude."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une poêle avec un filet d'huile d'olive à feu moyen-vif. \nRecoupez les dés de poulet en plus petits dés si nécessaire.\nFaites dorer le poulet 2-3 min avec ¼ sachet d'épices à l'africaine, ou jusqu’à ce qu'il commence à dorer. Salez et poivrez. \nCiselez l'ail et l'oignon.\nFaites revenir l'oignon et l'ail dans la poêle avec le poulet 3-4 min, ou jusqu'à ce que l'oignon soit translucide et le poulet cuit à cœur.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Découpez les abricots secs en petits dés et ajoutez-les à la sauce avec ½ cc de miel par personne. Ajoutez la pâte à tajine.\nDéglacez avec le bouillon et laissez réduire 3-4 min à feu moyen, ou jusqu'à ce que la sauce épaississe.\nUne fois cuits, incorporez les légumes à la sauce avec 1 cc de beurre par personne et mélangez pour bien les enrober. Rectifiez l'assaisonnement en sel et poivre si nécessaire. \n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le tajine manque de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Concassez les amandes.\nServez le tajine de poulet dans des assiettes creuses.\nGarnissez d’amandes concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-25T13:23:02+00:00",
+  "hellofreshUpdatedAt": "2026-10-29T08:57:33+00:00",
+  "archivedAt": "2026-11-01T14:23:42.459Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e853ebec54be3cd9b478?country=FR&locale=fr-FR"
+}

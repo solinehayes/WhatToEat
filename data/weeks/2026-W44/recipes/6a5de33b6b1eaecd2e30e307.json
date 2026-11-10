@@ -1,0 +1,178 @@
+{
+  "id": "6a5de33b6b1eaecd2e30e307",
+  "uuid": "98ad3915-b7e1-4679-952c-f5f354525049",
+  "uniqueRecipeCode": "PFR59961-4",
+  "name": "Filet mignon de porc laqué & nems au poulet",
+  "headline": "avec une salade de crudités & du riz vinaigré",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-de-porc-laque-and-nems-au-poulet-6a5de33b6b1eaecd2e30e307",
+  "slug": "filet-mignon-de-porc-laque-and-nems-au-poulet",
+  "imagePath": "/image/HF_Y26_R294_W44_FR_PFR59961-4_main_high-14f8f8f6.jpg",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "dinner-bowls",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "fish",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-crustaceans",
+    "traces-of-molluscs"
+  ],
+  "utensils": [
+    "Saladier",
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Passoire",
+    "Éplucheur",
+    "Bol",
+    "Poêle",
+    "Brosse à pâtisserie",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f1",
+      "name": "Mini nems poulet et sauce poisson",
+      "type": "chicken-spring-rolls",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 220°C (200°C chaleur tournante).\nPortez une grande casserole d'eau salée à ébullition pour le riz.\nCiselez l'ail, puis mélangez-le dans un saladier avec la sauce asiatique sucrée, la sauce poisson, du poivre et ½ cc de miel par personne. \nAjoutez le filet mignon et mélangez bien. Laissez mariner au réfrigérateur jusqu'au moment de la cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Placez les nems sur une plaque recouverte de papier sulfurisé et enfournez-les 18-20 min, ou jusqu’à ce qu’ils soient bien dorés et croustillants.\nFaites cuire le riz dans la casserole d'eau 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et ajoutez, par personne: ½ cs de vinaigre de riz (ou balsamique blanc) et ¼ cc de sucre, puis mélangez. Réservez à couvert."
+    },
+    {
+      "index": 3,
+      "text": "Ciselez le blanc et le vert de l'oignon nouveau séparément.\nÉpluchez et taillez la carotte en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nFaites de même avec le concombre."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, ajoutez, par personne: 1 cs de vinaigre balsamique et ½ cs d'huile d'olive. Salez et poivrez. \nIncorporez les rubans de concombre et de carotte ainsi que le blanc de l'oignon nouveau."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d’huile d’olive dans une poêle à feu moyen. Faites-y dorer le filet mignon sur les deux côtés 3-4 min en le retournant régulièrement.\nRetirez-le de la poêle et placez-le sur la plaque des nems. Comptez 9-11 min pour qu'il soit cuit à cœur.\nVersez le reste de la marinade dans la poêle du filet mignon, et laissez-la réduire à feu moyen 2-3 min, ou jusqu'à épaississement. \nUne fois cuit, laquez le filet mignon de la sauce réduite avec un pinceau ou une cuillère. Découpez-le en tranches."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les nems en trois.\nDans une assiette creuse ou un grand bol, ajoutez le riz, le filet mignon, la salade de carotte et concombre et les nems au poulet. Saupoudrez du vert de l'oignon nouveau.\nServez les nems avec la sauce dans un petit bol."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:36+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:43:15+00:00",
+  "archivedAt": "2026-10-21T17:31:57.470Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de33b6b1eaecd2e30e307?country=FR&locale=fr-FR"
+}

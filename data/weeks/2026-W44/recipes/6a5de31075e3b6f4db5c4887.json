@@ -1,0 +1,155 @@
+{
+  "id": "6a5de31075e3b6f4db5c4887",
+  "uuid": "74a6e614-f902-47d7-891f-ea60988a0820",
+  "uniqueRecipeCode": "QNL2317-41",
+  "name": "Salade de grenailles au poulet doré & radis",
+  "headline": "garnie de sauce miel-moutarde",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/salade-de-grenailles-au-poulet-dore-and-radis-6a5de31075e3b6f4db5c4887",
+  "slug": "salade-de-grenailles-au-poulet-dore-and-radis",
+  "imagePath": "/image/HF_Y26_R238_W41_FR_QNL2317-38_main_high-57d907dd.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "classic",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "mustard",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 0.66,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69a9b494540e60f740c8c1a7",
+      "name": "Sauce miel-moutarde",
+      "type": "honey-and-mustard-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les grenailles.\nLavez-en 200 g par personne, puis coupez-les en 4, voire en 6 pour les plus grosses.\nFaites-les cuire 12-14 min dans la casserole, ou jusqu'à ce qu'elles soient fondantes. Égouttez-les et rincez-les à l’eau froide, puis laissez-les refroidir pour qu'elles n'absorbent pas toute la sauce à l'étape 4."
+    },
+    {
+      "index": 2,
+      "text": "Recoupez le poulet en plus petits dés (voir L'ASTUCE).\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y cuire les dés de poulet 2-3 min de tous les côtés.\nBaissez le feu, ajoutez 1 cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) et poursuivez la cuisson 4-5 min à feu moyen, ou jusqu’à ce que le poulet soit cuit à cœur. Salez et poivrez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Lavez ⅓ botte de radis par personne et équeutez-les, puis coupez-les en rondelles (ou en quatre si vous êtes nombreux à table).\nCiselez finement l'échalote (vous l'utiliserez crue, dosez-la selon votre goût).\nCoupez les tomates semi-séchées et le concombre en petits morceaux.\nMélangez la sauce miel-moutarde, une pointe de moutarde et le vinaigre balsamique dans un saladier."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les grenailles, le poulet, les tomates semi-séchées, le concombre, l’échalote, le radis, ⅓ de sachet de thym séché et 1 cc d'épices à l'italienne par personne au saladier contenant la sauce. Salez, poivrez et mélangez.\nServez la salade dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:53+00:00",
+  "hellofreshUpdatedAt": "2026-10-16T15:08:51+00:00",
+  "archivedAt": "2026-10-21T17:31:52.054Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de31075e3b6f4db5c4887?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,188 @@
+{
+  "id": "6a72e8d4ff4bdb25585355eb",
+  "uuid": "608c6dba-d844-4bb9-94b9-d4024e91433e",
+  "uniqueRecipeCode": "RFR29804452-13",
+  "name": "Bo loc lac : bœuf à la cambodgienne",
+  "headline": "avec du riz tomaté & des crudités",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bo-loc-lac-boeuf-a-la-cambodgienne-6a72e8d4ff4bdb25585355eb",
+  "slug": "bo-loc-lac-boeuf-a-la-cambodgienne",
+  "imagePath": "/image/HF_Y26_R217_W11_FR_RFR29804452-10_Main_high-690bc4a0.jpg",
+  "cuisines": [
+    "Cambodian"
+  ],
+  "tags": [
+    "egg-free",
+    "high-protein",
+    "healthy",
+    "spicy"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Râpe",
+    "Bol",
+    "Petit bol",
+    "Wok ou sauteuse avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf45b9d07cd5d38d7a09",
+      "name": "Coriandre et menthe",
+      "type": "fresh-coriander-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121abc1d64f7b96e2703",
+      "name": "Vinaigre de vin blanc",
+      "type": "vinaigre-de-vin-blanc-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez la viande du réfrigérateur.\nPortez une casserole d'eau à ébullition et faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le."
+    },
+    {
+      "index": 2,
+      "text": "Râpez finement l'ail. Ciselez finement l'oignon.\nCoupez le concombre en demi-lunes.\nÉpluchez la carotte et râpez-la grossièrement.\nEffeuillez et ciselez les herbes."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, mélangez la sauce asiatique sucrée avec la moitié de l'ail et, par personne : 1 cs d'eau et ½ cc de farine.\nDans deux autres petits bols, mélangez, par personne et dans chacun d'entre eux : 1 cc de vinaigre balsamique blanc (ou de riz) et une pincée de sucre. Ajoutez le concombre dans l'un des bols et les carottes râpées dans l'autre. Mélangez. Laissez les légumes mariner en remuant de temps en temps."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir l'oignon 3-5 min.\nAjoutez le reste d'ail et ½ sachet de concentré de tomates par personne et faites cuire 1 min de plus.\nIncorporez le riz, un mince filet d'eau et ¼ de la sauce et mélangez 3-4 min pour le réchauffer.\nRéservez hors du wok ou de la sauteuse et à couvert jusqu'au service."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une poêle à feu vif. Faites-y cuire 1 œuf au plat par personne 2-3 min, ou jusqu'à ce que le blanc soit opaque.\nPendant ce temps, faites chauffer un mince filet d'huile de tournesol dans le wok du riz à feu vif.\nUne fois l'huile bien chaude, ajoutez-y le bœuf et faites-le sauter 1 min de chaque côté.\nCoupez le feu, déglacez avec le reste de sauce et mélangez un peu."
+    },
+    {
+      "index": 6,
+      "text": "Servez immédiatement le bœuf en sauce dans les assiettes. Ajoutez le riz tomaté à côté et l'œuf par-dessus.\nServez également le concombre et les carottes aigres-douces.\nGarnissez avec les herbes.\nVersez la sauce sriracha par-dessus (ça pique ! Dosez-la selon votre goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:05+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:43+00:00",
+  "archivedAt": "2026-11-09T07:53:19.210Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8d4ff4bdb25585355eb?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "6a79e67ca64cfe1e1f5a9b81",
+  "uuid": "8318d845-4e82-4f38-b1b4-187cd2103832",
+  "uniqueRecipeCode": "RFR17304-43",
+  "name": "Pavé de bœuf de race sauce gourmande au bleu",
+  "headline": "avec des pommes de terre rôties",
+  "description": "Découvrez le plaisir de la viande de bœuf de race d’origine France, soigneusement sélectionnée pour vous dans vos recettes. Savourez son goût unique et délicat, pour un maximum de plaisir à table.",
+  "url": "https://www.hellofresh.fr/recipes/pave-de-boeuf-de-race-sauce-gourmande-au-bleu-6a79e67ca64cfe1e1f5a9b81",
+  "slug": "pave-de-boeuf-de-race-sauce-gourmande-au-bleu",
+  "imagePath": "/image/HF_Y26_R233_W12_FR_RFR17304-39_edit_sauce_Main_high-abfb0cf3.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ac50d4bb835e5174eb771a4",
+      "name": "Pavé de bœuf de race",
+      "type": "premium-fillet-of-beef-loin",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073be5df6297bb5beef151",
+      "name": "Fromage bleu",
+      "type": "blue-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 125,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez bien ou épluchez les pommes de terre, et coupez-les en dés de 1½ cm. Placez-les sur une plaque recouverte de papier sulfurisé.\nArrosez-les d'un filet d’huile d'olive, salez et saupoudrez-les de ⅓ sachet d'herbes de Provence par personne. Mélangez bien. Enfournez 15 min dans la partie haute du four (vous poursuivrez la cuisson dans un second temps)."
+    },
+    {
+      "index": 2,
+      "text": "Sortez les pavés de bœuf du réfrigérateur. \nÉpongez la viande avec un essuie-tout.\nPréparez le bouillon avec de l'eau chaude (privilégiez du bouillon réduit en sel si vous en avez).\nCiselez l'ail. Coupez le bleu en dés si nécessaire.\nAu bout de 15 min de cuisson des pommes de terre, saupoudrez-les de la moitié de l’ail, puis remuez-les et enfournez-les à nouveau 10-20 min, ou jusqu’à ce qu’elles soient dorées et croustillantes."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive avec une noix de beurre dans une poêle à feu moyen-vif.\nLorsque l’huile est chaude et le beurre fondu, déposez délicatement les pavés de bœuf dans la poêle et faites-les dorer 2-3 min de chaque côté (voir L'ASTUCE). Arrosez la viande du mélange huile-beurre. Salez, poivrez et réservez-la dans une assiette recouverte d’aluminium jusqu’au service.\n\nL'ASTUCE DU CHEF : La viande sera saignante. Pour une cuisson à point, cuisez-la 1 min de plus de chaque côté."
+    },
+    {
+      "index": 4,
+      "text": "Remettez la poêle de la viande à feu moyen et déglacez-la avec 1 cc de vinaigre de vin rouge (ou de vinaigre de cidre) par personne pour détacher les sucs de cuisson.\nAjoutez le reste de l'ail, le bouillon, la crème, une pincée d'herbes de Provence s'il vous en reste et le bleu. Poivrez, mais ne salez pas."
+    },
+    {
+      "index": 5,
+      "text": "Portez à faible ébullition et laissez réduire 5-8 min à feu moyen, ou jusqu'à ce que la sauce ait épaissi et le fromage fondu.\nCoupez les pavés de bœuf en tranches dans le sens inverse des fibres afin de conserver leur tendreté."
+    },
+    {
+      "index": 6,
+      "text": "Servez-les dans les assiettes. \nServez les pommes de terre rôties à côté de la viande. Nappez le bœuf de sauce au bleu (voir L'ASTUCE), et savourez ce plat comme au bistro !\n\nL'ASTUCE DU CHEF : Si vous dégustez ce plat avec des enfants, servez la sauce à part."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-10T14:55:57+00:00",
+  "hellofreshUpdatedAt": "2026-11-05T08:44:23+00:00",
+  "archivedAt": "2026-11-09T07:53:36.196Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a79e67ca64cfe1e1f5a9b81?country=FR&locale=fr-FR"
+}

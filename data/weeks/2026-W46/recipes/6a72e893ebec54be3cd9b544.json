@@ -1,0 +1,206 @@
+{
+  "id": "6a72e893ebec54be3cd9b544",
+  "uuid": "102dfa6c-08b0-48ec-9f04-e6a8e097e01e",
+  "uniqueRecipeCode": "RFR60404-7",
+  "name": "Poisson pané & ketchup maison de Cyril Lignac",
+  "headline": "avec des pommes de terre & une salade",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/poisson-pane-and-ketchup-maison-de-cyril-lignac-6a72e893ebec54be3cd9b544",
+  "slug": "poisson-pane-and-ketchup-maison-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-5997_Digital-Recipe-Overlay_FR_RFR60404-6_8256x5504-4d512bcf.jpg",
+  "cuisines": [
+    "British"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "spicy",
+    "pescatarian"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "traces-of-nuts",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Casserole",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 2.5,
+      "unit": "cm"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bcb683721c9a32b0769",
+      "name": "Miel de fleurs",
+      "type": "honey",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez les grenailles puis coupez les plus grosses en 2 et laissez les autres entières. \nDisposez-les sur une plaque recouverte de papier sulfurisé, arrosez-les avec un filet d’huile d’olive par personne, puis salez et poivrez. Ajoutez la moitié de l'ail non pelé. Enfournez-les 30-35 min, ou jusqu'à ce qu'elles soient fondantes. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez le reste de l'ail et le gingembre (ça pique ! Dosez-le selon votre goût). \nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nÉpluchez et ciselez finement le persil.\n\n\n\n\n\n\n\n\n\n\n\n\nCoupez le piment en deux, épépinez-le, puis gardez les moitiés entières (ça pique ! Dosez-le selon votre goût).\n\n\n\n\n\n\n\n\n\n\n\n\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Dans une petite casserole, faites chauffer à feu moyen-vif 1 cs de sucre par personne et le miel. Déglaçez avec 1 cs de vinaigre balsamique blanc (ou de riz) par personne.\nLaissez réduire, puis ajoutez l'ail pelé, le gingembre et de piment. Ajoutez les tomates concassées, salez et poivrez, puis laissez réduire pendant 15 min à feu doux. \nUne fois réduit, retirez l'ail, le gingembre et le piment. Mixez le ketchup avec un mixeur plongeant pour obtenir une texture lisse."
+    },
+    {
+      "index": 4,
+      "text": "Dans une assiette creuse, mélangez la chapelure avec les zestes de citron, du sel et du poivre. Dans une deuxième assiette, placez la farine.\nBattez l’œuf dans une troisième assiette.\nSalez et poivrez les filets de lieu des 2 côtés.\nPassez-les dans la farine, puis dans l'œuf, et enfin dans la chapelure, jusqu'à ce qu'ils en soient entièrement recouverts."
+    },
+    {
+      "index": 5,
+      "text": "Recouvrez une assiette d’essuie-tout pour le lieu pané.\nFaites chauffer un généreux filet d’huile de tournesol par personne dans une poêle à feu moyen-vif.\nLorsque l’huile est bien chaude, faites-y cuire le lieu 3-4 min de chaque côté, ou jusqu'à ce que la panure soit bien dorée et que le lieu soit cuit à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Une fois les grenailles cuites, écrasez l'ail afin d'en faire sortir la pulpe et mélangez avec les grenailles, une noisette de beurre et le persil.\nDisposez le poisson pané dans les assiettes avec sa garniture. Ajoutez un peu de ketchup ainsi qu’un quartier de citron. Servez avec la salade et les grenailles en accompagnement."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-19T14:11:18+00:00",
+  "hellofreshUpdatedAt": "2026-10-22T13:24:02+00:00",
+  "archivedAt": "2026-11-01T14:23:52.611Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e893ebec54be3cd9b544?country=FR&locale=fr-FR"
+}

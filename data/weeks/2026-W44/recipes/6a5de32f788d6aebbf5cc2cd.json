@@ -1,0 +1,180 @@
+{
+  "id": "6a5de32f788d6aebbf5cc2cd",
+  "uuid": "0ddb2265-a11f-489f-aec1-8db47f43b244",
+  "uniqueRecipeCode": "RFR17635-12",
+  "name": "Bowl du Levant : boulgour, poulet & houmous",
+  "headline": "avec des carottes rôties & de la menthe",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-du-levant-boulgour-poulet-and-houmous-6a5de32f788d6aebbf5cc2cd",
+  "slug": "bowl-du-levant-boulgour-poulet-and-houmous",
+  "imagePath": "/image/HF_Y26_R220_W12_FR_RFR17635-8_Main_6_high-c8fe8909.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "worldwide",
+    "extra-vegetables",
+    "high-protein",
+    "spicy",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sesame",
+    "mustard",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Grand bol",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa3a5e2474eb886518191ba",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69f9baedb066be2fe1b53723",
+      "name": "Houmous",
+      "type": "hummus",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPortez une grande casserole d'eau à ébullition avec ¼ cube de bouillon par personne. Ajoutez le boulgour, couvrez et faites cuire à feu doux 15-17 min. Remuez régulièrement. Égouttez et laissez reposer sans couvercle.\nPendant ce temps, coupez l'oignon en gros dés de 1½ cm.  Épluchez et coupez la carotte en deux dans l'épaisseur, puis en quatre dans la longueur. Coupez-la en quarts de lune de 5 mm."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez la carotte, l'oignon et les gousses d'ail (non pelées) avec un filet d'huile d'olive, ½ cc d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût), du sel et du poivre. \nEnfournez-les 30-35 min dans la partie haute du four, ou jusqu'à ce que les légumes soient colorés et que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le citron en quartiers.\nCoupez le concombre en deux dans l'épaisseur, retirez-en les graines avec une cuillère et coupez-le en fines demi-lunes.\nPlacez le concombre dans un grand bol, ajoutez-y une pincée de sel et de sucre et le jus de ¼ citron par personne.\nMélangez bien et laissez mariner. Remuez de temps à autre."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un petit filet d’huile d’olive dans une poêle à feu moyen-vif. \nFaites-y revenir les filets de poulet et 1 cc d'épices du Moyen-Orient par personne 3-4 min de chaque côté, ou jusqu’à ce que la chair du poulet soit opaque et cuite à cœur. Réservez.\nAu moment de servir, coupez les filets de poulet en tranches."
+    },
+    {
+      "index": 5,
+      "text": "Effeuillez, puis ciselez finement la menthe et le persil.\nDans un saladier, mélangez les ¾ de la menthe et du persil ainsi que quelques gouttes de jus de citron (selon votre goût) et un petit filet d'huile d'olive. Salez et poivrez.\nLorsque les légumes sont cuits, sortez-les du four et appuyez sur l'ail confit pour en extraire la chair. Écrasez-la, puis mélangez-la aux autres ingrédients."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez le boulgour et les légumes rôtis au saladier contenant la vinaigrette. Mélangez. \nServez le boulgour dans des assiettes creuses. Disposez par-dessus  le poulet, le concombre et le houmous. Saupoudrez du reste d'herbes. Servez avec les quartiers de citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:24+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:18:06+00:00",
+  "archivedAt": "2026-10-21T17:31:55.292Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de32f788d6aebbf5cc2cd?country=FR&locale=fr-FR"
+}

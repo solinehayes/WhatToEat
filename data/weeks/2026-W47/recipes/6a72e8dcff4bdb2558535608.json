@@ -1,0 +1,117 @@
+{
+  "id": "6a72e8dcff4bdb2558535608",
+  "uuid": "567655f4-8ca6-482c-b507-8baf93d9fba0",
+  "uniqueRecipeCode": "QFR59634-8",
+  "name": "Udon carbonara & huile pimentée croustillante",
+  "headline": "avec du pecorino AOP & des oignons nouveaux",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/udon-carbonara-and-huile-pimentee-croustillante-6a72e8dcff4bdb2558535608",
+  "slug": "udon-carbonara-and-huile-pimentee-croustillante",
+  "imagePath": "/image/HF_Y26_R222_W40_FR_QFR59634-6_main_edit1_high-5dc8182b.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "pasta-noodles",
+    "world-flavors"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 440,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a54de84b47c93963c052371",
+      "name": "Huile pimentée croustillante",
+      "type": "crispy-chilli-oil",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement ou râpez l'ail. \nCiselez le blanc et le vert de l'oignon nouveau séparément."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau salée à ébullition. Faites-y cuire les nouilles 1-2 min. \nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez les udons. Réservez-les sans couvercle."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une sauteuse à sec à feu moyen-vif. Faites-y revenir les lardons, le blanc de l'oignon nouveau et l’ail 6-8 min.\nAjoutez-y les nouilles, la crème, l'eau de cuisson réservée ainsi que la moitié du pecorino. \nRemuez bien et faites chauffer 1-2 min, ou jusqu'à ce que le tout soit bien mélangé et que les nouilles soient crémeuses. Poivrez généreusement. Ajuster l'assaisonnement en sel si besoin."
+    },
+    {
+      "index": 4,
+      "text": "Servez les udon carbo dans les assiettes.\nSaupoudrez du reste de pecorino.\nArrosez le tout d'huile pimentée croustillante (ça pique ! Dosez-la selon votre goût) et parsemez du vert d'oignon nouveau.\nDégustez sans trop attendre, tant que les nouilles sont bien crémeuses !\n\nL'ASTUCE DU CHEF : Vous voulez déguster cette recette comme au Japon ? Ajoutez un jaune d’œuf cru sur les udons. Mélangez tout et dégustez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-20T13:35:35+00:00",
+  "hellofreshUpdatedAt": "2026-10-26T18:33:17+00:00",
+  "archivedAt": "2026-11-09T07:53:20.689Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8dcff4bdb2558535608?country=FR&locale=fr-FR"
+}

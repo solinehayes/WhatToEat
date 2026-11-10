@@ -1,0 +1,192 @@
+{
+  "id": "6a5de2fb75e3b6f4db5c4842",
+  "uuid": "d21946ed-066d-4d44-b645-952c26cfce23",
+  "uniqueRecipeCode": "RFR29804161-62",
+  "name": "Riz sauté au broccolini & champignons",
+  "headline": "avec une spicy sriracha & des cacahuètes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/riz-saute-au-broccolini-and-champignons-6a5de2fb75e3b6f4db5c4842",
+  "slug": "riz-saute-au-broccolini-and-champignons",
+  "imagePath": "/image/HF_Y25_R211_W43_FR_RFR29804161-50_Main_high-f0906793.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "egg-free",
+    "healthy",
+    "veggie",
+    "worldwide",
+    "extra-vegetables",
+    "spicy",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "gluten",
+    "wheat",
+    "peanuts",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-pistachio",
+    "traces-of-macadamia",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-walnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fef0950d85bbd02ecfb75",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez le broccolini en tronçons de 2 cm.\nPortez une casserole d’eau salée à ébullition (voir L'ASTUCE). Faites-y cuire le riz 11-12 min, ou jusqu’à ce qu'il soit tendre. À mi-cuisson, ajoutez le broccolini. \nÉgouttez le tout (vous pouvez utiliser une écumoire pour le broccolini) et réservez le riz dans une assiette ou un grand plat pour qu'il refroidisse plus vite.\n\nL'ASTUCE DU CHEF : Si vous avez une bouilloire, vous pouvez y faire chauffer l’eau pour gagner du temps, puis la verser dans la casserole."
+    },
+    {
+      "index": 2,
+      "text": "Nettoyez les champignons avec de l'essuie-tout humide, puis coupez-les en fines tranches.\nÉpluchez et coupez la carotte en très fines demi-lunes.\nRâpez le gingembre (ça pique ! Dosez-le selon votre goût). \nCiselez le blanc et le vert de l'oignon nouveau séparément."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir le blanc de l'oignon nouveau, la carotte et les champignons 2-3 min.\nAjoutez la moitié de l'huile de sésame, le gingembre et ½ cc de vinaigre balsamique blanc (ou de riz) par personne. Faites sauter le tout 2-3 min."
+    },
+    {
+      "index": 4,
+      "text": "À feu vif, ajoutez la moitié du vert de l'oignon nouveau, le riz, le broccolini, 10 ml de sauce soja par personne, la sauce asiatique sucrée, la sriracha (ça pique ! Dosez-la selon votre goût) et le reste d'huile de sésame au wok.\nFaites sauter le tout 1-2 min en mélangeant activement."
+    },
+    {
+      "index": 5,
+      "text": "Réservez le riz dans les assiettes et laissez le wok à feu vif.\nAjoutez-y un filet d'huile d'olive, puis cassez un œuf par personne et cuisez-le au plat 2-3 min. Salez et poivrez.\nEn attendant, concassez grossièrement les cacahuètes."
+    },
+    {
+      "index": 6,
+      "text": "Servez les œufs sur le riz.\nSaupoudrez du vert de l'oignon nouveau et de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:32+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:30+00:00",
+  "archivedAt": "2026-10-21T17:31:48.026Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2fb75e3b6f4db5c4842?country=FR&locale=fr-FR"
+}

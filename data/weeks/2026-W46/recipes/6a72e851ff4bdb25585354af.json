@@ -1,0 +1,179 @@
+{
+  "id": "6a72e851ff4bdb25585354af",
+  "uuid": "0e0bb42b-a46b-44a2-9c85-cff094ed3795",
+  "uniqueRecipeCode": "RFR16505-17",
+  "name": "Porc haché, riz & navet glacé à la japonaise",
+  "headline": "avec une sauce soja-sésame & du citron",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/porc-hache-riz-and-navet-glace-a-la-japonaise-6a72e851ff4bdb25585354af",
+  "slug": "porc-hache-riz-and-navet-glace-a-la-japonaise",
+  "imagePath": "/image/HF_Y25_R209_W02_FR_RFR16505-4_R_Main_F1_high-0f5bc943.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "worldwide",
+    "spicy",
+    "classic-plates",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Passoire",
+    "Casserole avec couvercle",
+    "Spatule",
+    "Wok ou sauteuse",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6a3a911e4e4b173945bd693d",
+      "name": "Farce au porc",
+      "type": "pork-stuffing",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez le navet et coupez-le en quartiers de 1 cm de côté. \nÉpluchez la carotte et coupez-la en 8 longs bâtonnets. \nCiselez finement l'ail ainsi que le blanc et le vert de l'oignon nouveau séparément.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Dans une grande sauteuse, faites fondre une noix de beurre à feu moyen-vif. Ajoutez-y le navet et la carotte et faites-les colorer 5 min. \nSaupoudrez le sucre et faites caraméliser 3 min (attention à ne pas le brûler, car cela apporterait de l'amertume).\nMouillez à hauteur, couvrez et poursuivez la cuisson 14-18 min, ou jusqu'à ce que les légumes soient fondants.\n\nL'ASTUCE DU CHEF : Vérifiez la cuisson des légumes avec la pointe d'un couteau."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, portez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le, ajoutez-y une petite noix de beurre et réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. \nFaites-y dorer l'ail et la farce au porc 4-5 min, ou jusqu'à ce que le tout soit bien doré et en émiettant la viande avec une spatule.\nAjoutez le blanc de l'oignon nouveau et faites cuire de nouveau 2-3 min."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, coupez le citron en quartiers.\nDans un bol, pressez le jus de ¼ citron par personne et mélangez une pincée de gingembre, la sauce soja, l’huile de sésame, un filet de vinaigre de riz (ou balsamique blanc) et ½ cc de sucre par personne.\nUne fois les légumes et la viande cuits, ajoutez la moitié de la sauce dans la poêle des légumes et le reste, hors du feu, dans la poêle de la viande. Remuez bien."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez le riz dans des assiettes creuses. Présentez les légumes caramélisés par-dessus, puis ajoutez-y le porc (versez bien la sauce sur le plat).\nParsemez le tout du vert de l'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:37:54+00:00",
+  "hellofreshUpdatedAt": "2026-10-27T09:04:06+00:00",
+  "archivedAt": "2026-11-01T14:23:42.422Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e851ff4bdb25585354af?country=FR&locale=fr-FR"
+}

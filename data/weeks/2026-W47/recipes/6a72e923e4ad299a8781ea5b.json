@@ -1,0 +1,183 @@
+{
+  "id": "6a72e923e4ad299a8781ea5b",
+  "uuid": "e9bc1c52-4100-446b-a295-7a7e24719851",
+  "uniqueRecipeCode": "PFR29804689-45",
+  "name": "Bowl de saumon teriyaki & avocat",
+  "headline": "garni de légumes marinés, citron & sésame",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-saumon-teriyaki-and-avocat-6a72e923e4ad299a8781ea5b",
+  "slug": "bowl-de-saumon-teriyaki-and-avocat",
+  "imagePath": "/image/HF_Y25_R290_W24_FR_PFR29804689-21_Main_high-a537b665.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "bigger-portion",
+    "spicy",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "gluten",
+    "wheat",
+    "fish",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Saladier",
+    "Passoire",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau à ébullition et émiettez-y le cube de bouillon. Faites-y cuire le riz 10-12 min, ou jusqu'à ce qu'il soit tendre.\nPendant ce temps, épluchez et râpez la carotte.\nCoupez le concombre en fines demi-lunes. Prélevez le zeste du citron avec une râpe fine, puis coupez-le en quartiers.\nCoupez l’avocat en deux, retirez-en le noyau, prélevez sa chair avec une cuillère, puis coupez-la en fines tranches."
+    },
+    {
+      "index": 2,
+      "text": "Mélangez un filet d’huile de tournesol avec la moitié de l’huile de sésame, quelques gouttes de jus de citron (selon votre goût), du sel et du poivre dans un saladier.\nAjoutez la carotte, le concombre et ½ cc de graines de sésame par personne. Mélangez bien. Réservez au frais jusqu’au service."
+    },
+    {
+      "index": 3,
+      "text": "Râpez le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail.\nDans un bol, mélangez l'ail, le gingembre, la sauce soja, le reste d'huile de sésame et, par personne : 1 cs de sucre et 30 ml d'eau.\nLorsque le riz est cuit, égouttez-le. Mélangez-le avec 1 cc de sauce par personne, un filet d'huile de tournesol et une pincée de zestes de citron. Réservez-le à couvert.\n\nLE SAVIEZ-VOUS ? La sauce teriyaki vient du mot « Teri » qui signifie lustre et « Yaki » qui signifie grill."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une poêle à feu moyen-vif. Faites-y revenir le saumon 3-4 min côté peau, puis 1-2 min de l’autre côté, ou jusqu'à ce qu'il soit cuit à cœur.\nLaissez-le refroidir hors de la poêle."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle à feu moyen avec le reste de sauce et faites-la réduire 1-2 min en remuant (ajoutez un peu d'eau si elle réduit trop).\nRetirez la peau du saumon (voir L'ASTUCE) et coupez-le délicatement en dés de 2 cm. Ajoutez-les à la sauce et mélangez 1 min pour bien les laquer.\n\nL'ASTUCE DU CHEF : Vous pouvez hacher la peau bien grillée du saumon et la saupoudrer à la fin du dressage."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols ou des assiettes creuses. Disposez l’ensemble des préparations en cercle par-dessus : le mélange carotte-concombre, les tranches d’avocat et le saumon. Arrosez le poisson de la sauce.\nVersez quelques gouttes de jus de citron, et saupoudrez du reste de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:24+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T10:09:13+00:00",
+  "archivedAt": "2026-11-09T07:53:36.173Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e923e4ad299a8781ea5b?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "6a5de2ef6b1eaecd2e30e228",
+  "uuid": "8e162fe4-1304-4dbe-a756-f60787e0c8bb",
+  "uniqueRecipeCode": "QFR29804277-64",
+  "name": "Nouilles sautées au portobello & pak choï",
+  "headline": "avec une sauce satay au sésame & du piment",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-sautees-au-portobello-and-pak-choi-6a5de2ef6b1eaecd2e30e228",
+  "slug": "nouilles-sautees-au-portobello-and-pak-choi",
+  "imagePath": "/image/HF_Y25_R214_W35_FR_QFR29804277-44_Main_-8high-80ecf4cd.jpg",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "veggie",
+    "extra-vegetables",
+    "healthy",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "peanuts",
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Bol",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6ad0c42d246197eea00f7b5a",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9ff110d83fec55e3cd004d",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. Lavez le pak choï, retirez sa base dure, puis coupez-le grossièrement en lanières.\nCiselez le blanc et le vert de l'oignon nouveau séparément. Ciselez finement l'oignon et l'ail. Nettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches.\nHachez les cacahuètes grossièrement. Épépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les nouilles 2-3 min dans la casserole. Réservez 75 ml d'eau de cuisson par personne dans un bol, puis égouttez-les (voir L'ASTUCE).\nMélangez les nouilles avec un petit filet d'huile de tournesol pour éviter qu'elles ne collent entre elles.\nPendant ce temps, dans le bol avec l'eau de cuisson, ajoutez la sauce soja, le beurre de cacahuètes, l'huile de sésame et, par personne : ¼ cube de bouillon émietté et ½ cs de vinaigre balsamique blanc (ou de riz).\nMélangez jusqu'à obtenir une sauce homogène.\n\nL'ASTUCE DU CHEF : Si vous êtes plus de trois à table, réduisez la quantité d'eau ajoutée à la sauce à 50 ml par personne."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu vif. Faites-y revenir le pak choï, le portobello et l'oignon 4-6 min en remuant activement. Faites cuire 1-2 min de plus si vous aimez le pak choï fondant.\nAjoutez l'ail, le piment et le blanc de l'oignon nouveau et faites-les cuire 1-2 min, puis incorporez les nouilles, déglacez avec la sauce, et mélangez 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Servez les nouilles et leur sauce dans des assiettes creuses.\nParsemez de cacahuètes et du vert de l'oignon nouveau.\nDégustez immédiatement les nouilles pour éviter qu'elles n'absorbent toute la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:19+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:17:17+00:00",
+  "archivedAt": "2026-10-21T17:31:47.045Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2ef6b1eaecd2e30e228?country=FR&locale=fr-FR"
+}

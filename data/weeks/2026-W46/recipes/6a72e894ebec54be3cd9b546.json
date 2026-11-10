@@ -1,0 +1,148 @@
+{
+  "id": "6a72e894ebec54be3cd9b546",
+  "uuid": "da8cb32a-0b7e-4e9f-8561-cca434067bf3",
+  "uniqueRecipeCode": "RFR60403-7",
+  "name": "Gnocchi & pesto de petits pois de Cyril Lignac",
+  "headline": "avec du parmesan AOP & de la menthe",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. ». Le pesto et le fromage utilisés dans ce plat contiennent de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/gnocchi-and-pesto-de-petits-pois-de-cyril-lignac-6a72e894ebec54be3cd9b546",
+  "slug": "gnocchi-and-pesto-de-petits-pois-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-5997_Digital-Recipe-Overlay_FR_RFR60403-6_8256x5504-687ff1e0.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "quick"
+  ],
+  "allergens": [
+    "pistachio",
+    "nuts",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Râpe",
+    "Poêle",
+    "Éplucheur",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDans une poêle à sec, torrifiez les pignons et les pistaches 2-3 min jusqu'à ce qu'ils soient légèrement colorés.\nEffeuillez la menthe. \nÉpluchez l'ail. \nRâpez la moitié du parmesan et faites des copeaux avec le reste."
+    },
+    {
+      "index": 2,
+      "text": "Placez l'ail, ¾ de la menthe, la moitié des noix et une pincée de sel dans un récipient à bord haut et commencez à mixer. \nAjoutez la moitié des petits pois et 1 cs d'huile d'olive par personne.\nSaupoudrez le parmesan râpé, la crème et mixez jusqu'à obtenir une consistance lisse."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans une poêle à feu moyen. Ajoutez les gnocchi ainsi que 2 cs d’eau par personne. Salez et poivrez, puis couvrez et faites cuire 2-3 min. Retirez le couvercle et poursuivez la cuisson 1-2 min de plus, ou jusqu’à ce que les gnocchi soient légèrement dorés. Remuez régulièrement.\nVersez la sauce et le reste des petits pois aux gnocchi et prolongez la cuisson de 3-4 min en remuant, ou jusqu’à ce que la sauce les enrobe bien."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade et mélangez.\nDressez les gnocchis dans les assiettes et placez par-dessus la menthe, les copeaux de parmesan, et le reste des noix. \nServez la salade sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-24T14:52:20+00:00",
+  "hellofreshUpdatedAt": "2026-10-26T10:45:21+00:00",
+  "archivedAt": "2026-11-01T14:23:52.610Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e894ebec54be3cd9b546?country=FR&locale=fr-FR"
+}

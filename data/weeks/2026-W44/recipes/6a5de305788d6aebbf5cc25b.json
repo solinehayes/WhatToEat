@@ -1,0 +1,162 @@
+{
+  "id": "6a5de305788d6aebbf5cc25b",
+  "uuid": "6db1baf8-5906-4cdf-beb1-50b1ed440e0e",
+  "uniqueRecipeCode": "QFR20161832-42",
+  "name": "La Méditerranéenne : penne, thon & olives",
+  "headline": "avec du fromage frais & du radis blue meat",
+  "description": "Nouvel ingrédient dans votre Box ! Le radis Blue Meat est une variété de radis d’hiver. Ce légume racine séduit par sa couleur originale bleu violacé, ainsi que par son goût légèrement sucré et piquant. Il apportera une touche de fraîcheur et de couleur à vos assiettes.",
+  "url": "https://www.hellofresh.fr/recipes/la-mediterraneenne-penne-thon-and-olives-6a5de305788d6aebbf5cc25b",
+  "slug": "la-mediterraneenne-penne-thon-and-olives",
+  "imagePath": "/image/HF_Y26_R231_W44_FR_QFR20161832-42_main_edit_high-2f000b38.jpg",
+  "cuisines": [
+    "Grecque"
+  ],
+  "tags": [
+    "egg-free",
+    "quick",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "fish",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "69fb613305492ed04f071a8d",
+      "name": "Radis blue meat",
+      "type": "blue-meat-radish",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition.\nFaites-y cuire les penne 1-2 min, puis ajoutez-y les œufs et poursuivez la cuisson 9-10 min.\nAprès cuisson, égouttez le tout et passez les œufs sous l'eau froide pour les refroidir. Égouttez-les de nouveau."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, lavez le radis, coupez-le en deux, puis en fines rondelles. \nEffeuillez et ciselez l'aneth et la ciboulette.\nCoupez le citron en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Émiettez le fromage à la grecque.\nHachez la quantité indiquée d'olives.\nÉgouttez le thon et placez-le dans un saladier avec, par personne : ¼ sachet de thym séché (selon votre goût), ½ cc de moutarde, ½ cc de vinaigre balsamique et ½ cs d'huile d'olive. Salez, poivrez et mélangez.\nÉcalez les œufs, puis coupez-les en quartiers."
+    },
+    {
+      "index": 4,
+      "text": "Incorporez la salade, les pâtes, le radis, les œufs, le fromage, les olives et les ¾ des herbes au saladier (voir L'ASTUCE). Mélangez.\nServez la salade dans les assiettes et saupoudrez-la du reste des herbes fraîches.\nPressez le jus de ¼ citron par-dessus (selon votre goût). Goûtez et rectifiez l’assaisonnement.\n\nL'ASTUCE DU CHEF : Vous pouvez ajouter un filet d’huile d’olive avant de mélanger ou le verser au-dessus du plat pour plus de gourmandise."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:42+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T08:23:36+00:00",
+  "archivedAt": "2026-10-21T17:31:50.296Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de305788d6aebbf5cc25b?country=FR&locale=fr-FR"
+}

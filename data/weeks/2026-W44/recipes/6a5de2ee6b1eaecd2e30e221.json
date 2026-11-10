@@ -1,0 +1,161 @@
+{
+  "id": "6a5de2ee6b1eaecd2e30e221",
+  "uuid": "c911c40a-697d-4778-81b4-4f523c96ca14",
+  "uniqueRecipeCode": "QFR20943-33",
+  "name": "Dinde grillée, pak choï & cacahuètes",
+  "headline": "avec du riz & une mayo au soja",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-grillee-pak-choi-and-cacahuetes-6a5de2ee6b1eaecd2e30e221",
+  "slug": "dinde-grillee-pak-choi-and-cacahuetes",
+  "imagePath": "/image/HF_Y25_R202_W40_FR_QFR20943-16_Main_3_high-98a474bc.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "healthy",
+    "high-protein",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "peanuts",
+    "traces-of-pistachio",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-macadamia",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad0c516246197eea00f7d4d",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405c008b0da19477798647b",
+      "name": "Sauce au chili sucrée et épicée",
+      "type": "sweet-and-spicy-chili-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fef26d83fec55e3ccfea4",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition pour le riz.\nCoupez l'oignon en fines demi-lunes. Râpez finement l'ail (ou ciselez-le).\nÔtez la base dure du pak choï (voir L'ASTUCE), et coupez-le en lanières de 1 cm.\nFaites cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez et réservez-le à couvert.\n\nL'ASTUCE DU CHEF : Veillez à utiliser la quantité indiquée de pak choï pour un bon équilibre de la recette."
+    },
+    {
+      "index": 2,
+      "text": "Coupez la dinde en lanières de 1 cm d'épaisseur.\nPlacez la dinde dans une assiette creuse ou dans un bol et épongez-la avec de l'essuie-tout.\nSaupoudrez-la de 1 cs de farine par personne. Salez et poivrez.\nMélangez jusqu'à ce que la dinde soit enrobée de farine."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un généreux filet d'huile de tournesol dans une grande poêle à feu moyen-vif. Faites-y revenir la dinde 2-3 min de tous les côtés, ou jusqu'à ce qu'elle soit dorée. \nAjoutez le pak choï, l'ail et l'oignon et faites revenir le tout 4-5 min en mélangeant régulièrement, ou jusqu'à ce que les légumes soient tendres et que la dinde soit cuite à cœur. \nBaissez le feu sur moyen et versez la sauce chili (ça pique ! Dosez-la selon votre goût) et la moitié de la sauce soja. Mélangez 1-2 min pour que la dinde et les légumes soient enrobés de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez le reste de sauce soja avec la mayonnaise. \nServez le riz dans les assiettes. Ajoutez la viande et les légumes en sauce par-dessus.\nArrosez de mayonnaise au soja et parsemez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:18+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:21:02+00:00",
+  "archivedAt": "2026-10-21T17:31:47.051Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2ee6b1eaecd2e30e221?country=FR&locale=fr-FR"
+}

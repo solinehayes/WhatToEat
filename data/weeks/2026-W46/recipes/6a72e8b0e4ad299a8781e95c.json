@@ -1,0 +1,156 @@
+{
+  "id": "6a72e8b0e4ad299a8781e95c",
+  "uuid": "fdf2f4fd-e363-4cc9-8a85-0134649fe7af",
+  "uniqueRecipeCode": "RNL29804626-36",
+  "name": "Curry-coco de lieu façon Moqueca",
+  "headline": "avec du riz & de la coriandre",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/curry-coco-de-lieu-facon-moqueca-6a72e8b0e4ad299a8781e95c",
+  "slug": "curry-coco-de-lieu-facon-moqueca",
+  "imagePath": "/image/HF_Y25_R219_W15_FR_RNL29804626-12_edit_fish_MAIN_high-127d55ad.jpg",
+  "cuisines": [
+    "Brasiliansk"
+  ],
+  "tags": [
+    "calorie-smart",
+    "family-friendly",
+    "healthy",
+    "quick",
+    "spicy",
+    "worldwide",
+    "latin-american-faves",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "fish"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Wok ou sauteuse avec couvercle",
+    "Passoire",
+    "Râpe"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122ba0a0603e5708dcc1",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition pour le riz.\nCiselez finement l’ail et l'oignon.\nÉpluchez la carotte et coupez-la en très fines demi-lunes (plus elles seront fines, plus elles cuiront vite).\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans un wok ou une sauteuse à feu moyen-vif et faites-y revenir l’oignon, la carotte, l’ail et ⅓ sachet de curry par personne (ça pique ! Dosez-le selon votre goût) 2 min.\nAjoutez, par personne : ¼ paquet de lait de coco et 1/2 paquet de chair de tomate.\nÉmiettez ¼ cube de bouillon par personne au-dessus.\nPortez à ébullition, puis couvrez, baissez le feu sur moyen-doux et laissez mijoter 10-12 min, ou jusqu'à ce que la sauce ait épaissi. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites cuire le riz 12-14 min dans la casserole, ou jusqu’à ce qu’il soit tendre. \nÉgouttez-le et réservez-le à couvert.\nTamponnez le lieu avec de l’essuie-tout, puis coupez-le en 4 morceaux de taille égale. Salez et poivrez.\nLorsqu'il reste 6-8 min de cuisson aux légumes, disposez les morceaux de lieu par-dessus (poursuivez la cuisson à couvert) jusqu'à ce qu'ils soient cuits à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nEffeuillez et ciselez grossièrement la coriandre.\nAjoutez 1 cc de zestes de citron par personne au riz (selon votre goût) et mélangez.\nServez-le avec le curry de lieu dans les assiettes. Saupoudrez de coriandre.\nServez avec le reste des quartiers de citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:29+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:25+00:00",
+  "archivedAt": "2026-11-01T14:23:55.943Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8b0e4ad299a8781e95c?country=FR&locale=fr-FR"
+}

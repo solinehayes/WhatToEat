@@ -1,0 +1,153 @@
+{
+  "id": "6a5de329788d6aebbf5cc2b0",
+  "uuid": "46e7df0e-58eb-4df9-80fe-7c2a428972c6",
+  "uniqueRecipeCode": "QFR20161893-12",
+  "name": "Saltimbocca : roulés de poulet à la sauge",
+  "headline": "avec des penne à la forestière & du fromage",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/saltimbocca-roules-de-poulet-a-la-sauge-6a5de329788d6aebbf5cc2b0",
+  "slug": "saltimbocca-roules-de-poulet-a-la-sauge",
+  "imagePath": "/image/HF_Y26_R252_W44_FR_QFR20161893-12_main_edit_high-43bd4b93.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nEffeuillez la sauge. Ciselez-en une ou deux feuilles par personne.\nNettoyez les champignons avec de l’essuie-tout humide et coupez-les en fines tranches. Ciselez finement l'ail et l'oignon.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les penne dans la casserole d'eau bouillante 9-11 min.\nRéservez ¼ louche d'eau de cuisson par personne pour faire la sauce.\nÉgouttez les pâtes et réservez-les sans couvercle."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les filets de poulet en deux dans l’épaisseur sans les séparer totalement. Ouvrez-les, recouvrez-les d'un film étirable et aplatissez-les pour les affiner en les « frappant » avec un rouleau à pâtisserie ou la paume de votre main.\nSaupoudrez un peu de sauge ciselée (selon le goût ! La sauge est une herbe assez forte) sur chaque filet de poulet ainsi que la moitié du fromage râpé. Poivrez généreusement.\nRoulez-les et maintenez-les fermés avec des cure-dents (ou de la ficelle)."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une noisette de beurre dans une poêle à feu moyen. Faites-y cuire les roulés 10-12 min en les retournant régulièrement, ou jusqu'à ce qu'ils soient cuits à cœur.\nFaites chauffer un filet d’huile d’olive dans une autre poêle à feu moyen-vif. Faites-y dorer l’oignon et l’ail 2 min.\nAjoutez les champignons. Faites sauter le tout 6-8 min, ou jusqu’à ce que les champignons aient relâché toute leur eau et soient dorés. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Versez la crème et ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) dans la poêle des champignons. Mélangez bien.\nRectifiez l'assaisonnement en sel et poivre selon votre goût.\nÀ feu doux, ajoutez les penne à la poêle de la sauce avec l'eau de cuisson des pâtes et le reste de fromage râpé. Remuez énergiquement pour lier la sauce et laissez chauffer 2-5 min, ou jusqu'à obtenir une consistance crémeuse."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes aux champignons dans des assiettes creuses.\nAjoutez les saltimbocca par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:17+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T08:49:31+00:00",
+  "archivedAt": "2026-10-21T17:31:54.408Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de329788d6aebbf5cc2b0?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,168 @@
+{
+  "id": "6a5de2e2788d6aebbf5cc214",
+  "uuid": "68b37ccc-bc69-4f62-a788-29dc77171734",
+  "uniqueRecipeCode": "QFR19426-25",
+  "name": "Tarte fine au poireau fondant & fromage bleu",
+  "headline": "avec une base crème-moutarde & de la muscade",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-fine-au-poireau-fondant-and-fromage-bleu-6a5de2e2788d6aebbf5cc214",
+  "slug": "tarte-fine-au-poireau-fondant-and-fromage-bleu",
+  "imagePath": "/image/HF_Y25_R214_W29_FR_QFR19426-14_MAIN_high-0b0c5fa4.jpg",
+  "cuisines": [
+    "European"
+  ],
+  "tags": [
+    "veggie",
+    "family-friendly",
+    "classic-euro-dishes",
+    "world-flavors",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk"
+  ],
+  "utensils": [
+    "Poêle",
+    "Plaque de cuisson",
+    "Râpe",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "64073be5df6297bb5beef151",
+      "name": "Fromage bleu",
+      "type": "blue-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes de 5 mm.\nCiselez l'ail. \nFaites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Faites-y revenir le poireau 8-10 min, ou jusqu'à ce qu'il soit presque cuit. \nAjoutez l'ail et faites cuire 1 min de plus."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, étalez la pâte sur une plaque avec son papier sulfurisé. Piquez-la avec une fourchette.\nEnfournez-la à blanc (sans garniture) 4-6 min, ou jusqu'à ce qu'elle commence à dorer et à cuire, puis réservez-la hors du four.\n\nLE SAVIEZ-VOUS ? Cuire une pâte à blanc consiste à la précuire sans garniture. Cela permet d'éviter que la pâte ne détrempe avec un appareil un peu trop liquide ou qui rend beaucoup de jus à la cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Dans un petit bol, mélangez la crème avec, par personne : ½ cc de moutarde et ½ cc de thym séché. Salez et poivrez généreusement.\nDéglacez la poêle en versant 1 cc de vinaigre balsamique blanc (ou du vin blanc si vous en avez). Râpez un peu de muscade par-dessus.\nHors du feu, versez la moitié de la crème moutardée."
+    },
+    {
+      "index": 4,
+      "text": "Étalez le reste de crème moutardée par-dessus la pâte avec une cuillère.\nGarnissez de poireau et de bleu. Saupoudrez le tout de gouda râpé. \nSalez légèrement et poivrez, puis enfournez 10-15 min dans la partie haute du four, ou jusqu'à ce que la pâte soit cuite et dorée et le fromage fondu."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant de l'huile d'olive avec du vinaigre de vin, du sel et du poivre dans un saladier.\nAu moment de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la tarte en parts.\nServez-les avec la salade dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:08+00:00",
+  "hellofreshUpdatedAt": "2026-10-08T05:46:11+00:00",
+  "archivedAt": "2026-10-21T17:31:45.438Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2e2788d6aebbf5cc214?country=FR&locale=fr-FR"
+}

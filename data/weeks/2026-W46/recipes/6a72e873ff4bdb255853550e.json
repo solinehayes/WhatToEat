@@ -1,0 +1,140 @@
+{
+  "id": "6a72e873ff4bdb255853550e",
+  "uuid": "3bce789f-1049-4db1-838f-3ffb359942ee",
+  "uniqueRecipeCode": "QFR60578-3",
+  "name": "Bowl express de blé aux portobellos & lardons",
+  "headline": "avec un pesto de champignons & de la crème",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-express-de-ble-aux-portobellos-and-lardons-6a72e873ff4bdb255853550e",
+  "slug": "bowl-express-de-ble-aux-portobellos-and-lardons",
+  "imagePath": "/image/HF_Y26_R223_W46_FR_QFR60578-3_main_high-5517660e.jpg",
+  "cuisines": [
+    "Baltic"
+  ],
+  "tags": [
+    "super-quick",
+    "one-pot",
+    "easy-cleanup",
+    "pre-prepped",
+    "dinner-bowls",
+    "classic-euro-dishes"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "cashew_nuts",
+    "sulphites",
+    "nuts",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6978983832b868270bf97b3c",
+      "name": "Blé précuit",
+      "type": "wheat-precooked",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon en fines demi-lunes. Ciselez l'ail.\nNettoyez les portobellos avec un essuie-tout humide, coupez-les en deux, puis en fines tranches.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir les oignons et les lardons 3-4 min, ou jusqu'à ce qu'ils commencent à dorer.\nAjoutez l'ail et les portobellos, puis poursuivez la cuisson 3-4 min, en remuant de temps en temps."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, déchirez légèrement le sachet de blé précuit.\nFaites-le chauffer au micro-ondes 2 min, puis retirez-le : attention, c'est chaud !\n\nL'ASTUCE DU CHEF : Sans micro-ondes, versez le contenu du sachet dans une casserole avec 1 cs d'eau par personne. Faites chauffer 2-3 min à feu moyen en mélangeant régulièrement."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez le contenu de la sauteuse avec 1 cc de vinaigre balsamique noir par personne.\nÉmiettez ¼ cube de bouillon par personne par-dessus, puis ajoutez le pesto de champignon, la crème, un filet d'eau et une grosse pincée de poivre (voir L'ASTUCE).\nMélangez, puis laissez mijoter jusqu'au moment du service, ou jusqu'à ce que les portobellos soient fondants.\n\nL'ASTUCE DU CHEF : Veillez à ne pas trop saler le plat, les lardons et le bouillon l'étant déjà."
+    },
+    {
+      "index": 4,
+      "text": "Servez le blé dans des bols ou des assiettes creuses.\nServez la sauce portobello-lardons par-dessus.\nMélangez bien le tout avant de déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-25T13:39:17+00:00",
+  "hellofreshUpdatedAt": "2026-10-26T18:32:32+00:00",
+  "archivedAt": "2026-11-01T14:23:47.004Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e873ff4bdb255853550e?country=FR&locale=fr-FR"
+}

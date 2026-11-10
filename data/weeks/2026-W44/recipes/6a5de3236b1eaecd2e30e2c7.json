@@ -1,0 +1,169 @@
+{
+  "id": "6a5de3236b1eaecd2e30e2c7",
+  "uuid": "afba8631-6ecf-4a96-b367-1cad257ffe34",
+  "uniqueRecipeCode": "RFR37189-17",
+  "name": "Velouté poireaux, ricotta & crème de basilic",
+  "headline": "avec des tartines aux lardons & des noix",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d'origine France.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-poireaux-ricotta-and-creme-de-basilic-6a5de3236b1eaecd2e30e2c7",
+  "slug": "veloute-poireaux-ricotta-and-creme-de-basilic",
+  "imagePath": "/image/HF_Y25_R230_W39_FR_RFR37189-5_Main_high-bd1ed078.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "classic",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "nuts",
+    "walnuts",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-brazil_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-peanuts",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "64073bad9c6d10cd16eab61e",
+      "name": "Ricotta",
+      "type": "ricotta-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a5f656b6b1eaecd2e312268",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉpluchez l'ail et coupez-le en deux. Épluchez et coupez les pommes de terre en dés de 2 cm.\nFrottez le pain de campagne (1 tranche par personne) avec l'ail et badigeonnez-le d'un filet d'huile d'olive. Ciselez l'ail restant.\nLavez bien, puis coupez les poireaux en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une marmite ou une grande casserole à sec à feu moyen-vif. Faites-y dorer les lardons 2-3 min, puis réservez-les hors de la marmite. \nRemettez-y un filet d’huile d’olive, faites-y revenir les poireaux, les pommes de terre et l’ail 2-3 min."
+    },
+    {
+      "index": 3,
+      "text": "Couvrez les légumes d'eau à hauteur et émiettez ¼ cube de bouillon par personne au-dessus.\nPortez à ébullition, puis baissez le feu sur moyen et faites mijoter 18-22 min, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, enfournez les tranches de pain de campagne sur une plaque recouverte de papier sulfurisé 6-9 min, ou jusqu'à ce qu'elles soient bien grillées.\nMélangez la ricotta avec la moitié de la crème de basilic, un petit filet d'huile d'olive, du sel et du poivre dans un bol."
+    },
+    {
+      "index": 5,
+      "text": "Une fois la cuisson des légumes terminée, ajoutez la moitié de la crème et le reste de crème de basilic dans la marmite, salez et poivrez.\nMixez les légumes avec un mixeur plongeant jusqu'à obtenir une texture lisse et homogène.\n\nL'ASTUCE DU CHEF : N'hésitez pas à ajouter un filet d'eau ou de lait à la soupe pour que la consistance vous plaise."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la préparation à la ricotta sur les tranches de pain de campagne. Saupoudrez de noix et des lardons.\nServez la soupe dans des assiettes creuses ou des grands bols et garnissez avec le reste de crème. Présentez la tartine à côté. \nAjustez l'assaisonnement si nécessaire."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:12+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T07:10:48+00:00",
+  "archivedAt": "2026-10-21T17:31:54.436Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de3236b1eaecd2e30e2c7?country=FR&locale=fr-FR"
+}

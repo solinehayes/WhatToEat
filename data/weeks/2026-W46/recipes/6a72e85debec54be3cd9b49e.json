@@ -1,0 +1,187 @@
+{
+  "id": "6a72e85debec54be3cd9b49e",
+  "uuid": "34b3552e-47d2-45de-9a51-6c4c3bab2087",
+  "uniqueRecipeCode": "RFR29804818-12",
+  "name": "Tofu butter masala, cajous & riz",
+  "headline": "garni de coriandre & lait de coco",
+  "description": "Vous pensiez ne pas aimer le tofu ? Nos chefs vous ont concocté ce plat étonnant et gourmand pour vous réconcilier avec cet aliment parfois méconnu. Dégustez-le grillé, avec une sauce butter masala et des noix de cajou croquantes !",
+  "url": "https://www.hellofresh.fr/recipes/tofu-butter-masala-cajous-and-riz-6a72e85debec54be3cd9b49e",
+  "slug": "tofu-butter-masala-cajous-and-riz",
+  "imagePath": "/image/HF_Y26_R210_W39_FR_RFR29804818-10main_high-7da3c4c8.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "worldwide",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "soya",
+    "nuts",
+    "cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-sesame",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Sauteuse avec couvercle",
+    "Saladier",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff9b0da19477798644a",
+      "name": "Garam masala",
+      "type": "garam-masala",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6ad783e7b5fa4987304b9a2e",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour le riz.\nÉgouttez le tofu, disposez-le entre deux feuilles d'essuie-tout et posez une sauteuse (ou un objet lourd) par-dessus. Appuyez quelques secondes pour presser le tofu et lui retirer une partie de son eau.\nLaissez la sauteuse sur le tofu jusqu'à l'étape 3."
+    },
+    {
+      "index": 2,
+      "text": "Râpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nCiselez finement l'oignon.\nEffeuillez et ciselez la coriandre. \nDans une sauteuse à feu moyen, faites chauffer le beurre.\nFaites-y revenir l'oignon 3-4 min. Ajoutez le gingembre, l'ail et ½ cc de garam masala par personne (ça pique ! Dosez-le selon votre goût).\nAjoutez la sauce tomate et laissez réduire 9-12 min, ou jusqu'à ce que la sauce épaississe.\n\nL'ASTUCE DU CHEF : Ciselez aussi les tiges de coriandre pour plus de saveurs."
+    },
+    {
+      "index": 3,
+      "text": "Retirez le tofu de l'essuie-tout et coupez-le en dés de 1 cm.\nDans un saladier, mélangez la farine avec, par personne : ¼ sachet de coriandre moulue et 1 cc de garam masala.\nSalez, poivrez et mélangez bien jusqu'à ce que le tofu soit recouvert.\n\nL'ASTUCE DU CHEF : Vous avez de la fécule de maïs sous la main ? Remplacez la farine par celle-ci pour un tofu encore plus croustillant !"
+    },
+    {
+      "index": 4,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent. \nUne fois la sauce réduite, ajoutez le lait de coco, remuez bien, salez et poivrez, puis réservez hors du feu à couvert.\nFaites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert. Mélangez la moitié de coriandre ciselée dans le riz."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer l'huile de tournesol à feu moyen-vif dans une poêle.\nUne fois l'huile chaude, ajoutez-y les dés de tofu.\nFaites-les dorer sur toutes les faces 6-9 min, ou jusqu'à ce qu'ils soient bien croustillants.\nMélangez le tofu à la sauce. \n\nL'ASTUCE DU CHEF : Mélangez la sauce et le tofu au dernier moment pour que celui-ci reste croustillant."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses et ajoutez le tofu enrobé de sauce. \nParsemez du reste de coriandre ciselée et de noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:06+00:00",
+  "hellofreshUpdatedAt": "2026-10-30T15:44:59+00:00",
+  "archivedAt": "2026-11-01T14:23:43.655Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e85debec54be3cd9b49e?country=FR&locale=fr-FR"
+}

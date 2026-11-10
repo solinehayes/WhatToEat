@@ -1,0 +1,140 @@
+{
+  "id": "6a72e8e4e4ad299a8781e9e4",
+  "uuid": "6ea4e930-0fbf-4a6d-9046-301f16a6b9c8",
+  "uniqueRecipeCode": "QNL29804547-61",
+  "name": "Penne, cheddar & bœuf haché à la mexicaine",
+  "headline": "avec des tomates séchées au soleil",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/penne-cheddar-and-boeuf-hache-a-la-mexicaine-6a72e8e4e4ad299a8781e9e4",
+  "slug": "penne-cheddar-and-boeuf-hache-a-la-mexicaine",
+  "imagePath": "/image/HF_Y23_R205_W45_FR_QNL29804547-4_edit_Main_high-3c297c33.jpg",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "spicy",
+    "worldwide"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition pour les pâtes.\nFaites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif. Faites-y dorer le bœuf haché et ⅓ sachet d'épices mexicaines par personne 4-5 min (ça pique ! Dosez-les selon votre goût).\nPendant ce temps, ciselez l’oignon et l'ail. Coupez les tomates séchées en petits dés.\nRéservez la viande hors de la sauteuse, mais conservez les sucs de cuisson dans celle-ci."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les penne 10-12 min dans la casserole d'eau bouillante. Égouttez-les et réservez-les.\nRemettez la sauteuse de l'étape précédente à feu moyen-vif et faites-y revenir les tomates séchées, l’ail et l’oignon 1-2 min.\nAjoutez la chair de tomates, couvrez et faites cuire le tout 6-8 min.\n\nL'ASTUCE DU CHEF : Si vous le souhaitez, vous pouvez ajouter 1 cc de sucre par personne à la préparation pour équilibrer l'acidité de la tomate."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les pâtes, la viande et la moitié du cheddar râpé à la sauteuse.\nMélangez bien, puis salez et poivrez.\nFaites cuire 2-3 min de plus."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes dans les assiettes et disposez une cuillerée de crème par-dessus.\nSaupoudrez du reste de cheddar râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:21+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:44+00:00",
+  "archivedAt": "2026-11-09T07:53:21.922Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8e4e4ad299a8781e9e4?country=FR&locale=fr-FR"
+}

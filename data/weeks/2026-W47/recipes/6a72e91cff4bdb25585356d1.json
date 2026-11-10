@@ -1,0 +1,158 @@
+{
+  "id": "6a72e91cff4bdb25585356d1",
+  "uuid": "e5e04dfd-21f1-4cb3-a841-b71cc9bde960",
+  "uniqueRecipeCode": "RFR49710-14",
+  "name": "Saucisse grillée & couscous perlé aux lardons",
+  "headline": "avec du maïs façon Canjiquinha & du persil",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/saucisse-grillee-and-couscous-perle-aux-lardons-6a72e91cff4bdb25585356d1",
+  "slug": "saucisse-grillee-and-couscous-perle-aux-lardons",
+  "imagePath": "/image/HF_Y26_R225_W03_FR_RFR49710-2_edit_classic_Main_high-a26753f1.jpg",
+  "cuisines": [
+    "Brasiliansk"
+  ],
+  "tags": [
+    "worldwide",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Poêle",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6aa80c5987970cc2cf3bf526",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.67,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'ail et l'oignon. \nÉpluchez la carotte et coupez-la en petits dés de 1 cm.\n\n L'ASTUCE DU CHEF : Plus vos légumes seront coupés petits, plus ils cuiront vite."
+    },
+    {
+      "index": 2,
+      "text": "Faites revenir les lardons à sec dans une sauteuse, puis ajoutez l'oignon et faites revenir 3-5 min, ou jusqu'à ce que l'oignon soit translucide et les lardons dorés. Ajoutez le couscous perlé, l'ail et les carottes à la sauteuse et remuez 1 min.\nAjoutez le vinaigre balsamique blanc (ou du vin blanc si vous en avez) et, par personne : ½ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût), ¼ cube de bouillon, ⅓ sachet de concentré de tomates et 300 ml d'eau chaude."
+    },
+    {
+      "index": 3,
+      "text": "Portez à ébullition, puis couvrez, baissez le feu sur moyen-doux et laissez mijoter 17-25 min, ou jusqu’à absorption totale du bouillon. Remuez régulièrement. Le couscous perlé devrait être tout juste cuit.\nAjustez l'assaisonnement en sel et en poivre selon votre goût. Mélangez. \n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le couscous n'est pas cuit."
+    },
+    {
+      "index": 4,
+      "text": "Découpez les saucisses en rondelles de 3 cm d'épaisseur.\nFaites chauffer une poêle à sec et à feu moyen-vif. Faites-y revenir la saucisse 2-3 min à couvert en remuant régulièrement. La saucisse ne devrait pas encore être complètement cuite."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez le maïs, puis ajoutez-le dans la poêle avec la saucisse.\nFaites revenir les rondelles de saucisse et le maïs 3-4 min, ou jusqu'à ce que la saucisse soit cuite à cœur. \nEffeuillez et ciselez le persil, puis mélangez-en la moitié au couscous perlé."
+    },
+    {
+      "index": 6,
+      "text": "Servez le couscous perlé dans des assiettes creuses et disposez la saucisse et le maïs par-dessus.\nSaupoudrez du reste de persil haché.\n\nLE SAVIEZ-VOUS ? La « Canjiquinha » est un plat traditionnel brésilien, originaire de la région de Minas Gerais. Elle se prépare traditionnellement à base de gruau de maïs."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:17+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T10:51:24+00:00",
+  "archivedAt": "2026-11-09T07:53:32.908Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e91cff4bdb25585356d1?country=FR&locale=fr-FR"
+}

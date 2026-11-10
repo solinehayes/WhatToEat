@@ -1,0 +1,173 @@
+{
+  "id": "6a5de32d75e3b6f4db5c48d6",
+  "uuid": "da729732-57a5-47cd-bc1d-9aaad9929a10",
+  "uniqueRecipeCode": "RFR44330-6",
+  "name": "Tarte façon tatin au navet, thym & chèvre",
+  "headline": "avec des amandes grillées & une salade",
+  "description": "Chaque semaine, découvrez une nouvelle technique culinaire à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-facon-tatin-au-navet-thym-and-chevre-6a5de32d75e3b6f4db5c48d6",
+  "slug": "tarte-facon-tatin-au-navet-thym-and-chevre",
+  "imagePath": "/image/HF_Y25_R212_W50_FR_RFR44330-2_Main_high-9f294ca0.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-nuts",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Poêle",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nGardez la pâte à tarte au réfrigérateur jusqu’au dernier moment. Ainsi, elle sera plus facile à manipuler.\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez le navet en rondelles de 5 mm d'épaisseur. \nCoupez les oignons en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre le beurre dans une grande poêle à feu moyen. Ajoutez-y ½ cs de sucre par personne et remuez jusqu'à ce qu'il soit presque dissous.\nPlacez les rondelles de navet et faites-les colorer 2-3 min.\nAjoutez l'oignon, salez et poivrez. Faites-les revenir 12-14 min, ou jusqu'à ce qu'ils soient enrobés de beurre et légèrement fondants.\nIncorporez, par personne : ¼ de thym séché et ½ cs de vinaigre balsamique noir. \n\nL'ASTUCE DU CHEF : Si vous êtes plus de deux à table, utilisez plusieurs poêles pour la cuisson des légumes."
+    },
+    {
+      "index": 3,
+      "text": "Beurrez légèrement un plat à four rond et saupoudrez-le avec ½ cs de sucre par personne.\nRécupérez les légumes pour les placer au fond du plat. Veillez à ce qu'elles ne forment qu'une seule couche. Salez et poivrez.\nRecouvrez les légumes avec la pâte en repliant les bords sur les côtés du plat. Piquez-la sur toute sa surface avec une fourchette.\nEnfournez la tarte environ 15 min, ou jusqu'à ce que la pâte soit gonflée et dorée."
+    },
+    {
+      "index": 4,
+      "text": "Concassez les amandes.\nCoupez le concombre en demi-lunes. \nDans un saladier, faites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre de vin. Salez et poivrez.\nJuste avant de servir, ajoutez la salade au saladier, puis remuez."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque la tarte est cuite, laissez-la reposer 5 min.\nPassez un couteau le long du bord du plat pour en décoller la pâte. Placez une assiette de service par-dessus.\nAvec des gants de cuisine, saisissez fermement l'assiette et le plat à four en les retournant rapidement.\nSoulevez délicatement le plat à four et remettez en place les légumes qui ont pu se déplacer pendant la manipulation."
+    },
+    {
+      "index": 6,
+      "text": "Garnissez la tarte avec des petits tas de chèvre frais, puis coupez-la en parts. Garnissez d'amandes. \nServez-les dans les assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:23+00:00",
+  "hellofreshUpdatedAt": "2026-10-20T12:11:56+00:00",
+  "archivedAt": "2026-10-21T17:31:55.306Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de32d75e3b6f4db5c48d6?country=FR&locale=fr-FR"
+}

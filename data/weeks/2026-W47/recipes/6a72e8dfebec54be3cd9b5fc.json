@@ -1,0 +1,159 @@
+{
+  "id": "6a72e8dfebec54be3cd9b5fc",
+  "uuid": "4101dfbc-8d7a-40d6-96d5-1ca3ac474c12",
+  "uniqueRecipeCode": "QFR57952-4",
+  "name": "Poulet au curry madras & semoule aux raisins",
+  "headline": "avec des épinards & des noix de cajou",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-au-curry-madras-and-semoule-aux-raisins-6a72e8dfebec54be3cd9b5fc",
+  "slug": "poulet-au-curry-madras-and-semoule-aux-raisins",
+  "imagePath": "/image/HF_Y26_R222_W47_FR_QFR57952-4_main_high-c0a558ab.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "spicy",
+    "super-quick",
+    "easy-cleanup"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "celery",
+    "milk",
+    "cashew_nuts",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-sesame",
+    "traces-of-pecan_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-soya",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Saladier",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6ad88bd8b5fa4987304bd49a",
+      "name": "Raisins secs Sultanines",
+      "type": "sultana-raisins",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a044d0dbecd17e2458838d2",
+      "name": "Pâte de curry Madras",
+      "type": "madras-curry-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6ad78300b5fa4987304b97c3",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites bouillir 100 ml d'eau par personne dans une bouilloire.\nHâchez grossièrement les raisins secs. \nMettez la semoule dans un saladier avec du sel, les raisins secs et un filet d'huile d'olive. Versez l'eau bouillante par-dessus, couvrez et laissez-la reposer jusqu'à ce qu'elle ait absorbé toute l'eau. Égrainez-la avec une fourchette."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'oignon. \nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nRecoupez le poulet en plus petits dés, si nécessaire.\nFaites chauffer un filet d'huile d'olive à feu moyen-vif dans une poêle.\nAjoutez le poulet, l'oignon, l'ail, le gingembre et faites cuire 3-4 min ou jusqu'à ce que le poulet soit doré. Salez et poivrez. Le poulet ne doit pas être complètement cuit."
+    },
+    {
+      "index": 3,
+      "text": "Après avoir lavé les épinards, déchirez-les grossièrement.\nDéglacez le poulet avec un filet d'eau puis ajoutez la pâte de curry madras (ça pique ! Dosez-la selon votre goût), les épinards et la crème. \nContinuez la cuisson en remuant pendant 2-3 min, ou jusqu'à ce que la sauce ait épaissi et que le poulet soit cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Servez la semoule et le curry dans les assiettes.\nSaupoudrez de noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-31T15:00:55+00:00",
+  "hellofreshUpdatedAt": "2026-10-22T14:15:26+00:00",
+  "archivedAt": "2026-11-09T07:53:20.703Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8dfebec54be3cd9b5fc?country=FR&locale=fr-FR"
+}

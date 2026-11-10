@@ -1,0 +1,159 @@
+{
+  "id": "6a72e8d9ff4bdb2558535606",
+  "uuid": "599f428a-7e30-4630-8702-e1846af814a9",
+  "uniqueRecipeCode": "QFR59157-8",
+  "name": "Bowl de dinde laquée aigre-douce & edamame",
+  "headline": "garni de chou, cajous & vinaigrette mayo-soja",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-dinde-laquee-aigre-douce-and-edamame-6a72e8d9ff4bdb2558535606",
+  "slug": "bowl-de-dinde-laquee-aigre-douce-and-edamame",
+  "imagePath": "/image/HF_Y26_R219_W39_FR_QFR59157-6main_high-e776a851.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "super-quick",
+    "worldwide",
+    "spicy",
+    "healthy",
+    "high-protein",
+    "calorie-smart"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "nuts",
+    "cashew_nuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405c008b0da19477798647b",
+      "name": "Sauce au chili sucrée et épicée",
+      "type": "sweet-and-spicy-chili-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69c17d13814691069108b584",
+      "name": "Chou rouge",
+      "type": "red-cabbage",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69738789bcdfd65d69c2bfb7",
+      "name": "Edamame",
+      "type": "frozen-edamame-beans",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6ad782dafc06c83c7334ccc3",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer un filet d'huile de tournesol dans une poêle à feu moyen-vif.\nFaites-y dorer la dinde 4-5 min de chaque côté, puis versez la sauce chili sucrée et épicée (ça pique ! Dosez-la selon votre goût).\nProlongez la cuisson de 1-2 min, ou jusqu'à ce que la dinde soit bien enrobée et cuite à cœur."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez la salade et la quantité indiquée de chou rouge en fines lanières.\nCoupez le citron en quartiers. \nDans un saladier, mélangez la sauce soja, la mayonnaise, le vinaigre balsamique blanc (ou de riz) et le jus de ¼ citron par personne. \nSalez et poivrez. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le chou rouge au saladier et massez-le avec la vinaigrette pendant quelques instants. \nIncorporez la salade et les edamames. \nMélangez bien le tout."
+    },
+    {
+      "index": 4,
+      "text": "Coupez la dinde en tranches. \nServez la salade dans les assiettes. Présentez la dinde par-dessus.\nSaupoudrez de noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T09:08:40+00:00",
+  "hellofreshUpdatedAt": "2026-11-03T17:43:22+00:00",
+  "archivedAt": "2026-11-09T07:53:19.209Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8d9ff4bdb2558535606?country=FR&locale=fr-FR"
+}

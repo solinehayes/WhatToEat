@@ -1,0 +1,163 @@
+{
+  "id": "6a72e8a0ff4bdb2558535567",
+  "uuid": "d6e5fdd8-33b0-4096-9594-b44552e6326e",
+  "uniqueRecipeCode": "RFR20161986-63",
+  "name": "La Lyonnaise : lard, persil & croûtons",
+  "headline": "avec du cantal AOP, du radis & un œuf",
+  "description": "Le Cantal AOP, fromage d'origine française, possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Ses saveurs vous transporteront directement en Auvergne !",
+  "url": "https://www.hellofresh.fr/recipes/la-lyonnaise-lard-persil-and-croutons-6a72e8a0ff4bdb2558535567",
+  "slug": "la-lyonnaise-lard-persil-and-croutons",
+  "imagePath": "/image/HF_Y25_R205_W36_FR_RFR20161986-53_Main_5_high-c7d74fad.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 0.66,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement le persil et, par personne : ¼ d’échalote et ¼ de gousse d'ail. \nLavez ⅓ botte de radis par personne et équeutez-les, puis coupez-les en fines rondelles (ou en 4 si vous êtes nombreux).\nCoupez le cantal et les petits pains en dés de 1 cm. Coupez la poitrine fumée en dés (comme des lardons).\nPortez une casserole d’eau à ébullition pour les œufs."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une grande sauteuse ou poêle à sec et à feu vif.\nFaites-y revenir la poitrine fumée 4-7 min, ou jusqu’à ce qu’elle soit bien grillée.\nRéservez-la hors de la sauteuse, mais conservez les sucs de cuisson dans celle-ci."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la sauteuse à feu moyen-vif.\nFaites-y revenir les croûtons de pain et l'ail dans les sucs de poitrine fumée 5-7 min, ou jusqu’à ce qu’ils dorent. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Si vous voulez gagner du temps, vous pouvez également toaster le pain avec un grille-pain et le couper en petits dés par la suite."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites cuire les œufs 6 min dans la casserole d’eau bouillante (disposez-les délicatement). Remplissez un bol d’eau froide pour y plonger les œufs après cuisson.\nUne fois refroidis, écalez-les délicatement.\n\nL'ASTUCE DU CHEF : Il est plus facile d'écaler les œufs dans l'eau. Cela permet de mieux décoller la coquille."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant la moutarde, le vinaigre de vin et l’huile d’olive dans un saladier.\nAjoutez l’échalote (selon votre goût), salez, poivrez et mélangez. Réservez et remuez de temps à autre jusqu’au service.\nJuste avant de servir, ajoutez la salade, les radis ainsi que la moitié du persil, des croûtons et du cantal au saladier. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade dans les assiettes. Parsemez avec le reste de croûtons de pain et de cantal, puis disposez les dés de poitrine fumée par-dessus.\nCoupez les œufs mollets en deux et placez-les sur la salade. Poivrez.\nSaupoudrez le tout du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:14+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:25+00:00",
+  "archivedAt": "2026-11-01T14:23:55.622Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8a0ff4bdb2558535567?country=FR&locale=fr-FR"
+}

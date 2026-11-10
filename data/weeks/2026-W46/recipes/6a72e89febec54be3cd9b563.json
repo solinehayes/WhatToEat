@@ -1,0 +1,157 @@
+{
+  "id": "6a72e89febec54be3cd9b563",
+  "uuid": "f85e6abb-e84b-4791-b5ea-0572da55f06a",
+  "uniqueRecipeCode": "RFR29804422-71",
+  "name": "Mjadra libanaise : lentilles & oignons confits",
+  "headline": "garnie de feta AOP, menthe & grenade",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/mjadra-libanaise-lentilles-and-oignons-confits-6a72e89febec54be3cd9b563",
+  "slug": "mjadra-libanaise-lentilles-and-oignons-confits",
+  "imagePath": "/image/HF_Y25_R214_W20_FR_RFR29804422-50_MAIN_13_high-d3ff58bb.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "calorie-smart",
+    "healthy",
+    "spicy",
+    "veggie",
+    "worldwide"
+  ],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba79c6d10cd16eab61a",
+      "name": "Feta AOP",
+      "type": "feta-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez les oignons en demi-lunes et ciselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Versez les lentilles dans une grande casserole d'eau froide à feu moyen. Faites-les cuire 20-22 min.\nÉmiettez ¼ cube de bouillon par personne par-dessus, ajoutez l'ail et le riz (voir L'ASTUCE) et prolongez la cuisson de 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-les et réservez-les à couvert si besoin.\n\nL'ASTUCE DU CHEF : Si vous êtes 3 ou moins à table, vous n’utiliserez pas tout le riz. Conservez le reste pour accompagner un autre repas ou pour faire une salade."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer une poêle à feu moyen-vif.\nAjoutez-y un généreux filet d'huile d'olive, les oignons et 1 cc d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût), puis faites-les dorer 5-8 min.\nBaissez le feu à moyen et faites-les cuire 3-4 min de plus, ou jusqu'à ce qu'ils soient bien caramélisés. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, coupez le citron en quartiers.\nCoupez la grenade en 2, puis en 4 et retirez-en les graines (faites-le au-dessus de l'évier pour ne pas vous tacher). Prélevez une vingtaine de graines par personne (vous pourrez en rajouter par la suite).\nEffeuillez et ciselez les herbes.\nÉmiettez la feta."
+    },
+    {
+      "index": 5,
+      "text": "Dans la casserole du riz et des lentilles, ajoutez 1 cc d'épices du Moyen-Orient par personne, un petit filet d'huile et quelques gouttes de jus de citron (selon votre goût).\nRectifiez l'assaisonnement en sel et en poivre si besoin."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz et les lentilles dans des assiettes creuses.\nAjoutez les oignons grillés par-dessus, le labneh, la feta, la grenade et les herbes.\nServez avec les quartiers de citron restants."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:12+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:24+00:00",
+  "archivedAt": "2026-11-01T14:23:54.865Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e89febec54be3cd9b563?country=FR&locale=fr-FR"
+}

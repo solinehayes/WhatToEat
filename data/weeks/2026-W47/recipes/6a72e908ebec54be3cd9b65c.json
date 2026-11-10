@@ -1,0 +1,164 @@
+{
+  "id": "6a72e908ebec54be3cd9b65c",
+  "uuid": "9c951fd6-1e96-462d-aad9-0bb503484a04",
+  "uniqueRecipeCode": "RFR58725-3",
+  "name": "Tarte aux oignons confits de A à Z",
+  "headline": "avec une pâte brisée maison & du chèvre",
+  "description": "Chaque semaine, découvrez une nouvelle technique de chef à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-aux-oignons-confits-de-a-a-z-6a72e908ebec54be3cd9b65c",
+  "slug": "tarte-aux-oignons-confits-de-a-a-z",
+  "imagePath": "/image/HF_Y26_R247_W47_FR_RFR58725-3_main_high-d6e7a8b4.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "season-autumn",
+    "season-summer",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Saladier",
+    "Papier sulfurisé",
+    "Poêle avec couvercle",
+    "Plaque de cuisson",
+    "Rouleau à pâtisserie"
+  ],
+  "prepTimeMin": 70,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "68484180b9b1c59f93d85c1b",
+      "name": "Farine de blé",
+      "type": "plain-flour",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "64073bd3df6297bb5beef13d",
+      "name": "Beurre doux",
+      "type": "butter",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 210°C (190°C en chaleur tournante).\nDans un saladier, ajoutez, par personne : 100 g de farine et 50 g de beurre froid en dés avec une pincée de sel. Travaillez du bout des doigts jusqu’à obtenir une texture sableuse.\nVersez 30 ml d’eau froide par personne. Mélangez jusqu’à obtenir une pâte homogène (pas besoin de trop la travailler, il suffit que les dés de beurre et l’eau soient incorporés)."
+    },
+    {
+      "index": 2,
+      "text": "Placez la pâte sur votre plan de travail. Avec la paume de la main, écrasez la pâte en la poussant devant vous pour bien l’amalgamer (le terme technique est « fraiser » la pâte).\nFormez une boule et placez-la entre deux feuilles de papier cuisson. Aplatissez légèrement. \nLaissez reposer la pâte au réfrigérateur (ou au congélateur, si vous en avez un) le temps de démarrer l'étape 2."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les oignons en fines demi-lunes. \nFaites fondre une noix de beurre dans une grande poêle à feu moyen-vif. Ajoutez les oignons.\nVersez-y un filet d’eau et, par personne : ½ cs de sucre, 1 cs de vinaigre balsamique noir et ¼ sachet de thym séché. Remuez.\nFaites revenir 15-20 min à couvert en remuant régulièrement, ou jusqu’à ce qu’ils soient caramélisés et fondants. Salez et poivrez.\nSaupoudrez la moitié du fromage et mélangez jusqu’à incorporation."
+    },
+    {
+      "index": 4,
+      "text": "Pendant que les oignons cuisent, sortez la pâte du réfrigérateur ou du congélateur. \nAvec un rouleau à pâtisserie, étaler la pâte entre les deux feuilles de papier cuisson jusqu’à obtenir une épaisseur d’environ 2 mm. \nRetirez la feuille du dessus et placez la pâte, avec la feuille du dessous, sur une plaque de cuisson. Pour avoir des bords réguliers, placez une assiette à l’envers sur la pâte et coupez l’excédent avec un couteau."
+    },
+    {
+      "index": 5,
+      "text": "Piquez-la avec une fourchette pour éviter qu’elle ne gonfle.\nEnfournez la pâte 15-20 min, ou jusqu’à ce qu’elle soit légèrement dorée. \nÉpluchez et râpez la carotte avec une râpe à gros grains. Faites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nAu bout de 15-20 min, sortez la pâte du four. Étalez par-dessus 1 cc de moutarde par personne, puis les oignons confits. Enfournez-la 5 min de plus."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez la salade et la carotte râpée dans le saladier avec la vinaigrette et mélangez. \nRépartissez les pignons de pin et le reste de fromage de chèvre frais sur la tarte. \nCoupez des parts de tarte et servez-les dans les assiettes. Servez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:57+00:00",
+  "hellofreshUpdatedAt": "2026-11-05T09:07:25+00:00",
+  "archivedAt": "2026-11-09T07:53:29.801Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e908ebec54be3cd9b65c?country=FR&locale=fr-FR"
+}

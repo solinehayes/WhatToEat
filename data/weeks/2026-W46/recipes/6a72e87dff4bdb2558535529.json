@@ -1,0 +1,174 @@
+{
+  "id": "6a72e87dff4bdb2558535529",
+  "uuid": "e1a0701e-1856-4f6b-9528-b16c68795333",
+  "uniqueRecipeCode": "RFR59415-3",
+  "name": "La Rubis : betterave rôtie, semoule & chèvre",
+  "headline": "garnie de sauce yaourt au zhoug pimenté",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/la-rubis-betterave-rotie-semoule-and-chevre-6a72e87dff4bdb2558535529",
+  "slug": "la-rubis-betterave-rotie-semoule-and-chevre",
+  "imagePath": "/image/HF_Y26_R228_W46_FR_RFR59415-3_main_high-de584bca.jpg",
+  "cuisines": [
+    "Yemeni"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "worldwide"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "almonds",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Bol",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "66b104086e2625457a71bf5b",
+      "name": "Sauce zhoug piment-coriandre",
+      "type": "zhoug-style-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCoupez les betteraves en 4-6 quartiers, puis distribuez-les sur une plaque recouverte de papier sulfurisé.\nMélangez la betterave avec un filet d'huile d'olive, du sel et du poivre, ajoutez la moitié des gousses d'ail non pelées et enfournez le tout 20-25 min, ou jusqu'à ce que les légumes soient dorés."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et râpez la carotte avec une râpe à gros grains.\nCoupez le citron en quartiers.\nCiselez l'ail restant."
+    },
+    {
+      "index": 3,
+      "text": "Préparez le bouillon avec de l'eau chaude.\nFaites chauffer un filet d'huile d'olive dans une casserole à feu moyen et faites-y revenir la carotte 2-3 min, jusqu'à ce qu'elle soit tendre.\nAjoutez-y l'ail et les épices du Moyen-Orient (ça pique ! Dosez selon votre goût) et faites chauffer 1 min, en remuant, ou jusqu'à ce qu'elles commencent à dégager leur arôme.\nCoupez le feu, puis ajoutez la semoule et le bouillon. Mélangez bien, puis couvrez et laissez reposer un peu jusqu'à ce qu'elle gonfle et que toute l'eau ait été absorbée."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le yaourt avec la sauce zhoug (ça pique ! Dosez-la selon votre goût) et un filet d'huile d'olive. \nSalez et poivrez au goût.\nÉmiettez le chèvre frais.\nFaites chauffer une petite poêle à feu vif et faites-y dorer les amandes à sec. Réservez-les hors de la poêle."
+    },
+    {
+      "index": 5,
+      "text": "Égrenez la semoule avec une fourchette, puis versez-la dans un saladier.\nLaissez-la refroidir un peu, puis ajoutez-y la salade et, par personne : 1 cs de la sauce yaourt au zhoug et le jus de ¼ citron. Mélangez.\nUne fois la betterave cuite, écrasez la gousse d'ail afin d'en faire sortir la pulpe, puis enlevez sa peau. Écrasez-la avec une fourchette et mélangez la pulpe à la betterave."
+    },
+    {
+      "index": 6,
+      "text": "Versez la salade de semoule dans des bols ou des assiettes creuses. \nDéposez par-dessus la betterave rôtie et les morceaux de chèvre frais. \nArrosez du reste de sauce yaourt au zhoug et parsemez d'amandes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-24T13:32:41+00:00",
+  "hellofreshUpdatedAt": "2026-10-29T09:37:30+00:00",
+  "archivedAt": "2026-11-01T14:23:48.537Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e87dff4bdb2558535529?country=FR&locale=fr-FR"
+}

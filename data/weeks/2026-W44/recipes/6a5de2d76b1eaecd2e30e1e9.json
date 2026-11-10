@@ -1,0 +1,158 @@
+{
+  "id": "6a5de2d76b1eaecd2e30e1e9",
+  "uuid": "637c0396-97be-467e-a1b8-5128f23016d6",
+  "uniqueRecipeCode": "QFR20161891-59",
+  "name": "Croque rustique jambon & crème de gouda",
+  "headline": "avec de la muscade & une salade à la pomme",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d'origine France.*\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/croque-rustique-jambon-and-creme-de-gouda-6a5de2d76b1eaecd2e30e1e9",
+  "slug": "croque-rustique-jambon-and-creme-de-gouda",
+  "imagePath": "/image/HF_Y26_R239_W05_FR_QFR20161891-47_Main_1_high-fa38b969.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "family-friendly",
+    "kids-kitchen",
+    "handhelds",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "6ad1ee2977fe6809080e3683",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nCoupez les tranches de jambon en 2. Beurrez 1 tranche de pain par personne et posez une tranche de jambon par-dessus. \nDans un bol, mélangez la crème, 1 cc de moutarde par personne et le gouda. Râpez un peu de muscade par-dessus (selon votre goût) et poivrez.\nÉtalez une partie de la crème de gouda sur les autres tranches de pain (gardez un peu de crème pour l'étape suivante)."
+    },
+    {
+      "index": 2,
+      "text": "Assemblez les tranches au jambon et celles à la crème de gouda.\nPlacez-les sur une plaque recouverte de papier sulfurisé. Étalez le reste de crème de gouda par-dessus.\nEnfournez-les 6-8 min dans la partie haute du four (sans attendre qu'il soit totalement chaud), ou jusqu’à ce que le fromage soit fondu.\n\nL'ASTUCE DU CHEF : Prolongez un peu la cuisson si vous aimez les croques bien gratinés, en surveillant pour éviter qu’ils ne brûlent."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, mélangez un peu de vinaigre balsamique avec un filet d’huile d'olive dans un saladier. Salez et poivrez.\nCoupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en fines tranches.\nTaillez la carotte en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux. \nJuste avant de servir, ajoutez la salade, la carotte et la pomme dans le saladier. Mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les croques en 2 dans la diagonale.\nServez les 2 moitiés par personne avec la salade dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:55+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T08:22:52+00:00",
+  "archivedAt": "2026-10-21T17:31:43.382Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2d76b1eaecd2e30e1e9?country=FR&locale=fr-FR"
+}

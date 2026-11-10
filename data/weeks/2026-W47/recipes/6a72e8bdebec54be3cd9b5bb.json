@@ -1,0 +1,165 @@
+{
+  "id": "6a72e8bdebec54be3cd9b5bb",
+  "uuid": "a25d9537-9939-4f88-8efe-08aa69e7b235",
+  "uniqueRecipeCode": "QFR60072-3",
+  "name": "Bowl marocain au poulet & couscous perlé",
+  "headline": "avec des carottes violettes au cumin",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-marocain-au-poulet-and-couscous-perle-6a72e8bdebec54be3cd9b5bb",
+  "slug": "bowl-marocain-au-poulet-and-couscous-perle",
+  "imagePath": "/image/HF_Y26_R203_W47_FR_QFR60072-3_main_edit_swap_purple_carrots_edit_high-654e2e22.jpg",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "quick",
+    "high-protein",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Éplucheur",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa80c3e24258ceb6cef1588",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff4b9d07cd5d38d7c6c",
+      "name": "Carotte violette",
+      "type": "carrot-purple",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa0f2f9548a82de3e1b0529",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. \nFaites cuire le couscous perlé 14-16 min ou jusqu’à ce qu’il soit fondant.\nÉgouttez-le, remettez-le dans la casserole, puis mélangez-le avec, par personne : 1 cc de beurre et ½ cc de cumin. Salez, poivrez et réservez à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez les carottes violettes et coupez-les en demi-lunes de 5 mm. Ciselez l’ail.\nFaites chauffer une poêle à feu moyen avec un filet d’huile d’olive.\nFaites revenir les carottes 4-5 min, ou jusqu’à ce qu’elles soient dorées.\nAjoutez l’ail et 1 cc de cumin par personne et prolongez la cuisson de 4-5 min, ou jusqu’à ce qu’elles soient fondantes. Salez et poivrez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en dés de 1 cm.\nEffeuillez la menthe et hachez-la finement.\nUne fois les carottes cuites, réservez-les hors de la poêle.\nRemettez la poêle à feu moyen-vif avec un filet d’huile d’olive.\nAjoutez-y le poulet ainsi que ¼ sachet d’épices africaines par personne. Salez et poivrez.\nFaites-le cuire 8-10 min, ou jusqu’à ce qu’il soit doré à l’extérieur et cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Pressez le jus de ¼ citron par personne.\nDans un petit bol, mélangez le yaourt à la grecque avec la menthe ciselée, le jus de citron, ½ cc de miel par personne, du sel et du poivre. \nDans une assiette creuse ou un bol, servez le couscous perlé. Mettez par-dessus en cercle le poulet, les carottes au cumin et le concombre. \nArrosez le plat de la sauce yaourt selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-31T14:13:17+00:00",
+  "hellofreshUpdatedAt": "2026-11-04T15:43:47+00:00",
+  "archivedAt": "2026-11-09T07:53:13.748Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8bdebec54be3cd9b5bb?country=FR&locale=fr-FR"
+}

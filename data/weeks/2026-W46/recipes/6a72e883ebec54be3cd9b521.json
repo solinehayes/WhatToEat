@@ -1,0 +1,175 @@
+{
+  "id": "6a72e883ebec54be3cd9b521",
+  "uuid": "7051fddb-2eba-4816-99e6-e78042bb75a3",
+  "uniqueRecipeCode": "RFR56527-3",
+  "name": "Linguine aux crevettes, pistaches & pangrattato",
+  "headline": "avec une sauce crémeuse citronnée au poireau",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-aux-crevettes-pistaches-and-pangrattato-6a72e883ebec54be3cd9b521",
+  "slug": "linguine-aux-crevettes-pistaches-and-pangrattato",
+  "imagePath": "/image/HF_Y26_R231_W46_FR_RFR56527-3_main_high-503ad337.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "pescatarian"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "crustaceans",
+    "milk",
+    "sulphites",
+    "pistachio",
+    "nuts",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Râpe",
+    "Bol",
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6462c7f58c393b044d7447c9",
+      "name": "Paprika en poudre",
+      "type": "mild-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nEffeuillez le persil et ciselez-le ainsi que l’ail.\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nLavez le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un trait d’huile d’olive dans une sauteuse à feu moyen-vif. Faites-y dorer la chapelure 2-5 min.\nRéservez-la dans un bol, puis ajoutez-y, par personne : 1-2 pincées de persil ciselé, 1 grosse pincée de zestes de citron et la moitié de l'ail. Salez et poivrez.\nPortez une grande casserole d’eau salée à ébullition pour les pâtes."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole. Réservez ¼ louche d'eau de cuisson par personne, puis égouttez-les et réservez-les.\nAjoutez un trait d’huile d’olive pour qu’elles ne collent pas entre elles et réservez-les à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, remettez la sauteuse à feu moyen-vif avec un filet d'huile d'olive. Faites-y revenir le poireau et le reste de l'ail 3-4 min.\nAjoutez 2 cs d'eau par personne, couvrez et laissez mijoter 2-3 min. Remuez.\nAjoutez les crevettes et faites revenir 3-5 min de plus, ou jusqu'à ce que les crevettes soient cuites au cœur. Salez et poivrez. \nDéglacez avec 1 cc de vinaigre balsamique blanc (ou de riz) par personne."
+    },
+    {
+      "index": 5,
+      "text": "Versez la crème, l'eau de cuisson des pâtes réservée et, par personne : ½ sachet de paprika, 1 pincée de zestes de citron et quelques gouttes de jus de citron.\nÀ feu moyen-vif, faites réduire la sauce d’environ ⅓, soit 1-2 min.\nIncorporez les pâtes et le persil restant dans la poêle. \nCoupez le feu et remuez sans arrêt une trentaine de secondes. Poivrez généreusement."
+    },
+    {
+      "index": 6,
+      "text": "Concassez les pistaches.\nDans chaque assiette, préparez un nid de salade, assaisonné d'un petit filet d'huile d'olive au goût. Servez les pâtes par-dessus.\nSaupoudrez de pangrattato et de pistaches. \nPressez le jus de ¼ citron sur l’ensemble ou saupoudrez avec les zestes restants si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:44+00:00",
+  "hellofreshUpdatedAt": "2026-10-29T09:47:30+00:00",
+  "archivedAt": "2026-11-01T14:23:50.033Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e883ebec54be3cd9b521?country=FR&locale=fr-FR"
+}

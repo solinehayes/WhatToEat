@@ -1,0 +1,157 @@
+{
+  "id": "6a5de2fc75e3b6f4db5c484f",
+  "uuid": "e0b60152-c56b-4073-b5a5-b1e0622def8a",
+  "uniqueRecipeCode": "RFR24419-11",
+  "name": "Jacket potato au pulled pork BBQ-moutarde",
+  "headline": "avec du coleslaw & du cheddar fondu",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/jacket-potato-au-pulled-pork-bbq-moutarde-6a5de2fc75e3b6f4db5c484f",
+  "slug": "jacket-potato-au-pulled-pork-bbq-moutarde",
+  "imagePath": "/image/HF_Y26_R226_W44_FR_RFR24419-11_main_remove_potato_swap_sauce_edit_high-6fd23f8f.jpg",
+  "cuisines": [
+    "British"
+  ],
+  "tags": [
+    "family-friendly",
+    "worldwide",
+    "quick-prep",
+    "classic-plates",
+    "classic-euro-dishes",
+    "world-flavors"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-milk",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Casserole",
+    "Saladier",
+    "Petit bol",
+    "Plat à four"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5de2fc75e3b6f4db5c484e",
+      "name": "Effiloché de porc",
+      "type": "shredded-pulled-pork",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6993594728cd689c41ea96da",
+      "name": "Sauce BBQ façon Carolina Gold",
+      "type": "south-carolina-style-bbq-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez soigneusement les pommes de terre. \nMettez-les dans une casserole et portez l'eau à ébullition.\nFaites-les cuire avec leur peau 32-38 min, ou jusqu'à ce qu'elles soient tendres à cœur et que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 2,
+      "text": "Dans un saladier, ajoutez le mélange chou et carotte, un filet d'huile, la mayonnaise, la moutarde et ½ cs de vinaigre balsamique blanc (ou de riz) par personne.\nSalez, poivrez et mélangez. Réservez au frais jusqu’au service.\nCiselez l'ail et la ciboulette.\n10 min avant la fin de cuisson des pommes de terre, préchauffez le four sur le mode grill à 210 °C."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un petit filet d'huile dans une petite casserole à feu moyen. Ajoutez-y l'ail et ½ sachet d'épices BBQ par personne.\nRemuez 1 petite min, puis ajoutez le sauce BBQ Carolina Gold et 1-2 cs d'eau par personne. Mélangez 2-3 min. Salez et poivrez.\nVersez la moitié de la sauce dans un petit bol, puis ajoutez le porc effiloché dans la casserole et mélangez-le avec la sauce restante."
+    },
+    {
+      "index": 4,
+      "text": "Lorsque les pommes de terres sont cuites, coupez-les en deux dans l’épaisseur (comptez-en 1½ par personne) et placez-les dans un plat à four.\nParsemez avec le cheddar et enfournez-les 5-8 min dans la partie haute du four, ou jusqu'à ce que le tout soit gratiné.\nServez le coleslaw dans les assiettes avec les jacket potatoes. Répartissez le porc effiloché par-dessus les pommes de terre.\nVersez le reste de sauce (dans le petit bol) sur les pommes de terre.\nParsemez de ciboulette. \n\nL'ASTUCE DU CHEF : Il vous reste de la pomme de terre ? Utilisez-la dans une salade ou pour épaissir une soupe."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:34+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:30+00:00",
+  "archivedAt": "2026-10-21T17:31:49.232Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2fc75e3b6f4db5c484f?country=FR&locale=fr-FR"
+}

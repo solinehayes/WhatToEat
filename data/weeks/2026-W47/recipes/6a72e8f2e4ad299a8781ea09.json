@@ -1,0 +1,160 @@
+{
+  "id": "6a72e8f2e4ad299a8781ea09",
+  "uuid": "1c888dc3-2df7-4e63-9371-87bb02413a46",
+  "uniqueRecipeCode": "RFR29804420-17",
+  "name": "Bavette grillée & sauce chimichurri",
+  "headline": "avec une purée de patate douce",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bavette-grillee-and-sauce-chimichurri-6a72e8f2e4ad299a8781ea09",
+  "slug": "bavette-grillee-and-sauce-chimichurri",
+  "imagePath": "/image/HF_Y24_R225_W45_FR_RFR29804420-5_Main_high-8a9ea635.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Poêle",
+    "Papier aluminium",
+    "Saladier",
+    "Passoire",
+    "Bol",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "644c60f3e915ac78ee7c6776",
+      "name": "Bavette de bœuf",
+      "type": "flank-steak",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 6,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez la viande du réfrigérateur.\nPortez une casserole d’eau salée à ébullition.\nÉpluchez et coupez la patate douce en petits dés de 1 cm.\nFaites cuire la patate douce 10-15 min dans l’eau bouillante. Contrôlez sa cuisson avec la pointe d’un couteau.\nPendant ce temps, coupez l’ail en tranches. Ciselez grossièrement la moitié de l’échalote et le reste très finement."
+    },
+    {
+      "index": 2,
+      "text": "Épépinez le piment (ça pique ! Dosez-le selon votre goût). Ciselez-le très finement ainsi que le persil.\nDans une petite casserole, faites chauffer 1,5-2 cs d’huile d’olive par personne avec l’ail à feu moyen-vif. Faites-le revenir 3-5 min, ou jusqu’à ce que l’huile fasse des bulles sur les bords et que l’ail soit coloré. Retirez l’ail de la casserole avec une cuillère (vous n’en aurez plus besoin) et réservez l’huile.\n\nL’ASTUCE DU CHEF : Si vous aimez l’ail, ajoutez-le en fin de cuisson du bœuf ou utilisez-le pour une autre recette."
+    },
+    {
+      "index": 3,
+      "text": "Tamponnez la bavette avec de l’essuie-tout.\nFaites chauffer une noix de beurre dans une poêle à feu moyen-vif et faites rissoler ½ sachet de paprika fumé par personne 1 min. \nAjoutez-y la viande et faites cuire 2-4 min de chaque côté (voir L’ASTUCE). Salez et poivrez. Réservez hors de la poêle dans une assiette recouverte d’aluminium.\n\nL’ASTUCE DU CHEF : Adaptez la cuisson de la viande selon votre goût."
+    },
+    {
+      "index": 4,
+      "text": "Coupez la salade en lanières.\nRéalisez une vinaigrette dans un saladier en mélangeant un petit filet d’huile d’olive et de vinaigre balsamique noir. Salez et poivrez. Ajoutez la salade au moment de servir et mélangez.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 5,
+      "text": "Une fois la patate douce cuite, égouttez-la. Ajoutez une noix de beurre par personne, salez, poivrez, puis écrasez-la avec un presse-purée.\nDans un bol, mélangez l’échalote finement ciselée, le persil et le piment. Versez l’huile parfumée à l’ail et ½ cs de vinaigre balsamique noir par personne. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la viande en tranches dans le sens inverse des fibres afin de conserver sa tendreté et servez-la dans les assiettes avec la purée de patate douce et la salade à côté.\nVersez la sauce chimichurri par-dessus ou servez-la dans un bol à côté. Dégustez ce plat en trempant la viande dans la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:35+00:00",
+  "hellofreshUpdatedAt": "2026-11-05T08:48:49+00:00",
+  "archivedAt": "2026-11-09T07:53:25.326Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8f2e4ad299a8781ea09?country=FR&locale=fr-FR"
+}

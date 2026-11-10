@@ -1,0 +1,148 @@
+{
+  "id": "6a72e87ce4ad299a8781e8ae",
+  "uuid": "bbf4f572-0415-46fd-9a4e-7b41c2db0116",
+  "uniqueRecipeCode": "QFR27165-7",
+  "name": "Udon minutes aux crevettes & champignons",
+  "headline": "garnies de pak choï, sauce sucrée & sésame",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/udon-minutes-aux-crevettes-and-champignons-6a72e87ce4ad299a8781e8ae",
+  "slug": "udon-minutes-aux-crevettes-and-champignons",
+  "imagePath": "/image/HF_Y25_R229_W44_FR_QFR27165-3_Main_high-6ba30770.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "spicy",
+    "super-quick",
+    "worldwide",
+    "pescatarian",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "crustaceans",
+    "gluten",
+    "wheat",
+    "soya",
+    "sesame"
+  ],
+  "utensils": [
+    "Wok ou sauteuse avec couvercle",
+    "Râpe",
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0c4da6bf941b1f30c0960",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 440,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nÔtez le pied dur du pak choï, puis coupez-le en fines lanières. \nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol à feu vif dans un grand wok ou une sauteuse. Faites-y revenir le blanc de l'oignon nouveau et le pak choï 1-2 min, ou jusqu'à ce qu'ils colorent un peu. \nAjoutez les champignons et les crevettes.\nFaites-les cuire 4-6 min en remuant régulièrement, ou jusqu'à ce que les légumes soient tendres, que l'eau des champignons se soit évaporée et que les crevettes soient cuites à cœur. Baissez le feu si les légumes commencent à brûler.\nPendant ce temps, ciselez l'ail (ou râpez-le)."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier d'eau chaude, ajoutez les nouilles udon et mélangez délicatement pour qu'elles se délient. Égouttez-les.\nCoupez le feu du wok ou de la sauteuse. Ajoutez-y l'ail, la quantité indiquée de sauce soja, de sauce asiatique sucrée, d’huile de sésame et de purée de gingembre (ça pique ! Dosez-la selon votre goût). Mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les nouilles au wok et remuez pour que la sauce imprègne tout le plat. \nServez immédiatement le tout dans des assiettes creuses. Parsemez du vert de l'oignon nouveau et dégustez sans tarder (car les nouilles absorbent une partie de la sauce)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:37+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:19:57+00:00",
+  "archivedAt": "2026-11-01T14:23:48.533Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e87ce4ad299a8781e8ae?country=FR&locale=fr-FR"
+}

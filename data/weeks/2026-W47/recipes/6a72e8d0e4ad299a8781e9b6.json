@@ -1,0 +1,172 @@
+{
+  "id": "6a72e8d0e4ad299a8781e9b6",
+  "uuid": "a405cda0-6984-418c-bff1-691d8a4c6b2f",
+  "uniqueRecipeCode": "RFR58957-3",
+  "name": "Légumes rôtis au miel-cumin & fouetté de chèvre",
+  "headline": "avec du pain pita au zaatar & de la grenade",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/legumes-rotis-au-miel-cumin-and-fouette-de-chevre-6a72e8d0e4ad299a8781e9b6",
+  "slug": "legumes-rotis-au-miel-cumin-and-fouette-de-chevre",
+  "imagePath": "/image/HF_Y26_R215_W47_FR_RFR58957-3_main_edit_high-c65166bb.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "veggie",
+    "easy-cleanup",
+    "season-autumn",
+    "season-winter",
+    "season-spring"
+  ],
+  "allergens": [
+    "milk",
+    "sesame",
+    "wheat",
+    "gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-gluten",
+    "traces-of-spelt",
+    "traces-of-wheat"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Fouet"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bf2683721c9a32b078e",
+      "name": "Zaatar",
+      "type": "zaatar",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69a55fe7b83c0c3e7ed4632c",
+      "name": "Pain pita",
+      "type": "pita-bread",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51222bc1d64f7b96e2706",
+      "name": "Lait",
+      "type": "lait-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nSortez le chèvre frais du réfrigérateur pour le rendre plus mou.\nÉpluchez les carottes, coupez-les en quatre dans le sens de la longueur, puis en deux pour obtenir des bâtonnets. Épluchez le panais et coupez-le en bâtonnets de même épaisseur (6-8 parts). Coupez les betteraves en 4-6 quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Distribuez les légumes sur une plaque recouverte de papier sulfurisé,  puis mélangez-les avec un filet d’huile d’olive, du sel et du poivre.\nAjoutez la gousse d’ail non pélée et enfournez le tout 20 min, ou jusqu’à ce que les légumes dorent légèrement. Les légumes ne seront pas encore complètement cuits ; vous allez terminer la cuisson plus tard."
+    },
+    {
+      "index": 3,
+      "text": "Coupez la grenade en 2 et retirez-en les graines (voir L’ASTUCE).\nDans un petit bol, mélangez le zaatar avec 1 cs d’huile d’olive par personne. Étalez ce mélange d’huile-zaatar sur une face des pitas. Coupez-les en 4 parts pour faire des chips de pita.\n\nL’ASTUCE DU CHEF : Réalisez cette étape au-dessus d’un grand bol pour ne pas vous tâcher et tapotez sur la grenade pour faire tomber plus facilement les graines !"
+    },
+    {
+      "index": 4,
+      "text": "Lorsque les 20 min de cuisson des légumes sont passées, sortez la plaque du four.\nAjoutez aux légumes, par personne : 1 cc de miel et 1 cc de cumin. Mélangez pour couvrir les légumes sur toutes les surfaces.\nDéposer les quarts de pita sur la plaque (utilisez-en une deuxième si vous êtes nombreux).\nRemettez le tout dans le four et faites cuire 5-10 min, ou jusqu’à ce que les légumes et les pitas soient dorés et cuits."
+    },
+    {
+      "index": 5,
+      "text": "Mettez le chèvre frais dans un bol avec un filet d’huile d’olive et 1 cs de lait par personne (utilisez de l’eau si vous n’avez pas de lait à la maison). \nBattez le fromage au fouet ou à la fourchette jusqu’à obtenir une masse homogène et aérée. Ajoutez plus de lait ou d’eau pour diluer si nécessaire.\nEffeuillez et ciselez les herbes."
+    },
+    {
+      "index": 6,
+      "text": "Une fois les légumes cuits, écrasez la gousse d’ail afin d’en faire sortir la pulpe, puis enlevez sa peau. Écrasez-le avec une fourchette et mélangez-le aux légumes.\nÉtalez la crème de chèvre dans des assiettes creuses. Déposez les légumes par-dessus. Garnissez de graines de grenade et d’herbes fraîches. Accompagnez de chips de pita au zaatar."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-31T13:58:42+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:53:14+00:00",
+  "archivedAt": "2026-11-09T07:53:17.517Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8d0e4ad299a8781e9b6?country=FR&locale=fr-FR"
+}

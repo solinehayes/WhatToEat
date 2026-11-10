@@ -1,0 +1,157 @@
+{
+  "id": "6a5de3096b1eaecd2e30e271",
+  "uuid": "afbf3ef8-9c36-41f6-afd9-163bf990e6e7",
+  "uniqueRecipeCode": "RFR50132-12",
+  "name": "Mijoté d'orzo, paupiette de veau & olives",
+  "headline": "avec du thym & de la sauce tomate",
+  "description": "Notre veau est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/mijote-dorzo-paupiette-de-veau-and-olives-6a5de3096b1eaecd2e30e271",
+  "slug": "mijote-dorzo-paupiette-de-veau-and-olives",
+  "imagePath": "/image/HF_Y26_R236_W37_FR_RFR50132-7main_high-0877abd2.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "regional-specialty",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Casserole"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073cb8683721c9a32b07fc",
+      "name": "Paupiette de veau",
+      "type": "veal-paupiette",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa79e3587970cc2cf3bcc86",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparer le bouillon avec de l'eau chaude. \nÉpluchez la carotte et coupez-la en dés de 5 mm (plus ils seront petits, plus ils cuiront vite). \nCiselez finement l'ail et l'oignon. Rincez les olives, puis coupez-les en deux."
+    },
+    {
+      "index": 2,
+      "text": "Dans une marmite, faites chauffer un filet d'huile d'olive à feu moyen-vif. Ajoutez les paupiettes, puis faites-les dorer 1 min sur toutes leurs faces (soit environ 6-7 min au total).\nBaisser le feu sur moyen-doux, incorporez les oignons, l'ail, la carotte et faites revenir 8-10 min de plus, ou jusqu'à ce que les légumes commencent à s'attendrir."
+    },
+    {
+      "index": 3,
+      "text": "À feu moyen, ajoutez la chair de tomate, le bouillon, les olives et, par personne : ½ cc de sucre et ⅓ sachet de thym séché.\nLaissez mijoter 15 min de plus, ou jusqu'à ce que les carottes et les paupiettes soient cuites à cœur. Retournez les paupiettes à mi-cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, portez une grande casserole d'eau salée à ébullition. Ajoutez-y l'orzo et faites-le cuire 10-12 min, ou jusqu'à ce qu'il soit fondant.\nÉgouttez et réservez-le."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les paupiettes sont cuites, réservez-les hors de la marmite.\nAjoutez l'orzo à la sauce et mélangez bien.\nRectifier l'assaisonnement en sel et poivre si besoin."
+    },
+    {
+      "index": 6,
+      "text": "Servez l'orzo en sauce aux olives dans des assiettes creuses. \nPrésentez les paupiettes par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:46+00:00",
+  "hellofreshUpdatedAt": "2026-10-16T15:13:21+00:00",
+  "archivedAt": "2026-10-21T17:31:50.688Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de3096b1eaecd2e30e271?country=FR&locale=fr-FR"
+}

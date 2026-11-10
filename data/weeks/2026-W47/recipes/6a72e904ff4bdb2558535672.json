@@ -1,0 +1,192 @@
+{
+  "id": "6a72e904ff4bdb2558535672",
+  "uuid": "637263f1-8cce-4096-812a-2d8af6034efc",
+  "uniqueRecipeCode": "RFR51106-7",
+  "name": "Stir-fry pois mange-tout & portobello à l’asiatique",
+  "headline": "avec du riz au sésame & des noix de cajou",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/stir-fry-pois-mange-tout-and-portobello-a-lasiatique-6a72e904ff4bdb2558535672",
+  "slug": "stir-fry-pois-mange-tout-and-portobello-a-lasiatique",
+  "imagePath": "/image/HF_Y26_R245_W47_FR_RFR51106-7_main_high-7b29b0a9.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "veggie",
+    "worldwide",
+    "egg-free",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "season-winter",
+    "season-spring",
+    "season-autumn"
+  ],
+  "allergens": [
+    "soya",
+    "sesame",
+    "wheat",
+    "gluten",
+    "nuts",
+    "cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Sauteuse",
+    "Petit bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8bb0da1947779862d7",
+      "name": "Pois mange-tout",
+      "type": "mangetout",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "69fa1173cad850dbd5c505ae",
+      "name": "Sauce teriyaki",
+      "type": "teriyaki-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "6ad78441fc06c83c7334d02d",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDans une casserole, préparez le bouillon avec de l’eau chaude. \nNettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches.\nCiselez l'ail. Coupez l'oignon en fines demi-lunes. \nCiselez le blanc et le vert de l'oignon nouveau séparément."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez le riz au bouillon, puis portez à ébullition.\nBaissez le feu sur moyen et faites cuire 10 min à couvert, ou jusqu'à ce que le bouillon soit complètement absorbé et que le riz soit tendre (voir L'ASTUCE).\nRetirez la casserole du feu, ajoutez ½ cs de vinaigre balsamique blanc (ou de riz) et laissez reposer 10 min, à couvert.\n\nL'ASTUCE DU CHEF : Ajoutez un peu plus d'eau chaude et poursuivez la cuisson s'il n'est pas encore tout à fait cuit."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif. \nFaites-y revenir les portobellos, les pois mange-tout, l'oignon et le blanc de l'oignon nouveau 6-8 min. Remuez régulièrement."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez l'ail à la sauteuse et faites sauter 1-2 min de plus. \nDans un petit bol, mélangez la sauce teriyaki, la sauce soja et l'huile de sésame. \nVersez 2 cs d'eau par personne et mélangez bien."
+    },
+    {
+      "index": 5,
+      "text": "Déglacez la sauteuse des portobellos avec la sauce, remuez et laissez mijoter 3-4 min, ou jusqu'à ce que la sauce épaississe.\nPoivrez. Réservez hors de la sauteuse. \nFaites chauffer un filet d'huile de tournesol dans la sauteuse et faites-y cuire un œuf au plat par personne. Vous pouvez faire cuire plusieurs œufs dans la même sauteuse simultanément."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols ou des assiettes creuses. Disposez l’œuf au plat par-dessus. \nPrésentez les légumes et leur sauce à côté.\nSaupoudrez des noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:53+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T10:05:09+00:00",
+  "archivedAt": "2026-11-09T07:53:28.263Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e904ff4bdb2558535672?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "6a5de2fa75e3b6f4db5c483b",
+  "uuid": "39119fae-0ab5-4e07-ac2e-741e24e031cf",
+  "uniqueRecipeCode": "QFR29804048-56",
+  "name": "Nouilles au bœuf haché façon Dan Dan",
+  "headline": "avec du pak choï & des cacahuètes",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-au-boeuf-hache-facon-dan-dan-6a5de2fa75e3b6f4db5c483b",
+  "slug": "nouilles-au-boeuf-hache-facon-dan-dan",
+  "imagePath": "/image/HF_Y25_R228_W38_FR_QFR29804048-38_Main_high-f1ce3ce2.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "peanuts",
+    "soya",
+    "traces-of-pistachio",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-walnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-macadamia",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Bol",
+    "Poêle",
+    "Passoire",
+    "Spatule"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fde0c50d85bbd02ecdf10",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad0c304a36577c915d17073",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau généreusement salée à ébullition pour les nouilles.\nCiselez finement l'ail et l'oignon. Râpez le gingembre, puis épépinez et ciselez le piment (ça pique ! Dosez-les selon votre goût).\nConcassez les cacahuètes.\nRetirez la base dure du pak choï, réservez un peu de ses feuilles vertes pour le dressage et ciselez-les finement. Coupez le reste du pak choï en petits morceaux."
+    },
+    {
+      "index": 2,
+      "text": "Dans un bol, ajoutez les quantités indiquées de beurre de cacahuètes, de vinaigre balsamique noir et de sucre ainsi que la moitié de la sauce soja. Mélangez bien.\nFaites chauffer 1 cs d'huile de tournesol par personne dans une poêle ou une sauteuse à feu moyen-vif. Une fois l'huile bien chaude, faites-y revenir le piment, l'ail et ⅓ sachet de coriandre moulue par personne 1-2 min."
+    },
+    {
+      "index": 3,
+      "text": "À feu vif, ajoutez le bœuf dans la poêle, le gingembre, le reste de sauce soja, l'oignon, les morceaux de pak choï et faites-les griller 4-5 min, ou jusqu'à ce que le bœuf soit cuit à cœur. Écrasez la viande avec une spatule pour bien l'émietter.\nPendant ce temps, ajoutez les nouilles dans la casserole d’eau bouillante et faites-les cuire 3-4 min. Durant la cuisson, déliez-les avec deux fourchettes et prélevez 2-3 cs d’eau de cuisson par personne afin de les ajouter au bol de sauce. Mélangez.\nÉgouttez les nouilles et rincez-les sous l'eau chaude pour qu'elles ne collent pas."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez les nouilles dans des assiettes creuses ou des grands bols.\nVersez la sauce par-dessus. Disposez le bœuf grillé et le pak choï sur les nouilles.\nSaupoudrez du vert de pak choï ciselé et de cacahuètes. Mélangez bien le tout avant de déguster !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:31+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:12:08+00:00",
+  "archivedAt": "2026-10-21T17:31:48.027Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2fa75e3b6f4db5c483b?country=FR&locale=fr-FR"
+}

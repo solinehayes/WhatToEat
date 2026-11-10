@@ -1,0 +1,200 @@
+{
+  "id": "6a5de31d75e3b6f4db5c48a0",
+  "uuid": "68506e7f-288b-40fd-aea4-a5280f8dd799",
+  "uniqueRecipeCode": "RFR32136-10",
+  "name": "Keftas de poulet & boulgour à l'orientale",
+  "headline": "avec une sauce yaourt aux herbes & du citron",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/keftas-de-poulet-and-boulgour-a-lorientale-6a5de31d75e3b6f4db5c48a0",
+  "slug": "keftas-de-poulet-and-boulgour-a-lorientale",
+  "imagePath": "/image/HF_Y25_R220_W42_FR_RFR32136-2_Main_high-9c50a2e6.jpg",
+  "cuisines": [
+    "Arabian"
+  ],
+  "tags": [
+    "spicy",
+    "healthy",
+    "high-protein",
+    "worldwide",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Bol",
+    "Grand bol",
+    "Petit bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa3a5c838e0591044bd4361",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51222bc1d64f7b96e2706",
+      "name": "Lait",
+      "type": "lait-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette.\nPréparez 150 ml de bouillon par personne avec la quantité indiquée de cube de bouillon et de l’eau chaude.\nÉpluchez et coupez la carotte en très fines demi-lunes (plus la découpe sera fine, plus elle cuira vite). Ciselez finement l'oignon.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre avec la moitié d'ail et ½ cc d'épices du Moyen-Orient par personne dans une casserole à feu moyen-vif. \nFaites-y revenir la carotte et l'oignon 3-5 min.\nAjoutez le boulgour, une pincée de zeste de citron (selon votre goût), puis versez le bouillon et laissez mijoter à couvert 10-12 min à feu moyen-doux.\nLe boulgour doit être cuit et le bouillon complètement absorbé. Versez de l'eau en cours de cuisson si nécessaire."
+    },
+    {
+      "index": 3,
+      "text": "Effeuillez et ciselez finement les herbes fraîches.\nRâpez le concombre, puis pressez-le par-dessus une passoire afin d'enlever le plus d'eau possible.\nMélangez-le dans un bol avec le yaourt, un filet d’huile d’olive, du sel, du poivre, une pincée de zeste, le jus de ¼ citron par personne et la moitié des herbes fraîches (selon votre goût). Mélangez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les filets de poulet en petits dés et ajoutez-les dans un récipient à bords hauts. Mixez avec un mixeur plongeant (ou un blender) afin d'obtenir un haché (voir L'ASTUCE).\nAjoutez au récipient le reste d'ail et des herbes fraîches et, par personne: 1 cs de panko, 1 cs de lait, ½ cc d'épices du Moyen-Orient, du sel et du poivre.\n\nL'ASTUCE DU CHEF : Le poulet doit être haché, veillez à ne pas trop mixer pour qu'il reste des morceaux."
+    },
+    {
+      "index": 5,
+      "text": "Formez des keftas (ou des boulettes) de la taille d'une cuillère à soupe avec vos mains. Tassez-les bien, de sorte qu'elles se tiennent.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y dorer les keftas 7-8 min de tous les côtés en les retournant régulièrement, ou jusqu'à ce qu'elles soient grillées et cuites à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Disposez le boulgour aux carottes dans des assiettes creuses. \nArrosez de tzatziki et de quelques gouttes de jus de citron s'il vous en reste (selon votre goût). Dégustez sans attendre !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:05+00:00",
+  "hellofreshUpdatedAt": "2026-10-18T00:26:16+00:00",
+  "archivedAt": "2026-10-21T17:31:53.338Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de31d75e3b6f4db5c48a0?country=FR&locale=fr-FR"
+}

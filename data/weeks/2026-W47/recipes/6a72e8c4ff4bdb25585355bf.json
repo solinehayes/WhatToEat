@@ -1,0 +1,189 @@
+{
+  "id": "6a72e8c4ff4bdb25585355bf",
+  "uuid": "6b5ff125-40f5-4ee1-ae79-a146c3b9b809",
+  "uniqueRecipeCode": "RFR35052-26",
+  "name": "Poulet pané à la provençale & sauce ravigote",
+  "headline": "avec des oignons frits & du poireau",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-pane-a-la-provencale-and-sauce-ravigote-6a72e8c4ff4bdb25585355bf",
+  "slug": "poulet-pane-a-la-provencale-and-sauce-ravigote",
+  "imagePath": "/image/HF_Y24_R223_W42_FR_RFR24413-3_Main_3_edit_white-sauce_high-08c1b757.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "air-fryer",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "mustard",
+    "egg",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Saladier",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb19c6d10cd16eab626",
+      "name": "Sauce ravigote",
+      "type": "ravigote-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez les poireaux en deux dans l’épaisseur, lavez‑les bien, puis coupez-les en demi-lunes. Ciselez l’ail.\nFaites fondre une noisette de beurre dans une poêle à feu moyen. Faites-y revenir les poireaux et l’ail 5-7 min à couvert, ou jusqu’à ce qu’ils ramollissent. \nDéglacez avec, par personne : 1 cs d’eau, ½ cc de moutarde et ½ cc d’herbes de Provence. Salez et poivrez. Poursuivez la cuisson 2 min, puis réservez à couvert jusqu’au service."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez la salade en fines lanières (voir L’ASTUCE). \nCoupez les filets de poulet en deux dans l’épaisseur sans les séparer totalement et ouvrez-les. \nRecouvrez-les d’un film étirable et aplatissez-les en les « frappant » avec un rouleau à pâtisserie ou avec la paume de votre main.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites une vinaigrette avec un filet d’huile d’olive, une pointe de moutarde et du vinaigre balsamique dans un saladier. Salez et poivrez.\nAu moment de servir, ajoutez la salade et mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Dans une première assiette creuse, disposez la farine. Dans une deuxième assiette, battez l’œuf.\nDans une troisième, versez une généreuse pincée de sel et de poivre et, par personne : ¼ sachet de chapelure panko et ½ cc d’herbes de Provence.\nTrempez successivement le poulet dans la farine, dans l’œuf, puis dans la chapelure jusqu’à ce qu’il en soit entièrement recouvert."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un généreux filet d’huile d’olive et une noisette de beurre dans une grande poêle. Faites-y cuire le poulet 2-4 min de chaque côté, ou jusqu’à ce qu’il soit doré et cuit à cœur.\nRéservez-le sur une assiette recouverte d’essuie-tout.\n\nMAKE IT AIRFRYER : Placez le poulet pané dans le panier avec un filet d’huile d’olive. Faites cuire 15-18 min à 180 °C, en le retournant à mi-cuisson pour qu’il reste croustillant et doré."
+    },
+    {
+      "index": 6,
+      "text": "Servez le poulet croustillant dans les assiettes.\nDisposez la fondue de poireaux à côté ainsi que la salade. Servez le tout avec la sauce ravigote dans un petit bol. \nSaupoudrez les poireaux d’oignons frits (selon votre goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:49+00:00",
+  "hellofreshUpdatedAt": "2026-11-05T11:13:23+00:00",
+  "archivedAt": "2026-11-09T07:53:14.627Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8c4ff4bdb25585355bf?country=FR&locale=fr-FR"
+}

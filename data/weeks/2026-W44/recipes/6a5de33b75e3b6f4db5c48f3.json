@@ -1,0 +1,165 @@
+{
+  "id": "6a5de33b75e3b6f4db5c48f3",
+  "uuid": "7dcc6de8-658e-495c-815e-7623dddeed47",
+  "uniqueRecipeCode": "PFR18704-19",
+  "name": "Cordon bleu maison : jambon & mozzarella",
+  "headline": "avec des pommes de terre rôties & une salade",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d'origine France.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cordon-bleu-maison-jambon-and-mozzarella-6a5de33b75e3b6f4db5c48f3",
+  "slug": "cordon-bleu-maison-jambon-and-mozzarella",
+  "imagePath": "/image/HF_Y26_R293_W44_FR_PFR18704-19_main_high-19c05620.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "spicy",
+    "coconut",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 210°C (190°C chaleur tournante). \nLavez et coupez les pommes de terre et la carotte en dés de 1 cm. \nDisposez-les sur une plaque recouverte de papier sulfurisé et arrosez-les d’un filet d’huile d’olive et ¼ sachet d’épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Salez, poivrez et mélangez. Enfournez-les 25-30 min et remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les filets de poulet en deux dans l’épaisseur sans les séparer totalement. Couvrez-les d'un film étirable et affinez-les en les « frappant » avec un rouleau à pâtisserie ou avec la paume de votre main.\nÉgouttez et coupez la mozzarella en fines tranches, puis disposez-en l'équivalent de ¼ par filet de poulet.\nGarnissez avec ½ tranche de jambon par personne. Salez et poivrez, puis repliez le cordon bleu en joignant bien les bords.\n\nL'ASTUCE DU CHEF : Pour garder les cordons bleus bien fermés, vous pouvez piquer la chair le long de l’incision avec un cure-dents."
+    },
+    {
+      "index": 3,
+      "text": "Battez l'œuf dans une assiette creuse.\nDans une deuxième, mélangez la chapelure panko avec du sel et du poivre. Disposez la farine dans une troisième assiette.\nTrempez successivement le poulet dans la farine, puis dans l’œuf et enfin dans la chapelure, jusqu’à ce qu’il en soit entièrement recouvert."
+    },
+    {
+      "index": 4,
+      "text": "Faites fondre le beurre dans une poêle (voir L'ASTUCE).\nFaites-y revenir les cordons bleus 4-5 min de chaque côté à feu moyen, ou jusqu'à ce qu'ils soient bien dorés à l'extérieur et cuits à cœur.\n\nL'ASTUCE DU CHEF : Pour vérifier que le beurre est à bonne température, jetez-y un petit peu de chapelure. Si elle se met à bouillonner et dorer doucement, vous pouvez commencer la friture."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant le vinaigre balsamique avec un peu d’huile d’olive dans un saladier. Salez et poivrez. \nLorsqu’il reste 5 min de cuisson aux légumes, ajoutez la salade et le reste de mozzarella au saladier. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Disposez les légumes rôtis ainsi que le cordon bleu coupé en deux dans l'assiette.\nAjoutez la salade avec la mozzarella à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:36+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T16:31:42+00:00",
+  "archivedAt": "2026-10-21T17:31:57.474Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de33b75e3b6f4db5c48f3?country=FR&locale=fr-FR"
+}

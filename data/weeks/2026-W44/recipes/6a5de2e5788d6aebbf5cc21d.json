@@ -1,0 +1,174 @@
+{
+  "id": "6a5de2e5788d6aebbf5cc21d",
+  "uuid": "b13290c0-6f60-4176-b8d1-1a3bb635f9ff",
+  "uniqueRecipeCode": "RFR46429-6",
+  "name": "Panais braisé & risotto perlé aux champis",
+  "headline": "avec du parmesan AOP & des noisettes grillées",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/panais-braise-and-risotto-perle-aux-champis-6a5de2e5788d6aebbf5cc21d",
+  "slug": "panais-braise-and-risotto-perle-aux-champis",
+  "imagePath": "/image/HF_Y26_R211_W44_FR_RFR46429-6_main_high-84f25090.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "nuts",
+    "hazelnuts",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa80bab0e8238019825f918",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez les champignons avec un essuie-tout humide et taillez-les en tranches de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail et l’échalote.\nÉpluchez et coupez le panais en dés de 1 cm.\nFaites chauffer une sauteuse avec une noisette de beurre à feu moyen-vif et faites dorer le panais 2-3 min. \nVersez de l'eau à mi-hauteur. Faites cuire 12-13 min à couvert, ou jusqu'à ce que le panais soit fondant."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir les champignons et l'échalote 5-8 min, ou jusqu'à ce que leur eau se soit évaporée et qu'ils soient légèrement dorés. Ajoutez la moitié de l'ail et poursuivez la cuisson 1-2 min. Salez légèrement et poivrez.\nRéservez hors de la sauteuse et conservez-la pour l’étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Faites fondre une noix de beurre dans la sauteuse. Ajoutez le couscous perlé et le reste d'ail à la casserole et remuez 1 min. Ajoutez le vinaigre balsamique blanc (ou du vin blanc si vous en avez) et, par personne : ¼ cube de bouillon et 200 ml d'eau chaude.\nPortez à ébullition, puis couvrez, baissez le feu sur moyen-doux et laissez mijoter 14-20 min, ou jusqu’à absorption totale du bouillon. Remuez régulièrement. Le couscous perlé devrait être tout juste cuit.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le couscous n'est pas cuit."
+    },
+    {
+      "index": 5,
+      "text": "Râpez le parmesan, concassez les noisettes.\nEffeuillez et ciselez le persil. \nUne fois le couscous perlé cuit, ajoutez-y la moitié du parmesan, les champignons et la crème.\nAjustez l'assaisonnement en sel et en poivre selon votre goût. Mélangez.\nUne fois le panais cuit, ajoutez le reste de parmesan à la sauteuse, mélangez bien pour enrober le tout."
+    },
+    {
+      "index": 6,
+      "text": "Servez le risotto dans des assiettes creuses. \nAjoutez par-dessus le panais au parmesan, le persil et les noisettes concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:11+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T08:37:07+00:00",
+  "archivedAt": "2026-10-21T17:31:45.431Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2e5788d6aebbf5cc21d?country=FR&locale=fr-FR"
+}

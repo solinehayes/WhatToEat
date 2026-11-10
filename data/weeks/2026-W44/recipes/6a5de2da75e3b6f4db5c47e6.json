@@ -1,0 +1,164 @@
+{
+  "id": "6a5de2da75e3b6f4db5c47e6",
+  "uuid": "0aac2c0a-6a00-4962-bb63-29e6c2f02527",
+  "uniqueRecipeCode": "RFR15382-71",
+  "name": "Gyudon : bowl de bœuf à la japonaise",
+  "headline": "avec du pak choï & des graines de sésame",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/gyudon-bowl-de-boeuf-a-la-japonaise-6a5de2da75e3b6f4db5c47e6",
+  "slug": "gyudon-bowl-de-boeuf-a-la-japonaise",
+  "imagePath": "/image/HF_Y23_R212_W37_FR_RFR15382-1_edit_Main_-high-7baa5497.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "family-friendly",
+    "worldwide",
+    "spicy",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Râpe",
+    "Passoire",
+    "Casserole avec couvercle",
+    "Poêle avec couvercle",
+    "Bol",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6ad0c272a36577c915d16f49",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64143d226b23cefedf01c922",
+      "name": "Riz à sushi",
+      "type": "sushi-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition pour le riz.\nCoupez l'oignon en fines demi-lunes de 5 mm environ.\nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nÔtez la base dure du pak choï et coupez le reste en fines lanières (conservez un peu de vert pour le dressage)."
+    },
+    {
+      "index": 2,
+      "text": "Rincez le riz à l’eau froide jusqu’à ce que l’eau soit claire.\nDans une casserole, ajoutez le riz, 150 ml d’eau par personne et une pincée de sel. Portez à ébullition, puis couvrez, baissez le feu à doux et laissez cuire 15 min. Retirez du feu et, sans retirer le couvercle, laissez reposer 10 minutes à couvert.\nVersez un petit filet d'huile de tournesol, une pincée de gingembre et d'ail selon votre goût (conservez le reste pour l'étape 4). Mélangez et réservez à couvert jusqu'au service."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une poêle à feu moyen-vif.\nFaites-y revenir l'oignon et le pak choï 3-5 min, ou jusqu'à ce qu'ils commencent à colorer légèrement.\nBaissez le feu, ajoutez le reste de gingembre et d'ail, puis versez 1-2 cs d'eau par personne. \nProlongez la cuisson de 4-6 min à feu moyen et à couvert, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un bol, mélangez la sauce soja (si vous mangez peu salé, réduisez légèrement la quantité utilisée et évitez de saler le plat par ailleurs), la moitié des graines de sésame et, par personne : 1 cc de sucre et 1 cs de vinaigre balsamique blanc (ou de riz). \nRecoupez les émincés de bœuf en lanières de taille égale si nécessaire.\nFaites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu vif. Faites-y colorer le bœuf 1-2 min de tous les côtés, ou jusqu'à ce qu'il soit doré."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les légumes cuits, ajoutez-les dans le wok du bœuf, ainsi que la sauce soja-sésame.\nMélangez 1 min environ à feu moyen-vif, ou jusqu'à ce que le tout soit bien enrobé de sauce."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. Ajoutez le bœuf et les légumes en sauce par-dessus. \nSaupoudrez du reste de graines de sésame et du vert de pak choï."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:59+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T12:09:45+00:00",
+  "archivedAt": "2026-10-21T17:31:44.381Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2da75e3b6f4db5c47e6?country=FR&locale=fr-FR"
+}

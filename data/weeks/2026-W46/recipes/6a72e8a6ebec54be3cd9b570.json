@@ -1,0 +1,157 @@
+{
+  "id": "6a72e8a6ebec54be3cd9b570",
+  "uuid": "315515df-cd10-43b5-b070-40be6d0c3ec1",
+  "uniqueRecipeCode": "RFR19463-83",
+  "name": "Rigatoni fusion épinards, miso & portobellos",
+  "headline": "avec du sésame grillé & du fromage râpé",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin. Le pesto utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-fusion-epinards-miso-and-portobellos-6a72e8a6ebec54be3cd9b570",
+  "slug": "rigatoni-fusion-epinards-miso-and-portobellos",
+  "imagePath": "/image/HF_Y25_R211_W39_FR_RFR19463-62_Main_-4high-74a4c4ce.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "veggie"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "soya",
+    "nuts",
+    "milk",
+    "cashew_nuts",
+    "sesame",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa79cf624258ceb6ceef1a2",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c44683721c9a32b07c3",
+      "name": "Miso blanc",
+      "type": "miso-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa0f7b9548a82de3e1b0a22",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition. Faites-y cuire les rigatoni 11-13 min.\nÉgouttez-les, puis réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, nettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches.\nCiselez l'ail. Coupez l'oignon en fines demi-lunes.\nPréparez le bouillon avec de l'eau chaude. \nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen et faites-y cuire les portobellos et l'oignon 5-7 min. Remuez régulièrement. Salez et poivrez. Ajoutez l'ail et faites cuire 1 min de plus."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le miso à la poêle et, par personne : 50 ml de bouillon et 1 cs de pesto de champignons. Portez à ébullition, puis baissez le feu à moyen et laissez mijoter 2-3 min, ou jusqu'à ce que la sauce épaississe.  \nVersez la crème, le fromage râpé et laissez cuire 1 min de plus en remuant activement. \nAprès avoir bien lavé les épinards, déchirez-les au-dessus de la poêle et mélangez bien. Incorporez les rigatoni et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Servez les rigatoni au miso dans des assiettes creuses. \nParsemez de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:19+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:25+00:00",
+  "archivedAt": "2026-11-01T14:23:55.581Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8a6ebec54be3cd9b570?country=FR&locale=fr-FR"
+}

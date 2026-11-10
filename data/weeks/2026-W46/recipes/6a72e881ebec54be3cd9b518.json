@@ -1,0 +1,177 @@
+{
+  "id": "6a72e881ebec54be3cd9b518",
+  "uuid": "595a76dc-bbdc-420a-b274-8897245a3444",
+  "uniqueRecipeCode": "RFR29804062-22",
+  "name": "Schnitzel de porc & salade de pommes de terre",
+  "headline": "avec du broccolini & du romarin",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/schnitzel-de-porc-and-salade-de-pommes-de-terre-6a72e881ebec54be3cd9b518",
+  "slug": "schnitzel-de-porc-and-salade-de-pommes-de-terre",
+  "imagePath": "/image/HF_Y25_R232_W09_FR_RFR29804062-11_Main_high-f329c273.jpg",
+  "cuisines": [
+    "German"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Shallow Dish",
+    "Saladier",
+    "Poêle",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "6ac3984bb89f8537d5ab6799",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nLavez bien ou épluchez les pommes de terre et coupez-les en dés de 2 cm. Mettez-les dans une casserole et versez de l’eau à hauteur.\nPortez à ébullition et laissez cuire 3-4 min."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez les broccolini en deux dans l'épaisseur.\nAjoutez-le à la casserole et faites cuire le tout 6-10 min de plus, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les pommes de terre. Égouttez et réservez.\nCiselez l’échalote et l’ail."
+    },
+    {
+      "index": 3,
+      "text": "Dans une assiette creuse, mélangez la farine avec du sel.\nDans une deuxième assiette, battez l'œuf et dans une troisième, mélangez l'ail, le romarin séché, la chapelure panko et une bonne pincée de sel et de poivre.\nTrempez successivement les tranches de porc dans la farine, puis dans l'œuf, et enfin dans la chapelure. Il faut qu'il soit entièrement recouvert."
+    },
+    {
+      "index": 4,
+      "text": "Mélangez la mayonnaise avec la moutarde, un petit filet d’huile d’olive et de vinaigre de vin, du sel et du poivre dans un saladier.\nAjoutez-y les pommes de terre, le broccolini et l’échalote (vous la mangerez crue, dosez selon votre goût).\nMélangez bien.\n\nL'ASTUCE DU CHEF : Vous pouvez réduire la quantité de mayonnaise si vous le souhaitez et remplacer par un peu plus d'huile d'olive."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer environ 2 mm d'huile de tournesol dans une grande poêle (ou une quantité suffisante pour en recouvrir le fond).\nLorsque l'huile est chaude, faites-y cuire le porc 2-4 min de chaque côté, ou jusqu'à ce qu'il soit bien doré et cuit à cœur.\nRéservez-le sur une assiette recouverte d'essuie-tout."
+    },
+    {
+      "index": 6,
+      "text": "Tranchez les schnitzels de porc et servez-les dans les assiettes\nAccompagnez de la salade de pommes de terre et de broccolini."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:42+00:00",
+  "hellofreshUpdatedAt": "2026-10-30T15:08:18+00:00",
+  "archivedAt": "2026-11-01T14:23:50.023Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e881ebec54be3cd9b518?country=FR&locale=fr-FR"
+}

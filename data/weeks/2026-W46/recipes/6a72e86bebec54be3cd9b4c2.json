@@ -1,0 +1,177 @@
+{
+  "id": "6a72e86bebec54be3cd9b4c2",
+  "uuid": "363e12b2-8d34-407a-9812-aabb8a4c1d54",
+  "uniqueRecipeCode": "RFR29804487-11",
+  "name": "Chili con carne, potimarron & sauce yaourt",
+  "headline": "garni de pickles d'oignons & coriandre",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/chili-con-carne-potimarron-and-sauce-yaourt-6a72e86bebec54be3cd9b4c2",
+  "slug": "chili-con-carne-potimarron-and-sauce-yaourt",
+  "imagePath": "/image/HF_Y25_R220_W47_FR_RFR29804487-7_edit_Main_high-83d879cc.jpg",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "high-protein",
+    "spicy",
+    "worldwide",
+    "latin-american-faves",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Bol",
+    "Passoire",
+    "Passoire",
+    "Éplucheur",
+    "Spatule",
+    "Sauteuse",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aabc8af885da1fe049f757e",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bffdb0da194777986456",
+      "name": "Haricots rouges",
+      "type": "red-beans",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités à gauche pour préparer votre recette !\nPréparez le bouillon avec de l’eau chaude. Coupez la moitié de l'oignon en très fines demi-lunes.\nPlacez-les dans un bol avec une pincée de sel et de cassonade, ainsi que 1 cs de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nMélangez bien et laissez reposer jusqu'à ce que les demi-lunes deviennent légèrement roses. Remuez de temps à autre. Égouttez-les au moment de servir."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l’ail et le reste de l'oignon.\nPelez la quantité indiquée de potimarron avec un grand couteau ou un éplucheur, évidez-le et coupez-le en dés de 1 cm. Plus les dés seront petits, plus ils cuiront vite.\nÉgouttez ¼ paquet de haricots rouges par personne dans une passoire. Rincez-les et égouttez-les de nouveau."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un mince filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir le bœuf et l'oignon ciselé 2-3 min en émiettant la viande avec une spatule.\nAjoutez l'ail et 1 cc d'épices mexicaines par personne (ça pique ! Dosez-les selon votre goût). Mélangez et faites cuire le tout 1-2 min, ou jusqu'à ce que la viande soit dorée.\nVersez la chair de tomates, le bouillon, le potimarron, ½ cc de cassonade par personne et les haricots rouges. Poivrez. Laissez mijoter à feu moyen 15-20 min, ou jusqu'à ce que le potimarron soit tendre."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, portez une casserole d’eau salée à ébullition. Faites-y cuire ¼ sachet de riz par personne 12-14 min, ou jusqu'à ce qu'il soit tendre (voir L'ASTUCE).\nÉgouttez-le, ajoutez une pincée d'épices mexicaines et mélangez. Réservez-le à couvert.\n\nL'ASTUCE DU CHEF : Si vous le souhaitez, vous pouvez cuire la totalité du riz et garder l'excédent pour un prochain repas."
+    },
+    {
+      "index": 5,
+      "text": "Effeuillez et ciselez la coriandre.\nLorsque le chili est cuit, écrasez grossièrement quelques haricots rouges et dés de potimarron avec une spatule ou une fourchette."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. Ajoutez le chili à côté avec les pickles d'oignon et le yaourt par-dessus.\nParsemez de coriandre.\nGoûtez et ajustez l'assaisonnement en sel et en poivre si besoin."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:20+00:00",
+  "hellofreshUpdatedAt": "2026-10-13T13:47:53+00:00",
+  "archivedAt": "2026-11-01T14:23:45.356Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e86bebec54be3cd9b4c2?country=FR&locale=fr-FR"
+}

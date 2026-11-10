@@ -1,0 +1,184 @@
+{
+  "id": "6a72e864e4ad299a8781e883",
+  "uuid": "56ee64db-e38f-48cb-a258-552125bbda3e",
+  "uniqueRecipeCode": "RFR46393-4",
+  "name": "Palak dahl : mijoté de lentilles & épinards",
+  "headline": "garni de riz au curcuma & amandes",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/palak-dahl-mijote-de-lentilles-and-epinards-6a72e864e4ad299a8781e883",
+  "slug": "palak-dahl-mijote-de-lentilles-and-epinards",
+  "imagePath": "/image/HF_Y25_R227_W49_FR_RFR46393-2_Main_remove-the-crushed-almonds_edit_high-a5a4d1ce.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "veggie",
+    "worldwide",
+    "spicy",
+    "pan-asian-plates",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "peanuts",
+    "gluten",
+    "wheat",
+    "traces-of-sesame",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Passoire",
+    "Sauteuse avec couvercle",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 45,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff9b0da19477798644a",
+      "name": "Garam masala",
+      "type": "garam-masala",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "66b104086e2625457a71bf5b",
+      "name": "Sauce zhoug piment-coriandre",
+      "type": "zhoug-style-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l'ail et l’oignon.\nRincez et égoutez les lentilles."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive à feu moyen-vif dans un wok ou une sauteuse. Faites-y revenir la moitié de l'oignon et l'ail 3-4 min.\nSaupoudrez ½ sachet de garam massala (ça pique ! Dosez-le selon votre goût) par personne. Remuez et faites cuire 1 min de plus.\nAjoutez les lentilles et un grand volume d'eau pour les recouvrir. Couvrez et laissez mijoter 25-30 min, ou jusqu'à ce que les lentilles soient cuites. \n\nL'ASTUCE DU CHEF : Versez de l'eau si elle s'évapore trop vite."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans une casserole à feu moyen et faites-y revenir la moitié de l’oignon 2 min.\nAjoutez ¼ sachet de curcuma et poursuivez la cuisson 1 min.\nIncorporez le riz et le bouillon, puis faites cuire 12-15 min à couvert. Versez éventuellement un peu d’eau si le riz s'assèche trop vite. Réservez-le sans couvercle."
+    },
+    {
+      "index": 4,
+      "text": "Lavez les épinards, égouttez-les bien, puis hachez-les grossièrement. \nAjoutez-les à la sauteuse des lentilles. \nMélangez, puis versez le lait de coco (voir L'ASTUCE) et le zhoug (ça pique ! Dosez-le selon votre goût). Salez et poivrez.\nProlongez la cuisson de 4-5 min, ou jusqu'à ce que l'ensemble soit homogène. \n\nL'ASTUCE DU CHEF : Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent."
+    },
+    {
+      "index": 5,
+      "text": "Concassez grossièrement les amandes. \nUne fois le riz au curcuma cuit, ajoutez-y la moitié des oignons frits et les amandes. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nAjoutez le dahl à côté. Saupoudrez le reste d'oignons frits."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:13+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:19+00:00",
+  "archivedAt": "2026-11-01T14:23:45.001Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e864e4ad299a8781e883?country=FR&locale=fr-FR"
+}

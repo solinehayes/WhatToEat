@@ -1,0 +1,170 @@
+{
+  "id": "6a72e8cbff4bdb25585355d4",
+  "uuid": "e2253183-d3e2-4fd1-b535-13f71d2320eb",
+  "uniqueRecipeCode": "RFR53277-8",
+  "name": "Pad Krapow : tofu pimenté au basilic thaï & riz",
+  "headline": "avec des épinards & une sauce sriracha",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/pad-krapow-tofu-pimente-au-basilic-thai-and-riz-6a72e8cbff4bdb25585355d4",
+  "slug": "pad-krapow-tofu-pimente-au-basilic-thai-and-riz",
+  "imagePath": "/image/HF_Y26_R213_W15_FR_RFR53277-2_Main_high-fb2c1035.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "healthy",
+    "extra-vegetables",
+    "worldwide",
+    "spicy",
+    "season-spring",
+    "season-summer",
+    "season-autumn"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "wheat",
+    "gluten"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Éplucheur",
+    "Essuie-tout",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf80b0da1947779862ad",
+      "name": "Basilic thaï",
+      "type": "fresh-thai-basil",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67ce2e07849ab09a45ce4b3e",
+      "name": "Sauce soja au sésame",
+      "type": "sesame-soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. \nÉgouttez-le, remettez-le dans la casserole et ajoutez la moitié de l'huile de sésame. Poivrez généreusement. Réservez à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Égouttez le tofu, disposez-le entre quelques feuilles d'essuie-tout et posez une sauteuse (ou un objet lourd) par-dessus. Appuyez quelques secondes sur le fond de la sauteuse avec vos mains pour presser le tofu et lui retirer une partie de son eau. Laissez la sauteuse sur le tofu jusqu'à son utilisation en étape 3.\nPendant ce temps, ciselez le blanc et le vert de l'oignon nouveau séparément. Effeuillez et ciselez le basilic thaï. Ciselez l'ail.\nÉpluchez la carotte et coupez-la ainsi que l'oignon en fines demi-lunes."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une sauteuse ou un wok à feu moyen-vif. Faites-y revenir l'oignon, le blanc de l'oignon nouveau et la carotte 8-10 min, ou jusqu'à ce qu'ils soient cuits et dorés (voir L'ASTUCE). \nAprès avoir lavé les épinards, déchirez-les grossièrement avec vos mains et ajoutez-les avec l'ail à la sauteuse. Prolongez la cuisson de 1 min.\nRéservez hors de la sauteuse.\n\nL'ASTUCE DU CHEF : Déglacez avec un filet d'eau si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez le tofu en dés de 1 cm. Disposez la farine (voir L'ASTUCE) dans un saladier avec du sel et du poivre, et ajoutez le tofu. \nMélangez bien pour qu'il en soit uniformément recouvert et tapotez-le pour retirer l'excédent de farine.\n\nL'ASTUCE DU CHEF : Vous avez de la fécule de maïs sous la main ? Remplacez la farine par celle-ci pour un tofu encore plus croustillant !"
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet huile de tournesol dans la sauteuse à feu moyen-vif. Ajoutez le tofu et faites-le dorer 7-8 min, ou jusqu'à ce que toutes les faces soient bien colorées.\nCoupez le feu, puis déglacez en ajoutant la sauce soja au sésame, la sriracha, le reste d'huile de sésame, un filet d'eau (l'équivalent de 2-3 cs par personne), la moitié du basilic thaï et les légumes.\nMélangez 1 min, ou jusqu'à ce que l'ensemble soit couvert de sauce."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses. \nAjoutez le tofu et les légumes sur le côté. \nParsemez le vert d'oignon nouveau et le reste de basilic thaï."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:56+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:50:03+00:00",
+  "archivedAt": "2026-11-09T07:53:16.064Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8cbff4bdb25585355d4?country=FR&locale=fr-FR"
+}

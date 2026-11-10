@@ -1,0 +1,176 @@
+{
+  "id": "6a5de2f175e3b6f4db5c4820",
+  "uuid": "8e8ee280-4b0b-4041-a99b-7de79e1aed1f",
+  "uniqueRecipeCode": "RFR52090-15",
+  "name": "Porc sauce chimichurri & carottes au cumin",
+  "headline": "avec une purée de haricots blancs & du persil",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/porc-sauce-chimichurri-and-carottes-au-cumin-6a5de2f175e3b6f4db5c4820",
+  "slug": "porc-sauce-chimichurri-and-carottes-au-cumin",
+  "imagePath": "/image/HF_Y26_R237_W11_FR_RFR52090-4_edit_portion_Main_high-fa09bb84.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "healthy",
+    "high-protein",
+    "extra-vegetables",
+    "classic-plates",
+    "world-flavors",
+    "source-of-fibre"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Râpe",
+    "Casserole",
+    "Passoire",
+    "Mixeur plongeant",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3baf4af6d531d50ad2",
+      "name": "Haricots blancs",
+      "type": "cannellini-beans",
+      "amount": 1.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51235a0a0603e5708dcc8",
+      "name": "Cube de bouillon de bœuf",
+      "type": "cube-de-bouillon-de-boeuf-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez les carottes en fins bâtonnets.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec ¼ sachet de cumin par personne, un filet d'huile d'olive, du sel et du poivre. \nEnfournez-les 20-25 min, ou jusqu'à ce que les carottes soient dorées et fondantes. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épépinez le piment (ça pique ! Dosez-le selon votre goût). Ciselez-le très finement.\nCiselez l'ail ainsi qu'une moitié d'échalote par personne. \nEffeuillez et ciselez le persil. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Égouttez les haricots. \nDans une petite casserole, faites revenir la moitié de l'échalote avec un mince filet d'huile d'olive à feu moyen-vif 3-4 min. \nAjoutez les haricots.\nIncorporez l'ail et, par personne :  ¼ sachet de cumin, ¼ sachet de paprika fumé, ¼ cube de bouillon et le jus de ¼ citron et faites revenir 1 min de plus. Salez et poivrez. \nHors du feu, versez un petit filet de lait, puis réduisez en purée avec un mixeur plongeant."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le reste de l'échalote ciselée par personne (selon le goût), le persil, une pincée de zeste de citron et le piment.\nVersez 1 cs d'huile d'olive et ½ cs de vinaigre balsamique noir par personne. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Tamponnez les carrés de porc avec de l'essuie-tout.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif.\nAjoutez-y la viande et faites-la cuire 2-4 min de chaque côté. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée de haricots dans les assiettes.\nPrésentez le carré de porc et les carottes au cumin à côté. \nNappez la viande de la sauce chimichurri."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:22+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:29+00:00",
+  "archivedAt": "2026-10-21T17:31:47.040Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2f175e3b6f4db5c4820?country=FR&locale=fr-FR"
+}

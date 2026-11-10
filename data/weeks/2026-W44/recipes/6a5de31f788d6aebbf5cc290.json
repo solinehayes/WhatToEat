@@ -1,0 +1,132 @@
+{
+  "id": "6a5de31f788d6aebbf5cc290",
+  "uuid": "6bcffbd5-9aa3-43f1-8c6d-a6ecdff34307",
+  "uniqueRecipeCode": "RFR33947-17",
+  "name": "Barramundi aux épices & légumes rôtis",
+  "headline": "avec une sauce zhoug au piment & coriandre",
+  "description": "Dans votre Box, vous trouverez toujours du poisson et des crevettes labellisés (MSC, ASC…)*, issus d’une pêche ou d’une aquaculture qui participent à la préservation de l'environnement.\n*D’autres labels environnementaux peuvent également être présents selon l’approvisionnement.",
+  "url": "https://www.hellofresh.fr/recipes/barramundi-aux-epices-and-legumes-rotis-6a5de31f788d6aebbf5cc290",
+  "slug": "barramundi-aux-epices-and-legumes-rotis",
+  "imagePath": "/image/HF_Y25_R231_W33_FR_RFR33947-7_edit_fish_MAIN_high-b306e408.jpg",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "spicy",
+    "pescatarian",
+    "worldwide",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "fish"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa0f3e1d83fec55e3cd22db",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66b104086e2625457a71bf5b",
+      "name": "Sauce zhoug piment-coriandre",
+      "type": "zhoug-style-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6944095a35efa043add8e6df",
+      "name": "Filet de barramundi",
+      "type": "salted-barramundi",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez bien ou épluchez les pommes de terre et la carotte, et coupez-les en dés de 1½ cm. Coupez les oignons en dés de 2 cm. Ciselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les dés de légumes avec l'ail, un filet d’huile d'olive, du sel, du poivre et 1 cc d'épices africaines par personne.\nEnfournez-les 25-30 min dans la partie haute du four, ou jusqu'à ce que les pommes de terre et les carottes soient dorées et tendres.\nDans un bol, mélangez la mayonnaise et la sauce zhoug (ça pique ! Dosez-la selon votre goût), du sel et du poivre."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste 10 min de cuisson aux légumes, épongez le barramundi avec de l'essuie-tout, puis assaisonnez-le de ½ cc d'épices africaines par personne, du sel et du poivre.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nFaites cuire le poisson 5-6 min côté peau, puis 3-4 min côté chair, ou jusqu'à ce qu'il soit cuit à cœur. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Contrôlez la cuisson du poisson et prolongez-la de quelques minutes si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Servez le barramundi dans les assiettes avec les légumes rôtis.\nServez avec la sauce zhoug à côté.\n\nLE SAVIEZ-VOUS ? La sauce zhoug est une sauce verte épicée originaire du Moyen-Orient, particulièrement prisée au Yémen. Elle est composée de coriandre, persil, piment vert, ail, huile et épices (comme le cumin et la cardamome), offrant un goût frais, piquant et parfumé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:07+00:00",
+  "hellofreshUpdatedAt": "2026-10-02T12:34:39+00:00",
+  "archivedAt": "2026-10-21T17:31:53.335Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de31f788d6aebbf5cc290?country=FR&locale=fr-FR"
+}

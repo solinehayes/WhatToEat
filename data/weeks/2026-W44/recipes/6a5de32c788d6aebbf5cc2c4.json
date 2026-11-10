@@ -1,0 +1,172 @@
+{
+  "id": "6a5de32c788d6aebbf5cc2c4",
+  "uuid": "c66ca62b-b5c2-421b-bd7f-3c632dd4b024",
+  "uniqueRecipeCode": "RFR51778-8",
+  "name": "Chaussons au thon, poireau & curry",
+  "headline": "avec une salade & de la carotte râpée",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/chaussons-au-thon-poireau-and-curry-6a5de32c788d6aebbf5cc2c4",
+  "slug": "chaussons-au-thon-poireau-and-curry",
+  "imagePath": "/image/HF_Y26_R243_W14_FR_RFR51778-3_Main_6_high-b6b648e8.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "spicy",
+    "pescatarian",
+    "family-friendly",
+    "world-flavors",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "fish",
+    "mustard",
+    "celery"
+  ],
+  "utensils": [
+    "Passoire",
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073bc8683721c9a32b0762",
+      "name": "Pâte à tarte",
+      "type": "shortcrust-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 250°C (230°C chaleur tournante). Conservez la pâte à tarte au réfrigérateur jusqu'à utilisation.\nCiselez finement l’ail et l'oignon. \nAprès avoir lavé le poireau, coupez-le en quatre dans l'épaisseur, puis ciselez-le finement.\nÉgouttez le thon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noisette de beurre dans une poêle à feu moyen-vif. Faites-y revenir le poireau et l'oignon 3-4 min. \nVersez-y 2 cs d'eau par personne. Faites revenir 7-8 min de plus, ou jusqu'à ce que le poireau soit fondant.\nSaupoudrez ½ sachet de curry par personne (ça pique ! Dosez-le selon votre goût) et l'ail. \nDéglacez avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne et la crème. Mélangez et laissez réduire 2-3 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le thon à la poêle, salez et poivrez et mélangez bien. \nSur une plaque recouverte de papier sulfurisé, étalez la pâte et coupez-la en quatre parts (vous utiliserez ½ pâte par personne).\nVeillez à laisser un rebord de ½-1 cm, puis disposez un peu de farce au thon-poireau. Repliez la pâte de manière à former un chausson triangulaire. Scellez-les avec une fourchette pour contenir la garniture.\n\nL'ASTUCE DU CHEF : Attention à ne pas trop garnir vos chaussons, vous aurez du mal à les fermer !"
+    },
+    {
+      "index": 4,
+      "text": "Badigeonnez les chaussons d’huile d’olive.\nEnfournez-les 12-15 min, ou jusqu’à ce qu’ils soient dorés."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, épluchez puis râpez la carotte. \nFaites une vinaigrette en mélangeant la moutarde avec un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade et la carotte au saladier, puis mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez deux chaussons par personne dans les assiettes.\nPrésentez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:21+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:34+00:00",
+  "archivedAt": "2026-10-21T17:31:55.287Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de32c788d6aebbf5cc2c4?country=FR&locale=fr-FR"
+}

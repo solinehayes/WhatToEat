@@ -1,0 +1,192 @@
+{
+  "id": "6a5de2e66b1eaecd2e30e20d",
+  "uuid": "68e4ae20-39f8-4db3-8fa3-274b7b2a2e8e",
+  "uniqueRecipeCode": "RNL29804546-46",
+  "name": "Curry coco d'épinards & noix de cajou",
+  "headline": "avec du riz au curcuma & un œuf",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/curry-coco-depinards-and-noix-de-cajou-6a5de2e66b1eaecd2e30e20d",
+  "slug": "curry-coco-depinards-and-noix-de-cajou",
+  "imagePath": "/image/HF_Y25_R210_W40_FR_RNL29804546-31_Mainhigh-5c76a0e3.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "egg-free",
+    "spicy",
+    "veggie",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "nuts",
+    "cashew_nuts",
+    "mustard",
+    "celery",
+    "traces-of-pecan_nuts",
+    "traces-of-almonds",
+    "traces-of-sesame",
+    "traces-of-nuts",
+    "traces-of-pistachio",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts",
+    "traces-of-peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-macadamia",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Wok ou sauteuse",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6ad782dbfc06c83c7334ccc5",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62d",
+      "name": "Noix de coco râpée",
+      "type": "desiccated-coconut",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCoupez l’oignon en fines demi-lunes et ciselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive dans une casserole à feu moyen et faites-y revenir l’oignon 2 min.\nSaupoudrez ½ sachet de curcuma par personne et prolongez la cuisson de 1 min.\nAjoutez le riz et le bouillon, puis faites cuire 12-15 min à couvert. Versez éventuellement un peu d’eau si le riz s'assèche trop vite. Réservez sans couvercle."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un wok ou une sauteuse à feu moyen-vif et faites-y dorer les noix de cajou à sec 1-2 min.\nAjoutez la noix de coco râpée et poursuivez la cuisson 1 min.\nRéservez le tout hors de la sauteuse."
+    },
+    {
+      "index": 4,
+      "text": "Laissez refroidir le wok 2 min pour éviter que l’huile ne brûle. Faites-y chauffer l’huile de tournesol, puis l’ail et, par personne : 2 cc de curry (ça pique ! Dosez-le selon votre goût) et ¼ sachet de concentré de tomates 1-2 min à feu moyen.\nSecouez bien la brique de lait de coco avant de l'utiliser afin de dissoudre les grumeaux. Ajoutez le lait de coco, salez et poivrez, puis portez le curry à ébullition."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, faites chauffer un filet d’huile d’olive dans une poêle et faites-y cuire un œuf au plat par personne.\nLavez rigoureusement les épinards, puis déchirez-les au-dessus du wok, laissez réduire en remuant, puis faites mijoter 1-2 min.\nEffeuillez la coriandre."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz et les épinards dans les assiettes et disposez l’œuf au plat par-dessus.\nGarnissez de noix de cajou, de coriandre et de noix de coco râpée."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:11+00:00",
+  "hellofreshUpdatedAt": "2026-10-20T15:04:25+00:00",
+  "archivedAt": "2026-10-21T17:31:45.433Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2e66b1eaecd2e30e20d?country=FR&locale=fr-FR"
+}

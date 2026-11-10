@@ -1,0 +1,181 @@
+{
+  "id": "6a72e8eaebec54be3cd9b61e",
+  "uuid": "15b33a9c-9b95-4528-aae7-847e8b7167e2",
+  "uniqueRecipeCode": "RFR44015-9",
+  "name": "Poulet & lentilles mijotés à la Rfissa",
+  "headline": "avec une sauce yaourt, du curcuma & du navet",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-and-lentilles-mijotes-a-la-rfissa-6a72e8eaebec54be3cd9b61e",
+  "slug": "poulet-and-lentilles-mijotes-a-la-rfissa",
+  "imagePath": "/image/HF_Y25_R219_W44_FR_RFR44015-2_Main_high-ba160930.jpg",
+  "cuisines": [
+    "Africaine"
+  ],
+  "tags": [
+    "extra-vegetables",
+    "healthy",
+    "high-protein",
+    "worldwide",
+    "spicy"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1daf4af6d531d50a57",
+      "name": "Ras el-hanout",
+      "type": "ras-el-hanout-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition. \nBaissez le feu de la casserole à moyen et ajoutez-y les lentilles. Faites-les cuire 35-40 min, ou jusqu'à ce que leur texture soit fondante.\nUne fois les lentilles cuites, égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail.\nEffeuillez et ciselez le persil.\nCoupez les oignons en fines demi-lunes. \nÉpluchez la carotte et le navet. Coupez la carotte en quatre dans l'épaisseur.\nCoupez le navet et la carotte en dés de 1 cm."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre à feu moyen dans une casserole.\nFaites-y revenir les oignons 4-5 min, ou jusqu'à ce qu'ils aient une belle coloration. \nAjoutez les carottes, les navets, l'ail, le poulet, un filet d'huile d'olive, du miel avec, par personne : ½ sachet de ras el-hanout, ¼ sachet de curcuma, ½ sachet de purée de gingembre (ça pique ! Dosez-la selon votre goût), du sel et du poivre. Colorez 4-5 min de plus."
+    },
+    {
+      "index": 4,
+      "text": "Couvrez d'eau à hauteur et émiettez ¼ cube de bouillon par personne.\nPortez à ébullition, puis laissez mijoter 10-15 min à couvert à feu moyen, ou jusqu'à ce que le poulet soit cuit à cœur, les légumes soient fondants et la sauce légèrement réduite. Remuez de temps en temps."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, dans un petit bol, mélangez le yaourt avec un filet d'huile d'olive, du sel et du poivre.\nLorsque le poulet est cuit, sortez-le de la casserole et coupez-le en tranches de 1-2 cm d'épaisseur.\nAjoutez les lentilles dans la casserole avec les légumes. Faites réduire la sauce 2-3 min, ou jusqu'à ce qu'elle soit épaisse."
+    },
+    {
+      "index": 6,
+      "text": "Servez les lentilles avec les légumes dans les assiettes creuses. \nDisposez les tranches de poulet par-dessus.\nVersez le yaourt et saupoudrez du persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:27+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:44+00:00",
+  "archivedAt": "2026-11-09T07:53:21.923Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8eaebec54be3cd9b61e?country=FR&locale=fr-FR"
+}

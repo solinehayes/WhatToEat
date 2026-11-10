@@ -1,0 +1,163 @@
+{
+  "id": "6a5de2ff6b1eaecd2e30e258",
+  "uuid": "7d15ff21-0a11-4443-a1c7-f271db5d92f3",
+  "uniqueRecipeCode": "RFR29804443-47",
+  "name": "Burger de bœuf au zaatar & aïoli persillé",
+  "headline": "avec des pickles d'oignon & des frites",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/burger-de-boeuf-au-zaatar-and-aioli-persille-6a5de2ff6b1eaecd2e30e258",
+  "slug": "burger-de-boeuf-au-zaatar-and-aioli-persille",
+  "imagePath": "/image/HF_Y25_R240_W36_FR_RFR29804443-39_Main_F2_high-72cea64b.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "worldwide",
+    "coconut",
+    "air-fryer",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "sesame",
+    "egg",
+    "mustard",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Petit bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bf2683721c9a32b078e",
+      "name": "Zaatar",
+      "type": "zaatar",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez ou épluchez les pommes de terre et coupez-les en frites de 1 cm. Tamponnez-les avec de l'essuie-tout. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec de l’huile d'olive, du sel et du poivre. Enfournez 25-30 min, ou jusqu’à ce qu’elles soient croustillantes. Remuez à mi-cuisson.\n\nMAKE IT AIRFRYER : Placez les frites dans le panier avec un filet d'huile d'olive, du sel et du poivre. Faites cuire 18-22 min à 180°C en secouant toutes les 5 à 6 min."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail, la menthe et le persil séparément.\nCoupez la moitié de l'oignon en très fines demi-lunes. Ciselez finement le reste.\nPlacez les demi-lunes d'oignon dans un bol. Ajoutez une pincée de sel et de sucre, puis 1 cs de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nMélangez bien et laissez reposer jusqu'à ce que les oignons deviennent légèrement roses. Remuez de temps à autre."
+    },
+    {
+      "index": 3,
+      "text": "Mettez le bœuf haché dans un bol avec 1 cc de zaatar par personne, l'ail, une pincée d'oignon ciselé (selon votre goût) et la menthe (voir L'ASTUCE). Salez et poivrez généreusement.\nMélangez avec vos mains, puis pressez et façonnez la viande en steaks (un par personne) d'environ 1 cm d'épaisseur.\nAplatissez bien vos steaks, car ils vont grossir et rétrécir au fur et à mesure de la cuisson.\n\nL'ASTUCE DU CHEF : S'il y a des enfants à table, réduisez la quantité de menthe ou conservez-la à part."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez l'aïoli avec le persil, du sel et du poivre.\nLorsqu'il reste 10 min de cuisson aux frites, ouvrez les pains burger et badigeonnez-les d'un mince filet d'huile d'olive sur chaque face.\nEnfournez-les à côté des frites 3-5 min, ou jusqu’à ce qu'ils soient légèrement grillés."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle à feu vif. Une fois l'huile bien chaude, faites-y dorer les steaks 2-3 min de chaque côté, ou jusqu'à ce qu'ils soient cuits à cœur.\nÉtalez la moitié de la sauce aïoli-persil sur la base des pains burger. Déposez le steak et des pickles d’oignon par-dessus. Refermez le burger."
+    },
+    {
+      "index": 6,
+      "text": "Une fois les frites cuites, mélangez-les avec ½ cc de zaatar par personne sur la plaque de cuisson.\nServez les frites et le reste de l'aïoli au persil avec le burger dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:36+00:00",
+  "hellofreshUpdatedAt": "2026-10-15T08:38:37+00:00",
+  "archivedAt": "2026-10-21T17:31:49.214Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2ff6b1eaecd2e30e258?country=FR&locale=fr-FR"
+}

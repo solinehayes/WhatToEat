@@ -1,0 +1,173 @@
+{
+  "id": "6a72e892ebec54be3cd9b542",
+  "uuid": "6a8a7790-4400-4475-9f82-7a8b5dc01474",
+  "uniqueRecipeCode": "RFR60402-7",
+  "name": "Tarte du jardin d'hiver de Cyril Lignac",
+  "headline": "façon tatin avec des carottes & panais",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/tarte-du-jardin-dhiver-de-cyril-lignac-6a72e892ebec54be3cd9b542",
+  "slug": "tarte-du-jardin-dhiver-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-5997_Digital-Recipe-Overlay_FR_RFR60402-6_8256x5504-ed8ba301.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "family-friendly"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Poêle avec couvercle",
+    "Plat à four",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073bc8683721c9a32b0762",
+      "name": "Pâte à tarte",
+      "type": "shortcrust-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nConservez la pâte au réfrigérateur jusqu'à utilisation. \nÉpluchez les carottes et les panais et coupez-les en deux dans l'épaisseur, puis en quatre bâtonnets. \nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une généreuse noisette de beurre dans une poêle à feu moyen-vif. \nDisposez les légumes (sans qu’ils ne se chevauchent). Ajoutez ½ cc de miel par personne et laissez colorer 3-4 min. Déglacez la poêle avec un filet de vinaigre de cidre (ou vinaigre de vin rouge). \nAjoutez l'ail et ⅓ sachet de thym séché par personne. Mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Dans la poêle de légumes, versez 2 mm d'eau en hauteur. Salez, couvrez et faites cuire 15-20 min à feu moyen ou jusqu'à ce que les légumes soient presque fondants.\nVérifiez de temps en temps qu’il reste un fond d’eau.\n\nL'ASTUCE DU CHEF : Si vous êtes plusieurs à table, utilisez deux poêles pour cuire les carottes."
+    },
+    {
+      "index": 4,
+      "text": "Dans un plat à tarte, étalez uniformément les légumes et étalez la moitié de la chèvre par-dessus. \nRecouvrez de la pâte à tarte. Enfournez le tout 25-30 min, ou jusqu'à ce que la pâte soit dorée. \nPendant ce temps, ciselez la ciboulette. \nDans un petit bol, mélangez le reste du fromage avec un filet d'huile d'olive, la ciboulette, du sel et du poivre. \nRéservez-le au frais jusqu'au service."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant la moutarde avec un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez. \nJuste avant de servir, ajoutez la salade et mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Une fois cuite, placez une assiette sur le plat à four. Avec des gants de cuisine, saisissez fermement l'assiette et le plat à four en les retournant rapidement. Soulevez délicatement le plat à four et remettez en place les légumes qui ont pu se déplacer pendant la manipulation. \nAjoutez des quenelles de chèvre par-dessus.\nCoupez la tarte en parts. Servez-les dans les assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-21T09:37:16+00:00",
+  "hellofreshUpdatedAt": "2026-10-22T10:11:48+00:00",
+  "archivedAt": "2026-11-01T14:23:52.614Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e892ebec54be3cd9b542?country=FR&locale=fr-FR"
+}

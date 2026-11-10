@@ -1,0 +1,150 @@
+{
+  "id": "6a5de2dd788d6aebbf5cc1f6",
+  "uuid": "365c5931-92e0-4a8c-9a7b-e4a30dd8e301",
+  "uniqueRecipeCode": "RFR16681769-27",
+  "name": "Risotto au butternut, sauge & chorizo",
+  "headline": "avec du fromage râpé & du thym",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/risotto-au-butternut-sauge-and-chorizo-6a5de2dd788d6aebbf5cc1f6",
+  "slug": "risotto-au-butternut-sauge-and-chorizo",
+  "imagePath": "/image/HF_Y26_R207_W44_FR_RFR16681769-27_main_edit_-78d974ce.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole",
+    "Petit bol"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 40,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nPelez, puis coupez la quantité indiquée de butternut en deux. Évidez-le et coupez-le en tranches de 1 cm d’épaisseur, puis en dés de 1 cm.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d’huile d’olive, ⅓ sachet de thym séché par personne, du sel et du poivre. Enfournez-les 25-30 min."
+    },
+    {
+      "index": 2,
+      "text": "Portez 350 ml d'eau par personne à ébullition dans une casserole, puis émiettez ¼ cube de bouillon par personne par-dessus.\nÉmincez l’échalote et ciselez l'ail. Effeuillez et ciselez la sauge (voir L'ASTUCE).\nCoupez le citron en quartiers, puis pressez-en le jus de ¼ par personne dans un petit bol.\n\nL'ASTUCE DU CHEF : Pour ciseler la sauge, empilez les feuilles, enroulez-les sur elles-mêmes pour former un rouleau, puis taillez-les finement avec votre couteau."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d’olive dans une casserole à feu moyen-vif. Faites-y revenir l’échalote, l’ail et les dés de chorizo 3-4 min, ou jusqu'à ce qu'ils soient dorés.\nAjoutez le riz et mélangez 1 min."
+    },
+    {
+      "index": 4,
+      "text": "Baissez le feu à moyen-doux, versez ⅓ du bouillon dans la casserole et laissez les grains de riz s’en imbiber lentement.\nRemuez régulièrement et ajoutez la majeure partie de la sauge."
+    },
+    {
+      "index": 5,
+      "text": "Dès que les grains de riz ont absorbé le bouillon, ajoutez-en à nouveau ⅓, puis répétez l’opération avec le reste de bouillon.\nEn tout, votre risotto devrait cuire 20-30 min. S’il cuit trop vite, versez éventuellement de l’eau chaude ou du bouillon pour faire cuire les grains davantage.\nIncorporez le butternut au risotto.\n\nL'ASTUCE DU CHEF : Le secret d’un bon risotto est de le cuire à feu doux et de le remuer régulièrement."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez les ⅔ du fromage râpé au risotto, ajoutez le jus de citron, puis salez légèrement (voir L'ASTUCE) et poivrez généreusement.\nServez le risotto dans des assiettes creuses avec les quartiers de citron restants. Saupoudrez avec le reste de fromage râpé et de sauge.\n\nL'ASTUCE DU CHEF : Salez le plat avec parcimonie : le bouillon, le chorizo et le fromage sont déjà salés !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:02+00:00",
+  "hellofreshUpdatedAt": "2026-10-16T15:01:37+00:00",
+  "archivedAt": "2026-10-21T17:31:44.367Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2dd788d6aebbf5cc1f6?country=FR&locale=fr-FR"
+}

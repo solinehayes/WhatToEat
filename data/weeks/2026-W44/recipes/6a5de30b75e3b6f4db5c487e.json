@@ -1,0 +1,140 @@
+{
+  "id": "6a5de30b75e3b6f4db5c487e",
+  "uuid": "76d023ce-6f8d-4902-86fa-a339102ac415",
+  "uniqueRecipeCode": "QFR24681-23",
+  "name": "Pizza naan Fjord : saumon fumé & aneth",
+  "headline": "avec du concombre & une crème ciboulette",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/pizza-naan-fjord-saumon-fume-and-aneth-6a5de30b75e3b6f4db5c487e",
+  "slug": "pizza-naan-fjord-saumon-fume-and-aneth",
+  "imagePath": "/image/HF_Y25_R226_W03_FR_QFR24681-1_MAIN_F1_high-1741f8d1.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "pescatarian",
+    "ineligible-for-recommendation",
+    "world-flavors",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "fish"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). \nPlacez les naans sur une plaque recouverte de papier sulfurisé."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers. Ciselez les herbes fraîches séparément. \nDans un bol, mélangez ¼ paquet de crème par personne avec la moutarde, une pincée de zestes de citron (selon le goût), la ciboulette, ainsi que du sel et du poivre.\nÉtalez ¾ du mélange crème-moutarde sur les naans.\nEnfournez-les 6-8 min."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, coupez le concombre en demi-lunes\nFaites une vinaigrette en mélangeant un petit filet d’huile d’olive et de vinaigre balsamique avec du sel et du poivre dans un saladier. \nAjoutez la salade et le concombre au moment de servir.\nCoupez le saumon en lanières.\nUne fois cuites, garnissez les pizzas naan avec le saumon."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pizzas naan au saumon dans les assiettes. Présentez avec la salade à côté. \nGarnissez avec le reste de la crème, l'aneth et pressez quelques gouttes de jus de citron par-dessus si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:49+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:31+00:00",
+  "archivedAt": "2026-10-21T17:31:50.681Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de30b75e3b6f4db5c487e?country=FR&locale=fr-FR"
+}

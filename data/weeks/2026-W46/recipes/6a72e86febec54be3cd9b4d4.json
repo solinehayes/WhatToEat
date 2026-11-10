@@ -1,0 +1,180 @@
+{
+  "id": "6a72e86febec54be3cd9b4d4",
+  "uuid": "3abfe3ff-aaa0-4dcb-b8d1-e845d4ca12d6",
+  "uniqueRecipeCode": "RFR29803803-36",
+  "name": "Tarte fine poireau-lardons & emmental",
+  "headline": "avec des graines de tournesol & de la muscade",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tarte-fine-poireau-lardons-and-emmental-6a72e86febec54be3cd9b4d4",
+  "slug": "tarte-fine-poireau-lardons-and-emmental",
+  "imagePath": "/image/HF_Y25_R207_W15_FR_RFR29803803-18_Main_add-cucumber-cut-into-half-moons-_edit_high-110d2ea9.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "build-your-own-feast",
+    "family-friendly",
+    "quick-prep",
+    "kids-kitchen",
+    "regional-specialty",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-peanuts",
+    "traces-of-almonds",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Plaque de cuisson",
+    "Râpe",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "64073bab683721c9a32b073d",
+      "name": "Emmental râpé",
+      "type": "grated-emmentaler",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "687849ae5a587f17f45981cc",
+      "name": "Graines de tournesol",
+      "type": "sunflower-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nDisposez la pâte avec son papier sulfurisé sur une plaque. Étalez-la et piquez-la avec une fourchette.\nEnfournez la pâte à blanc 3-5 min.\n\nLE SAVIEZ-VOUS ? Cuire une pâte à blanc consiste à la précuire sans garniture. Cela permet d'éviter que la pâte ne se détrempe avec un appareil un peu trop liquide ou qui rend beaucoup de jus à la cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l’échalote. Lavez bien, puis coupez le poireau en fines rondelles. \nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir l’échalote, le poireau et les lardons 5-6 min. Salez et poivrez. \nDéglacez avec un filet de vinaigre balsamique blanc (ou de riz). \nHors du feu, ajoutez la moitié de la crème et râpez un peu de noix de muscade (selon votre goût)."
+    },
+    {
+      "index": 3,
+      "text": "Étalez un peu de moutarde (selon votre goût) et le reste de crème sur la pâte.\nRépartissez le contenu de la poêle par-dessus.\nSaupoudrez le tout d'emmental râpé.\nEnfournez la tarte 15-20 min, ou jusqu’à ce qu’elle soit dorée et le fromage fondu."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites une vinaigrette en mélangeant de la moutarde avec un filet d’huile d’olive et de vinaigre balsamique dans un saladier.\nSalez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Coupez le concombre en fines demi-lunes. \nJuste avant de servir, ajoutez la salade, le concombre et ¼ sachet de graines de tournesol par personne au saladier.\nMélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la tarte en parts.\nServez-les dans les assiettes avec la salade de crudité à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:25+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T10:48:35+00:00",
+  "archivedAt": "2026-11-01T14:23:46.975Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e86febec54be3cd9b4d4?country=FR&locale=fr-FR"
+}

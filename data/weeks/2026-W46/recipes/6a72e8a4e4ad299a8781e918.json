@@ -1,0 +1,161 @@
+{
+  "id": "6a72e8a4e4ad299a8781e918",
+  "uuid": "e59bb097-88ab-4794-8cf5-982c76404fcb",
+  "uniqueRecipeCode": "QNL1781-79",
+  "name": "Penne au poulet doré, persil & gouda",
+  "headline": "avec des épices à l'italienne & des légumes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/penne-au-poulet-dore-persil-and-gouda-6a72e8a4e4ad299a8781e918",
+  "slug": "penne-au-poulet-dore-persil-and-gouda",
+  "imagePath": "/image/HF_Y25_R204_W30_FR_QNL1781-47_Main_high-071101e7.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l'ail et l'oignon. Lavez bien le poireau et ciselez-le finement. \nRecoupez le poulet en plus petits dés si nécessaire.\nFaites cuire les pâtes 10-12 min dans la casserole d'eau bouillante. \nGardez ¼ louche d'eau de cuisson par personne, puis égouttez-les.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, faites chauffer un filet d’huile d’olive à feu moyen-vif dans une sauteuse. Faites-y revenir le poulet et ½ cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût) 5-6 min, ou jusqu’à ce que le poulet soit bien doré et cuit à cœur. Réservez-le hors de la sauteuse.\nRemettez la sauteuse à chauffer à feu moyen avec un filet d'huile d'olive. Faites-y revenir l'ail, le poireau et l'oignon 5-6 min, ou jusqu'à ce qu'ils commencent à devenir fondants."
+    },
+    {
+      "index": 3,
+      "text": "Dans la sauteuse, ajoutez, par personne : 1 cc de vinaigre balsamique blanc (ou de riz), ¼ cube de bouillon de volaille, ½ cc de moutarde et 1 cc d'épices à l'italienne ainsi que la crème et le poireau.\nFaites mijoter à feu moyen 5-6 min, ou jusqu'à ce que le poireau soit fondant et la sauce épaisse.\nRemettez le poulet dans la sauteuse, ajoutez les pâtes et l'eau de cuisson réservée. Salez et poivrez selon votre goût.\nMélangez bien 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Effeuillez et ciselez finement le persil.\nHors du feu, ajoutez les ⅔ du gouda râpé à la sauteuse, remuez énergiquement pour lier la sauce. \nServez les penne dans des assiettes creuses et saupoudrez du reste de gouda et du persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:17+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:25+00:00",
+  "archivedAt": "2026-11-01T14:23:55.585Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8a4e4ad299a8781e918?country=FR&locale=fr-FR"
+}

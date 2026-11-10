@@ -1,0 +1,174 @@
+{
+  "id": "6a72e89debec54be3cd9b551",
+  "uuid": "075bf45e-d336-4c13-a3b6-4d98ed5fc2f9",
+  "uniqueRecipeCode": "RFR52899-8",
+  "name": "Chaussons ricotta-épinards & crème de basilic",
+  "headline": "avec des tomates séchées & une salade",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/chaussons-ricotta-epinards-and-creme-de-basilic-6a72e89debec54be3cd9b551",
+  "slug": "chaussons-ricotta-epinards-and-creme-de-basilic",
+  "imagePath": "/image/HF_Y26_R248_W46_FR_RFR52899-8_main_high-b235a3e1.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "lto",
+    "veggie",
+    "family-friendly",
+    "spicy",
+    "mediterranean",
+    "pork-free",
+    "soup-stew"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bad9c6d10cd16eab61e",
+      "name": "Ricotta",
+      "type": "ricotta-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nConservez la pâte au réfrigérateur jusqu’à l’étape 4 pour qu’elle soit froide et facile à manipuler. \nAprès avoir lavé le poireau, coupez-le en quatre dans l'épaisseur, puis ciselez-le finement. Après avoir lavé les épinards, coupez-les finement en lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive et une noisette de beurre dans une poêle à feu moyen-vif.\nAjoutez-y le poireau ainsi que 1 cs d'eau par personne. Faites revenir 7-8 min, ou jusqu'à ce que le poireau soit fondant.\nIncorporez les épinards et ⅓ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Poursuivrez la cuisson 2-3 min, ou jusqu’à ce que les épinards flétrissent et leur eau soit évaporée. Laissez refroidir."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les tomates séchées en petits dés.\nDans un saladier, ajoutez la ricotta, le fromage râpé, les tomates séchées, les légumes sautés, la crème de basilic et un filet d'huile d'olive.\nSalez, poivrez, et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Déroulez la pâte sur une plaque recouverte de papier sulfurisé. Coupez-la en quatre parts (utilise ½ pâte par personne).\nVeillez à laisser un rebord de ½-1 cm, puis garnissez chaque morceau de pâte avec un peu de farce. \nRepliez la pâte de manière à former un chausson triangulaire. Scellez-les avec une fourchette pour contenir la garniture.\nBadigeonne-les avec du lait. Enfourne-les 12-15 min, ou jusqu’à ce qu’ils soient dorés."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, coupez la salade en fines lanières. Coupez le concombre en deux dans l'épaisseur, puis en fines demi-lunes.\nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique, du sel et du poivre dans un autre saladier.\nJuste avant de servir, ajoutez la salade et le concombre, puis mélangez.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Servez deux chaussons par personne dans les assiettes.\nPrésentez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:11+00:00",
+  "hellofreshUpdatedAt": "2026-10-13T13:47:52+00:00",
+  "archivedAt": "2026-11-01T14:23:54.854Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e89debec54be3cd9b551?country=FR&locale=fr-FR"
+}

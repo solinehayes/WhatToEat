@@ -1,0 +1,155 @@
+{
+  "id": "6a72e8caebec54be3cd9b5e6",
+  "uuid": "e89f81bd-1c23-442c-b992-77685da73adf",
+  "uniqueRecipeCode": "QNL16631770-29",
+  "name": "Conchiglie & crème de tomates séchées",
+  "headline": "avec du parmigiano reggiano AOP & du paprika",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/conchiglie-and-creme-de-tomates-sechees-6a72e8caebec54be3cd9b5e6",
+  "slug": "conchiglie-and-creme-de-tomates-sechees",
+  "imagePath": "/image/HF_Y25_R210_W10_FR_QNL16631770-19_Main_high-e81592f1.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "spicy"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sulphites",
+    "milk",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa3abe438e0591044bd487a",
+      "name": "Conchiglie",
+      "type": "conchiglie",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6462c7f58c393b044d7447c9",
+      "name": "Paprika en poudre",
+      "type": "mild-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée pour les pâtes. \nÉpluchez et coupez la carotte en petits dés de 5 mm ou râpez-la : plus les dés sont petits, plus ils cuiront vite.\nCiselez finement l'oignon et l’ail. Coupez grossièrement les tomates séchées en lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les conchiglie 10-12 min dans la casserole d'eau bouillante, puis réservez ½ louche d'eau de cuisson par personne et égouttez-les.\nPendant ce temps, faites chauffer un filet d’huile d’olive à feu moyen-vif dans une poêle et faites-y revenir la carotte et l’oignon 1-2 min. Ajoutez un filet d'eau et laissez mijoter 7-8 min.\nEn attendant, râpez le parmesan."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l’ail et les tomates séchées à la poêle avec la carotte. Faites cuire 3-4 min. \nSaupoudrez, par personne : ⅓ sachet de paprika et ½ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût). Remuez quelques secondes.\nDéglacez avec ½ cs de vinaigre balsamique noir par personne et l'eau des pâtes. Versez la crème et laissez mijoter 4-5 min, ou jusqu'à ce que la sauce ait épaissi et soit nappante."
+    },
+    {
+      "index": 4,
+      "text": "Placez la salade dans des assiettes creuses (voir L'ASTUCE). Assaisonnez d'huile si vous le souhaitez, puis salez et poivrez.\nAjoutez les pâtes ainsi que la moitié du parmesan à la sauce dans la poêle. Salez, poivrez et mélangez activement quelques secondes, puis servez les pâtes sur la salade.\nSaupoudrez le reste du parmesan par-dessus.\n\nL'ASTUCE DU CHEF : Si vous n'aimez pas la salade tiède, servez-la à côté dans un petit bol."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:55+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:42+00:00",
+  "archivedAt": "2026-11-09T07:53:16.089Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8caebec54be3cd9b5e6?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "6a72e8c8e4ad299a8781e9a0",
+  "uuid": "cea17a71-c16b-4b3a-8ba9-7a62a8efb7b7",
+  "uniqueRecipeCode": "QFR59564-3",
+  "name": "Riz précuit à l'espagnole poulet & chorizo",
+  "headline": "avec du paprika fumé & des petits pois",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/riz-precuit-a-lespagnole-poulet-and-chorizo-6a72e8c8e4ad299a8781e9a0",
+  "slug": "riz-precuit-a-lespagnole-poulet-and-chorizo",
+  "imagePath": "/image/HF_Y26_R209_W47_FR_QFR59564-3_main_high-3c36942d.jpg",
+  "cuisines": [
+    "Espagnole"
+  ],
+  "tags": [
+    "super-quick",
+    "easy-cleanup",
+    "pre-prepped"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "68373107f7d5496ac4a65d01",
+      "name": "Riz précuit",
+      "type": "white-rice-precooked",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf68af4af6d531d50b96",
+      "name": "Petits pois en conserve",
+      "type": "canned-peas",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDéchirez légèrement le sachet de riz. Faites-le chauffer au micro-ondes 2 min, puis retirez-le : attention, c'est chaud !\n\nL'ASTUCE DU CHEF : Sans micro-ondes, versez le contenu du sachet dans une casserole avec 1 cs d'eau par personne. Faites chauffer 2-3 min à feu moyen en mélangeant régulièrement."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'oignon et l'ail.\nRecoupez les dés de poulet en plus petits dés.\nFaites chauffer une poêle avec un filet d'huile d'olive à feu moyen-vif.\nAjoutez le chorizo, le concentré de tomates et ½ sachet de paprika fumé par personne à la poêle. Faites revenir 1-2 min.\nÉmiettez ¼ cube de bouillon au-dessus de la poêle, ajoutez le poulet, l'oignon et l'ail et laissez cuire 4-5 min de plus, ou jusqu'à ce que le poulet soit cuit à cœur."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le riz précuit et les petits pois à la poêle ainsi que 2 cs d'eau par personne. Mélangez bien. \nFaites revenir le tout 2-3 min pour que le riz prenne une jolie couleur.\nRectifiez l'assaisonnement si besoin avec du sel et du poivre. \n\nL'ASTUCE DU CHEF: Faites attention à ne pas trop saler votre plat, le cube de bouillon l'étant déjà."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des assiettes creuses.\nDégustez!"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-31T12:38:42+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:41+00:00",
+  "archivedAt": "2026-11-09T07:53:16.076Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8c8e4ad299a8781e9a0?country=FR&locale=fr-FR"
+}

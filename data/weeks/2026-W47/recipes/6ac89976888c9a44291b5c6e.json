@@ -1,0 +1,150 @@
+{
+  "id": "6ac89976888c9a44291b5c6e",
+  "uuid": "b741feff-133d-48e6-a865-0e9f3104dc37",
+  "uniqueRecipeCode": "QFR63354-4",
+  "name": "Panuozzo, le sandwich comme une pizza ",
+  "headline": "garni de prosciutto, mozzarella & salade",
+  "description": "Une recette repérée sur les réseaux sociaux ? À vous d’essayer ! De votre écran à votre assiette, il n’y a qu’un pas. Retrouvez les plats tendance du moment dans votre Box et reproduisez-les en toute simplicité. Il ne vous reste plus qu'à suivre la fiche recette et à vous régaler !",
+  "url": "https://www.hellofresh.fr/recipes/panuozzo-le-sandwich-comme-une-pizza-6ac89976888c9a44291b5c6e",
+  "slug": "panuozzo-le-sandwich-comme-une-pizza",
+  "imagePath": "/image/HF_Y26_R250_W47_FR_QFR63354-4_main_high-b15825f1.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Éplucheur"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6503359232e9107c6db92035",
+      "name": "Pâte à pizza",
+      "type": "pizza-dough",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6ad1f1d07ab566d48263e71a",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 220°C (200°C chaleur tournante). \nDéroulez la pâte sur une plaque de cuisson. Arrosez-la d'un généreux filet d'huile d'olive, puis repliez-la en deux. Badigeonnez également le dessus d'un peu d'huile. \nEnfournez-la 8-10 min, ou jusqu'à ce que la pâte gonfle et soit joliment dorée. Surveillez de près la cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'ail et l'oignon.\nDans une petite casserole, faites revenir l'ail et l'oignon avec un filet d'huile d'olive 4-5 min. \nAjoutez la chair de tomates et, par personne : ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût), ½ cc de sucre, du poivre et du sel. Réservez. \nÉpluchez et coupez la pomme en quartiers, ôtez-en le trognon, puis coupez-les en tranches."
+    },
+    {
+      "index": 3,
+      "text": "Coupez la mozzarella en tranches. \nDéchirez le jambon avec vos mains.\nOuvrez délicatement la pâte en deux dans l'épaisseur, comme un sandwich.\nGarnissez l'intérieur avec de la sauce tomate, quelques tranches de mozzarella, un peu de prosciutto et de salade. Refermez le panuozzo."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Ajoutez le reste de la salade et les tranches de pommes, puis mélangez.\nCoupez le panuozzo en deux. Servez ½ panuozzo par personne dans les assiettes. \nPrésentez avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-09T07:37:27+00:00",
+  "hellofreshUpdatedAt": "2026-10-23T09:31:27+00:00",
+  "archivedAt": "2026-11-09T07:53:36.171Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac89976888c9a44291b5c6e?country=FR&locale=fr-FR"
+}

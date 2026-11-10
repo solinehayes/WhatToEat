@@ -1,0 +1,155 @@
+{
+  "id": "6a72e8e1ff4bdb255853560c",
+  "uuid": "39f363e5-128d-49a8-8381-21317ca43029",
+  "uniqueRecipeCode": "QFR60529-3",
+  "name": "Burger express de poulet aux épices",
+  "headline": "garni de sauce blanche & coleslaw de carotte",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/burger-express-de-poulet-aux-epices-6a72e8e1ff4bdb255853560c",
+  "slug": "burger-express-de-poulet-aux-epices",
+  "imagePath": "/image/HF_Y26_R223_W47_FR_QFR60529-3_main_high-50f543dc.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "season-summer"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier",
+    "Spatule",
+    "Râpe",
+    "Éplucheur",
+    "Petit bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69f354844c854ae4e2571344",
+      "name": "Pâte d'épices kebab",
+      "type": "kebab-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDans un saladier, mélangez le poulet avec ⅓ sachet de cumin par personne, un généreux filet d’huile d’olive, du sel et du poivre. \nFaites chauffer une poêle à feu moyen-vif et faites-y dorer le poulet 4-6 min de chaque côté, ou jusqu’à ce qu’il soit cuit à cœur. Adaptez le temps de cuisson selon l’épaisseur des filets.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et râpez la carotte avec une râpe à gros grains. \nCoupez la salade en fines lanières. \nCoupez la quantité indiquée d’oignon en demi-lunes. Ciselez l’ail. \nLorsque le poulet est cuit, déglacez la poêle avec la pâte kebab (ça pique ! Dosez-la selon votre goût) et un mince filet d’eau. Grattez bien les sucs avec une spatule, puis rajoutez le poulet dans la poêle et enrobez-le de sauce."
+    },
+    {
+      "index": 3,
+      "text": "Mélangez la carotte dans un saladier avec la moitié de la mayonnaise, du sel et du poivre. \nDans un petit bol, mélangez le reste de la mayonnaise avec l’aïoli et une pointe d’ail (vous le dégusterez cru, dosez selon le goût)."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les pains burger en deux (voir L’ASTUCE). Tartinez un peu de sauce blanche à l’ail sur chaque face. Disposez un peu de coleslaw de carotte puis le poulet par-dessus. Garnissez avec des oignons. \nPrésentez le burger dans les assiettes. \nServez avec la salade à côté. Assaisonnez avec un filet d’huile d’olive, du sel et du poivre. \n\nL’ASTUCE DU CHEF : Toastez vos pains burger légèrement au grille-pain si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-01T15:27:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-04T16:49:00+00:00",
+  "archivedAt": "2026-11-09T07:53:20.703Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8e1ff4bdb255853560c?country=FR&locale=fr-FR"
+}

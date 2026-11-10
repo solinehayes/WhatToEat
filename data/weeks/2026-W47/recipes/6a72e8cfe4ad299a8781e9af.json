@@ -1,0 +1,155 @@
+{
+  "id": "6a72e8cfe4ad299a8781e9af",
+  "uuid": "7e6f2799-4e3e-4478-80ff-fbaef62af875",
+  "uniqueRecipeCode": "QFR16772-40",
+  "name": "Pizza 3 fromages : mozza, bleu & gouda",
+  "headline": "avec une salade de pomme & de l'origan",
+  "description": "Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/pizza-3-fromages-mozza-bleu-and-gouda-6a72e8cfe4ad299a8781e9af",
+  "slug": "pizza-3-fromages-mozza-bleu-and-gouda",
+  "imagePath": "/image/HF_Y25_R221_W19_FR_QFR16772-34_MAIN_8_high-262c95b7.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "quick",
+    "veggie",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Bol",
+    "Plaque de cuisson",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073be5df6297bb5beef151",
+      "name": "Fromage bleu",
+      "type": "blue-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6503359232e9107c6db92035",
+      "name": "Pâte à pizza",
+      "type": "pizza-dough",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1eef6a26cf0c2c8ac6af5",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCoupez grossièrement le bleu en dés. \nÉgouttez, puis tamponnez la mozzarella avec de l’essuie-tout pour en retirer l’excédent d’eau. Déchirez-la en morceaux à la main."
+    },
+    {
+      "index": 2,
+      "text": "Dans un bol, mélangez la chair de tomate avec, par personne : ½ cc de sucre, 1 cc d'origan séché, du poivre et du sel. \nDéroulez la pâte sur une plaque avec son papier sulfurisé.  \nBadigeonnez-la de sauce tomate en laissant un rebord d'environ 1 cm. \nGarnissez-la avec le gouda râpé, la mozzarella et le bleu. \nEnfournez la pizza 15-25 min, ou jusqu’à ce que le fromage ait fondu et soit doré."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la salade en fines lanières. Coupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en dés.\nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique avec une pointe de moutarde dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade et la pomme. Mélangez.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Coupez la pizza en parts. Garnissez-les avec le reste de l'origan séché.\nServez-les dans les assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:01+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:52:05+00:00",
+  "archivedAt": "2026-11-09T07:53:17.522Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8cfe4ad299a8781e9af?country=FR&locale=fr-FR"
+}

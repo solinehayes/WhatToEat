@@ -1,0 +1,190 @@
+{
+  "id": "6a5de320788d6aebbf5cc297",
+  "uuid": "9fa834c2-fcfb-4c3b-accd-61f01655cbff",
+  "uniqueRecipeCode": "RFR28611-9",
+  "name": "Grrrr... Doigts monstrueux à la dinde panée",
+  "headline": "avec des smoky potatoes",
+  "description": "Aussi maléfiques que délicieux, laissez-vous tenter par ces doigts à base de dinde pané et d'amandes effilées. Dorés, croustillants et terriblement savoureux, ils feront frissonner de plaisir petits sorciers et grands gourmands. À dévorer… avant qu’un monstre ne réclame son dû !",
+  "url": "https://www.hellofresh.fr/recipes/grrrr-doigts-monstrueux-a-la-dinde-panee-6a5de320788d6aebbf5cc297",
+  "slug": "grrrr-doigts-monstrueux-a-la-dinde-panee",
+  "imagePath": "/image/HF_Y26_R248_W44_FR_RFR28611-9_main_high-65a46f4a.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "kids-fave",
+    "classic-plates",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Petit bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1ee52a26cf0c2c8ac6989",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante). \nCiselez l’ail. Lavez et coupez les pommes de terre en potatoes de 1 cm. Tamponnez-les avec de l’essuie-tout. \nMélangez les potatoes avec l’ail, un filet d’huile d’olive et ½ cc de paprika fumé par personne sur une plaque recouverte de papier sulfurisé. Salez, poivrez et enfournez-les 20-25 min, ou jusqu’à ce qu’elles soient dorées."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et râpez la carotte.\nLavez, puis coupez la pomme en quatre. Ôtez-en le trognon et coupez chaque quartier en fines tranches (voir L'ASTUCE).\nCoupez les escalopes de dinde en quatre aiguillettes par personne afin de former des doigts d'ogre.\n\nL'ASTUCE DU CHEF : Si vous n'aimez pas la peau, vous pouvez l'éplucher avant de la couper en quatre."
+    },
+    {
+      "index": 3,
+      "text": "Mélangez la mayonnaise avec ½ cc de paprika fumé par personne dans un petit bol. Réservez la sauce au réfrigérateur.\nFaites une vinaigrette en mélangeant une pointe de moutarde avec un filet d'huile d'olive et de vinaigre balsamique dans un saladier (voir L'ASTUCE). Salez et poivrez.\nJuste avant de servir, ajoutez la carotte, la pomme et la salade. Mélangez bien. \n\nL'ASTUCE DU CHEF : Amateurs de sucré-salé, vous pouvez aussi ajouter une pointe de miel au saladier."
+    },
+    {
+      "index": 4,
+      "text": "Dans une assiette creuse, versez la farine.\nDans une deuxième assiette, mélangez la chapelure panko avec 1 cc de paprika fumé par personne, du sel et du poivre.\nBattez l’œuf dans une troisième assiette."
+    },
+    {
+      "index": 5,
+      "text": "Lorsqu'il reste 7-8 min de cuisson aux potatoes, faites chauffer environ 2 mm d’huile d’olive dans une poêle à feu moyen-vif.\nTrempez les aiguillettes de dinde dans la farine, puis dans l’œuf et enfin dans la chapelure jusqu'à ce qu'ils en soient uniformément recouverts.\nFaites-les cuire 3-4 min de chaque côté dans l’huile bien chaude, ou jusqu'à ce qu'ils soient cuits à cœur. Saupoudrez-les avec ½ cc de paprika fumé par personne, puis réservez-les sur une assiette recouverte d'essuie-tout."
+    },
+    {
+      "index": 6,
+      "text": "Réalisez des doigts monstrueux : mettez une touche de mayonnaise sur une extrémité de chaque doigt de dinde. Collez une amande effilée.\nServez les potatoes et la salade (ajoutez-y le reste d'amandes) dans les assiettes. Placez les doigts de dinde à côté ainsi que la mayonnaise."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:58:09+00:00",
+  "hellofreshUpdatedAt": "2026-10-16T09:29:17+00:00",
+  "archivedAt": "2026-10-21T17:31:53.337Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de320788d6aebbf5cc297?country=FR&locale=fr-FR"
+}

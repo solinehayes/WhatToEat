@@ -1,0 +1,154 @@
+{
+  "id": "6a72e869ff4bdb25585354e3",
+  "uuid": "6019cbc5-438b-446a-9f1a-63193e109b82",
+  "uniqueRecipeCode": "QFR53216-14",
+  "name": "Poulet sauce BBQ-moutarde façon Caroline du Sud",
+  "headline": "avec des potatoes & un coleslaw au maïs",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-sauce-bbq-moutarde-facon-caroline-du-sud-6a72e869ff4bdb25585354e3",
+  "slug": "poulet-sauce-bbq-moutarde-facon-caroline-du-sud",
+  "imagePath": "/image/HF_Y26_R217_W30_FR_QFR53216-3_edit_chicken_main_high-c9c17792.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "healthy",
+    "high-protein",
+    "calorie-smart",
+    "air-fryer"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "mustard"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Râpe",
+    "Passoire",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6993594728cd689c41ea96da",
+      "name": "Sauce BBQ façon Carolina Gold",
+      "type": "south-carolina-style-bbq-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). \nÉpluchez ou lavez bien les pommes de terre et coupez-les en potatoes de 1 cm.\nMélangez-les avec un filet d'huile d'olive, ⅓ cc d'épices BBQ par personne, du sel et du poivre sur une plaque recouverte de papier sulfurisé. Enfournez-les 30-35 min.\n\nMAKE IT AIRFRYER : Placez les potatoes dans le panier avec un filet d’huile d’olive, du sel et du poivre. Faites-les cuire 25-30 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, égouttez le maïs.\nCoupez la salade en fines lanières.\nÉpluchez et râpez la quantité indiquée de carottes avec une râpe à gros grains.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, faites une vinaigrette en mélangeant le yaourt avec une pointe de moutarde, du sel, du poivre et ½ cc de vinaigre de vin par personne. \nJuste avant de servir, ajoutez la carotte, le maïs et la salade au saladier. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle.\nFaites-y cuire le poulet 3-4 min de chaque côté, ou jusqu'à ce qu'il soit doré et cuit à cœur.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez la sauce BBQ façon Carolina Gold et 1 cs d'eau par personne.\nLaissez réduire 1-2 min pour napper le poulet de sauce."
+    },
+    {
+      "index": 6,
+      "text": "Disposez les filets de poulet et leur sauce BBQ façon Carolina Gold dans les assiettes.\nServez avec les potatoes et le coleslaw au maïs à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:18+00:00",
+  "hellofreshUpdatedAt": "2026-10-07T11:57:20+00:00",
+  "archivedAt": "2026-11-01T14:23:45.365Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e869ff4bdb25585354e3?country=FR&locale=fr-FR"
+}

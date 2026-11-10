@@ -1,0 +1,191 @@
+{
+  "id": "6a72e872ebec54be3cd9b4e6",
+  "uuid": "1ed83862-b0c9-42b9-b1ea-c58cd9763d67",
+  "uniqueRecipeCode": "QNL0071-57",
+  "name": "Nouilles au bœuf haché & légumes sautés",
+  "headline": "avec une sauce sucrée-salée & des cacahuètes",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-au-boeuf-hache-and-legumes-sautes-6a72e872ebec54be3cd9b4e6",
+  "slug": "nouilles-au-boeuf-hache-and-legumes-sautes",
+  "imagePath": "/image/HF_Y25_R228_W30_FR_QNL0071-25_Main_high-43435405.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "spicy"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "sesame",
+    "peanuts",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-walnuts",
+    "traces-of-nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Wok ou sauteuse",
+    "Râpe",
+    "Éplucheur",
+    "Bol",
+    "Passoire",
+    "Spatule",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9ff24650d85bbd02ecfe26",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les nouilles.\nRâpez finement le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail.\nÉpluchez la carotte et coupez-la ainsi que le poireau en deux dans l'épaisseur, puis en fines demi-lunes de 5 mm.\nFaites chauffer un filet d'huile d'olive dans un wok ou une sauteuse à feu vif. Faites-y revenir la carotte et le poireau 10-12 min, ou jusqu'à ce qu'ils soient fondants. Poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les nouilles dans l'eau bouillante 2 min, ou jusqu'à ce qu'elles soient al dente (voir L'ASTUCE). Égouttez-les et réservez-les.\nPendant ce temps, mélangez la sauce asiatique sucrée avec la sauce soja, l'huile de sésame, le gingembre (selon votre goût), le vinaigre balsamique noir et l'huile de tournesol dans un bol.\n\nL'ASTUCE DU CHEF : Vous surveillez votre consommation de calories ? Utilisez uniquement 70 g de nouilles par personne. Vous pourrez manger le reste dans une soupe, par exemple."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y revenir le bœuf haché avec l'ail ainsi que les quantités indiquées de cumin et de coriandre moulue 3-5 min en émiettant la viande avec une spatule, ou jusqu'à ce qu'il soit cuit.\nVersez le contenu de la poêle dans le wok avec les légumes. Baissez le feu jusqu'au minimum, ajoutez-y les nouilles, la sauce et 1 cs d’eau par personne. Mélangez vigoureusement."
+    },
+    {
+      "index": 4,
+      "text": "Servez immédiatement les nouilles dans les assiettes.\nSaupoudrez-les de cacahuètes.\n\nL'ASTUCE DU CHEF : Il vous reste du gingembre ? Coupez-le en tranches et faites-en une infusion avec du miel et les épices de votre choix !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:27+00:00",
+  "hellofreshUpdatedAt": "2026-10-12T08:58:02+00:00",
+  "archivedAt": "2026-11-01T14:23:46.987Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e872ebec54be3cd9b4e6?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "6a5de2dc788d6aebbf5cc1f3",
+  "uuid": "540e30ad-3abe-4a58-b925-c5de95d64235",
+  "uniqueRecipeCode": "RFR59281-7",
+  "name": "Cuisse de poulet & choux de Bruxelles au four",
+  "headline": "avec des pommes de terre à la tomme",
+  "description": "Découvrez la tomme de montagne, un fromage fabriqué à partir de lait cru qui vous séduira par sa texture fondante et son caractère. Sa croûte d’une couleur gris-brun rappelle les montagnes savoyardes où elle est produite.",
+  "url": "https://www.hellofresh.fr/recipes/cuisse-de-poulet-and-choux-de-bruxelles-au-four-6a5de2dc788d6aebbf5cc1f3",
+  "slug": "cuisse-de-poulet-and-choux-de-bruxelles-au-four",
+  "imagePath": "/image/HF_Y26_R206_W44_FR_RFR59281-7_main_high-092c11d4.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "easy-cleanup",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bae9c6d10cd16eab621",
+      "name": "Tomme de montagne",
+      "type": "tomme-de-montagne-cheese",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nDans un grand plat à four, disposez les cuisses de poulet, peau vers le haut. Placez par-dessus ½ cc de beurre par personne et une feuille de laurier.\nSaupoudrez avec ¼ sachet de thym séché par personne. Salez et poivrez.\nEnfournez-les 10 min."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et coupez les pommes de terre en dés de 1½ cm.\nCiselez l’ail et émincez finement l’oignon. \nCoupez les choux de Bruxelles en deux, voire en quatre pour obtenir des morceaux de taille égale.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Une fois les 10 min du poulet écoulées, sortez le plat du four et  ajoutez les choux de Bruxelles et l'oignon émincé. Mélangez-les avec un filet d’huile d’olive, la moitié de l'ail, du sel et du poivre. \nSur une plaque recouverte de papier sulfurisé, mélangez les pommes de terre avec un filet d'huile d'olive, du sel et du poivre.\nEnfournez le tout 30-35 min, ou jusqu'à ce que les légumes soient fondants et que le poulet soit doré et cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez la tomme en petits dés d’environ 1 cm. \nDans un petit bol, mélangez les dés de tomme avec ⅔ de la crème et le reste de l'ail. Salez et poivrez.\n10 min avant la fin de cuisson des légumes, ajoutez la crème de tomme sur les pommes de terre et laissez gratiner le temps restant."
+    },
+    {
+      "index": 5,
+      "text": "Une fois le poulet et les choux de Bruxelles cuits, sortez le plat du four et versez le reste de crème dans le plat.\nMélangez bien avec les choux de Bruxelles en grattant le fond pour décoller les sucs et obtenir une sauce nappante."
+    },
+    {
+      "index": 6,
+      "text": "Servez le poulet dans les assiettes.\nAccompagnez-le des pommes de terre à la tomme et des choux de Bruxelles nappés de crème."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:01+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T14:03:34+00:00",
+  "archivedAt": "2026-10-21T17:31:44.376Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2dc788d6aebbf5cc1f3?country=FR&locale=fr-FR"
+}

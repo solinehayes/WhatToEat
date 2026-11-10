@@ -1,0 +1,161 @@
+{
+  "id": "6a5de2d475e3b6f4db5c47d3",
+  "uuid": "d318921c-9da7-4421-b999-a48791101d1a",
+  "uniqueRecipeCode": "RFR29804015-59",
+  "name": "Soupe de poulet au cumin & épinards",
+  "headline": "avec des pois chiches & du fromage frais",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-de-poulet-au-cumin-and-epinards-6a5de2d475e3b6f4db5c47d3",
+  "slug": "soupe-de-poulet-au-cumin-and-epinards",
+  "imagePath": "/image/HF_Y24_R217_W51_FR_RFR29804015-10_Mainhigh-d1c3bd7c.jpg",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "easy-cleanup",
+    "extra-vegetables",
+    "family-friendly",
+    "high-protein",
+    "spicy",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'ail.\nLavez, puis déchirez grossièrement les feuilles d'épinards.\nÉpluchez et coupez la carotte en deux dans l'épaisseur, puis en fines demi-lunes de 5 mm (plus la découpe sera fine, plus elle cuira vite)."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive à feu moyen-vif dans une grande casserole.\nAjoutez-y l’ail, la cassonade et, par personne : ⅓ sachet de concentré de tomates, ⅓ boîte de pois chiches avec leur eau, ¼ sachet de cumin ainsi que ¼ sachet d’épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût).\nFaites cuire 1 min en remuant, puis écrasez grossièrement une partie des pois chiches avec une fourchette (gardez-en quelques-uns entiers)."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le poulet, la carotte, ¼ cube de bouillon de volaille émietté et 300 ml d'eau chaude à la casserole (réduisez la quantité d'eau à 250 ml par personne si vous êtes plus de 2 à table). Salez légèrement et poivrez.\nPortez à frémissement et faites cuire 10-14 min à feu moyen, ou jusqu'à ce que le poulet soit cuit à cœur.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Retirez le poulet de la casserole et effilochez-le sur une planche avec deux fourchettes.\nLaissez mijoter la soupe en attendant pour que la carotte finisse de cuire.\nRemettez le poulet dans la casserole et prolongez la cuisson de 1-2 min, à feu moyen-vif, ou jusqu'à ce que la soupe épaississe légèrement."
+    },
+    {
+      "index": 5,
+      "text": "Incorporez les épinards.\nMélangez 1-2 min pour qu'ils flétrissent. Rectifiez l'assaisonnement selon votre goût."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez la soupe orientale dans des grands bols ou des assiettes creuses.\nÉmiettez le fromage à la grecque par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:56:52+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:26+00:00",
+  "archivedAt": "2026-10-21T17:31:43.408Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2d475e3b6f4db5c47d3?country=FR&locale=fr-FR"
+}

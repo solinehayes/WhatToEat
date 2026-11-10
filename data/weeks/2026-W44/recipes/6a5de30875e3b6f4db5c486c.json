@@ -1,0 +1,154 @@
+{
+  "id": "6a5de30875e3b6f4db5c486c",
+  "uuid": "56d86b29-1f3f-49d2-9a05-fd081e0a0559",
+  "uniqueRecipeCode": "RFR17297-68",
+  "name": "Bœuf de race & sauce secrète comme au Béarn",
+  "headline": "avec des grenailles & une salade",
+  "description": "Découvrez le plaisir de la viande de bœuf de race d’origine France, soigneusement sélectionnée pour vous dans vos recettes. Savourez son goût unique et délicat, pour un maximum de plaisir à table.",
+  "url": "https://www.hellofresh.fr/recipes/boeuf-de-race-and-sauce-secrete-comme-au-bearn-6a5de30875e3b6f4db5c486c",
+  "slug": "boeuf-de-race-and-sauce-secrete-comme-au-bearn",
+  "imagePath": "/image/HF_Y25_R233_W40_FR_RFR17297-53_Main_F1high-1f563de1.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "regional-product",
+    "classic",
+    "bistrot",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Poêle",
+    "Casserole",
+    "Saladier",
+    "Fouet"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65314cae544f761551f53e40",
+      "name": "Estragon, persil et ciboulette",
+      "type": "tarragon-parsley-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ac50d1ab89f8537d5abd5ec",
+      "name": "Pavé de bœuf de race",
+      "type": "premium-fillet-of-beef-loin",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Sortez la viande du réfrigérateur.\nLavez les grenailles et coupez les plus grosses en deux. Disposez-les sur une plaque recouverte de papier sulfurisé. Versez un filet d'huile d'olive par-dessus. Salez, poivrez, et mélangez.\nEnfournez-les 32-38 min, ou jusqu'à ce qu'elles soient dorées et que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'échalote. \nEffeuillez et ciselez finement le persil et l'estragon. Ciselez la ciboulette.\nDans 2 bols, séparez le blanc du jaune d'œuf (voir L'ASTUCE) : vous n'aurez besoin que du jaune dans cette recette. Réutilisez le blanc pour réaliser des meringues, par exemple.\n\nL'ASTUCE DU CHEF : Vous allez consommer le jaune d'œuf cru, utilisez de ce fait des œufs bien frais pour réaliser la sauce."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Épongez le bœuf avec de l’essuie-tout, puis salez et poivrez-le.\nLorsque l’huile est bien chaude, déposez délicatement la viande dans la poêle et faites-la dorer 2-4 min de chaque côté (voir L'ASTUCE). Réservez-la dans une assiette recouverte d’aluminium jusqu’au moment de servir.\n\nL'ASTUCE DU CHEF : Adaptez le temps de cuisson selon l’épaisseur de la viande."
+    },
+    {
+      "index": 4,
+      "text": "Dans une petite casserole, faites fondre 20 g de beurre par personne à feu moyen.\nAjoutez-y l'échalote et faites-la cuire 2-3 min.\nSaupoudrez les herbes ciselées (selon votre goût) et prolongez la cuisson de 1 min. Réservez la casserole hors du feu.\nEn attendant, faites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre de vin dans un saladier. Salez et poivrez. Juste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Dans la casserole, ajoutez le jaune d'œuf ainsi que, par personne : ½ cc de moutarde et ½ cc de vinaigre de vin rouge (ou vinaigre de cidre). Salez et poivrez.\nRemettez la casserole à feu doux (le plus doux possible pour ne pas cuire le jaune d'œuf et qu'il se transforme en omelette) et mélangez énergiquement au fouet 2-3 min, ou jusqu'à ce que la sauce épaississe et se lie. Versez 1 cc d'eau si la préparation est trop épaisse : vous obtiendrez une béarnaise fluide."
+    },
+    {
+      "index": 6,
+      "text": "Servez les grenailles dans les assiettes.\nCoupez le bœuf en tranches dans le sens inverse des fibres, pour conserver sa tendreté, puis disposez-les à côté des grenailles. Nappez la viande de sauce.\nAccompagnez de la salade (à côté ou dans un bol) et savourez ce plat comme au bistro !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T08:57:45+00:00",
+  "hellofreshUpdatedAt": "2026-10-06T17:04:53+00:00",
+  "archivedAt": "2026-10-21T17:31:50.298Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de30875e3b6f4db5c486c?country=FR&locale=fr-FR"
+}

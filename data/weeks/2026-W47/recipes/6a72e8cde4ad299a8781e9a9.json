@@ -1,0 +1,178 @@
+{
+  "id": "6a72e8cde4ad299a8781e9a9",
+  "uuid": "f3deed41-de61-4262-a470-84818837103f",
+  "uniqueRecipeCode": "RFR53791-4",
+  "name": "Pain perdu salé aux champignons & burrata",
+  "headline": "avec du persil, du thym & une salade",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/pain-perdu-sale-aux-champignons-and-burrata-6a72e8cde4ad299a8781e9a9",
+  "slug": "pain-perdu-sale-aux-champignons-and-burrata",
+  "imagePath": "/image/HF_Y26_R212_W47_FR_RFR53791-4_main_high-9a235477.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "egg-free",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "season-summer"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Bol",
+    "Poêle",
+    "Fouet",
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bcd683721c9a32b076b",
+      "name": "Pain burger aux graines",
+      "type": "seeded-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nCiselez finement l’ail. Coupez l'oignon en fines demi-lunes.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nEffeuillez et ciselez le persil. \nFaites chauffer une sauteuse à feu vif et faites-y griller les graines de courge à sec jusqu'à ce qu'elles commencent à sauter. Réservez-les hors de la poêle."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez un filet d'huile d’olive dans la sauteuse à feu moyen-vif. Faites-y dorer l’oignon 2-4 min, salez.\nIncorporez les champignons, l'ail et ¼ sachet de thym séché par personne. Faites sauter le tout 6-8 min, ou jusqu’à ce que les champignons aient relâché toute leur eau et soient bien dorés. Salez et poivrez.\nHors du feu, saupoudrez la moitié du persil."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, battez au fouet ou à la fourchette les œufs et 75 ml de lait par personne. Salez et poivrez généreusement. \nCoupez les pains burger aux graines en deux.\nFaites chauffer un petit filet d'huile d'olive dans une poêle à feu moyen. \nTrempez chaque côté dans le mélange d'œuf et lait, puis déposez-les dans la poêle. \nFaites-y revenir les pains burger 3-4 min de chaque côté, ou jusqu'à ce qu'ils soient légèrement dorés."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre.\nJuste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez la burrata et coupez-la en quatre.\nRépartissez la poêlée de champignons sur les pains perdus et disposez une moitié de burrata dessus. Comptez un pain burger et une moitié de burrata par personne.\nSalez et poivrez la burrata."
+    },
+    {
+      "index": 6,
+      "text": "Disposez les pains perdus dans les assiettes et garnissez avec le reste de persil et les graines de courge.\nServez la salade dans un bol sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:59+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:50:37+00:00",
+  "archivedAt": "2026-11-09T07:53:16.061Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8cde4ad299a8781e9a9?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "6a72e909ff4bdb255853568a",
+  "uuid": "ed293e24-a27d-4f64-8968-f395649bce2d",
+  "uniqueRecipeCode": "RFR58357-6",
+  "name": "Poulet Coco Chipotle",
+  "headline": "avec du riz à la coriandre & du pak choï",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-coco-chipotle-6a72e909ff4bdb255853568a",
+  "slug": "poulet-coco-chipotle",
+  "imagePath": "/image/HF_Y26_R245_W46_FR_RFR58357-5_main_high-e8f8121f.jpg",
+  "cuisines": [
+    "Filipino"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "calorie-smart",
+    "high-protein",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "season-summer"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Poêle",
+    "Bol",
+    "Râpe"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6909bb9479e2c370e491b9d3",
+      "name": "Lait de coco allégé",
+      "type": "light-coconut-milk",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66b212bfa1293bffe8e015e9",
+      "name": "Sauce chipotle au piment",
+      "type": "chipotle-paste",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad0c5a2246197eea00f7e95",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire. Égouttez-le bien.\nDans une casserole, ajoutez le riz, 150 ml d'eau par personne et une pincée de sel. Portez à ébullition à feu moyen. Remuez une fois, couvrez et faites cuire à feu doux 12-15 min. Ne soulevez pas le couvercle."
+    },
+    {
+      "index": 2,
+      "text": "Otez le pied dur du pak choï, puis coupez-le en fines lanières.\nCoupez l'oignon en fines demi-lunes. Ciselez l'ail. \nCoupez l'oignon nouveau en tronçons de 3 cm. Ciselez une partie du vert de l'oignon nouveau pour le dressage.\nFaites chauffer un filet d'huile de tournesol dans une poêle à feu moyen-vif. Faites revenir l'oignon, le pak choï et l'oignon nouveau 5-7 min.\nAjoutez la moitié de l'ail et ½ cc de coriandre moulue, puis poursuivez la cuisson 2-3 min, ou jusqu'à ce que les légumes soient dorés. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nEffeuillez et ciselez la coriandre.\nDans un bol, mélangez le lait de coco avec le gingembre, la moitié de la coriandre, le reste d'ail, un filet d'eau et, par personne : le jus de ¼ citron, 1 cc de coriandre moulue, ¼ sachet de chipotle (ça pique ! Dosez-la selon votre goût), du sel et du poivre."
+    },
+    {
+      "index": 4,
+      "text": "Salez et poivrez les deux côtés du poulet.\nFaites chauffer une autre poêle à feu moyen-vif avec un mince filet d'huile de tournesol et faites-y dorer le poulet 4-6 min de chaque côté, ou jusqu’à ce qu'il soit cuit à cœur. Adaptez le temps de cuisson selon l’épaisseur des filets.\nVersez la sauce dans la poêle et laissez réduire 2-3 min, ou jusqu'à ce qu'elle épaississe et enrobe le poulet."
+    },
+    {
+      "index": 5,
+      "text": "Une fois le riz cuit, retirez-le du feu et laissez reposer à couvert 10 min. Égrenez le riz à la fourchette avant de servir.\nAjoutez une pincée de zeste de citron et le reste de la coriandre. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans les assiettes creuses.\nMettez le poulet d'un côté et arrosez-le de la sauce coco-chipotle.\nServez les légumes sautés de l'autre côté et garnissez avec le vert de l'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-25T14:52:34+00:00",
+  "hellofreshUpdatedAt": "2026-11-01T02:34:50+00:00",
+  "archivedAt": "2026-11-09T07:53:29.866Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e909ff4bdb255853568a?country=FR&locale=fr-FR"
+}

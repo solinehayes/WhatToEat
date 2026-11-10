@@ -1,0 +1,143 @@
+{
+  "id": "6a72e901ff4bdb255853566b",
+  "uuid": "600fb567-9307-4c6e-81d8-92c7bd3d6659",
+  "uniqueRecipeCode": "RFR29804437-32",
+  "name": "Poulet BBQ, frites à l'origan & sauce ranch",
+  "headline": "avec du concombre à l'aneth & du citron",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-bbq-frites-a-lorigan-and-sauce-ranch-6a72e901ff4bdb255853566b",
+  "slug": "poulet-bbq-frites-a-lorigan-and-sauce-ranch",
+  "imagePath": "/image/HF_Y25_R202_W11_FR_RFR29804437-17_edit_fries_Main_F1_high-e09d9edb.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick-prep"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "mustard",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Saladier",
+    "Petit bol"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nFaites deux entailles sur les cuisses de poulet (une sur le haut de cuisse et l’autre sur le pilon).\nPlacez-les sur la moitié d'une plaque recouverte de papier sulfurisé et arrosez-les d’un filet d’huile d’olive.\nSaupoudrez chaque cuisse avec ¼ sachet d’épices BBQ, du sel et du poivre, puis massez-les bien. Enfournez-les 5-7 min."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et coupez les pommes de terre en frites de 1 cm.\nSortez la plaque avec le poulet du four. Sur la deuxième moitié (utilisez une autre plaque si vous êtes nombreux), mélangez les frites avec ¼ sachet d’origan séché par personne, un filet d'huile d'olive, du sel et du poivre.\nEnfournez le tout 30-35 min, ou jusqu’à ce que le poulet soit cuit à cœur. Retournez à mi-cuisson.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, coupez le citron en quartiers.\nEffeuillez, puis ciselez l'aneth et la ciboulette.\nCoupez le concombre en fines demi-lunes.\nMélangez le concombre avec ½ cc de moutarde par personne, un filet d'huile d’olive et la moitié des herbes ciselées dans un saladier. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez le yaourt avec le reste des herbes ciselées et la quantité indiquée de mayonnaise.\nVersez ½ cs d'eau par personne, puis pressez quelques gouttes de jus de citron (selon votre goût) par-dessus. Salez, poivrez et mélangez bien.\nServez les cuisses de poulet BBQ, les frites et la salade de concombre dans les assiettes. Présentez la sauce avec le reste des quartiers de citron à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:40:50+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:15:46+00:00",
+  "archivedAt": "2026-11-09T07:53:28.261Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e901ff4bdb255853566b?country=FR&locale=fr-FR"
+}

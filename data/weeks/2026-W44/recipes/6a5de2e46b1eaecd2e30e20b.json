@@ -1,0 +1,162 @@
+{
+  "id": "6a5de2e46b1eaecd2e30e20b",
+  "uuid": "8d6165cc-a44f-4466-8b39-8ee3be3e6003",
+  "uniqueRecipeCode": "QFR58355-10",
+  "name": "Rigatoni, crème aux épinards & parmesan",
+  "headline": "garnis de basilic & pangrattato aux pistaches",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-creme-aux-epinards-and-parmesan-6a5de2e46b1eaecd2e30e20b",
+  "slug": "rigatoni-creme-aux-epinards-and-parmesan",
+  "imagePath": "/image/HF_Y26_R201_W37_FR_QFR58355-5main_high-cbd14a03.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "pistachio",
+    "nuts",
+    "milk",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Bol",
+    "Sauteuse",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa79c2187970cc2cf3bc950",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6824bd40df4c57fac949beb9",
+      "name": "Pistaches décortiquées",
+      "type": "pistachios",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nFaites-y cuire les rigatoni 11-13 min. Réservez ¼ de louche d'eau de cuisson par personne, égouttez-les et réservez-les.\nCiselez finement l'ail et l'oignon. \nConcassez les pistaches. \nRâpez le parmesan.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Pour faire le pangrattato, faites fondre une noix de beurre et un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y dorer les pistaches et la chapelure 2-3 min.\nSalez et poivrez, puis réservez dans un bol.\nFaites chauffer la sauteuse à nouveau à feu moyen-vif avec un filet d'huile d'olive. Faites revenir l'oignon 4-5 min. Après avoir lavé les épinards, ajoutez-les et l'ail dans la sauteuse 3-4 min, ou jusqu'à ce qu'ils aient complètement réduit. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Dans un récipient à bords hauts, placez les épinards, la moitié du parmesan, la crème de basilic, le mascarpone et, par personne : une pincée de zeste et quelques gouttes de jus de citron. \nRéduisez le tout en purée avec un mixeur plongeant jusqu’à obtenir une sauce homogène. Salez et poivrez.\nDans la sauteuse, versez l'eau de cuisson des pâtes réservée, la sauce aux épinards et les pâtes. Mélangez 1-2 min à feu moyen-doux, ou jusqu'à ce que vos pâtes soient enrobées de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes dans les assiettes creuses.\nGarnissez avec le pangrattato et le reste de parmesan."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-07-20T14:32:19+00:00",
+  "hellofreshUpdatedAt": "2026-09-23T11:36:27+00:00",
+  "archivedAt": "2026-10-21T17:31:45.444Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a5de2e46b1eaecd2e30e20b?country=FR&locale=fr-FR"
+}

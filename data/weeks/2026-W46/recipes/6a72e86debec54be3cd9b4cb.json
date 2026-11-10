@@ -1,0 +1,169 @@
+{
+  "id": "6a72e86debec54be3cd9b4cb",
+  "uuid": "b2d0f6af-5f05-4870-b34b-46e20305028a",
+  "uniqueRecipeCode": "QFR52962-7",
+  "name": "Wraps de porc aux épices africaines & coriandre",
+  "headline": "garnis de yaourt pimenté & pois chiches",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/wraps-de-porc-aux-epices-africaines-and-coriandre-6a72e86debec54be3cd9b4cb",
+  "slug": "wraps-de-porc-aux-epices-africaines-and-coriandre",
+  "imagePath": "/image/HF_Y26_R251_W33_FR_QFR52962-4main_high-576dce23.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "healthy",
+    "worldwide",
+    "high-protein",
+    "extra-vegetables",
+    "spicy"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Poêle",
+    "Saladier",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa0f389548a82de3e1b05a6",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "66b104086e2625457a71bf5b",
+      "name": "Sauce zhoug piment-coriandre",
+      "type": "zhoug-style-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 180°C (160°C chaleur tournante). \nCoupez l'oignon en très fines demi-lunes. \nSalez, poivrez le porc et saupoudrez-le de ½ cc d'épices africaines par personne sur tous les côtés."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d’huile d’olive et une noix de beurre dans une poêle à feu moyen-vif. Ajoutez l'oignon et faites revenir 4-5 min.\nPlacez-y le porc et faites-le dorer des deux côtés 3-4 min en l'arrosant du mélange huile-beurre, ou jusqu'à ce qu'il soit cuit et ne soit plus rosé à cœur.\nRéservez le porc et l'oignon dans une assiette recouverte d’aluminium. Conservez les sucs de cuisson dans la poêle pour l'étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, égouttez bien ⅓ des pois chiches par personne, rincez-les à l'eau, puis égouttez-les de nouveau et séchez-les avec de l'essuie-tout.\nCiselez l'ail. Coupez la salade en fines lanières et le concombre en fines demi-lunes. Dans un saladier, versez un petit filet d'huile d'olive et de vinaigre, du sel et du poivre. Ajoutez le concombre et mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer la poêle avec les sucs de cuisson de la viande à feu moyen-vif. Faites-y sauter les pois chiches 8-10 min, ou jusqu'à ce qu'ils soient colorés et croustillants (voir L'ASTUCE). Ajoutez l'ail et ½ cc d'épices africaines par personne. Poursuivez la cuisson 1 min de plus.\nDans un bol, mélangez les ¾ de la sauce zhoug (ça pique ! Dosez-la selon votre goût) avec le yaourt.\n\nL'ASTUCE DU CHEF : Ajoutez un peu de matière grasse dans la poêle si les pois chiches accrochent."
+    },
+    {
+      "index": 5,
+      "text": "Sortez les tortillas de leur sachet et enveloppez-les fermement dans une feuille de papier d’aluminium.\nEnfournez-les 3-5 min.\nCoupez le porc en tranches.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, percez le sachet en plastique des tortillas et faites-les chauffer 35-40 secondes juste avant de servir."
+    },
+    {
+      "index": 6,
+      "text": "Montez les wraps (comptez-en 2 par personne), étalez un peu de sauce yaourt-zhoug sur chacun. Garnissez avec le porc, l'oignon, un peu de concombre, de pois chiches et de sucrine. Refermez les wraps.\nDans le saladier avec le reste de concombre, ajoutez le reste de zhoug, de salade et de pois chiches."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:38:22+00:00",
+  "hellofreshUpdatedAt": "2026-10-29T09:22:09+00:00",
+  "archivedAt": "2026-11-01T14:23:45.353Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e86debec54be3cd9b4cb?country=FR&locale=fr-FR"
+}

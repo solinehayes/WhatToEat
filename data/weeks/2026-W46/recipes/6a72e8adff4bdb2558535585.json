@@ -1,0 +1,175 @@
+{
+  "id": "6a72e8adff4bdb2558535585",
+  "uuid": "e59662c8-ce9e-422d-a066-6157232682e3",
+  "uniqueRecipeCode": "QFR32438-28",
+  "name": "Wraps de poulet, sauce satay & crudités",
+  "headline": "avec une salade de concombre & des cacahuètes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/wraps-de-poulet-sauce-satay-and-crudites-6a72e8adff4bdb2558535585",
+  "slug": "wraps-de-poulet-sauce-satay-and-crudites",
+  "imagePath": "/image/HF_Y26_R261_W36_FR_QFR32438-21main_add_white_cabbage_edit_high-d6e515f1.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "worldwide",
+    "extra-vegetables",
+    "family-friendly",
+    "quick"
+  ],
+  "allergens": [
+    "peanuts",
+    "sesame",
+    "gluten",
+    "wheat",
+    "soya",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Bol",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fdcd4d83fec55e3ccc687",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6881ea591cc5cea7127fcaeb",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 180 °C (160 °C chaleur tournante).\nCoupez le concombre en deux dans l'épaisseur, puis tapez-le délicatement avec le fond d'une casserole pour l'écraser un peu. Coupez-le en bâtonnets de 6 cm.\nÉpluchez et râpez la carotte. Coupez la salade en fines lanières. \nConcassez les cacahuètes.\nEffeuillez et ciselez la coriandre (retirez la tige si vous le souhaitez)."
+    },
+    {
+      "index": 2,
+      "text": "Dans un saladier, mélangez le concombre avec l'huile de sésame, un filet de vinaigre de riz (ou balsamique), une pincée de sucre et de sel. Laissez mariner en remuant de temps en temps. \nDans un bol, mélangez le beurre de cacahuètes avec la sauce asiatique sucrée et, par personne : ½ cs d'huile de tournesol et 1 cs de vinaigre de riz (ou vinaigre balsamique). \nSalez et poivrez. Mélangez bien. \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, faites chauffer un petit filet d'huile de tournesol dans une poêle à feu moyen-vif.\nFaites-y dorer les dés de poulet 8-10 min, ou jusqu'à ce qu'ils soient dorés à l'extérieur et cuits à cœur. Ajoutez-y la moitié de la sauce cacahuète. Mélangez pour les enrober de sauce.\nSortez les tortillas de leur sachet et enveloppez-les fermement dans de l’aluminium. Enfournez-les 3-5 min.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, percez le sachet en plastique des tortillas et faites-les chauffer 35-40 secondes."
+    },
+    {
+      "index": 4,
+      "text": "Servez les tortillas à table et disposez les garnitures dans des bols à côté pour que chacun puisse composer ses wraps selon son goût : le reste de sauce au beurre de cacahuètes, la salade, la carotte, les dés de poulet, les cacahuètes et la coriandre.\nMélangez les crudités restantes (s'il y en a) avec le concombre mariné et servez-les à côté.\n\nL'ASTUCE DU CHEF : Attention à ne pas trop garnir les tortillas, sinon vous ne pourrez pas les fermer."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:39:26+00:00",
+  "hellofreshUpdatedAt": "2026-10-25T18:39:38+00:00",
+  "archivedAt": "2026-11-01T14:23:55.941Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e8adff4bdb2558535585?country=FR&locale=fr-FR"
+}

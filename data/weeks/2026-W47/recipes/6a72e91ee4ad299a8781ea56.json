@@ -1,0 +1,155 @@
+{
+  "id": "6a72e91ee4ad299a8781ea56",
+  "uuid": "0b7b14fd-8dda-433a-8378-a4e5990c6e26",
+  "uniqueRecipeCode": "PFR61169-3",
+  "name": "Bavette grillée & sauce fromagère au gouda",
+  "headline": "avec un trio de légumes racines au four",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bavette-grillee-and-sauce-fromagere-au-gouda-6a72e91ee4ad299a8781ea56",
+  "slug": "bavette-grillee-and-sauce-fromagere-au-gouda",
+  "imagePath": "/image/HF_Y26_R290_W47_FR_PFR61169-3_main_high-e466f855.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Râpe",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "644c60f3e915ac78ee7c6776",
+      "name": "Bavette de bœuf",
+      "type": "flank-steak",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 190°C (170°C chaleur tournante). Sortez la viande du réfrigérateur.\nCiselez l'échalote."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les betteraves en dés d'environ 2 cm.\nÉpluchez le panais et la carotte, puis coupez-les en frites."
+    },
+    {
+      "index": 3,
+      "text": "Placez tous les légumes sur une plaque recouverte de papier sulfurisé. Mélangez avec un filet d'huile d'olive, du sel et du poivre.\nEnfournez-les 18-22 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement. Remuez à mi-cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Épluchez l'ail et frottez l'intérieur d'une casserole avec.\nVersez la crème dans la casserole et faites-la chauffer à feu moyen-doux.\nAjoutez l'échalote, le gouda et l'ail entier. Râpez un peu de noix de muscade par-dessus selon votre goût.\nLaissez réduire 7-10 min en remuant souvent, ou jusqu'à ce que la sauce soit nappante.\nJuste avant de servir, retirez l'ail et réchauffez la sauce si besoin."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu vif. Tamponnez la bavette avec un essuie-tout. Salez et poivrez.\nLorsque l'huile est chaude, faites-y dorer la viande 1-2 min de chaque côté (prolongez pour une viande bien cuite ou diminuez-le pour une viande saignante). Poivrez.\nRéservez-la hors de la poêle dans une assiette recouverte d’aluminium. Laissez reposer jusqu’au service."
+    },
+    {
+      "index": 6,
+      "text": "Servez la bavette avec les légumes rôtis dans les assiettes. Placez la sauce au gouda dans un petit bol.\nAjustez l’assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:19+00:00",
+  "hellofreshUpdatedAt": "2026-10-14T12:16:10+00:00",
+  "archivedAt": "2026-11-09T07:53:34.265Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e91ee4ad299a8781ea56?country=FR&locale=fr-FR"
+}
