@@ -1,11 +1,32 @@
 import { formatMinutes, formatArchiveOrigin } from '../lib/format.js';
 import RatingButtons from './RatingButtons.jsx';
+import Stepper from './Stepper.jsx';
 
-export default function ArchiveCard({ recipe, onOpen, onRate }) {
+export default function ArchiveCard({
+  recipe,
+  onOpen,
+  onRate,
+  selected = false,
+  servings,
+  onToggleSelect,
+  onServings,
+  minServings = 1,
+  maxServings = 6,
+}) {
   const time = formatMinutes(recipe.totalTimeMin || recipe.prepTimeMin);
   const mod = recipe.rating ? ` archivecard--${recipe.rating}` : '';
   return (
-    <article className={`archivecard${mod}`}>
+    <article className={`archivecard${mod}${selected ? ' archivecard--selected' : ''}`}>
+      {/* A dedicated control: the card body itself opens the detail view. */}
+      <button
+        type="button"
+        className="archivecard__select"
+        aria-pressed={selected}
+        aria-label={selected ? 'Retirer de la sélection' : 'Ajouter à la sélection'}
+        onClick={onToggleSelect}
+      >
+        <span aria-hidden="true">{selected ? '✓' : '+'}</span>
+      </button>
       <button type="button" className="archivecard__open" onClick={onOpen}>
         <div className="archivecard__media">
           {recipe.image ? (
@@ -27,6 +48,14 @@ export default function ArchiveCard({ recipe, onOpen, onRate }) {
           </div>
         </div>
       </button>
+      {selected && (
+        <Stepper
+          value={servings}
+          onChange={onServings}
+          min={minServings}
+          max={maxServings}
+        />
+      )}
       <RatingButtons
         className="archivecard__rating"
         rating={recipe.rating}

@@ -26,6 +26,7 @@ const {
   fetchArchiveImage,
   imagePathOf,
   parseDuration,
+  round2,
   UpstreamError,
 } = require('./hellofresh');
 
@@ -607,6 +608,34 @@ function readArchivedRecipe(id, week) {
   return null;
 }
 
+/**
+ * A saved recipe shaped like `getRecipe()` so it can feed `aggregateShoppingList`.
+ * Archived amounts are stored for `ARCHIVE_SERVINGS` (2) only, so other serving
+ * counts are scaled linearly (the raw per-yield table isn't kept). `id`/`week`
+ * must already be validated. Returns null when the recipe isn't archived.
+ */
+function readArchivedRecipeForList(id, week, servings = ARCHIVE_SERVINGS) {
+  const rec = readArchivedRecipe(id, week);
+  if (!rec) return null;
+  const scale = servings / ARCHIVE_SERVINGS;
+  const ingredients = (rec.ingredients || []).map((ing) => ({
+    id: ing.id,
+    name: ing.name,
+    type: ing.type,
+    amount: ing.amount == null ? null : round2(ing.amount * scale),
+    unit: ing.unit,
+  }));
+  return {
+    name: rec.name,
+    url: rec.url || null,
+    image: fs.existsSync(imageFile(rec.week, id))
+      ? `/api/archive/images/${rec.week}/${id}.jpg`
+      : null,
+    servings,
+    ingredients,
+  };
+}
+
 let running = false;
 
 /**
@@ -640,6 +669,7 @@ module.exports = {
   listArchivedWeekMeta,
   listArchivedRecipes,
   readArchivedRecipe,
+  readArchivedRecipeForList,
   isoWeekToMonday,
   seasonOf,
   normalizeRecipe,

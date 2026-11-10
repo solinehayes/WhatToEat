@@ -18,8 +18,8 @@ export default function RecipeGrid({
           key={r.id}
           recipe={r}
           selected={selections.has(r.id)}
-          servings={selections.get(r.id)}
-          onToggle={() => onToggle(r.id)}
+          servings={selections.get(r.id)?.servings}
+          onToggle={() => onToggle(r)}
           onServings={(v) => onServings(r.id, v)}
           minServings={minServings}
           maxServings={maxServings}

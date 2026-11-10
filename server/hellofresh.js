@@ -300,9 +300,8 @@ function round2(n) {
 }
 
 /**
- * Aggregate the ingredients of several recipes into a single shopping list
- * Each selection carries its own serving count. Common pantry staples are split
- * into their own section.
+ * Resolve each selection to a shaped recipe (live upstream fetch) and aggregate.
+ * Each selection carries its own serving count.
  *
  * @param {Array<{ id: string, servings?: number }>} selections
  */
@@ -310,7 +309,19 @@ async function buildShoppingList(selections) {
   const recipes = await Promise.all(
     selections.map((sel) => getRecipe(sel.id, sel.servings))
   );
+  return aggregateShoppingList(recipes);
+}
 
+/**
+ * Aggregate the ingredients of several already-shaped recipes into a single
+ * shopping list. Common pantry staples are split into their own section. The
+ * recipes may come from any source (live upstream or the local archive) as long
+ * as each has `{ name, url, image, servings, ingredients[] }` with ingredients
+ * shaped `{ id, type, slug?, name, image?, amount, unit }`.
+ *
+ * @param {Array<{ name: string, url?: string, image?: string|null, servings: number, ingredients: any[] }>} recipes
+ */
+function aggregateShoppingList(recipes) {
   /** @type {Map<string, any>} */
   const groups = new Map();
 
@@ -389,6 +400,8 @@ module.exports = {
   getMenu,
   getRecipe,
   buildShoppingList,
+  aggregateShoppingList,
+  round2,
   clampServings,
   UpstreamError,
   DEFAULT_SERVINGS,

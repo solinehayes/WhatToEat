@@ -5,7 +5,7 @@ const express = require('express');
 const {
   getMenu,
   getRecipe,
-  buildShoppingList,
+  aggregateShoppingList,
   clampServings,
   UpstreamError,
 } = require('./hellofresh');
@@ -15,6 +15,7 @@ const {
   listArchivedWeekMeta,
   listArchivedRecipes,
   readArchivedRecipe,
+  readArchivedRecipeForList,
   saveRecipeFromUrl,
   imageFile,
 } = require('./archive');
@@ -151,20 +152,38 @@ app.post(
     const selections = [];
     for (const entry of raw) {
       const id = entry && typeof entry.id === 'string' ? entry.id.trim() : '';
-      if (!id || seen.has(id)) continue;
+      if (!RECIPE_ID.test(id) || seen.has(id)) continue;
+      // An optional `week` (ISO week or "manual") marks a saved recipe, resolved
+      // from the local archive; without it the recipe is fetched live upstream.
+      const week =
+        entry && typeof entry.week === 'string' && ARCHIVE_GROUP.test(entry.week)
+          ? entry.week
+          : undefined;
       seen.add(id);
-      selections.push({ id, servings: clampServings(entry.servings) });
+      selections.push({ id, servings: clampServings(entry.servings), week });
     }
 
     if (selections.length === 0) {
       return res.status(400).json({
-        error: 'Body must be { items: [{ id, servings }, ...] } with at least one recipe.',
+        error: 'Body must be { items: [{ id, servings, week? }, ...] } with at least one recipe.',
       });
     }
     if (selections.length > MAX_RECIPES) {
       return res.status(400).json({ error: `Too many recipes (max ${MAX_RECIPES}).` });
     }
-    res.json(await buildShoppingList(selections));
+
+    const recipes = await Promise.all(
+      selections.map(async (sel) => {
+        // Saved recipes come from disk (robust/offline); a stale file falls back
+        // to the live fetch since HelloFresh usually still serves old ids.
+        if (sel.week) {
+          const saved = readArchivedRecipeForList(sel.id, sel.week, sel.servings);
+          if (saved) return saved;
+        }
+        return getRecipe(sel.id, sel.servings);
+      })
+    );
+    res.json(aggregateShoppingList(recipes));
   })
 );
 

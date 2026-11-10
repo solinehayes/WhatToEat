@@ -17,7 +17,8 @@ export default function App() {
   const MAX_SERVINGS = 6;
 
   const [filter, setFilter] = useState('veggieFish'); // veggieFish | all
-  // recipe id -> number of servings
+  // recipe id -> { servings, week, name, image, url }
+  // `week` null/undefined = a live week recipe; an ISO week or "manual" = a saved one.
   const [selections, setSelections] = useState(() => new Map());
 
   const [view, setView] = useState('menu'); // menu | list | archive
@@ -78,21 +79,41 @@ export default function App() {
     return recipes.filter((r) => r.isVeggie || r.isFish);
   }, [recipes, filter]);
 
-  function toggle(id) {
+  // `week` null = a live week recipe; an ISO week or "manual" = a saved recipe.
+  function toggle(recipe, week = null) {
     setSelections((prev) => {
       const next = new Map(prev);
-      if (next.has(id)) next.delete(id);
-      else next.set(id, DEFAULT_SERVINGS);
+      if (next.has(recipe.id)) {
+        next.delete(recipe.id);
+      } else {
+        next.set(recipe.id, {
+          servings: DEFAULT_SERVINGS,
+          week,
+          name: recipe.name,
+          image: recipe.image,
+          url: recipe.url,
+        });
+      }
       return next;
     });
   }
 
   function setServings(id, value) {
     setSelections((prev) => {
-      if (!prev.has(id)) return prev;
+      const entry = prev.get(id);
+      if (!entry) return prev;
       const clamped = Math.min(MAX_SERVINGS, Math.max(MIN_SERVINGS, value));
       const next = new Map(prev);
-      next.set(id, clamped);
+      next.set(id, { ...entry, servings: clamped });
+      return next;
+    });
+  }
+
+  function removeSelection(id) {
+    setSelections((prev) => {
+      if (!prev.has(id)) return prev;
+      const next = new Map(prev);
+      next.delete(id);
       return next;
     });
   }
@@ -102,7 +123,11 @@ export default function App() {
   }
 
   async function generate() {
-    const items = [...selections].map(([id, servings]) => ({ id, servings }));
+    const items = [...selections].map(([id, e]) => ({
+      id,
+      servings: e.servings,
+      week: e.week || undefined,
+    }));
     if (items.length === 0) return;
     setView('list');
     setListState('loading');
@@ -129,9 +154,9 @@ export default function App() {
     );
   }
 
-  const selectedRecipes = recipes
-    .filter((r) => selections.has(r.id))
-    .map((r) => ({ ...r, servings: selections.get(r.id) }));
+  // Built from the selection Map itself (not the live `recipes` array) so saved
+  // recipes picked on the archive page are included too.
+  const selectedRecipes = [...selections].map(([id, e]) => ({ id, ...e }));
 
   return (
     <div className="app">
@@ -168,7 +193,15 @@ export default function App() {
         )}
       </header>
 
-      {view === 'archive' && <ArchivePage />}
+      {view === 'archive' && (
+        <ArchivePage
+          selections={selections}
+          onToggle={toggle}
+          onServings={setServings}
+          minServings={MIN_SERVINGS}
+          maxServings={MAX_SERVINGS}
+        />
+      )}
 
       {view === 'menu' && (
         <>
@@ -200,15 +233,21 @@ export default function App() {
                 minServings={MIN_SERVINGS}
                 maxServings={MAX_SERVINGS}
               />
-              <SelectionBar
-                selected={selectedRecipes}
-                onClear={clearSelection}
-                onGenerate={generate}
-              />
             </>
           )}
         </>
       )}
+
+      {/* Global: visible on both the menu and the saved-recipes page. */}
+      <SelectionBar
+        selected={selectedRecipes}
+        onClear={clearSelection}
+        onGenerate={generate}
+        onRemove={removeSelection}
+        onServings={setServings}
+        minServings={MIN_SERVINGS}
+        maxServings={MAX_SERVINGS}
+      />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import { formatMinutes } from '../lib/format.js';
+import Stepper from './Stepper.jsx';
 
 export default function RecipeCard({
   recipe,
@@ -58,28 +59,12 @@ export default function RecipeCard({
       )}
 
       {selected && (
-        <div className="stepper">
-          <span className="stepper__label">Portions</span>
-          <div className="stepper__controls">
-            <button
-              type="button"
-              aria-label="Retirer une portion"
-              onClick={() => onServings(servings - 1)}
-              disabled={servings <= minServings}
-            >
-              −
-            </button>
-            <output className="stepper__value">{servings}</output>
-            <button
-              type="button"
-              aria-label="Ajouter une portion"
-              onClick={() => onServings(servings + 1)}
-              disabled={servings >= maxServings}
-            >
-              +
-            </button>
-          </div>
-        </div>
+        <Stepper
+          value={servings}
+          onChange={onServings}
+          min={minServings}
+          max={maxServings}
+        />
       )}
     </article>
   );

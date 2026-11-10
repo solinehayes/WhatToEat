@@ -7,7 +7,13 @@ import SaveRecipeForm from './SaveRecipeForm.jsx';
 
 const SEASONS = [['all', 'Toutes saisons'], ...SEASON_OPTIONS];
 
-export default function ArchivePage() {
+export default function ArchivePage({
+  selections,
+  onToggle,
+  onServings,
+  minServings = 1,
+  maxServings = 6,
+}) {
   const [status, setStatus] = useState('loading'); // loading | ready | error
   const [error, setError] = useState(null);
   const [weeks, setWeeks] = useState([]);
@@ -18,7 +24,7 @@ export default function ArchivePage() {
   const [rated, setRated] = useState('all'); // all | star | hideDown
   const [season, setSeason] = useState('all');
   const [weekId, setWeekId] = useState('all'); // all | manual | <ISO week>
-  const [selected, setSelected] = useState(null); // { id, week } | null
+  const [openRecipe, setOpenRecipe] = useState(null); // { id, week } | null — detail view
   const [flash, setFlash] = useState(null); // { text, error?, open?: { id, week } }
 
   const load = useCallback(
@@ -85,14 +91,14 @@ export default function ArchivePage() {
     });
   }, [recipes, query, veg, rated, season, weekId]);
 
-  if (selected) {
+  if (openRecipe) {
     return (
       <ArchiveRecipeDetail
-        id={selected.id}
-        week={selected.week}
-        rating={recipes.find((r) => r.id === selected.id)?.rating || null}
-        onRate={(rating) => rate(selected.id, rating)}
-        onBack={() => setSelected(null)}
+        id={openRecipe.id}
+        week={openRecipe.week}
+        rating={recipes.find((r) => r.id === openRecipe.id)?.rating || null}
+        onRate={(rating) => rate(openRecipe.id, rating)}
+        onBack={() => setOpenRecipe(null)}
       />
     );
   }
@@ -117,7 +123,7 @@ export default function ArchivePage() {
         <div className={`flash${flash.error ? ' flash--error' : ''}`} role="status">
           <span>{flash.text}</span>
           {flash.open && (
-            <button type="button" className="linkbtn" onClick={() => setSelected(flash.open)}>
+            <button type="button" className="linkbtn" onClick={() => setOpenRecipe(flash.open)}>
               Ouvrir
             </button>
           )}
@@ -229,8 +235,14 @@ export default function ArchivePage() {
                 <ArchiveCard
                   key={`${r.week}/${r.id}`}
                   recipe={r}
-                  onOpen={() => setSelected({ id: r.id, week: r.week })}
+                  onOpen={() => setOpenRecipe({ id: r.id, week: r.week })}
                   onRate={(rating) => rate(r.id, rating)}
+                  selected={selections.has(r.id)}
+                  servings={selections.get(r.id)?.servings}
+                  onToggleSelect={() => onToggle(r, r.week)}
+                  onServings={(v) => onServings(r.id, v)}
+                  minServings={minServings}
+                  maxServings={maxServings}
                 />
               ))}
             </div>
