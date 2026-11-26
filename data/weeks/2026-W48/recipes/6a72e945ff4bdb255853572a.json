@@ -1,0 +1,179 @@
+{
+  "id": "6a72e945ff4bdb255853572a",
+  "uuid": "0126ebf2-ad6e-40c5-aea7-decc0339d1d7",
+  "uniqueRecipeCode": "RFR34664-10",
+  "name": "Lieu sauce chimichurri à l’argentine",
+  "headline": "garni d’épinards, piment & sauce tomate",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-sauce-chimichurri-a-largentine-6a72e945ff4bdb255853572a",
+  "slug": "lieu-sauce-chimichurri-a-largentine",
+  "imagePath": "/image/HF_Y26_R216_W11_FR_RFR34664-8_Main_high-64035406.jpg",
+  "cuisines": [
+    "Argentinsk"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "pescatarian",
+    "extra-vegetables",
+    "healthy",
+    "classic-plates",
+    "latin-american-faves",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Sauteuse",
+    "Passoire",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l’ail.\nÉpluchez et coupez la carotte en fines demi-lunes. \nÉpépinez le piment (ça pique ! Dosez-le selon votre goût). Ciselez-le très finement ainsi que l’échalote et le persil séparément. \nAprès avoir lavé les épinards, déchirez-les grossièrement avec vos mains."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d’eau salée à ébullition.\nFaites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif. \nFaites-y revenir la carotte et les ⅔ de l’échalote ciselée 5-6 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l’ail et, par personne : ½ cc de piri-piri (ça pique ! Dosez-le selon votre goût) et ½ cc de sucre. Faites cuire quelques secondes en remuant. Versez la chair de tomates et, par personne : 100 ml d’eau et ¼ cube de bouillon émietté. Faites mijoter 10-15 min à feu moyen-doux, ou jusqu’à ce que la sauce ait épaissi.\nPendant ce temps, faites cuire le riz dans la casserole 12-14 min, ou jusqu’à ce qu’il soit tendre. Égouttez-le, puis assaisonnez-le avec ¼ du persil et une pincée de piri-piri. Réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez le reste de l’échalote (celle-ci sera crue, dosez-la selon votre goût), du persil et le piment.\nAjoutez un généreux filet d’huile d’olive et ½ cs de vinaigre balsamique par personne. Salez et poivrez.\n\nL’ASTUCE DU CHEF : Vous avez un mixeur ou un blender ? Utilisez-le pour préparer la sauce chimichurri."
+    },
+    {
+      "index": 5,
+      "text": "Tamponnez le poisson avec de l’essuie-tout, puis coupez-le en 4 morceaux de taille égale. Salez et poivrez et ajoutez ½ cc de piri-piri par personne.\nLorsqu’il reste 6-8 min de cuisson à la sauce, faites chauffer une poêle à feu moyen-vif avec un filet d’huile d’olive. Faites-y colorer le lieu 1-2 min de chaque côté, ou jusqu’à ce qu’il soit cuit à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez les épinards dans la sauteuse et prolongez la cuisson de 1-2 min, ou jusqu’à ce que les épinards soient flétris. Rectifiez l’assaisonnement en sel et poivre selon votre goût.\nServez le riz dans les assiettes creuses. Disposez la sauce tomate et le lieu par-dessus, et nappez-le de sauce chimichurri."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:58+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T08:43:59+00:00",
+  "archivedAt": "2026-11-14T18:58:59.445Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e945ff4bdb255853572a?country=FR&locale=fr-FR"
+}

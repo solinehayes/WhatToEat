@@ -1,0 +1,182 @@
+{
+  "id": "6a72e94eebec54be3cd9b716",
+  "uuid": "6b13457e-ed0f-47fb-a610-39729f478cb2",
+  "uniqueRecipeCode": "RFR36330-21",
+  "name": "Boulettes de porc à la harissa pimentée",
+  "headline": "avec une sauce yaourt & du couscous perlé",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/boulettes-de-porc-a-la-harissa-pimentee-6a72e94eebec54be3cd9b716",
+  "slug": "boulettes-de-porc-a-la-harissa-pimentee",
+  "imagePath": "/image/HF_Y25_R220_W13_FR_RFR36330-7_Main_high-14d007eb.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "spicy",
+    "egg-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Grand bol",
+    "Sauteuse",
+    "Râpe",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa80b1124258ceb6cef14ad",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa0f326548a82de3e1b054a",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6985ede360fdaa1d8555f96e",
+      "name": "Harissa",
+      "type": "harissa-paste",
+      "amount": 0.5,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nÉpluchez et coupez les carottes en bâtonnets de 5-6 cm de longueur et 1 cm de largeur.\nEffeuillez et ciselez les herbes fraîches.\nFaites cuire le couscous perlé 12-15 min dans la casserole. Égouttez-le, remettez-le dans la casserole, égrainez-le avec une fourchette et ajoutez 1 cc de beurre par personne. Mélangez et couvrez."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une poêle à sec à feu moyen-vif et faites-y dorer les amandes. Réservez-les hors de la poêle.\nDans la même poêle, faites fondre une noix de beurre à feu moyen-vif. Ajoutez-y 1 cc d'épices africaines par personne et laissez cuire 1 min. Incorporez les carottes et laissez cuire 3-4 min en mélangeant régulièrement.\nAjoutez le miel et couvrez d'eau à hauteur. Prolongez la cuisson de 10-15 min à couvert, ou jusqu'à ce que les carottes soient fondantes."
+    },
+    {
+      "index": 3,
+      "text": "Dans un grand bol, mélangez la chair à saucisse, la quantité d'œuf indiquée, la moitié des herbes fraîches et, par personne : 4 cs de chapelure panko, 1 cc d'épices africaines et ½ cc de harissa (ça pique! Dosez-la selon votre goût).\nFaçonnez la viande en petites boulettes de taille égale en les pressant bien avec vos mains pour qu'elles se tiennent (comptez environ 4-5 boulettes par personne)."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile dans une sauteuse à feu moyen-vif. Faites-y cuire les boulettes 4-5 min à couvert, sans les toucher, avant de les retourner.\nRetournez-les et prolongez la cuisson de 3-5 min, ou jusqu'à ce que les boulettes soient bien colorées et qu'elles soient cuites à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Lavez bien le citron, puis prélevez-en le zeste avec une râpe fine et coupez-le en quartiers.\nDans un petit bol, mélangez le yaourt, une pincée de zeste de citron, (selon votre goût) le restant d'herbes fraîches (gardez-en une pincée pour le dressage), un filet d'huile d'olive, un filet d'eau, du sel et du poivre."
+    },
+    {
+      "index": 6,
+      "text": "Dans des assiettes creuses, disposez les boulettes de porc et les carottes d'un côté et le couscous perlé de l'autre. \nVersez la sauce au yaourt par-dessus. Pressez quelques gouttes de jus de citron (selon votre goût).\nSaupoudrez d'amandes effilées et d'herbes fraîches s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:07+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:10+00:00",
+  "archivedAt": "2026-11-14T18:59:02.012Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e94eebec54be3cd9b716?country=FR&locale=fr-FR"
+}

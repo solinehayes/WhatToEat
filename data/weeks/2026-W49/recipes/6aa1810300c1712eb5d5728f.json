@@ -1,0 +1,138 @@
+{
+  "id": "6aa1810300c1712eb5d5728f",
+  "uuid": "3241bb91-92b8-46d8-9eec-5d6ee9aefd3c",
+  "uniqueRecipeCode": "QFR61394-3",
+  "name": "Bowl de riz au porc sauce Char Siu",
+  "headline": "avec des légumes sautés au sésame & gingembre",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-riz-au-porc-sauce-char-siu-6aa1810300c1712eb5d5728f",
+  "slug": "bowl-de-riz-au-porc-sauce-char-siu",
+  "imagePath": "/image/HF_Y26_R237_W49_FR_QFR61394-3_main_edit_high-075e334f.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Wok ou sauteuse",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6691c4d4857799fb13525473",
+      "name": "Mélange de légumes découpés",
+      "type": "winter-veggie-mix",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a675c4a97f1e0220917203d",
+      "name": "Sauce Char Siu",
+      "type": "char-siu-paste",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDans une casserole, ajoutez le riz (voir L'ASTUCE), 150 ml d'eau par personne et une pincée de sel. Portez à ébullition, remuez une fois, couvrez et faites cuire à feu doux 15 min.\nRetirez du feu et laissez reposer jusqu'au service sans retirer le couvercle.\n\nL'ASTUCE DU CHEF : Avant de cuire le riz, rincez-le à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire, pour éliminer l'excès d'amidon."
+    },
+    {
+      "index": 2,
+      "text": "Râpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût). \nFaites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu vif. \nFaites-y sauter le mélange de légumes découpés, l'ail et le gingembre 4-5 min, en remuant régulièrement.\nArrosez d'huile de sésame, salez et poivrez, puis poursuivez la cuisson 1-2 min, ou jusqu'à ce que les légumes soient cuits mais encore croquants."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l'oignon en fines demi-lunes.\nCoupez le porc en tranches de 1-2 cm.\nFaites chauffer un filet d’huile de tournesol dans une poêle à feu moyen-vif et ajoutez-y la viande et l'oignon.\nFaites-les dorer tout 3-4 min, ou jusqu'à ce que la viande soit cuite à cœur.\nDéglacez avec la sauce Char Siu et un filet d'eau, mélangez pour enrober la viande de sauce, puis coupez le feu."
+    },
+    {
+      "index": 4,
+      "text": "Coupez l'oignon nouveau en très fines rondelles.\nÉgrainez le riz avec une fourchette, puis servez-le dans des bols ou des assiettes creuses.\nDéposez les légumes sautés et le porc par-dessus, puis arrosez de la sauce Char Siu restante.\nSaupoudrez d'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T10:09:21+00:00",
+  "hellofreshUpdatedAt": "2026-10-30T13:54:30+00:00",
+  "archivedAt": "2026-11-26T20:23:13.971Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810300c1712eb5d5728f?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "6ad5cce8a26cf0c2c8ad03b9",
+  "uuid": "8a8a1465-f038-4632-8f94-53ed99e3750c",
+  "uniqueRecipeCode": "RFR59561-10",
+  "name": "Poulet en croûte d’herbes de Cyril Lignac",
+  "headline": "avec des pommes de terre croustillantes",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/poulet-en-croute-dherbes-de-cyril-lignac-6ad5cce8a26cf0c2c8ad03b9",
+  "slug": "poulet-en-croute-dherbes-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-5997_Digital-Recipe-Overlay_FR_RFR59561-6_8256x5504-3bdc6507.jpg",
+  "cuisines": [
+    "European"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba59c6d10cd16eab614",
+      "name": "Mozzarella",
+      "type": "mozzarella",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6af5cc1352c1d26f868a6f78",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPortez une casserole d’eau salée à ébullition.\nLavez et coupez les pommes de terre en 4 morceaux puis faites-les cuire 12-15 min dans la casserole.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant que les pommes de terre cuisent, lavez bien le citron et prélevez le zeste avec une râpe. Coupez-le en quartiers.\nConservez 3-4 feuilles de persil par personne. Effeuillez et hachez le reste. \nCiselez l’ail. \nOuvrez les filets de poulet en deux dans l’épaisseur sans les séparer totalement. Couvrez-les d’un film étirable et affinez-les en les « frappant » avec un rouleau, une casserole ou la paume de votre main."
+    },
+    {
+      "index": 3,
+      "text": "Égouttez et coupez la mozzarella en fines tranches.\nGarnissez chaque filet de poulet avec 1 tranche de jambon et quelques tranches de mozzarella. \nSalez et poivrez, puis repliez le poulet en joignant bien les bords."
+    },
+    {
+      "index": 4,
+      "text": "Dans une assiette creuse, mélangez la farine et du sel. Dans une deuxième assiette, battez l’œuf. Dans une troisième, mélangez la chapelure panko, le persil haché, le zeste de citron, le fromage râpé, l'ail et une bonne pincée de sel et de poivre.\nTrempez successivement le poulet dans la farine, puis dans l’œuf, et enfin dans la chapelure aux herbes."
+    },
+    {
+      "index": 5,
+      "text": "Placez le poulet pané sur une plaque recouverte de papier sulfurisé.  Ajoutez un généreux filet d’huile de tournesol par-dessus. Enfournez-le 25-30 min, ou jusqu’à ce qu’il soit cuit à cœur et doré à l’extérieur. \nSur une autre plaque écrasez les pommes de terre avec un verre pour former des galettes. Ajoutez par-dessus, le paprika fumé, du sel et du poivre ainsi qu’un filet d’huile d’olive et une noisette de beurre. \nEnfournez-les 20-25 min sous de la plaque du poulet, ou jusqu’à ce que les pommes de terre soient croustillantes."
+    },
+    {
+      "index": 6,
+      "text": "Servez un filet de poulet croustillant par assiette et répartissez les pommes de terre. \nPlacez avec les quartiers de citron et les feuilles de persil pour la décoration."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-19T07:56:11+00:00",
+  "hellofreshUpdatedAt": "2026-11-12T14:25:28+00:00",
+  "archivedAt": "2026-11-14T18:59:13.072Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ad5cce8a26cf0c2c8ad03b9?country=FR&locale=fr-FR"
+}

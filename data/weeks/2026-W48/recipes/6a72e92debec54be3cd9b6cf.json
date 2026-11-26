@@ -1,0 +1,142 @@
+{
+  "id": "6a72e92debec54be3cd9b6cf",
+  "uuid": "a9a385c0-c8a8-478f-bbf3-7b682a00f31e",
+  "uniqueRecipeCode": "RFR49410-7",
+  "name": "Steak parisien au cantal AOP & oignons confits",
+  "headline": "avec des rondelles de pommes de terre",
+  "description": "Le cantal AOP, fromage d'origine française possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Ses saveurs vous transporteront directement en Auvergne !",
+  "url": "https://www.hellofresh.fr/recipes/steak-parisien-au-cantal-aop-and-oignons-confits-6a72e92debec54be3cd9b6cf",
+  "slug": "steak-parisien-au-cantal-aop-and-oignons-confits",
+  "imagePath": "/image/HF_Y26_R238_W04_FR_RFR49410-2_Main_QC_PR_high-50c11f66.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "certified-regional-product",
+    "bistrot",
+    "family-friendly"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle avec couvercle",
+    "Grand bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Lavez et coupez les pommes de terre en fines rondelles.\n\nL'ASTUCE DU CHEF : Pour qu'elles soient encore plus croustillantes, rincez et épongez les potatoes avec de l'essuie-tout ou un torchon propre."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les pommes de terre avec un filet d’huile d’olive, 1 cc d'herbes de Provence par personne, du sel et du poivre. Enfournez-les 20-30 min, ou jusqu'à ce que les pommes de terre soient bien dorées. Remuez à mi-cuisson.\nPendant ce temps, coupez les ¾ des oignons en fines demi-lunes et ciselez le reste. Ciselez l'ail. Râpez le cantal."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Faites-y revenir les oignons en demi-lunes 6-9 min.\nDéglacez avec, par personne : ½ cc de vinaigre balsamique noir et 2 cs d'eau. Couvrez et laissez confire 3-5 min à feu doux en remuant souvent. Réservez hors de la poêle et gardez celle-ci pour l'étape 5."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un grand bol, mélangez le bœuf haché, l'oignon ciselé, l'ail, du sel, du poivre, ½ cc d'herbes de Provence par personne et un filet de lait. Avec vos mains, façonnez la viande en 1 steak haché par personne de 1½ cm d'épaisseur.\nFaites-les dorer avec un filet d'huile d'olive 2-3 min d'un côté dans une poêle à feu moyen-vif.\n\nL'ASTUCE DU CHEF : Les steaks vont rétrécir légèrement pendant la cuisson. Applatissez-les un peu plus que l'épaisseur désirée."
+    },
+    {
+      "index": 5,
+      "text": "Retournez-les et couvrez chaque steak du cantal râpé. Poursuivez la cuisson 2-3 min, ou jusqu'à ce que la viande soit cuite à cœur (ou selon votre goût). Versez 1 cs d’eau à côté et couvrez aussitôt. Coupez le feu et attendez que le fromage ait fondu.\nCoupez la salade en 4 quartiers. \n\nL'ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade et mélangez.\nServez les pommes de terre dans les assiettes. Placez un steak au cantal sur le côté. Déposez le confit d'oignon par-dessus. Accompagnez des quartiers de salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:35+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:07+00:00",
+  "archivedAt": "2026-11-14T18:58:54.870Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e92debec54be3cd9b6cf?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,165 @@
+{
+  "id": "6aa1810f00c1712eb5d572d0",
+  "uuid": "ca598bff-857e-4a95-8cc5-5f46615adffd",
+  "uniqueRecipeCode": "RFR51487-5",
+  "name": "Udon aux boulettes de porc & pak choï",
+  "headline": "avec du gingembre & une sauce soja au sésame",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/udon-aux-boulettes-de-porc-and-pak-choi-6aa1810f00c1712eb5d572d0",
+  "slug": "udon-aux-boulettes-de-porc-and-pak-choi",
+  "imagePath": "/image/HF_Y26_R224_W08_FR_RFR51487-2_Main_edit2_high-15598b3d.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "egg-free",
+    "spicy",
+    "pasta-noodles",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "soya",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Grand bol",
+    "Poêle",
+    "Éplucheur",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "67ce2e07849ab09a45ce4b3e",
+      "name": "Sauce soja au sésame",
+      "type": "sesame-soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab609",
+      "name": "Nouilles udon fraîches",
+      "type": "fresh-udon-noodles",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad0c517246197eea00f7d51",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nDans un grand bol, mélangez la chair à saucisse, la quantité d'œuf indiquée, la moitié du gingembre râpé, et 4 cs de chapelure panko par personne. Salez et poivrez.\nFaçonnez la viande en petites boulettes de 2-3 cm en les pressant bien avec vos mains pour qu'elles se tiennent (comptez environ 4-5 boulettes par personne)."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une poêle à feu moyen-vif. Faites-y cuire les boulettes 4-5 min à couvert, sans les toucher, avant de les retourner.\nRetournez-les et prolongez la cuisson de 3-5 min à couvert, ou jusqu&#39;à ce que les boulettes soient bien colorées et cuites à cœur.\nAjoutez la moitié de la sauce soja au sésame et le reste du gingembre à la poêle, puis poursuivez la cuisson 2 min. Réservez les boulettes hors de la poêle.\nPendant ce temps, faites tremper les nouilles dans un bol d&#39;eau tiède 1 min pour les délier, puis égouttez-les.\nPendant ce temps, ciselez finement l&#39;ail. \nÉpluchez et râpez la carotte avec une râpe à gros grains."
+    },
+    {
+      "index": 3,
+      "text": "Ôtez le pied dur du pak choï, puis coupez-le en fines lanières dans le sens de la longueur.\nCoupez l'oignon en fines demi-lunes.\nAjoutez un filet d'huile de tournesol à la poêle et faites-y sauter l'ail, l'oignon, le pak choï et la carotte râpée 4-5 min. Déglacez avec 1 cs de vinaigre balsamique blanc (ou de riz) par personne."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les nouilles et le reste de sauce soja au sésame dans la poêle des légumes, et faites sauter le tout 1-2 min, ou jusqu'à ce que les nouilles soient enrobées de sauce. \nServez les nouilles dans les assiettes creuses. Disposez les boulettes sur le dessus et nappez-les de sauce. \nSaupoudrez les graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-10T09:08:26+00:00",
+  "archivedAt": "2026-11-26T20:23:17.495Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810f00c1712eb5d572d0?country=FR&locale=fr-FR"
+}

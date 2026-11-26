@@ -1,0 +1,145 @@
+{
+  "id": "6a72e949ebec54be3cd9b70d",
+  "uuid": "9c70f01d-9981-4cbd-9e52-426b6887a4a2",
+  "uniqueRecipeCode": "QFR19015-8",
+  "name": "Poêlée de bœuf haché & curry rouge à la coco",
+  "headline": "avec des nouilles de riz & de la coriandre",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poelee-de-boeuf-hache-and-curry-rouge-a-la-coco-6a72e949ebec54be3cd9b70d",
+  "slug": "poelee-de-boeuf-hache-and-curry-rouge-a-la-coco",
+  "imagePath": "/image/HF_Y25_R224_W46_FR_QFR19015-4_Main_high-8b66daed.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "quick",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Spatule",
+    "Wok ou sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les nouilles.\nCiselez séparément le blanc et le vert de l'oignon nouveau (comptez ⅓ de botte par personne).\nÉpluchez la quantité indiquée de carotte, puis taillez-la en rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile de tournesol à feu vif dans un wok ou une sauteuse.\nAjoutez-y la viande hachée et, par personne : ¼ sachet de curry rouge (ça pique ! Dosez-le selon votre goût) et ¼ sachet de coriandre moulue. Faites-la dorer 1-2 min en l'émiettant avec une spatule.\nBaissez le feu sur moyen-vif. Déglacez en versant 1 cc de vinaigre balsamique blanc (ou de riz) par personne.\nAjoutez la carotte et le blanc de l'oignon nouveau, puis faites revenir le tout 5-6 min."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les nouilles 4-7 min dans la casserole, ou jusqu'à ce qu'elles soient cuites (goûtez-les pour vérifier la cuisson). Égouttez-les et ajoutez un petit filet d'huile pour qu'elles ne collent pas entre elles.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent. Dans le wok, versez le lait de coco et, par personne : 75 ml d'eau et 10 ml de sauce poisson. Prolongez la cuisson de 3-4 min à feu moyen, ou jusqu'à ce que la sauce ait réduit. \nAjoutez les nouilles, quelques gouttes de jus de citron et une pincée de zestes, selon votre goût. Mélangez 1 min."
+    },
+    {
+      "index": 4,
+      "text": "Servez la poêlée de bœuf et les nouilles dans des assiettes creuses. \nSaupoudrez d'un peu de vert d'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:02+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T13:31:47+00:00",
+  "archivedAt": "2026-11-14T18:59:00.547Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e949ebec54be3cd9b70d?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,176 @@
+{
+  "id": "6aa180f938e0591044bd0413",
+  "uuid": "7fcd709b-0af3-486c-8a03-b45fb2788f85",
+  "uniqueRecipeCode": "RFR60228-4",
+  "name": "Cassolette gratinée de crevettes & poireau",
+  "headline": "avec du riz au thym, du citron & du persil",
+  "description": "Ho ho ho, les fêtes de fin d'année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/cassolette-gratinee-de-crevettes-and-poireau-6aa180f938e0591044bd0413",
+  "slug": "cassolette-gratinee-de-crevettes-and-poireau",
+  "imagePath": "/image/HF_Y26_R207_W49_FR_RFR60228-4_main_remove_one-casserole-dish_edit_one-plate_edit_high-f8fb8b89.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "pescatarian",
+    "family-friendly",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "season-winter"
+  ],
+  "allergens": [
+    "crustaceans",
+    "milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Râpe",
+    "Sauteuse",
+    "Essuie-tout",
+    "Plat à four"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nPréchauffez le four sur le mode grill à 230°C.\nFaites cuire le riz dans l'eau bouillante 12-14 min, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'échalote. Ciselez l'ail. \nAprès avoir lavé le poireau, coupez-le en rondelles de 1-2 cm d'épaisseur.\nEffeuillez et ciselez finement le persil.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Épongez les crevettes avec de l’essuie-tout.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen. Ajoutez-y les crevettes et l'ail, puis faites-les cuire 2-3 min, ou jusqu'à ce que les crevettes soient opaques et rosées à cœur.\nSalez et poivrez, puis transférez les crevettes sur une assiette.\nRemettez la sauteuse sur feu moyen-vif et faites chauffer une noisette de beurre."
+    },
+    {
+      "index": 4,
+      "text": "Placez l'échalote et le poireau dans la sauteuse, avec un filet d'eau. Faites revenir 8-10 min, ou jusqu'à ce qu'ils soient fondants.\nAjoutez une noix de beurre et 1 cc de farine par personne. Salez, poivrez, puis faites cuire 1 min, en remuant.\nIncorporez les crevettes, la crème, la moitié du persil, ½ cc de moutarde par personne et quelques gouttes de jus de citron. Mélangez jusqu'à ce que la sauce s'épaississe. Versez un mince filet d'eau pour allonger, si besoin. Coupez le feu."
+    },
+    {
+      "index": 5,
+      "text": "Répartissez les poireaux et les crevettes en sauce dans des ramequins individuels ou transférez le tout dans un grand plat à four.\nSaupoudrez de fromage râpé.\nFaites gratiner les cassolettes 5-6 min dans la partie haute du four, jusqu'à ce que le fromage soit doré.\nAssaisonnez le riz avec une noix de beurre, ½ cc de thym par personne et une pincée de zeste de citron. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez le riz dans de petits bols individuels. Posez une assiette à l'envers sur chaque bol, saisissez fermement l'assiette et le bol en les retournant délicatement. Soulevez doucement le bol. \nServez les cassolettes de crevettes dans leurs ramequins ou dans les assiettes directement, à côté du riz. Garnissez du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T16:46:38+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T13:48:58+00:00",
+  "archivedAt": "2026-11-26T20:23:11.296Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180f938e0591044bd0413?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,181 @@
+{
+  "id": "6aa1811138e0591044bd050c",
+  "uuid": "7d6b119b-f255-4df5-afec-1fd4e625f7bb",
+  "uniqueRecipeCode": "BFR29803861-13",
+  "name": "Poulet rôti, lardons & pommes de terre au comté",
+  "headline": "avec des champignons persillés & des noix",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-roti-lardons-and-pommes-de-terre-au-comte-6aa1811138e0591044bd050c",
+  "slug": "poulet-roti-lardons-and-pommes-de-terre-au-comte",
+  "imagePath": "/image/HF_Y26_R293_W41_FR_BFR29803861-10_main_high-49c7743a.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "double-protein",
+    "classic-plates",
+    "regional-specialty",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Essuie-tout",
+    "Râpe",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfa4b0da19477798632c",
+      "name": "Persil plat et ciboulette",
+      "type": "flat-leaf-parsley-and-fresh-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bdf683721c9a32b077a",
+      "name": "Comté AOP",
+      "type": "comte",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez les pommes de terre en dés de 2 cm. Mélangez-les dans un grand plat à four avec les lardons, un petit filet d'huile d'olive et du poivre.\nPlacez les cuisses de poulet de l'autre côté du plat. Disposez 1 cc de beurre par personne sur le poulet, puis saupoudrez-le de thym séché, de sel et de poivre. Enfournez-les 25 min, ou jusqu'à ce que la peau du poulet commence à dorer."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l’oignon en demi-lunes de 1 cm.\nCiselez l'ail. \nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en quartiers.\nCiselez le persil et la ciboulette séparément."
+    },
+    {
+      "index": 3,
+      "text": "Râpez le comté.\nDans un petit bol, mélangez-le avec la crème et la moitié de l'ail ciselé. \nSalez, poivrez et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Dans un saladier, mélangez les champignons avec l'oignon, le reste d’ail ciselé, un filet d’huile d’olive, du sel et du poivre. \nAjoutez ce mélange dans le plat à four autour du poulet (attention à ne pas vous brûler !)."
+    },
+    {
+      "index": 5,
+      "text": "Versez la crème de comté sur les pommes de terre.\nEnfournez le tout 10-15 min de plus, ou jusqu’à ce que le fromage soit gratiné et le poulet doré et cuit à cœur.\nUne fois le tout cuit, saupoudrez les pommes de terre de ciboulette et de noix, et les champignons de persil."
+    },
+    {
+      "index": 6,
+      "text": "Servez les cuisses de poulet dans les assiettes avec les pommes de terre au comté et les champignons persillés.\nServez le jus de cuisson du poulet dans un petit bol à côté et arrosez votre assiette avec selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:44+00:00",
+  "archivedAt": "2026-11-26T20:23:18.758Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811138e0591044bd050c?country=FR&locale=fr-FR"
+}

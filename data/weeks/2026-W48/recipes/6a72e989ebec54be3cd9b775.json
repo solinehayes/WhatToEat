@@ -1,0 +1,202 @@
+{
+  "id": "6a72e989ebec54be3cd9b775",
+  "uuid": "124c613a-a096-4f1b-b9db-6e484e99eb3b",
+  "uniqueRecipeCode": "PFR29804520-54",
+  "name": "Gua bao : brioches taïwanaises au poulet",
+  "headline": "avec une sauce mayo-soja & des crudités",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/gua-bao-brioches-taiwanaises-au-poulet-6a72e989ebec54be3cd9b775",
+  "slug": "gua-bao-brioches-taiwanaises-au-poulet",
+  "imagePath": "/image/HF_Y25_R291_W18_FR_PFR29804520-35_edit_Main_high-6e15320a.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "worldwide",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "peanuts",
+    "egg",
+    "mustard",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-oats",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-macadamia",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Poêle",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5daf4af6d531d50b71",
+      "name": "Citronnelle moulue",
+      "type": "ground-lemongrass",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aec4cb2417bd0fb6653f184",
+      "name": "Pain bao",
+      "type": "bao-bun",
+      "amount": 6,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fefd950d85bbd02ecfbfe",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 160°C (140°C chaleur tournante). Coupez le concombre en très fines demi-lunes. Coupez la salade en fines lanières. Râpez le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail. Recoupez le poulet en plus petits dés de 2 cm.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et râpez la carotte avec une râpe à gros grains.\nDans un saladier, mélangez, par personne : 1 cc de sucre, 1½ cs de vinaigre balsamique blanc (ou de riz) et ½ cc de sauce soja.\nAjoutez le concombre et la carotte, puis mélangez et réservez au frais.\n\nL'ASTUCE DU CHEF : Vous pouvez également y ajouter un petit filet d'huile de tournesol."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une poêle à feu moyen-vif.\nAjoutez-y l'ail, le gingembre, le poulet et, par personne : ½ sachet de citronnelle moulue et 1 cc de sauce soja.\nPoivrez et faites cuire le tout 5-7 min, ou jusqu'à ce que le poulet soit doré à l'extérieur et cuit à cœur. Remuez régulièrement."
+    },
+    {
+      "index": 4,
+      "text": "Percez le sachet des pains bao (voir L'ASTUCE) et faites-les réchauffer au micro-ondes 30-45 secondes.\nPendant ce temps, concassez les cacahuètes.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, sortez les pains bao de leur sachet et badigeonnez-les d'eau. Enveloppez-les individuellement dans du papier sulfurisé et enfournez-les 4-5 min à 160°C (140°C chaleur tournante). Vous pouvez également les huiler légèrement."
+    },
+    {
+      "index": 5,
+      "text": "Dans un bol, ajoutez la mayonnaise avec ½ cs de vinaigre balsamique blanc (ou de riz) et 1 cc de sauce soja par personne.\nMélangez.\nEffeuillez et ciselez la coriandre."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la sauce soja-mayo sur les pains bao (comptez-en 3 par personne). Ajoutez-y quelques morceaux de légumes et de poulet (ne les chargez pas trop) ainsi qu'un peu de cacahuètes concassées et de coriandre.\nDéposez les gua bao dans les assiettes. Mélangez la garniture restante avec les lanières de salade et servez à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:43:06+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T09:20:48+00:00",
+  "archivedAt": "2026-11-14T18:59:11.588Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e989ebec54be3cd9b775?country=FR&locale=fr-FR"
+}

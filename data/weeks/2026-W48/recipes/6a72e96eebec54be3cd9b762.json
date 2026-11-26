@@ -1,0 +1,190 @@
+{
+  "id": "6a72e96eebec54be3cd9b762",
+  "uuid": "7adb5678-1eb0-4849-b989-bff6042fe33f",
+  "uniqueRecipeCode": "RFR49714-8",
+  "name": "Kadai massala au duo de champignons & cajous",
+  "headline": "avec du riz au curcuma & de la coriandre",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/kadai-massala-au-duo-de-champignons-and-cajous-6a72e96eebec54be3cd9b762",
+  "slug": "kadai-massala-au-duo-de-champignons-and-cajous",
+  "imagePath": "/image/HF_Y26_R214_W42_FR_RFR49714-6_main_high-0961b5f9.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "worldwide",
+    "spicy",
+    "veggie",
+    "season-winter",
+    "season-autumn"
+  ],
+  "allergens": [
+    "cashew_nuts",
+    "nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-peanuts",
+    "traces-of-sesame",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-walnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Essuie-tout",
+    "Casserole avec couvercle",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6807424136fada069711bb72",
+      "name": "Pâte épicée tikka masala",
+      "type": "tikka-masala-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad7827eb5fa4987304b96ca",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez 175 ml de bouillon par personne avec de l'eau chaude.\nCiselez finement l’oignon et râpez le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail.\nNettoyez les champignons et les portobellos avec un essuie-tout humide, puis coupez-les en gros quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Versez un filet d'huile de tournesol dans une casserole à feu moyen-vif. Faites-y revenir la moitié de l'oignon 2-3 min. Ajoutez le riz et ¼ sachet de curcuma par personne. Faites revenir 1 min en remuant.\nIncorporez le bouillon. Couvrez et faites cuire à faible ébullition 12-14 min, ou jusqu’à absorption complète du bouillon.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau si le riz absorbe le bouillon trop rapidement."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive à feu moyen-vif dans une sauteuse.\nPlacez-y l'oignon, le reste d'ail et de gingembre. Faites-les revenir 2-3 min. Ajoutez les champignons, les portobellos et prolongez la cuisson de 4-5 min, ou jusqu'à ce qu'ils prennent une couleur dorée."
+    },
+    {
+      "index": 4,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nAjoutez la pâte tikka massala (ça pique ! Dosez-la selon votre goût), ½ cc de miel, le lait de coco et 75 ml d'eau par personne à la sauteuse.\nPoivrez généreusement et laissez mijoter 7-10 min, ou jusqu'à ce que la sauce épaississe."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, effeuillez et ciselez grossièrement la coriandre. \nÉgrainez le riz à la fourchette. Parsemez-y la moitié des noix de cajou."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols. Posez une assiette creuse sur chaque bol à l'envers et retournez délicatement l'assiette et le bol en même temps. Soulevez doucement le bol. \nServez les champignons en sauce sur le côté. \nSaupoudrez de coriandre et du reste de noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-01T09:26:21+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T10:25:48+00:00",
+  "archivedAt": "2026-11-14T18:59:07.400Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e96eebec54be3cd9b762?country=FR&locale=fr-FR"
+}

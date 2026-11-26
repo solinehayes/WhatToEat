@@ -1,0 +1,190 @@
+{
+  "id": "6aad0230866ed7dca97846ef",
+  "uuid": "8de555fd-7d70-4ffa-be1b-2baeb856087a",
+  "uniqueRecipeCode": "RFR57805-6",
+  "name": "Burger de porc à la sauce satay piquante",
+  "headline": "avec des frites croustillantes & du citron",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/burger-de-porc-a-la-sauce-satay-piquante-6aad0230866ed7dca97846ef",
+  "slug": "burger-de-porc-a-la-sauce-satay-piquante",
+  "imagePath": "/image/HF_Y26_R228_W41_FR_RFR57805-5_main_high-db89c279.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "egg-free",
+    "season-summer",
+    "season-spring",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "milk",
+    "egg",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Grand bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 35,
+      "unit": "g"
+    },
+    {
+      "id": "69f569bcb066be2fe1b45ebf",
+      "name": "Sauce façon satay",
+      "type": "satay-style-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).Épluchez ou lavez bien les pommes de terre et coupez-les en frites de 1 cm. Disposez-les sur une plaque recouverte de papier sulfurisé avec un filet d'huile de tournesol et mélangez. Enfournez-les 30-35 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement.\n\nMAKE IT AIRFRYER : Placez les frites dans le panier avec un filet d'huile d'olive, du sel et du poivre. Faites cuire 18-22 min à 180°C en secouant toutes les 5-6 min pour une cuisson uniforme."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez le blanc et le vert de l'oignon nouveau séparément.\nCiselez l'ail.\nCoupez le concombre en fines rondelles.\nCoupez le citron en quartiers.\nDans un bol versez, par personne : 1 cs d'huile de tournesol, 1 cc de vinaigre de riz (ou balsamique blanc), une pincée de sucre, du sel et du poivre. Ajoutez le concombre et laissez mariner."
+    },
+    {
+      "index": 3,
+      "text": "Dans un grand bol, ajoutez la chair à saucisse, l'ail, la quantité d'œuf indiquée, le blanc d'oignon nouveau et, par personne : 4 cs de chapelure panko, du sel et du poivre.\nMélangez bien avec vos mains, puis pressez et façonnez-le en steaks (un par personne) d'environ 2 cm d'épaisseur."
+    },
+    {
+      "index": 4,
+      "text": "Dans un bol, mélangez la sauce façon satay avec la sriracha (ça pique ! Dosez-la selon votre goût) et, par personne : quelques gouttes de citron et un filet d'eau.\nFaites chauffer une noix de beurre dans une poêle. Ajoutez le steak et faites-le cuire 4-5 min de chaque côté, ou jusqu'à ce qu'il soit cuit à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Versez la sauce dans la poêle et enrobez la viande 1 min.\nEnfournez les pains burger lorsqu'il reste de 2-3 min de cuisson aux frites."
+    },
+    {
+      "index": 6,
+      "text": "Ouvrez les pains burger. Disposez le steak avec sa sauce. Garnissez avec quelques rondelles de concombre et le vert d'oignon nouveau. Refermez le burger.\nServez avec les frites et le concombre restant."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-18T09:20:28+00:00",
+  "hellofreshUpdatedAt": "2026-11-14T11:48:05+00:00",
+  "archivedAt": "2026-11-14T18:59:13.083Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aad0230866ed7dca97846ef?country=FR&locale=fr-FR"
+}

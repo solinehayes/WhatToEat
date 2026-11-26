@@ -1,0 +1,156 @@
+{
+  "id": "6aa180ff548a82de3e1b3a74",
+  "uuid": "3b16bf2f-7106-4e42-b4a8-e8aca67f2548",
+  "uniqueRecipeCode": "RFR29804807-100",
+  "name": "Risotto aux champis, persil & notes truffées",
+  "headline": "avec du parmigiano reggiano AOP",
+  "description": "Ho ho ho, les fêtes de fin d'année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/risotto-aux-champis-persil-and-notes-truffees-6aa180ff548a82de3e1b3a74",
+  "slug": "risotto-aux-champis-persil-and-notes-truffees",
+  "imagePath": "/image/HF_Y25_R229_W52_FR_RFR29804807-90_MAIN_edit2_high-41db10ce.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "cashew_nuts",
+    "sulphites",
+    "nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 700,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude (voir L'ASTUCE).\nCiselez l'ail et l'échalote.\nFaites chauffer un petit filet d'huile d'olive dans une casserole à feu moyen. Faites-y revenir l’échalote 1-2 min, puis ajoutez-y le riz et la moitié de l'ail. Mélangez 1 min.\n\nL'ASTUCE DU CHEF : Si vous surveillez votre consommation de sel, vous pouvez mettre moins de cube de bouillon ou ne pas saler, car le bouillon l'est déjà."
+    },
+    {
+      "index": 2,
+      "text": "Versez le vinaigre balsamique blanc (ou de riz) et ⅓ du bouillon. Laissez les grains de riz s’en imbiber lentement. Remuez souvent.\nDès que les grains de riz ont absorbé le bouillon, ajoutez-en à nouveau ⅓, puis répétez l’opération avec le reste.\nLe risotto est cuit dès que les grains sont moelleux à l’extérieur et légèrement croquants à cœur. Au total, comptez environ 20-25 min de cuisson.\n\nL'ASTUCE DU CHEF : Ajoutez éventuellement de l’eau pour faire cuire les grains davantage."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, nettoyez les champignons avec un essuie-tout humide, puis coupez-les en 6 ou 8. \nEffeuillez et ciselez le persil (conservez quelques feuilles pour le dressage si vous le souhaitez).\nRâpez le parmesan."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y revenir les champignons 5-8 min, ou jusqu'à ce que leur eau se soit évaporée et qu'ils soient légèrement dorés. Ajoutez le reste de l'ail et poursuivez la cuisson 1-2 min. \nSalez légèrement si vous le souhaitez, et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque le riz est cuit, ajoutez-y la moitié des champignons ainsi que les ⅔ du parmesan et le persil ciselé. \nMélangez avec le pesto aux champignons et les ⅔ de l'huile d'olive saveur truffe, jusqu’à ce que le tout soit bien incorporé.\n\nL'ASTUCE DU CHEF : Le secret d'un bon risotto est de le cuire à feu doux et de le remuer régulièrement."
+    },
+    {
+      "index": 6,
+      "text": "Servez le risotto dans les assiettes. Poivrez-le (selon votre goût). \nParsemez-le du reste de parmesan et de champignons, des feuilles de persil et arrosez du reste d'huile d'olive saveur truffe."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:07+00:00",
+  "hellofreshUpdatedAt": "2026-11-18T15:33:49+00:00",
+  "archivedAt": "2026-11-26T20:23:12.573Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180ff548a82de3e1b3a74?country=FR&locale=fr-FR"
+}

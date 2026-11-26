@@ -1,0 +1,172 @@
+{
+  "id": "6a72e98bff4bdb2558535801",
+  "uuid": "334492ae-57e4-4236-a833-71341a6beba4",
+  "uniqueRecipeCode": "PFR45061-9",
+  "name": "Sauté de veau façon Osso Bucco & linguine",
+  "headline": "avec un pangrattato, du céleri & du romarin",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/saute-de-veau-facon-osso-bucco-and-linguine-6a72e98bff4bdb2558535801",
+  "slug": "saute-de-veau-facon-osso-bucco-and-linguine",
+  "imagePath": "/image/HF_Y26_R293_W48_FR_PFR45061-9_main_high-80b599d4.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "premium-ingredient"
+  ],
+  "allergens": [
+    "celery",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Spatule",
+    "Casserole",
+    "Râpe",
+    "Passoire"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0ae4b447dd9a85ddae88c",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67eb2f2d04b78afaf8eb4ff4",
+      "name": "Sauté de veau",
+      "type": "diced-veal-loin",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf54b0da194777986216",
+      "name": "Romarin",
+      "type": "rosemary",
+      "amount": 1,
+      "unit": null
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l’eau chaude. \nHachez finement l’oignon, l’ail, le céleri et la carotte : plus les morceaux seront petits, plus votre sauce sera fondante. Utilisez un robot si vous en avez un pour aller plus vite.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un généreux filet d'huile d'olive dans une marmite ou une grande casserole à feu vif. Faites-y dorer les morceaux de veau de tous les côtés 3-4 min pour les colorer. Réservez-les dans un récipient hors du feu.\nBaissez le feu et réalisez le soffritto : ajoutez l'oignon, l'ail, la carotte et le céleri à la marmite. Faites-les dorer 8-10 min dans les sucs de la viande à feu moyen-vif."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la viande dans la marmite et déglacez avec la chair de tomates et ½ cc de sucre par personne (voir L'ASTUCE).\nVersez le bouillon et grattez le fond et les bords de la marmite avec une spatule pour décoller les sucs de cuisson. Ajoutez le romarin frais ainsi que la moitié du persil.\nBaissez le feu, couvrez et laissez mijoter 25-30 min à feu moyen-doux. Remuez de temps à autre et versez éventuellement un trait d'eau si la sauce accroche. \n\nL'ASTUCE DU CHEF : Si vous avez du vin rouge à la maison, vous pouvez déglaçer la marmite avec un trait de vin avant d'ajouter la chair de tomates."
+    },
+    {
+      "index": 4,
+      "text": "Portez une casserole d'eau salée à ébullition pour les pâtes.\nRâpez le parmesan. \nFaites cuire les linguine 8-10 min dans la casserole et égouttez-les."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les pâtes à la marmite ainsi que la moitié du parmesan, et mélangez bien pour les enrober de sauce. \nVous pouvez enlever la branche de romarin à ce moment."
+    },
+    {
+      "index": 6,
+      "text": "Servez le veau façon Osso Buco et ses pâtes dans des assiettes creuses. \nGarnissez avec le parmesan et le persil restant."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:43:09+00:00",
+  "hellofreshUpdatedAt": "2026-11-12T16:54:01+00:00",
+  "archivedAt": "2026-11-14T18:59:12.792Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e98bff4bdb2558535801?country=FR&locale=fr-FR"
+}

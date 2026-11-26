@@ -1,0 +1,173 @@
+{
+  "id": "6aa1810138e0591044bd044f",
+  "uuid": "3065867e-bb3c-4bea-92a2-82d7d796623b",
+  "uniqueRecipeCode": "RFR57368-7",
+  "name": "Sarrasin à la fourme d'Ambert AOP & champignons",
+  "headline": "avec du thym séché & du persil",
+  "description": "La fourme d'Ambert possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Fabriqué depuis le Moyen Âge, la fourme d'Ambert a conquis les cœurs depuis des années. Par ses arômes légers et fruités, ce fromage est décrit comme le plus doux des fromages bleus. Le pesto utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/sarrasin-a-la-fourme-dambert-aop-and-champignons-6aa1810138e0591044bd044f",
+  "slug": "sarrasin-a-la-fourme-dambert-aop-and-champignons",
+  "imagePath": "/image/HF_Y26_R211_W42_FR_RFR57368-5_main_cocorico_edit_high-b6356db9.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "certified-regional-product",
+    "veggie",
+    "pasta-noodles",
+    "regional-specialty",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "soya",
+    "gluten",
+    "wheat",
+    "cashew_nuts",
+    "sulphites",
+    "nuts"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Éplucheur",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "698f4d78212f41a9d469ecc8",
+      "name": "Sarrasin",
+      "type": "buckwheat",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697397062460c72e4c6d7854",
+      "name": "Fourme d'Ambert AOP",
+      "type": "fourme-dambert",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition. Émiettez ¼ cube de bouillon par personne par-dessus.\nFaites-y cuire le sarrasin 10-12 min (voir L'ASTUCE). Égouttez-le en conservant ¼ louche d'eau de cuisson par personne. Remettez-le dans la casserole et gardez-le à couvert.\n\nL'ASTUCE DE CHEF : Le sarrasin sera al dente. Si vous aimez une texture plus tendre, prolongez la cuisson 1-2 min. Attention toutefois à ne pas trop le cuire, car il risquerait de devenir pâteux."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l’oignon et l’ail.\nÉpluchez la carotte et coupez-la en très petits dés de 5 mm.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y revenir l’oignon, l'ail et la carotte 4-5 min, ou jusqu'à ce qu'ils commencent à brunir.\nAjoutez les champignons et ¼ sachet de thym séché par personne, puis faites cuire 6-8 min, ou jusqu'à ce que les champignons soient dorés et les carottes soient tendres. Remuez régulièrement.\nSalez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Effeuillez et ciselez finement le persil.\nCoupez la Fourme d'Ambert en petits dés de 1 cm."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les légumes sont cuits, déglacez avec, par personne : 1 cs de sauce soja et 1 cs de l'eau de cuisson (voir L'ASTUCE).\nAjoutez une noix de beurre, le sarrasin, le pesto de champignons et la moitié de la Fourme d'Ambert, puis remuez énergiquement 30 secondes pour lier les ingrédients. Rectifiez l'assaisonnement selon le goût. \n\nL'ASTUCE DU CHEF : Ajoutez plus d'eau de cuisson pour un risotto plus fluide."
+    },
+    {
+      "index": 6,
+      "text": "Servez le risotto de sarrasin dans des assiettes creuses.\nGarnissez du reste de la Fourme d'Ambert et de persil. \nTerminez par un tour de moulin à poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:07+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T14:07:38+00:00",
+  "archivedAt": "2026-11-26T20:23:12.840Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810138e0591044bd044f?country=FR&locale=fr-FR"
+}

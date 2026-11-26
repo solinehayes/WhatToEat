@@ -1,0 +1,193 @@
+{
+  "id": "6aa1812d548a82de3e1b3bfc",
+  "uuid": "61143e82-2b70-4c02-bcfb-3bb996a23a5e",
+  "uniqueRecipeCode": "QFR16681770-90",
+  "name": "Tarte fine chèvre-miel-noix & oignons confits",
+  "headline": "garnie de ciboulette & origan",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/tarte-fine-chevre-miel-noix-and-oignons-confits-6aa1812d548a82de3e1b3bfc",
+  "slug": "tarte-fine-chevre-miel-noix-and-oignons-confits",
+  "imagePath": "/image/HF_Y25_R206_W45_FR_QFR16681770-64_edit_Main_add_chopped_chives_edit_high-37b2ae10.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "regional-specialty",
+    "pork-free",
+    "soup-stew",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "walnuts",
+    "nuts",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCoupez les oignons en fines demi-lunes. Ciselez l’ail. Coupez le chèvre frais en dés.\nFaites chauffer un filet d'huile d’olive dans une sauteuse à feu moyen et faites-y dorer les oignons et l’ail 13-15 min en remuant de temps en temps. Salez et poivrez.\nDéglacez avec, par personne : ½ cs de vinaigre balsamique noir et 1 cs d'eau. Faites cuire 1 min de plus. Le mélange doit rester humide."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, étalez ½ pâte par personne sur une plaque recouverte de papier sulfurisé. \nRoulez le rebord sur lui-même pour former un petit boudin. Piquez le fond avec une fourchette.\nEnfournez-la à blanc (sans garniture) 10-15 min, ou jusqu'à ce qu'elle soit dorée et bien cuite, puis réservez-la hors du four.\n\nLE SAVIEZ-VOUS ? Cuire une pâte à blanc consiste à la précuire sans garniture. Cela permet d'éviter que la pâte ne détrempe avec un appareil un peu trop liquide ou qui rend beaucoup de jus à la cuisson."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, mélangez la crème avec ½ cc de moutarde par personne dans un petit bol.\nÉtalez le mélange au centre de la pâte.\nRépartissez la compotée d’oignons par-dessus et garnissez de chèvre frais. Saupoudrez de fromage râpé, de noix et de ⅓ sachet d'origan séché par personne. \nEnfournez la tarte 5 min, ou jusqu’à ce que le fromage soit fondu et légèrement gratiné."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade. Mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Ciselez la ciboulette.\nUne fois cuite, saupoudrez la tarte de ciboulette.\nArrosez-la de ½ cc de miel par personne."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la tarte en parts et servez-les immédiatement dans les assiettes, pendant que la pâte est encore chaude et croustillante.\nServez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-11T12:52:15+00:00",
+  "archivedAt": "2026-11-26T20:23:20.308Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812d548a82de3e1b3bfc?country=FR&locale=fr-FR"
+}

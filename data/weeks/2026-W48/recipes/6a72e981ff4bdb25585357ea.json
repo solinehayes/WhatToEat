@@ -1,0 +1,168 @@
+{
+  "id": "6a72e981ff4bdb25585357ea",
+  "uuid": "9df25eaa-1090-4237-86ca-82cb6dec9aba",
+  "uniqueRecipeCode": "RFR29804327-53",
+  "name": "Velouté de tomates & coco à la thaï",
+  "headline": "garni de citronnelle & croûtons au curry",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-tomates-and-coco-a-la-thai-6a72e981ff4bdb25585357ea",
+  "slug": "veloute-de-tomates-and-coco-a-la-thai",
+  "imagePath": "/image/HF_Y24_R213_W47_FR_RFR29804327-17_Main_high-118a4392.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "quick-prep",
+    "spicy",
+    "veggie",
+    "worldwide",
+    "calorie-smart",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Écumoire",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf52b0da19477798620d",
+      "name": "Citronnelle fraîche",
+      "type": "lemongrass",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9db0da194777986312",
+      "name": "Tomates cerises en boîte",
+      "type": "cherry-tomatoes-in-can",
+      "amount": 0.5,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 180°C (160°C chaleur tournante).\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l'oignon et l’ail. Râpez le gingembre (ça pique ! Dosez-le selon votre goût).\nTapez le bâton de citronnelle avec le dos de votre couteau pour casser ses fibres, puis coupez-le en 3."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un généreux filet d'huile d’olive dans une marmite ou une grande casserole à feu moyen-vif. Faites-y dorer l'oignon environ 3 min en remuant souvent, ou jusqu'à ce qu'il soit translucide.\nAjoutez le gingembre et l'ail, puis faites cuire 1 min de plus."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez ½ cc de curry par personne (ça pique ! Dosez-le selon votre goût) et les morceaux de citronnelle.\nVersez le bouillon et, par personne : ¼ paquet de tomates cerises et ½ cc de cassonade. Mélangez bien et poivrez.\nPortez à ébullition, puis couvrez, baissez le feu sur moyen-doux et laissez mijoter environ 20 min."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les pains en croûtons et placez-les sur une plaque recouverte de papier sulfurisé. Saupoudrez-les de ½ cc de curry par personne et arrosez-les d'huile d'olive. Salez, poivrez et mélangez bien.\nEnfournez-les 6-8 min, ou jusqu'à ce qu'ils soient légèrement dorés (voir L'ASTUCE).\nEffeuillez la coriandre.\n\nL'ASTUCE DU CHEF : Si vous voulez gagner du temps, toastez les pains avec un grille-pain et coupez-les en petits dés par la suite."
+    },
+    {
+      "index": 5,
+      "text": "Une fois le velouté cuit, coupez le feu et retirez la citronnelle avec une écumoire ou une fourchette.\nSecouez bien le paquet de lait de coco afin que les éventuels grumeaux se décomposent. Réservez-en 1 cs par personne pour le dressage (si vous le souhaitez), puis incorporez le reste aux légumes. Réduisez le tout en velouté avec un mixeur plongeant jusqu’à obtenir une consistance très lisse.\n\nL'ASTUCE DU CHEF : Ajoutez un trait d'eau ou de bouillon pour obtenir la consistance souhaitée."
+    },
+    {
+      "index": 6,
+      "text": "Servez le velouté de tomates dans des assiettes creuses.\nDécorez avec quelques traits de lait de coco, les croûtons au curry et les feuilles de coriandre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:57+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T09:14:30+00:00",
+  "archivedAt": "2026-11-14T18:59:10.374Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e981ff4bdb25585357ea?country=FR&locale=fr-FR"
+}

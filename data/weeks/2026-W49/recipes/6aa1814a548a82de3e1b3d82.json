@@ -1,0 +1,169 @@
+{
+  "id": "6aa1814a548a82de3e1b3d82",
+  "uuid": "6e1648a0-56ae-448c-8ab4-3044ef7d939a",
+  "uniqueRecipeCode": "QFR29804423-82",
+  "name": "Conchiglie au bœuf & duo de sauces",
+  "headline": "avec des épices orientales & de la menthe",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/conchiglie-au-boeuf-and-duo-de-sauces-6aa1814a548a82de3e1b3d82",
+  "slug": "conchiglie-au-boeuf-and-duo-de-sauces",
+  "imagePath": "/image/HF_Y25_R327_W36_FR_QFR29804423-SP-1-58_Main_-4high-2aa77946.jpg",
+  "cuisines": [
+    "Turkish"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Passoire",
+    "Sauteuse avec couvercle",
+    "Spatule",
+    "Bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa3ac4e474eb88651819746",
+      "name": "Conchiglie",
+      "type": "conchiglie",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6b0044ec52c1d26f868bbbe7",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l'oignon et l'ail. Épluchez et coupez la carotte en petits dés de 5 mm. Effeuillez et ciselez finement la menthe."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les conchiglie 10-12 min.\nRéservez 2-3 cs d'eau de cuisson par personne, puis égouttez-les et réservez-les.\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes permettra d'apporter du liant à votre sauce grâce à l'amidon qu'elle contient."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une grande sauteuse à feu moyen-vif.\nAjoutez-y la carotte, l'ail (gardez-en une pincée pour la sauce au yaourt si vous aimez l'ail cru) et l'oignon.\nFaites-les revenir 5-6 min."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez la viande hachée et ⅓ sachet d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne dans la sauteuse des légumes.\nFaites revenir le tout 4-5 min en émiettant le haché au bœuf avec le dos d'une spatule.\nProlongez la cuisson de 3-4 min à couvert. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, mélangez le yaourt avec la menthe (voir L'ASTUCE) et la pincée d'ail cru (selon votre goût) dans un bol, salez et poivrez.\nAjoutez les pâtes et leur eau de cuisson dans la sauteuse. Mélangez vigoureusement 1-2 min, salez et poivrez.\n\nL'ASTUCE DU CHEF : Dosez la menthe selon votre goût, principalement si vous mangez avec des enfants ! Aussi, gardez-en une pincée pour le dressage."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes au bœuf dans les assiettes. Remettez la sauteuse à feu moyen et faites-y fondre le beurre avec ⅓ sachet de paprika fumé par personne, la quantité indiquée de concentré de tomates et 2-3 cs d'eau (voire un peu plus si vous êtes nombreux). Salez, poivrez.\nVersez la sauce au yaourt, puis la sauce au paprika sur les pâtes. Parsemez d'une pincée de menthe s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:22+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T13:03:12+00:00",
+  "archivedAt": "2026-11-26T20:23:20.303Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814a548a82de3e1b3d82?country=FR&locale=fr-FR"
+}

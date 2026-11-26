@@ -1,0 +1,171 @@
+{
+  "id": "6aa18101548a82de3e1b3aa0",
+  "uuid": "e12af007-d640-4337-adbc-ba218120ca4c",
+  "uniqueRecipeCode": "RFR59953-3",
+  "name": "Rosti, saumon fumé & sauce tartare de A à Z",
+  "headline": "avec des câpres & une salade de radis",
+  "description": "Chaque semaine, découvrez une nouvelle technique de chef à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/rosti-saumon-fume-and-sauce-tartare-de-a-a-z-6aa18101548a82de3e1b3aa0",
+  "slug": "rosti-saumon-fume-and-sauce-tartare-de-a-a-z",
+  "imagePath": "/image/HF_Y26_R234_W49_FR_RFR59953-3_main_add_bowl_remoulade_sauce_edit_high-ab00df97.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "pescatarian",
+    "egg-free",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "season-summer",
+    "season-winter",
+    "season-autumn",
+    "season-spring"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Grand bol",
+    "Fouet",
+    "Passoire"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfb8b0da19477798636a",
+      "name": "Câpres",
+      "type": "capers",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65314cae544f761551f53e40",
+      "name": "Estragon, persil et ciboulette",
+      "type": "tarragon-parsley-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 1,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64872b28b46962f525d65404",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-ml",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C en chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre. \nRâpez-les avec une râpe à gros grains dans un saladier."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez une grosse pincée de sel au saladier, puis malaxez bien pour extraire l'eau des pommes de terre.\nVersez-les sur un torchon propre. Refermez-le et essorez bien pour enlever le plus d'eau possible.\nJetez l'eau, puis remettez les pommes de terre dans le saladier. Assaisonnez de poivre."
+    },
+    {
+      "index": 3,
+      "text": "Sur une plaque recouverte de papier sulfurisé, étalez grossièrement une noix de beurre. \nVersez les pommes de terre par-dessus, puis pressez légèrement à la main pour obtenir une grande galette d'environ 1 cm d'épaisseur (si vous préférez, vous pouvez également faire des galettes individuelles). Répartissez des petits morceaux de beurre sur l'ensemble de la galette. \nEnfournez le tout 25-30 min, ou jusqu'à ce que la galette soit dorée. Pour plus de couleur, passez le four en grill et continuez la cuisson 2-3 min."
+    },
+    {
+      "index": 4,
+      "text": "Cassez l'œuf, puis séparez le blanc du jaune. Placez le jaune dans un grand bol. \nIncorporez ½ cc de moutarde et 1 cc de vinaigre de cidre (ou de vin rouge) par jaune d'œuf, du sel et du poivre. Mélangez pour dissoudre le sel. \nArrosez de 1 cs d'huile de tournesol et fouettez vigoureusement avec un fouet pour amorcer l'émulsion. Versez le reste de l'huile lentement en filet tout en fouettant vigoureusement. Continuez de fouetter jusqu'à obtenir une texture qui se tient. Réservez au réfrigérateur jusqu'au service."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez les câpres. Coupez grossièrement l'échalote. Placez les câpres, les herbes et l'échalote sur la planche à découper. Hachez-les finement avec un couteau. Incorporez-les à la mayonnaise. Rectifiez l'assaisonnement.\nCoupez le concombre en fines demi-lunes. Lavez les radis et équeutez-les, puis coupez-les en rondelles.\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile de tournesol et de vinaigre avec 1 cc par personne de sauce tartare, du sel et du poivre."
+    },
+    {
+      "index": 6,
+      "text": "Divisez le rösti par le nombre de personnes, puis servez les parts dans les assiettes. Disposez un peu de salade sur les parts de rösti, puis les tranches de saumon fumé par-dessus. Versez un peu de sauce tartare par-dessus. \nJuste avant de servir, ajoutez la salade, le radis et le concombre au saladier avec la vinaigrette et mélangez. Servez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-15T15:18:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:06+00:00",
+  "archivedAt": "2026-11-26T20:23:13.982Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18101548a82de3e1b3aa0?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "6a72e97debec54be3cd9b764",
+  "uuid": "d2aeacb2-01ca-4d69-a49c-118c2e7caeec",
+  "uniqueRecipeCode": "QFR29053-16",
+  "name": "Orzo gourmand aux petits pois & dinde",
+  "headline": "avec une sauce au fromage frais & basilic",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/orzo-gourmand-aux-petits-pois-and-dinde-6a72e97debec54be3cd9b764",
+  "slug": "orzo-gourmand-aux-petits-pois-and-dinde",
+  "imagePath": "/image/HF_Y25_R229_W32_FR_QFR29053-4_Main_high-076e2127.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "quick",
+    "family-friendly"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa79ec724258ceb6ceef3ea",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition pour l'orzo. Émiettez ¼ cube de bouillon par personne au-dessus. \nCiselez finement l’oignon et l’ail.\nDécoupez les dés de dinde en plus petits dés si nécessaire.\nFaites cuire l'orzo 10-12 min dans la casserole.\nÉgouttez et réservez."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une poêle à feu vif. Faites-y revenir l'ail et l'oignon 3-4 min à feu moyen-vif. \nAjoutez les dés de dinde et ½ cc d'origan séché par personne. Salez et poivrez. Faites-les dorer 5-6 min, ou jusqu'à ce qu'ils soient cuits à cœur.\nDéglacez avec ½ cs de vinaigre balsamique noir par personne. Remuez 1 min de plus."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le fromage frais aux herbes, la crème de basilic, l'orzo et les petits pois à la poêle et laissez fondre le fromage en remuant.\nPoivrez généreusement et mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez la salade dans des assiettes creuses (ou dans un bol si vous n'aimez pas le mélange chaud-froid). Assaisonnez-la avec un petit filet d'huile d'olive et de vinaigre balsamique. \nDisposez l'orzo au centre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:55+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:15+00:00",
+  "archivedAt": "2026-11-14T18:59:10.360Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e97debec54be3cd9b764?country=FR&locale=fr-FR"
+}

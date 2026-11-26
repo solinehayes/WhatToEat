@@ -1,0 +1,157 @@
+{
+  "id": "6a72e94aff4bdb255853574c",
+  "uuid": "67b940f0-6de9-44d6-a73e-99dbefbdbc07",
+  "uniqueRecipeCode": "QFR61289-3",
+  "name": "Bowl oriental à la dinde & aux poivrons grillés",
+  "headline": "garni de fromage à la grecque, semoule & concombre",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-oriental-a-la-dinde-and-aux-poivrons-grilles-6a72e94aff4bdb255853574c",
+  "slug": "bowl-oriental-a-la-dinde-and-aux-poivrons-grilles",
+  "imagePath": "/image/HF_Y26_R223_W48_FR_QFR61289-3_main_crumbled-greek-style-cheese_edit_high-fa9f1713.jpg",
+  "cuisines": [
+    "Levantine"
+  ],
+  "tags": [
+    "spicy",
+    "super-quick",
+    "extra-vegetables",
+    "healthy",
+    "season-autumn",
+    "season-winter",
+    "season-summer",
+    "season-spring"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier",
+    "Couvercle",
+    "Bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeeb9d07cd5d38d7c55",
+      "name": "Poivrons grillés",
+      "type": "grilled-peppers",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l’oignon en fines demi-lunes.\nRecoupez la dinde en plus petits dés si besoin.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif.\nFaites-y cuire la dinde et l’oignon 8-10 min, ou jusqu’à ce que la dinde soit dorée à l’extérieur et cuite à cœur. \n\nL’ASTUCE DU CHEF : Conservez la poêle pour préparer le bouillon à l’étape 2, et ainsi récupérer les sucs de la viande."
+    },
+    {
+      "index": 2,
+      "text": "Préparez le bouillon avec, par personne : 150 ml d’eau chaude (elle doit être bouillante) et ¼ cube de bouillon de volaille.\nMettez le couscous dans un grand saladier avec un filet d’huile d’olive et 1 cc d’épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût).\nVersez le bouillon par-dessus, couvrez et laissez-le reposer jusqu’à ce qu’il gonfle et ait absorbé toute l’eau. Égrenez-le avec une fourchette."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la salade en lanières. Coupez le concombre en fines demi-lunes.\nÉgouttez les poivrons grillés.\nFaites une vinaigrette dans un saladier en mélangeant un filet d’huile d’olive et de vinaigre balsamique, avec 1 cc d’origan séché par personne. Salez et poivrez.\nÉmiettez le fromage à la grecque.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Dans le saladier, ajoutez la semoule, la dinde, les oignons, la salade, le concombre, le fromage à la grecque et les poivrons.\nVersez la vinaigrette à l’origan séché par-dessus et mélangez bien le tout.\nServez la salade dans des assiettes creuses."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T08:46:35+00:00",
+  "archivedAt": "2026-11-14T18:59:00.544Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e94aff4bdb255853574c?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "6aa180fb548a82de3e1b3a4f",
+  "uuid": "a2b6cd25-3ffb-4b99-b44e-26fc3ec52b29",
+  "uniqueRecipeCode": "RFR29803994-8",
+  "name": "Poulet effiloché sauce BBQ, cheddar & avocat",
+  "headline": "avec des pommes de terre rôties & une salade",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-effiloche-sauce-bbq-cheddar-and-avocat-6aa180fb548a82de3e1b3a4f",
+  "slug": "poulet-effiloche-sauce-bbq-cheddar-and-avocat",
+  "imagePath": "/image/HF_Y26_R206_W49_FR_RFR29803994-8_main_high-a3542de4.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "family-friendly",
+    "worldwide",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Râpe",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6b0044ec52c1d26f868bbbe9",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (ou 190°C chaleur tournante).\nLavez bien, puis coupez les pommes de terre en dés de 2 cm. Déposez-les sur une plaque recouverte de papier sulfurisé. Arrosez-les d'un filet d'huile d'olive, puis assaisonnez de sel et de poivre. Mélangez."
+    },
+    {
+      "index": 2,
+      "text": "Placez le poulet à côté des pommes de terre sur la plaque de cuisson. Arrosez d'huile d'olive et assaisonnez avec la moitié du paprika fumé, du sel et du poivre. Enfournez 18-25 min, ou jusqu'à ce que le poulet soit cuit à cœur.\nRetirez le poulet, mélangez les dés de pommes de terre, puis prolongez la cuisson de 10-15 min, ou jusqu'à ce qu'ils soient dorés.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, mettez le ketchup, le reste de paprika fumé, le sucre, une pincée de sel et 1 cs d'eau par personne dans une petite casserole.\nChauffez doucement jusqu'à ce que le sucre ait fondu, en remuant régulièrement, puis augmentez le feu à moyen et faites bouillir 1-2 min, ou jusqu'à ce que le mélange épaississe légèrement.\nPoivrez généreusement. Retirez du feu et mettez de côté."
+    },
+    {
+      "index": 4,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers. \nCoupez l'avocat en deux, retirez-en le noyau et coupez sa chair en dés, puis retirez-les avec une cuillère.\nMélangez l'avocat et 1 cc de zestes de citron par personne dans un bol. Ajoutez un filet d'huile d'olive, assaisonnez de sel et de poivre. Mélangez bien."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre de vin rouge (ou vinaigre de cidre) avec du sel et du poivre. Juste avant de servir, ajoutez la salade et mélangez.\nUne fois cuit, effilochez le poulet avec deux fourchettes, puis incorporez-le à la sauce barbecue maison dans la casserole.\nLorsque les pommes de terre sont prêtes, transférez-les dans un plat à four. Réglez votre four sur le mode grill."
+    },
+    {
+      "index": 6,
+      "text": "Déposez le poulet effiloché sur les pommes de terre. Saupoudrez de cheddar par-dessus et enfournez le tout 2-3 min, ou jusqu'à ce que le fromage soit doré et fondant.\nServez les pommes de terre et le poulet dans les assiettes. Disposez l'avocat par-dessus. Ajoutez une cuillerée de yaourt, un filet de jus de citron par-dessus et placez les quartiers de citron restants sur le côté. Servez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T11:50:16+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:47+00:00",
+  "archivedAt": "2026-11-26T20:23:11.582Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180fb548a82de3e1b3a4f?country=FR&locale=fr-FR"
+}

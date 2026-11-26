@@ -1,0 +1,146 @@
+{
+  "id": "6aa1811b38e0591044bd054e",
+  "uuid": "f2caddb7-cf62-4f16-a71c-2535fe743e0e",
+  "uniqueRecipeCode": "QFR29804425-68",
+  "name": "Conchiglie au pesto rosso & fromage frais",
+  "headline": "avec des tomates séchées au soleil & persil",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d'origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense. Le fromage et le pesto utilisés dans ce plat contiennent de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/conchiglie-au-pesto-rosso-and-fromage-frais-6aa1811b38e0591044bd054e",
+  "slug": "conchiglie-au-pesto-rosso-and-fromage-frais",
+  "imagePath": "/image/HF_Y25_R234_W01_FR_QFR29804425-23_add_parsley_edit_Main_high-3b36c3ee.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sulphites",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Wok ou sauteuse",
+    "Saladier"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aa3abb738e0591044bd4861",
+      "name": "Conchiglie",
+      "type": "conchiglie",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition.\nCiselez finement l’oignon. Coupez les tomates séchées en petits dés.\nFaites cuire les conchiglie 10-12 min dans la casserole d'eau salée. Égouttez et réservez-les.\n\nL'ASTUCE DU CHEF : N'hésitez pas à goûter les pâtes (en faisant attention à ne pas vous brûler) afin de contrôler leur cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, faites chauffer un filet d’huile d’olive dans un wok ou une sauteuse et faites-y revenir l'oignon 2 min à feu moyen-doux.\nAjoutez les tomates séchées et poursuivez la cuisson 2-3 min en remuant. Salez et poivrez.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 3,
+      "text": "Mélangez les pâtes, le pesto rosso, ainsi que la moitié du fromage frais aux herbes et du persil au wok. Faites réchauffer 1 min.\nFaites une vinaigrette en mélangeant le vinaigre balsamique avec un filet d'huile d’olive dans un saladier. Salez et poivrez.\nAjoutez la salade et mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez la salade et les pâtes dans les assiettes (voir L'ASTUCE).\nGarnissez avec le reste de fromage frais aux herbes et parsemez de fromage râpé et du reste de persil.\n\nL'ASTUCE DU CHEF : Si vous n'appréciez pas la salade tiède, vous pouvez la servir sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T12:41:46+00:00",
+  "archivedAt": "2026-11-26T20:23:20.154Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811b38e0591044bd054e?country=FR&locale=fr-FR"
+}

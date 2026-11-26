@@ -1,0 +1,156 @@
+{
+  "id": "6a72e946ff4bdb255853573a",
+  "uuid": "acde4c33-d3be-442e-8782-027e2402460b",
+  "uniqueRecipeCode": "RFR34386-10",
+  "name": "Velouté de petits pois, poireau & lard grillé",
+  "headline": "avec du pain de campagne gratiné au gouda",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-petits-pois-poireau-and-lard-grille-6a72e946ff4bdb255853573a",
+  "slug": "veloute-de-petits-pois-poireau-and-lard-grille",
+  "imagePath": "/image/HF_Y25_R237_W47_FR_RFR34386-3_Main_high-7ff8f06c.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "extra-vegetables"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf68af4af6d531d50b96",
+      "name": "Petits pois en conserve",
+      "type": "canned-peas",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 3,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nCiselez les gousses d'ail et l'échalote. Coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nÉpluchez les pommes de terre et coupez-les en dés de taille égale."
+    },
+    {
+      "index": 2,
+      "text": "Séparez les tranches de poitrine fumée et disposez-les sur une plaque recouverte de papier sulfurisé.\nEnfournez-les 8-10 min, ou jusqu'à ce qu'elles soient bien croustillantes."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une marmite ou une grande casserole à feu moyen. Faites-y revenir l'échalote et les gousses d'ail 2 min.\nAjoutez les pommes de terre, le poireau et, par personne : une pincée de cube de bouillon de volaille (voir L'ASTUCE) et 250 ml d'eau.\nPortez à ébullition, puis couvrez, baissez le feu sur moyen et laissez mijoter 15 min.\n\nL'ASTUCE DU CHEF : Vous pouvez utiliser plus de cube de bouillon, mais cela augmentera la quantité de sel de la recette."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, égouttez les petits pois.\nCoupez la poitrine grillée en petits morceaux et réservez-la. \nSaupoudrez le gouda râpé sur 1½ tranches de pain de campagne par personne. Salez très légèrement et poivrez. Enfournez-les 6-8 min dans la partie haute du four, ou jusqu'à ce que le gouda soit bien gratiné."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les petits pois à la marmite et laissez cuire à couvert 5 min de plus, ou jusqu'à ce que les légumes soient fondants, puis mixez le tout avec un mixeur plongeant.\nVersez un filet de lait tout en continuant de mixer. Salez et poivrez pour rectifier l'assaisonnement selon votre goût.\n\nL'ASTUCE DU CHEF : Si vous ne souhaitez pas manger trop salé, ne rajoutez pas de sel. Le bouillon et la poitrine le sont déjà."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les tartines de gouda en deux.\nServez le velouté dans des bols ou des assiettes creuses. Garnissez avec les chips de poitrine fumée. Disposez les demi-tartines gratinées au gouda à côté.\n\nL'ASTUCE DU CHEF : Si vous ne comptez pas les calories, versez un filet d'huile d'olive sur la soupe."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:59+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:09+00:00",
+  "archivedAt": "2026-11-14T18:58:59.451Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e946ff4bdb255853573a?country=FR&locale=fr-FR"
+}

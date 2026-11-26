@@ -1,0 +1,168 @@
+{
+  "id": "6aa1811038e0591044bd04f4",
+  "uuid": "4ff76e66-19a8-4e19-8440-0759fea28c49",
+  "uniqueRecipeCode": "PFR29804399-20",
+  "name": "L'Ultimate Burger : gouda & oignons confits",
+  "headline": "avec ses frites de patate douce & sa mayo",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/lultimate-burger-gouda-and-oignons-confits-6aa1811038e0591044bd04f4",
+  "slug": "lultimate-burger-gouda-and-oignons-confits",
+  "imagePath": "/image/HF_Y26_R293_W38_FR_PFR29804399-17main_high-f0e2b574.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "street-food",
+    "handhelds",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-winter",
+    "season-summer",
+    "season-spring"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Poêle avec couvercle",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "683e41d55a41964b9c02e91a",
+      "name": "Pain burger brioché graines",
+      "type": "seeded-brioche-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Sortez le beurre et la viande du réfrigérateur. Épluchez et coupez la patate douce en frites de 1 cm d'épaisseur. Tamponnez-les avec de l'essuie-tout et mélangez-les sur une plaque recouverte de papier sulfurisé avec un filet d’huile d’olive, du sel et du poivre. Enfournez dans la partie haute du four 20-25 min, ou jusqu’à ce qu'elles soient dorées et fondantes. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l’oignon en fines demi-lunes. \nFaites chauffer une noix de beurre avec un filet d’huile d’olive dans une grande poêle à feu moyen-vif. Ajoutez-y l’oignon, du sel et du poivre. Baissez légèrement le feu et faites cuire 10 min à feu moyen en remuant de temps en temps, ou jusqu'à ce que les oignons soient confits.\nPendant ce temps, coupez la salade en lanières. Ciselez la ciboulette. Mélangez-la avec la mayonnaise dans un bol."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, mélangez le bœuf haché avec ¼ sachet d'épices BBQ par personne, du sel et du poivre.\nPressez et façonnez des steaks (un par personne) d'environ 2 cm d'épaisseur.\nLorsque les oignons sont fondants, saupoudrez-les de sucre. Poursuivez la cuisson 3-5 min et laissez-les accrocher légèrement au fond de la poêle avant de les remuer, pour qu'ils soient bien caramélisés. Réservez-les hors de la poêle."
+    },
+    {
+      "index": 4,
+      "text": "Ouvrez les pains burger en deux et étalez une fine couche de beurre sur chaque face si vous le souhaitez.\nEnfournez-les sur une plaque recouverte de papier sulfurisé (à côté des frites ou sur une autre plaque si vous n'avez pas la place) 3-4 min, ou jusqu’à ce que le beurre soit fondu et les pains légèrement toastés."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile d'olive dans la poêle des oignons à feu moyen-vif. Faites-y dorer les steaks 2-3 min de chaque côté.\nDéposez du gouda sur chaque steak. Ajoutez 1 cs d’eau à côté de la viande et couvrez aussitôt la poêle. Coupez le feu et laissez le fromage fondre."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez le confit d’oignons sur la base des pains burger. Placez le steak recouvert de fromage par-dessus, ainsi que les lanières de salade. Tartinez l’autre moitié du pain de mayonnaise à la ciboulette, puis refermez le burger.\nServez avec les frites de patate douce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:49:56+00:00",
+  "archivedAt": "2026-11-26T20:23:17.488Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811038e0591044bd04f4?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,197 @@
+{
+  "id": "6aa180fc38e0591044bd0432",
+  "uuid": "72893ec2-85db-4de6-8390-c05bddf22ffd",
+  "uniqueRecipeCode": "RFR31842-10",
+  "name": "Lieu en croûte de noisettes & purée de courge",
+  "headline": "avec une poêlée de champis à la provençale",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-en-croute-de-noisettes-and-puree-de-courge-6aa180fc38e0591044bd0432",
+  "slug": "lieu-en-croute-de-noisettes-and-puree-de-courge",
+  "imagePath": "/image/HF_Y25_R220_W51_FR_RFR31842-3_Main_1_2_high-46dea84b.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "extra-vegetables",
+    "healthy",
+    "high-protein",
+    "air-fryer",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "gluten",
+    "wheat",
+    "fish",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Râpe",
+    "Presse-purée",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCiselez finement l'ail et l'oignon. \nÉpluchez le butternut (et évidez-le) ainsi que les pommes de terre, puis coupez-les en dés de 2 cm.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez le butternut et les pommes de terre dans une casserole, versez de l'eau à hauteur, puis portez à ébullition.\nFaites cuire 15-17 min, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes. \nÉgouttez, puis écrasez le tout avec un presse-purée ou une fourchette. Incorporez ½ cc de beurre par personne et râpez un peu de noix de muscade par-dessus (selon votre goût). Salez et poivrez. Réservez à couvert."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, concassez finement les noisettes.\nDans un bol, mélangez les noisettes avec, par personne : ½ sachet de chapelure et 1 cc d'herbes de Provence.\nArrosez d'un mince filet d'huile d'olive, salez légèrement, poivrez et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Épongez les filets de lieu avec de l'essuie-tout. Disposez-les sur une plaque recouverte de papier sulfurisé et ajoutez le mélange de chapelure et de noisettes par-dessus. Pressez pour que la chapelure accroche.\nEnfournez-les 10-15 min, ou jusqu'à ce que la croûte soit dorée et le poisson cuit à cœur (sa chair doit être d'un blanc opaque).\n\nMAKE IT AIRFRYER : Placez le filet de lieu, avec le mélange chapelure-noisettes vers le haut, dans le panier avec un filet d’huile d’olive. Faites cuire 8-10 min à 180 °C."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer une noix de beurre dans une poêle à feu moyen-vif et faites-y revenir les oignons 2-3 min.\nIncorporez l'ail, les champignons et poursuivez la cuisson 4-6 min, ou jusqu'à ce qu'ils soient colorés. Remuez régulièrement.\nAjoutez la farine et faites-la revenir quelques secondes. Saupoudrez 1 cc d'herbes de Provence et, par personne : ½ cc de moutarde, ¼ cube de bouillon émietté et 75 ml d'eau."
+    },
+    {
+      "index": 6,
+      "text": "Portez à frémissement, puis faites réduire la sauce 3-5 min à feu moyen-doux, ou jusqu’à ce qu’elle devienne nappante. Poivrez. Si la sauce épaissit trop, versez un filet d’eau.\nPrésentez la purée dans des assiettes creuses. Répartissez la sauce aux champignons par-dessus. \nServez le lieu en croûte de noisettes par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:53:51+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:06+00:00",
+  "archivedAt": "2026-11-26T20:23:12.407Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180fc38e0591044bd0432?country=FR&locale=fr-FR"
+}

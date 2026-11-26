@@ -1,0 +1,159 @@
+{
+  "id": "6aa1810100c1712eb5d57288",
+  "uuid": "835bb5d7-364b-4d10-a101-f96c839aebcb",
+  "uniqueRecipeCode": "QFR61517-3",
+  "name": "Tagliatelle crémeuses aux crevettes & épinards",
+  "headline": "avec du fromage & des épices à l'italienne",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/tagliatelle-cremeuses-aux-crevettes-and-epinards-6aa1810100c1712eb5d57288",
+  "slug": "tagliatelle-cremeuses-aux-crevettes-and-epinards",
+  "imagePath": "/image/HF_Y25_R291_W15_FR_PFR29804534-21_MAIN_quick_edit_high-b9f779a1.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick-pasta",
+    "spicy",
+    "super-quick",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "crustaceans",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-walnuts",
+    "traces-of-fish",
+    "traces-of-nuts",
+    "traces-of-milk",
+    "traces-of-soya",
+    "traces-of-crustaceans",
+    "traces-of-molluscs",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67f8767b0d0527cba53be195",
+      "name": "Tagliatelle fraîches",
+      "type": "fresh-tagliatelle",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition et émiettez le cube de bouillon au-dessus. Utilisez une bouilloire ou un couvercle pour accélérer la montée en température.\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez les tagliatelles à la casserole d'eau bouillante et cuisez-les 3-4 min.\nCes pâtes fraîches peuvent coller un peu. Utilisez donc deux fourchettes pour les détacher pendant la cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une grande sauteuse à feu moyen-vif.\nAjoutez les crevettes, l'ail et une pincée d'épices à l'italienne (ça pique ! Dosez-les selon votre goût). Faites sauter le tout 2-3 min, puis déglacez avec le vinaigre balsamique blanc (ou de riz).\nCoupez le citron en quartiers.\nÉgouttez les pâtes en prenant soin de garder ¼ louche d'eau de cuisson par personne."
+    },
+    {
+      "index": 4,
+      "text": "Après avoir lavé les épinards, ajoutez-les à la sauteuse et faites-les revenir 1 min pour qu'ils commencent à flétrir.\nVersez la crème, l'eau de cuisson des pâtes réservée, la moitié du fromage râpé et les tagliatelles.\nMélangez 2-3 min, ou jusqu'à ce que les pâtes soient bien enrobées de sauce et que les épinards soient totalement flétris.\nServez aussitôt dans des assiettes creuses. Versez quelques gouttes de jus de citron (selon votre goût) et le reste de fromage râpé par-dessus.\n\nL'ASTUCE DU CHEF : Amateur de citron, vous pouvez en râper les zestes et en saupoudrer sur les pâtes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:07+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:33:26+00:00",
+  "archivedAt": "2026-11-26T20:23:12.827Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810100c1712eb5d57288?country=FR&locale=fr-FR"
+}

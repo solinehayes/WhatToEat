@@ -1,0 +1,155 @@
+{
+  "id": "6a72e954e4ad299a8781eadc",
+  "uuid": "f0e93662-fc5d-4da2-9ea3-3726db7e05ff",
+  "uniqueRecipeCode": "QFR16631807-18",
+  "name": "Nouilles sautées au bœuf mariné & piment",
+  "headline": "avec des champignons & de la sauce soja",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-sautees-au-boeuf-marine-and-piment-6a72e954e4ad299a8781eadc",
+  "slug": "nouilles-sautees-au-boeuf-marine-and-piment",
+  "imagePath": "/image/HF_Y24_R213_W11_FR_QFR16631807-3_Main_high-d97fcda1.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sulphites",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Wok ou sauteuse",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6462c7f58c393b044d7447c9",
+      "name": "Paprika en poudre",
+      "type": "mild-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPortez une casserole d’eau salée à ébullition pour les nouilles. \nRâpez le gingembre et l’ail. \nÉpépinez et ciselez le piment. \nDans un bol, mélangez le bœuf (voir L'ASTUCE) avec l’ail, le gingembre et le piment (ça pique ! Dosez-les selon votre goût) ainsi que la sauce soja et la sauce asiatique sucrée. Laissez mariner.\n\nL'ASTUCE DU CHEF : Coupez les plus gros émincés de viande en lanières plus fines si besoin."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nFaites chauffer un filet d’huile de tournesol dans un wok ou une sauteuse à feu moyen-vif. Faites-y revenir le poireau, les champignons et ½ sachet de paprika par personne 6-8 min, ou jusqu'à ce que les légumes soient presque tendres.\nFaites cuire les nouilles 2-3 min dans la casserole, puis égouttez-les. Passez-les sous l'eau froide afin d'éviter qu'elles ne collent entre elles. Réservez-les."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le bœuf et la marinade dans le wok ou la sauteuse. Faites sauter le tout 1-2 min, ou jusqu'à ce que le bœuf soit cuit.\nIncorporez les nouilles au wok ou à la sauteuse. Mélangez bien et faites revenir 1 min de plus à feu vif."
+    },
+    {
+      "index": 4,
+      "text": "Servez les nouilles sautées dans des assiettes creuses.\nDégustez aussitôt : les nouilles ont tendance à absorber la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:13+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:11+00:00",
+  "archivedAt": "2026-11-14T18:59:01.998Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e954e4ad299a8781eadc?country=FR&locale=fr-FR"
+}

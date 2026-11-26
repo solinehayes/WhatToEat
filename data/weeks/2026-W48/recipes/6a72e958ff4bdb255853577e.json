@@ -1,0 +1,183 @@
+{
+  "id": "6a72e958ff4bdb255853577e",
+  "uuid": "0042e419-fabd-40d5-be14-7dab22aa0c78",
+  "uniqueRecipeCode": "RFR29804479-45",
+  "name": "L'Oasis : couscous perlé, chèvre frais & avocat",
+  "headline": "garnie d'amandes & raisins secs",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/loasis-couscous-perle-chevre-frais-and-avocat-6a72e958ff4bdb255853577e",
+  "slug": "loasis-couscous-perle-chevre-frais-and-avocat",
+  "imagePath": "/image/HF_Y26_R223_W03_FR_RFR29804479-34_Main_high-8751c674.jpg",
+  "cuisines": [
+    "Turkish"
+  ],
+  "tags": [
+    "quick-prep",
+    "spicy",
+    "veggie",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "nuts",
+    "almonds",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-hazelnuts",
+    "traces-of-pistachio",
+    "traces-of-cashew_nuts",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa80d6187970cc2cf3bf618",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad88b9113fac478e91b5d2e",
+      "name": "Raisins secs Sultanines",
+      "type": "sultana-raisins",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition et faites-y cuire le couscous perlé 15-17 min.\nÉgouttez-le, puis égrainez-le avec une fourchette et laissez-le refroidir.\n\nL'ASTUCE DU CHEF : Pour refroidir le couscous perlé plus rapidement, passez-le sous l'eau froide."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une poêle à sec à feu vif et faites-y torréfier les amandes effilées 2-3 min, ou jusqu'à ce qu'elles soient dorées. Réservez-les hors de la poêle.\nPendant ce temps, coupez l’oignon en fines demi-lunes.\nFaites chauffer une noix de beurre dans la poêle et faites-y dorer l’oignon et les raisins secs 5-8 min à feu moyen-vif.\nLorsqu'il reste 2-3 min de cuisson, ajoutez, par personne : ½ cs de sucre et ½ cs de vinaigre balsamique noir."
+    },
+    {
+      "index": 3,
+      "text": "Coupez l’avocat en deux et retirez-en le noyau.\nPrélevez sa chair avec une cuillère, puis coupez-la en dés."
+    },
+    {
+      "index": 4,
+      "text": "Émiettez le chèvre frais.\nCoupez le citron en quartiers."
+    },
+    {
+      "index": 5,
+      "text": "Mélangez la salade avec le couscous perlé, la moitié de l’avocat et du chèvre frais dans un saladier. \nAjoutez un généreux filet d'huile d'olive et de vinaigre balsamique et ½ sachet d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût).\nPressez quelques gouttes de jus de citron (selon votre goût). Salez, poivrez et mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade dans les assiettes. Disposez l’oignon confit aux raisins secs et les amandes effilées par-dessus.\nGarnissez avec le reste de chèvre frais et d’avocat.\nPrésentez les quartiers de citron restants à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:17+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T09:30:34+00:00",
+  "archivedAt": "2026-11-14T18:59:03.139Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e958ff4bdb255853577e?country=FR&locale=fr-FR"
+}

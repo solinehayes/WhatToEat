@@ -1,0 +1,174 @@
+{
+  "id": "6aa18116548a82de3e1b3b10",
+  "uuid": "3e378950-4fda-4376-aae9-1ffce13f6155",
+  "uniqueRecipeCode": "RFR29804394-51",
+  "name": "Cuisse de poulet dorée & sauce figue-noix",
+  "headline": "avec des grenailles & du persil",
+  "description": "Ho ho ho, les fêtes de fin d'année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/cuisse-de-poulet-doree-and-sauce-figue-noix-6aa18116548a82de3e1b3b10",
+  "slug": "cuisse-de-poulet-doree-and-sauce-figue-noix",
+  "imagePath": "/image/HF_Y25_R231_W50_FR_RFR29804394-40_Main_cutlery_edit2_high-265497d7.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "classic",
+    "family-friendly",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "walnuts",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Plat à four"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073e6f683721c9a32b088d",
+      "name": "Confiture de figues",
+      "type": "fig-jam",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122ba0a0603e5708dcc1",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). Préparez le bouillon avec de l'eau chaude.\nÉpluchez et coupez la carotte en demi-lunes de 5 mm. Lavez et coupez les grenailles en 4, voire en 6 pour les plus grosses.\nCiselez finement l'oignon et le persil (effeuillez-le au préalable si vous le souhaitez)."
+    },
+    {
+      "index": 2,
+      "text": "Disposez la carotte et les grenailles sur une plaque recouverte de papier sulfurisé.\nMélangez-les avec un filet d'huile d'olive, du sel et du poivre.\nEnfournez-les 10 min."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste environ 5 min de cuisson aux légumes, faites chauffer une poêle à sec à feu moyen-vif.\nAjoutez-y les cuisses de poulet, côté peau vers le bas. Faites-les revenir 4-6 min du même côté, ou jusqu'à ce que la peau soit dorée.\nCoupez le feu et réservez la poêle pour l'étape 5.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Disposez les cuisses de poulet côté peau vers le bas à côté des légumes sur la plaque, ou dans un plat à four.\nEnfournez-les et prolongez la cuisson de 28-35 min, ou jusqu'à ce qu'elles soient cuites à cœur et que les légumes soient fondants. Vérifiez la cuisson avec la pointe d'un couteau.\n\nL'ASTUCE DU CHEF : Surveillez la cuisson et retirez les légumes avant les cuisses s'ils colorent trop."
+    },
+    {
+      "index": 5,
+      "text": "Lorsqu'il reste environ 10 min de cuisson au poulet, remettez la poêle à feu moyen-vif avec un petit filet d'huile d'olive. Ajoutez-y l'oignon et les noix, puis faites-les revenir 3-4 min.\nIncorporez la confiture, le vinaigre balsamique noir et la farine, remuez un peu, puis versez le bouillon et faites réduire la sauce 2-3 min, ou jusqu'à ce qu'elle soit nappante (voir L'ASTUCE).\nAjoutez le beurre et mélangez activement 1 min.\n\nL'ASTUCE DU CHEF : Versez un peu d'eau si la sauce réduit trop vite."
+    },
+    {
+      "index": 6,
+      "text": "Servez les légumes rôtis dans les assiettes. Ajoutez les cuisses de poulet à côté.\nVersez la sauce par-dessus. Saupoudrez de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-10-28T16:13:14+00:00",
+  "archivedAt": "2026-11-26T20:23:18.988Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18116548a82de3e1b3b10?country=FR&locale=fr-FR"
+}

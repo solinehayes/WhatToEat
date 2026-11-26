@@ -1,0 +1,161 @@
+{
+  "id": "6a72e95aebec54be3cd9b72d",
+  "uuid": "97c00b08-dad7-44f4-bbfb-160f286f9dbd",
+  "uniqueRecipeCode": "QFR29055-25",
+  "name": "Tartines rustiques flash : cantal AOP & lardons",
+  "headline": "avec une salade, du thym & des pommes",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tartines-rustiques-flash-cantal-aop-and-lardons-6a72e95aebec54be3cd9b72d",
+  "slug": "tartines-rustiques-flash-cantal-aop-and-lardons",
+  "imagePath": "/image/HF_Y25_R222_W52_FR_QFR29055-16_edit_Main_high-409d4698.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "super-quick"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 3,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6ad1f1077ab566d48263e4f7",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nCoupez les oignons en fines demi-lunes.\nFaites chauffer une poêle à sec à feu moyen-vif. Ajoutez-y les lardons et les oignons. Faites-les revenir 4-5 min, ou jusqu'à ce que les oignons commencent à être fondants.\nPendant ce temps, épluchez l'ail, puis frottez-le sur les tranches de pain."
+    },
+    {
+      "index": 2,
+      "text": "Si vous n'avez pas de grille-pain, enfournez les tranches de pain sur une plaque recouverte de papier sulfurisé (comptez 1½ tranches par personne) et faites-les dorer 2-3 min de chaque côté, ou jusqu'à ce qu'elles soient légèrement grillées.\nEn attendant, coupez la pomme en 2, retirez le trognon et coupez les moitiés en tranches. \nCoupez le cantal en fines tranches."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez la crème et ½ cc de moutarde par personne dans la poêle et prolongez la cuisson de 2-3 min à feu vif, ou jusqu'à ce que le tout ait épaissi.\nDisposez la farce aux lardons sur les tranches de pain, saupoudrez d'une pincée de thym séché (selon votre goût), puis garnissez avec les tranches de cantal et le gouda râpé.\nEnfournez 1-2 min sous le grill, ou jusqu'à ce que le fromage soit gratiné."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, dans un saladier, faites une vinaigrette en mélangeant ½ cc de moutarde par personne avec un filet d'huile d'olive et de vinaigre balsamique noir. Salez, poivrez et mélangez.\nAu moment de servir, ajoutez la salade et la pomme.\nCoupez les tartines en 2, de manière à en avoir 1½ par personne.\nServez les tartines dans les assiettes. Disposez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-19T09:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:11+00:00",
+  "archivedAt": "2026-11-14T18:59:03.155Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e95aebec54be3cd9b72d?country=FR&locale=fr-FR"
+}

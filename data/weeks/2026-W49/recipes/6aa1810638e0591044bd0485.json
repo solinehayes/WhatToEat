@@ -1,0 +1,197 @@
+{
+  "id": "6aa1810638e0591044bd0485",
+  "uuid": "127b192a-465e-4694-bea1-6778e5ed3380",
+  "uniqueRecipeCode": "RFR26079-36",
+  "name": "Tofu sauce satay, huile pimentée & pak choï",
+  "headline": "avec du concombre aigre-doux & du sésame",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/tofu-sauce-satay-huile-pimentee-and-pak-choi-6aa1810638e0591044bd0485",
+  "slug": "tofu-sauce-satay-huile-pimentee-and-pak-choi",
+  "imagePath": "/image/HF_Y25_R237_W06_FR_RFR26079-15_Main_F1_remove_crispy-onions_edit_high-4421b8b1.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "worldwide",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame",
+    "peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Bol",
+    "Grand bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0c28aa36577c915d16f7a",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6a54de84b47c93963c052371",
+      "name": "Huile pimentée croustillante",
+      "type": "crispy-chilli-oil",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une petite casserole d'eau salée à ébullition pour le tofu.\nRâpez le gingembre (ça pique ! Dosez-le selon votre goût). Ciselez l'ail. \nCoupez le tofu en dés de 1 cm.  \nFaites-les cuire 4-5 min dans l'eau bouillante, puis égouttez-les, et pressez-les légèrement dans de l'essuie-tout pour enlever l'excédent d'eau."
+    },
+    {
+      "index": 2,
+      "text": "Dans un bol, mélangez, par personne : 2 cs d'eau, ½ cs de vinaigre balsamique blanc (ou de riz), 10 ml de sauce soja, 5 ml d'huile de sésame, le beurre de cacahuète (voir L'ASTUCE) et la moitié du gingembre et de l'ail, jusqu'à obtenir une sauce homogène.\nAjoutez-y le tofu égoutté, mélangez et laissez mariner. \n\nL'ASTUCE DU CHEF : Préchauffez le beurre de cacahuète pendant quelques secondes au micro-ondes pour qu'il soit plus facile à mélanger."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en fines demi-lunes.\nDans un grand bol, mélangez, par personne : 1 cc de sucre et 1 cs de vinaigre balsamique blanc (ou de riz). Ajoutez-y le concombre, remuez et réservez jusqu'au service.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nÔtez la base dure du pak choï, puis coupez-le en fines lanières."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle avec un filet d'huile de tournesol à feu moyen-vif et faites-y revenir le tofu et la moitié de la marinade 8-10 min. \nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent. Baissez le feu et déglacez avec la quantité indiquée de lait de coco et le reste de marinade. Remuez l'ensemble 3-4 min pour obtenir une sauce homogène. \nPréparez le bouillon avec, par personne : 200 ml d'eau chaude et ¼ cube de bouillon."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une casserole à feu moyen-vif.\nFaites-y revenir le blanc de l'oignon nouveau, le pak choï, le reste d'ail et de gingembre 3-4 min.\nAjoutez le riz, puis versez le bouillon. Portez à ébullition, puis baissez le feu et faites cuire 12-14 min à feu moyen, ou jusqu'à ce qu'il soit tendre et que l'eau soit évaporée. Versez un peu d'eau si le riz accroche et n'est pas tout à fait cuit.\nRéservez-le à couvert jusqu'au service."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nDéposez le tofu et sa sauce satay par-dessus ainsi que le concombre aigre-doux.\nArrosez légèrement le tout d'huile pimentée (ça pique! Dosez-la selon votre goût) et de vert de l'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:08+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:06:41+00:00",
+  "archivedAt": "2026-11-26T20:23:14.360Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810638e0591044bd0485?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "6a72e937e4ad299a8781ea8f",
+  "uuid": "049b41cf-835f-4f51-a441-1f4909f22607",
+  "uniqueRecipeCode": "QFR38647-4",
+  "name": "Tortelloni aux champis, épinards & poireau",
+  "headline": "avec du chèvre, des noisettes & du persil",
+  "description": "Ingrédient à la une dans votre Box ! Les copeaux de grana padano AOP offrent une qualité exceptionnelle avec leur label AOP. 100% d'origine italienne, ils apportent une touche authentique et savoureuse à ce plat. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/tortelloni-aux-champis-epinards-and-poireau-6a72e937e4ad299a8781ea8f",
+  "slug": "tortelloni-aux-champis-epinards-and-poireau",
+  "imagePath": "/image/HF_Y25_R235_W43_FR_QFR38647-2_Main_high-77c440ef.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "veggie"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "gluten",
+    "milk",
+    "egg",
+    "wheat",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab9",
+      "name": "Cerfeuil",
+      "type": "chervil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6862a58ab3c183c7dd032d2e",
+      "name": "Tortelloni aux champignons",
+      "type": "tortelloni-funghi",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition. \nCoupez le poireau en quatre dans l'épaisseur, puis ciselez-le finement.\nCiselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une sauteuse et faites-y cuire l'oignon et le poireau 6-8 min, ou jusqu'à ce que le poireau soit fondant. Remuez régulièrement. Salez et poivrez. \nPendant ce temps, effeuillez et ciselez le cerfeuil. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nConcassez les noisettes."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les tortelloni 3-4 min dans la casserole d'eau. Réserver ¼ louche d'eau de cuisson par personne, puis égouttez. \nDéchirez les épinards grossièrement avec vos mains au-dessus de la sauteuse. Incorporez l'ail et remuez 1 min. \nVersez la crème, l'eau de cuisson réservée et le cerfeuil (selon le goût) à la sauteuse. Ajoutez, par personne : le jus de ¼ citron, une pincée de zestes et ½ cc de moutarde. \nLaissez réduire 1-2 min à feu moyen-doux. Salez et poivrez généreusement."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les tortelloni à la sauteuse avec la sauce. Mélangez bien. \nServez les tortelloni dans des assiettes creuses. \nSaupoudrez avec les copeaux de Grana Padano et les noisettes grillées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:44+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:08+00:00",
+  "archivedAt": "2026-11-14T18:58:56.346Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e937e4ad299a8781ea8f?country=FR&locale=fr-FR"
+}

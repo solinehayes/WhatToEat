@@ -1,0 +1,145 @@
+{
+  "id": "6aa1811600c1712eb5d57309",
+  "uuid": "a769f259-483c-4253-bca0-605520d60e70",
+  "uniqueRecipeCode": "RFR60732-3",
+  "name": "Tout au four : curry madras de lieu à la coco",
+  "headline": "garni de pommes de terre, cajous & petits pois",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-curry-madras-de-lieu-a-la-coco-6aa1811600c1712eb5d57309",
+  "slug": "tout-au-four-curry-madras-de-lieu-a-la-coco",
+  "imagePath": "/image/HF_Y26_R225_W49_FR_RFR60732-3_main_high-e29d4100.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "pescatarian",
+    "worldwide",
+    "quick-prep",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "season-spring",
+    "season-summer"
+  ],
+  "allergens": [
+    "celery",
+    "fish",
+    "nuts",
+    "cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-almonds",
+    "traces-of-sesame",
+    "traces-of-pecan_nuts",
+    "traces-of-peanuts",
+    "traces-of-walnuts",
+    "traces-of-hazelnuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Bol",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a044d0dbecd17e2458838d2",
+      "name": "Pâte de curry Madras",
+      "type": "madras-curry-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6ad78365fc06c83c7334ce2f",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 210°C (190°C chaleur tournante).\nÉpluchez et coupez les pommes de terre en dés de 2 cm.\nCiselez finement l'oignon et l'ail. \nDans un plat à four, ajoutez l'oignon, l'ail et les pommes de terre. Arrosez-les d'un petit filet d'huile d'olive, salez et poivrez.\nEnfournez le tout 25 min."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nDans un bol, mélangez le lait de coco (gardez 1 cs par personne pour le dressage) et ½ sachet de pâte de curry Madras par personne (ça pique ! Dosez-la selon votre goût)."
+    },
+    {
+      "index": 3,
+      "text": "Épongez le lieu avec de l'essuie-tout, puis découpez-le en 4.\nUne fois les 25 min écoulées, sortez le plat du four et ajoutez le mélange au lait de coco, les petits pois et le lieu. Mélangez bien, salez et poivrez.\nEnfournez à nouveau 10 min, ou jusqu'à ce que le poisson soit cuit à cœur et que les pommes de terre soient fondantes.\n\nL'ASTUCE DU CHEF : Si la sauce a trop épaissi au four, ajoutez un filet d'eau pour la délier."
+    },
+    {
+      "index": 4,
+      "text": "Servez le curry de poisson dans des assiettes creuses.\nArrosez d'un filet du lait de coco restant et saupoudrez de noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T16:28:58+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:47+00:00",
+  "archivedAt": "2026-11-26T20:23:18.988Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811600c1712eb5d57309?country=FR&locale=fr-FR"
+}

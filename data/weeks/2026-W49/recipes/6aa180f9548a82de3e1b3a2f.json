@@ -1,0 +1,164 @@
+{
+  "id": "6aa180f9548a82de3e1b3a2f",
+  "uuid": "eab63e21-4c00-4fce-9207-ac04f5deac31",
+  "uniqueRecipeCode": "QFR60226-5",
+  "name": "Tagliatelle fraîches & crème de petits pois",
+  "headline": "avec de la menthe & du piri-piri piquant",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/tagliatelle-fraiches-and-creme-de-petits-pois-6aa180f9548a82de3e1b3a2f",
+  "slug": "tagliatelle-fraiches-and-creme-de-petits-pois",
+  "imagePath": "/image/HF_Y26_R212_W42_FR_QFR60226-3_main_high-67b5e0c4.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "veggie",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "season-autumn",
+    "season-winter",
+    "season-summer",
+    "season-spring"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "egg",
+    "nuts",
+    "hazelnuts",
+    "traces-of-mustard",
+    "traces-of-walnuts",
+    "traces-of-fish",
+    "traces-of-nuts",
+    "traces-of-milk",
+    "traces-of-soya",
+    "traces-of-crustaceans",
+    "traces-of-molluscs",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Sauteuse",
+    "Mixeur plongeant",
+    "Passoire"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67f8767b0d0527cba53be195",
+      "name": "Tagliatelle fraîches",
+      "type": "fresh-tagliatelle",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande quantité d'eau salée à ébullition dans une casserole pour les pâtes.\nCiselez finement l'oignon. Pelez l'ail, puis coupez-le en deux. Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers. \nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen et faites-y colorer l'oignon et l'ail 4-5 min, ou jusqu'à ce qu'ils soient dorés et tendres."
+    },
+    {
+      "index": 2,
+      "text": "Effeuillez la menthe.\nDans un récipient à bords hauts, ajoutez : la menthe, la crème, la moitié du fromage à la grecque, la moitié des petits pois et, par personne : ½ cc de piri-piri (ça pique ! Dosez-le selon votre goût) et 1 cs d'huile d'olive.\nAjoutez une pincée de zestes de citron, quelques gouttes de son jus, 2 cs d'eau par personne, du sel et du poivre.\nRéduisez avec un mixeur plongeant jusqu’à obtenir une sauce lisse."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les tagliatelle 3-4 min dans l'eau bouillante. Ces pâtes fraîches peuvent coller un peu. Utilisez donc deux fourchettes pour les délier pendant la cuisson.\nRéservez une louche d'eau de cuisson, puis égouttez les pâtes et transférez-les dans la sauteuse (retirez d'abord la gousse d'ail).\nVersez la sauce et le reste des petits pois, puis mélangez pour enrober les pâtes de sauce. Ajoutez un filet d'eau de cuisson pour allonger, si nécessaire, et ajustez l'assaisonnement."
+    },
+    {
+      "index": 4,
+      "text": "Hachez grossièrement les noisettes (voir L'ASTUCE) et émiettez le reste du fromage à la grecque.\nServez les pâtes dans des assiettes. Parsemez de noisettes, de fromage à la grecque et d'une pincée de piri-piri (si vous aimez le piquant), puis terminez avec un filet d'huile d'olive.\n\nL'ASTUCE DU CHEF : Vous n'êtes pas à court de temps ? Faites toaster les noisettes dans une poêle avec de l'huile ou du beurre, jusqu'à ce qu'elles soient dorées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:53:50+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T14:06:53+00:00",
+  "archivedAt": "2026-11-26T20:23:11.298Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180f9548a82de3e1b3a2f?country=FR&locale=fr-FR"
+}

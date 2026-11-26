@@ -1,0 +1,197 @@
+{
+  "id": "6a72e92febec54be3cd9b6d8",
+  "uuid": "df0e8066-7b2d-4dc1-a27f-3a2e941060fd",
+  "uniqueRecipeCode": "QFR59714-4",
+  "name": "Poulet crousty & sa double sauce secrète",
+  "headline": "avec du riz, du paprika fumé & une salade",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-crousty-and-sa-double-sauce-secrete-6a72e92febec54be3cd9b6d8",
+  "slug": "poulet-crousty-and-sa-double-sauce-secrete",
+  "imagePath": "/image/HF_Y26_R207_W48_FR_QFR59714-4_main_high-1d6b8297.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "egg-free",
+    "spicy",
+    "air-fryer",
+    "family-friendly",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "season-winter",
+    "season-summer",
+    "season-autumn",
+    "season-spring"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Bol",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c008b0da19477798647b",
+      "name": "Sauce au chili sucrée et épicée",
+      "type": "sweet-and-spicy-chili-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405c00cb0da194777986485",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nCoupez la salade en fines lanières. \nDans un bol, mélangez la sauce au chili sucrée et épicée avec la sauce sriracha (ça pique ! Dosez-les selon le goût)."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, dans une assiette creuse, disposez la farine.\nDans une deuxième assiette, battez l'œuf.\nDans une troisième, mélangez le chapelure panko et ¼ sachet de paprika fumé par personne avec du poivre et une pincée de sel.\nTrempez successivement le poulet dans la farine, puis dans l'œuf et enfin dans la chapelure jusqu'à ce qu'il en soit entièrement recouvert.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer 1-2 mm d’huile de tournesol dans une poêle à feu moyen-vif (voir L'ASTUCE).\nFaites-y cuire le poulet pané 8-10 min, ou jusqu’à ce qu’il soit bien doré et cuit à cœur. Retournez-le à mi-cuisson. \nUne fois cuit, déposez-le sur un essuie-tout afin de retirer l’excédent d’huile.\n\nMAKE IT AIRFRYER : Placez le poulet pané dans le panier avec un filet d’huile d’olive. Faites cuire 18-20 min à 180 °C, en le retournant à mi-cuisson pour qu’il reste croustillant et doré."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Ajoutez la salade et la carotte, puis mélangez.\nCoupez le poulet pané en dés.  \nDisposez le riz dans des assiettes creuses. Répartissez le poulet par-dessus. Arrosez le tout généreusement de sauce chili, de mayonnaise et d'oignons frits. \nPrésentez la salade en accompagnement dans des bols."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-03T11:36:46+00:00",
+  "hellofreshUpdatedAt": "2026-11-12T12:39:21+00:00",
+  "archivedAt": "2026-11-14T18:58:54.877Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e92febec54be3cd9b6d8?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,177 @@
+{
+  "id": "6aa1810800c1712eb5d572b0",
+  "uuid": "89fbd4a8-1d72-40c9-968f-81f7f6dd8979",
+  "uniqueRecipeCode": "QFR32147-14",
+  "name": "Soupe réconfortante au poulet & couscous perlé",
+  "headline": "garnie de fromage frais, carotte & céleri",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-reconfortante-au-poulet-and-couscous-perle-6aa1810800c1712eb5d572b0",
+  "slug": "soupe-reconfortante-au-poulet-and-couscous-perle",
+  "imagePath": "/image/HF_Y25_R230_W01_FR_QFR32147-1_Main_4_edit_high-c5f38994.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "healthy",
+    "high-protein",
+    "one-pot",
+    "quick-prep",
+    "calorie-smart",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "celery",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0aecc447dd9a85ddae9a5",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf68af4af6d531d50b96",
+      "name": "Petits pois en conserve",
+      "type": "canned-peas",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6aa80ceb87970cc2cf3bf5cb",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nCiselez finement l'ail et l'oignon.\nFaites chauffer une noix de beurre dans une marmite à feu moyen-vif. \nAjoutez-y l'ail, l'oignon, les filets de poulet et faites dorer le tout 3-4 min en retournant le poulet à mi-cuisson (il ne doit pas être complètement cuit à ce stade). Réservez le tout hors de la marmite."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et coupez la carotte en fines demi-lunes.\nCoupez le céleri branche en très petits dés de 5 mm. Égouttez les petits pois. \nAjoutez la carotte et le céleri dans la marmite. Faites-les revenir 2-3 min à feu moyen-vif, puis déglacez avec le vinaigre de vin rouge (ou vinaigre de cidre) et la moutarde.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Versez 400 ml d'eau chaude par personne dans la marmite. \nRâpez un peu de noix de muscade par-dessus selon votre goût. Ajoutez le poulet, l'ail, l'oignon et le couscous perlé ainsi que, par personne : ¼ cube de bouillon et ⅓ sachet de thym séché.\nPortez à ébullition, couvrez et laissez mijoter 15-18 min à feu moyen en remuant de temps en temps, ou jusqu'à ce que le poulet soit cuit à cœur.\n\nL'ASTUCE DU CHEF : Contrôlez la cuisson des légumes, du couscous perlé et du poulet. Si un de ces éléments manque de cuisson, alors prolongez-la de 2-3 min. Ajoutez un peu plus d'eau chaude s'il manque du liquide."
+    },
+    {
+      "index": 4,
+      "text": "Retirez le poulet de la marmite, puis effilochez-le avec deux fourchettes.\nRemettez-le dans la marmite et ajoutez également les petits pois et le fromage frais aux herbes. Salez et poivrez généreusement la soupe.\nMélangez 1-2 min. Servez la soupe dans des assiettes creuses."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:08+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:22:09+00:00",
+  "archivedAt": "2026-11-26T20:23:16.083Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810800c1712eb5d572b0?country=FR&locale=fr-FR"
+}

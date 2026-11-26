@@ -1,0 +1,177 @@
+{
+  "id": "6a72e970ff4bdb25585357a4",
+  "uuid": "7c772e2e-6726-4ef7-8991-d0e411e5642c",
+  "uniqueRecipeCode": "QFR56280-5",
+  "name": "Barramundi grillé au curry & salade à la thaï",
+  "headline": "avec des cacahuètes, du concombre & du citron",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/barramundi-grille-au-curry-and-salade-a-la-thai-6a72e970ff4bdb25585357a4",
+  "slug": "barramundi-grille-au-curry-and-salade-a-la-thai",
+  "imagePath": "/image/HF_Y26_R246_W48_FR_QFR56280-5_main_high-eb5022b3.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "coconut",
+    "pescatarian",
+    "worldwide",
+    "quick",
+    "healthy",
+    "calorie-smart",
+    "high-protein",
+    "extra-vegetables",
+    "spicy",
+    "season-summer",
+    "season-winter",
+    "season-autumn",
+    "season-spring"
+  ],
+  "allergens": [
+    "fish",
+    "peanuts",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-pistachio",
+    "traces-of-pecan_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Éplucheur",
+    "Mixeur plongeant",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6909bb9479e2c370e491b9d3",
+      "name": "Lait de coco allégé",
+      "type": "light-coconut-milk",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6944095a35efa043add8e6df",
+      "name": "Filet de barramundi",
+      "type": "salted-barramundi",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9feebbd83fec55e3ccfe44",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51213a0a0603e5708dcbb",
+      "name": "Miel",
+      "type": "miel-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nLavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nCiselez l'ail.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent. \nDans un bol, versez la moitié du lait de coco et de l'ail, les zestes, ⅓ sachet de curry rouge par personne (ça pique ! Dosez-le selon votre goût), du sel et du poivre. Ajoutez le barramundi et laissez-le mariner jusqu'à l'étape 4."
+    },
+    {
+      "index": 2,
+      "text": "Râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nEffeuillez la coriandre.\nCoupez le concombre en deux dans l'épaisseur, puis en fines demi-lunes.\nCoupez la salade en fines lanières.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nConcassez les cacahuètes."
+    },
+    {
+      "index": 3,
+      "text": "Dans un récipient à bords hauts, placez le reste de lait de coco, la coriandre (avec les tiges), le gingembre, une pincée d'ail (vous le mangez cru ! Dosez selon le goût), un filet d'huile d'olive et, par personne : ½ cs de miel et le jus de ¼ citron. Salez et poivrez.\nRéduisez le tout en purée avec un mixeur plongeant jusqu’à obtenir une vinaigrette homogène."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive. Faites-y cuire le barramundi avec sa marinade 5-6 min côté peau, puis 3-4 min côté chair, ou jusqu'à ce qu'il soit cuit à cœur. \nDans un saladier, ajoutez le concombre, la salade et la carotte. Versez la vinaigrette thaï et mélangez bien.\nServez la salade dans les assiettes creuses. Disposez le barramundi grillé par-dessus. Garnissez avec les cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-21T10:06:22+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T09:11:05+00:00",
+  "archivedAt": "2026-11-14T18:59:07.403Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e970ff4bdb25585357a4?country=FR&locale=fr-FR"
+}

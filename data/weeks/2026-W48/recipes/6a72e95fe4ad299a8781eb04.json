@@ -1,0 +1,144 @@
+{
+  "id": "6a72e95fe4ad299a8781eb04",
+  "uuid": "cbb5489b-aae2-4cc9-adfe-eef027ce5352",
+  "uniqueRecipeCode": "RFR29804014-11",
+  "name": "Tout au four : saumon au soja & gingembre",
+  "headline": "avec des légumes racines & du sésame",
+  "description": "Pour vous, comme pour la planète, nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-saumon-au-soja-and-gingembre-6a72e95fe4ad299a8781eb04",
+  "slug": "tout-au-four-saumon-au-soja-and-gingembre",
+  "imagePath": "/image/HF_Y26_R234_W01_FR_RFR29804014-9_Main_F1_high-5a97d200.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "healthy",
+    "pescatarian",
+    "quick-prep",
+    "worldwide",
+    "ineligible-for-recommendation",
+    "spicy"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "fish",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Râpe",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez les pommes de terre et coupez-les en dés de 2 cm.\nÉpluchez la carotte et le panais, puis coupez-les en dés de 1 cm. Ciselez finement l'ail.\nPlacez les légumes et la moitié de l'ail sur une plaque recouverte de papier sulfurisé. Arrosez-les généreusement d'huile d'olive, salez et poivrez. Mélangez bien, puis faites-les cuire 25-35 min, ou jusqu'à ce qu'ils soient tendres et dorés."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, râpez le gingembre si vous le souhaitez avec la peau (ça pique ! Dosez-le selon votre goût).\nDans un bol, préparez la marinade en mélangeant le gingembre, le reste de l'ail, la sauce soja et ½ cc de cassonade par personne."
+    },
+    {
+      "index": 3,
+      "text": "Essuyez le saumon avec de l'essuie-tout.\nPlacez-le dans le bol et nappez-le de marinade. Poivrez.\nLaissez-le mariner jusqu'au moment de le cuire.\n\nL'ASTUCE DU CHEF : Vous pouvez saler le saumon, mais faites-le avec parcimonie, la sauce soja étant déjà salée !"
+    },
+    {
+      "index": 4,
+      "text": "Lorsqu'il reste 10-15 min de cuisson aux légumes, enfournez le saumon à côté.\nVérifiez régulièrement la cuisson : celle-ci dépend de l'épaisseur du poisson. Le saumon est cuit lorsque sa chair est d'un rose opaque à cœur.\nServez le saumon au soja et au gingembre avec les légumes rôtis dans les assiettes.\nSaupoudrez le tout de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:24+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:12+00:00",
+  "archivedAt": "2026-11-14T18:59:04.577Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e95fe4ad299a8781eb04?country=FR&locale=fr-FR"
+}

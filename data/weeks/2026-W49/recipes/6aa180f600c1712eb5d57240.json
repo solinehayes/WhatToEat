@@ -1,0 +1,164 @@
+{
+  "id": "6aa180f600c1712eb5d57240",
+  "uuid": "1cc1480a-4585-4a78-8aba-ad817ea54873",
+  "uniqueRecipeCode": "RFR35070-17",
+  "name": "Chorizotto du Sud-Ouest à l'Ossau-Iraty AOP",
+  "headline": "avec des champignons, de la salade & des noix",
+  "description": "L'Ossau-Iraty AOP, sélectionné par Fromage Gourmet, est un fromage au lait de brebis des Pyrénées-Atlantiques. Fabriqué selon un savoir-faire reconnu, son label AOP garantit son origine et ses saveurs authentiques qui vous feront voyager au cœur des montagnes Béarnaises.",
+  "url": "https://www.hellofresh.fr/recipes/chorizotto-du-sud-ouest-a-lossau-iraty-aop-6aa180f600c1712eb5d57240",
+  "slug": "chorizotto-du-sud-ouest-a-lossau-iraty-aop",
+  "imagePath": "/image/HF_Y25_R232_W16_FR_RFR35070-7_Main_high-1ce863a3.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "certified-regional-product",
+    "pasta-noodles",
+    "regional-specialty",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 40,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073d48df6297bb5beef214",
+      "name": "Ossau-Iraty AOP",
+      "type": "ossau-iraty-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez 250 ml de bouillon par personne avec de l'eau chaude.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nCiselez finement l'ail et l'oignon. \nRâpez l'Ossau-Iraty dans un bol."
+    },
+    {
+      "index": 2,
+      "text": "Faites revenir les dés de chorizo à feu moyen-vif dans une grande poêle à sec 4-5 min, ou jusqu’à ce qu’ils soient dorés.\nRéservez-les dans un bol et conservez la poêle avec les sucs de cuisson pour l’étape suivante."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la poêle du chorizo à feu moyen-vif avec une noisette de beurre et faites-y revenir l'oignon, l'ail et les champignons 4-5 min, ou jusqu'à ce que les légumes soient bien dorés. Salez et poivrez.\nAjoutez le riz et faites cuire le tout 1 min en remuant. Déglacez en versant ½ cc de vinaigre balsamique blanc (ou du vin blanc si vous en avez) par personne. Versez ⅓ du bouillon et laissez les grains de riz s’en imbiber lentement. Remuez régulièrement et laissez mijoter à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Dès que les grains de riz ont absorbé le bouillon, versez-en à nouveau ⅓, puis répétez l’opération avec le reste de bouillon.\nEn tout, le risotto devrait cuire 18-25 min à feu doux en le remuant régulièrement. Versez éventuellement de l’eau ou du bouillon pour faire cuire davantage les grains de riz : ils doivent être fondants à l’extérieur et légèrement fermes à l’intérieur.\n\nL'ASTUCE DU CHEF : Le secret d'un bon risotto est de le cuire à feu doux et de le remuer régulièrement."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, lavez la salade.\nConcassez grossièrement les noix."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez les ¾ de l'Ossau-Iraty râpé et du chorizo au risotto et mélangez jusqu'à l'obtention d'une préparation crémeuse. \nDisposez un peu de salade dans les assiettes creuses (ou servez-la à côté si vous préférez).\nVersez le risotto au centre, et saupoudrez de noix concassées et du reste d'Ossau-Iraty et de chorizo."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:53:50+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T13:41:21+00:00",
+  "archivedAt": "2026-11-26T20:23:11.120Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180f600c1712eb5d57240?country=FR&locale=fr-FR"
+}

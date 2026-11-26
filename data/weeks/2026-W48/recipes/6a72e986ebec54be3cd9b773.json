@@ -1,0 +1,166 @@
+{
+  "id": "6a72e986ebec54be3cd9b773",
+  "uuid": "f87ad41b-c88c-4d50-800e-bb7bbf9c6a29",
+  "uniqueRecipeCode": "RFR35076-4",
+  "name": "Papillote de lieu à l'aneth & broccolini",
+  "headline": "avec du riz pilaf & une sauce yaourt",
+  "description": "Chaque semaine, découvrez une nouvelle technique culinaire à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/papillote-de-lieu-a-laneth-and-broccolini-6a72e986ebec54be3cd9b773",
+  "slug": "papillote-de-lieu-a-laneth-and-broccolini",
+  "imagePath": "/image/HF_Y26_R259_W48_FR_RFR35076-4_main_edit_high-55539cf0.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "pescatarian",
+    "calorie-smart",
+    "high-protein",
+    "under-650-calories",
+    "healthy",
+    "season-winter",
+    "season-autumn"
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Éplucheur",
+    "Papier sulfurisé",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6ac398beb89f8537d5ab6817",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPréparez le bouillon avec de l'eau chaude. \nCiselez finement l'ail et l'oignon.\nÉpluchez et coupez la carotte en fines demi-lunes.\nFaites chauffer un filet d'huile d'olive dans une casserole. Ajoutez l'oignon, la carotte et la moitié de l'ail. Laissez cuire 4-5 min à feu moyen-vif."
+    },
+    {
+      "index": 2,
+      "text": "Versez le riz dans la casserole et mélangez.\nUne fois devenu translucide (environ 1 min), ajoutez le bouillon et laissez cuire à feu doux et à couvert 12-15 min, ou jusqu’à ce que l’eau soit totalement absorbée. \n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de bouillon si le riz s'assèche ou n'est pas tout à fait cuit."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez les broccolinis en deux dans la longueur.\nEffeuillez et ciselez l'aneth.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nÉpongez le lieu avec de l'essuie-tout, puis salez et poivrez-le."
+    },
+    {
+      "index": 4,
+      "text": "Coupez 1 rectangle de papier sulfurisé par personne.\nDisposez les broccolinis et le lieu au milieu de chaque rectangle. Salez et poivrez. \nRépartissez par-dessus le reste de l'ail, la moitié de l'aneth et saupoudrez d'une pincée de romarin séché et de zeste de citron (selon le goût). Versez un petit filet d'huile d'olive sur chaque pavé. \nFermez les papillotes en pinçant ensemble les extrémités du papier."
+    },
+    {
+      "index": 5,
+      "text": "Placez les papillotes sur une plaque recouverte de papier sulfurisé et enfournez-les 12-15 min, ou jusqu'à ce que le poisson soit cuit à cœur (voir L'ASTUCE).\nPendant ce temps, mélangez dans un bol le yaourt, l'aneth, quelques gouttes de citron, du sel et du poivre. Réservez jusqu'au service.\n\nL'ASTUCE DU CHEF : Au bout de 15 min, contrôlez la cuisson du poisson et prolongez-la de quelques minutes si sa chair est encore transparente."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols. Posez une assiette à l'envers sur chaque bol, saisissez fermement l'assiette et le bol en les retournant délicatement. Soulevez doucement le bol. \nServez le lieu et les brocolinis à côté. \nDressez la sauce au yaourt par-dessus. Placez un quartier de citron dans chaque assiette"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-11T12:07:15+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T09:16:14+00:00",
+  "archivedAt": "2026-11-14T18:59:11.587Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e986ebec54be3cd9b773?country=FR&locale=fr-FR"
+}

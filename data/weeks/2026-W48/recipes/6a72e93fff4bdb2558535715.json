@@ -1,0 +1,161 @@
+{
+  "id": "6a72e93fff4bdb2558535715",
+  "uuid": "28bc2d44-6244-4578-8caf-9d40b5551cba",
+  "uniqueRecipeCode": "QFR19209-34",
+  "name": "Spicy Bowl : crevettes dorées, citron & mangue",
+  "headline": "garni de mayo au piri-piri & coriandre",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-bowl-crevettes-dorees-citron-and-mangue-6a72e93fff4bdb2558535715",
+  "slug": "spicy-bowl-crevettes-dorees-citron-and-mangue",
+  "imagePath": "/image/HF_Y24_R212_W09_FR_QFR19209-1_MAIN_high-a0088344.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "healthy",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "crustaceans",
+    "egg",
+    "mustard",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Saladier",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff6b0da19477798643f",
+      "name": "Mangue",
+      "type": "mango",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition pour le riz.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers. Râpez l’ail (ou ciselez-le).\nFaites cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert. Ajoutez-y une pincée de zestes de citron (selon votre goût), une noisette de beurre, du sel et du poivre. Réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant que le riz cuit, coupez le concombre en petits dés.\nÉpluchez la mangue et coupez-la en deux. Ôtez-en le noyau, puis coupez ⅓ de mangue par personne en dés (voir L'ASTUCE).\nEffeuillez et ciselez la coriandre. \nDans un saladier, mélangez la mangue, le concombre et la coriandre avec quelques gouttes de jus de citron (selon votre goût), une pincée de zestes (s'il vous en reste), du sel et du poivre. \n\nL'ASTUCE DU CHEF : Si votre mangue n'est pas très mûre, vous pouvez la poêler avec les crevettes en étape 3."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile de tournesol dans une poêle à feu vif et faites-y colorer les crevettes 3-4 min, ou jusqu'à ce qu'elles soient cuites à cœur. \nEn fin de cuisson, ajoutez-y l'ail et ½\n cc \nde piri-piri par personne (ça pique ! Dosez-le selon votre goût).\nDans un petit bol, mélangez la mayonnaise avec une pincée de piri-piri et quelques gouttes de jus de citron (selon votre goût)."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des assiettes creuses et ajoutez par-dessus les crevettes et la salade mangue-concombre. \nPlacez la mayonnaise épicée sur le côté. \nSaupoudrez le tout de graines de sésame. Servez avec les quartiers de citron restants."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:52+00:00",
+  "hellofreshUpdatedAt": "2026-11-06T13:31:29+00:00",
+  "archivedAt": "2026-11-14T18:58:58.257Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e93fff4bdb2558535715?country=FR&locale=fr-FR"
+}

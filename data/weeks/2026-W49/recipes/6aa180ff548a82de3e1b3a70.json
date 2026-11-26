@@ -1,0 +1,146 @@
+{
+  "id": "6aa180ff548a82de3e1b3a70",
+  "uuid": "4421c4c8-7e24-4c44-ab6f-cd51e5089899",
+  "uniqueRecipeCode": "QFR59622-4",
+  "name": "Coquillettes, jambon blanc & pecorino AOP",
+  "headline": "avec une huile saveur truffe & des champis",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/coquillettes-jambon-blanc-and-pecorino-aop-6aa180ff548a82de3e1b3a70",
+  "slug": "coquillettes-jambon-blanc-and-pecorino-aop",
+  "imagePath": "/image/HF_Y26_R244_W49_FR_QFR59622-4_main_swap_flat_coquillettes_edit_high-6308b7d0.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "super-quick",
+    "family-friendly",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-egg",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabea1257d6feb9ca0b377b",
+      "name": "Coquillettes",
+      "type": "coquillettes",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693c131b353e00bd89ba0246",
+      "name": "Champignons de Paris émincés",
+      "type": "white-mushrooms-sliced",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nFaites-y cuire les coquillettes 8-10 min. Réservez ¼ louche d'eau de cuisson par personne, puis égouttez-les et réservez-les.\nPendant ce temps, ciselez l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse avec un filet d'huile d'olive à feu moyen-vif.\nFaites revenir l'oignon et les champignons 5-7 min, ou jusqu'à ce qu'ils soient dorés.\nPendant ce temps, ciselez la ciboulette.\nDéchirez le jambon blanc à la main."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez les champignons avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne. Ajoutez l'ail et la crème, puis poursuivez la cuisson 2-3 min.\nAjoutez les pâtes avec leur eau de cuisson réservée et la moitié du pecorino. \nSalez légèrement, poivrez et mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes dans des assiettes creuses. Dressez avec les morceaux de jambon par-dessus.\nArrosez d'huile saveur truffe et garnissez avec la ciboulette et le reste de pecorino."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T12:41:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-14T19:14:20+00:00",
+  "archivedAt": "2026-11-26T20:23:12.566Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180ff548a82de3e1b3a70?country=FR&locale=fr-FR"
+}

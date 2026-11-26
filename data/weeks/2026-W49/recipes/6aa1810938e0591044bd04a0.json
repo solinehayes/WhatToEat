@@ -1,0 +1,162 @@
+{
+  "id": "6aa1810938e0591044bd04a0",
+  "uuid": "cf39ca74-22f3-4c43-9678-06d49c40130f",
+  "uniqueRecipeCode": "QFR20161834-38",
+  "name": "Chow mein : nouilles sautées aux crevettes",
+  "headline": "avec une sauce sucrée-salée & du poireau",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/chow-mein-nouilles-sautees-aux-crevettes-6aa1810938e0591044bd04a0",
+  "slug": "chow-mein-nouilles-sautees-aux-crevettes",
+  "imagePath": "/image/HF_Y26_R228_W05_FR_QFR20161834-24_Main_7_high-a76c5487.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "crustaceans",
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Casserole",
+    "Râpe",
+    "Passoire"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nTamponnez les crevettes avec de l'essuie-tout.\nFaites chauffer un petit filet d'huile de tournesol dans une sauteuse à feu vif. Faites-y cuire les crevettes des deux côtés 2-3 min, ou jusqu'à ce qu'elles soient bien colorées.\nPendant ce temps, coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes. Coupez l'oignon en fines demi-lunes. \nÉpluchez la carotte et coupez-la en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Portez une grande casserole d'eau salée à ébullition pour les nouilles.\nRéservez les crevettes hors de la sauteuse, puis faites-y à nouveau chauffer un filet d'huile de tournesol. Faites-y revenir la carotte, le poireau et l'oignon à couvert 7-10 min avec 75 ml d'eau par personne. Remuez régulièrement.\nEn attendant, râpez l'ail et le gingembre. Épépinez, puis ciselez le piment (ça pique ! Dosez-les selon votre goût).\nAjoutez-les à la sauteuse et mélangez.\nCiselez la coriandre.\n\nLE SAVIEZ-VOUS ? La tige de la coriandre se mange et est d'ailleurs très savoureuse."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les nouilles dans l'eau bouillante 2-3 min. Égouttez-les et passez-les sous l'eau froide pour éviter qu'elles ne collent entre elles. Égouttez-les à nouveau.\nBaissez le feu de la sauteuse jusqu'au minimum. Ajoutez les crevettes, la moitié de la coriandre, la quantité indiquée de sauce soja et la sauce asiatique sucrée. Remuez quelques secondes."
+    },
+    {
+      "index": 4,
+      "text": "Incorporez les nouilles à la sauteuse et mélangez bien 2 min pour qu'elles s'imprègnent de la sauce.\nServez-les dans des assiettes creuses. Saupoudrez du reste de coriandre et ajustez l'assaisonnement en poivre.\n\nL'ASTUCE DU CHEF : Goûtez avant de saler, la sauce soja l'étant déjà !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:08+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:25:36+00:00",
+  "archivedAt": "2026-11-26T20:23:16.235Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810938e0591044bd04a0?country=FR&locale=fr-FR"
+}

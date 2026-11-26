@@ -1,0 +1,168 @@
+{
+  "id": "6aa1810438e0591044bd047c",
+  "uuid": "59c008ce-1363-42b2-86c2-000b331bb4b4",
+  "uniqueRecipeCode": "QFR59235-3",
+  "name": "Wok de riz express au poulet & petits pois",
+  "headline": "garni d'épices à la chinoise & céleri",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/wok-de-riz-express-au-poulet-and-petits-pois-6aa1810438e0591044bd047c",
+  "slug": "wok-de-riz-express-au-poulet-and-petits-pois",
+  "imagePath": "/image/HF_Y26_R222_W49_FR_QFR59235-3_main_high-9958529a.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "super-quick",
+    "worldwide",
+    "spicy",
+    "pre-prepped",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "season-autumn"
+  ],
+  "allergens": [
+    "celery",
+    "soya",
+    "gluten",
+    "wheat",
+    "peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Wok ou sauteuse",
+    "Petit bol",
+    "Spatule"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "68373107f7d5496ac4a65d01",
+      "name": "Riz précuit",
+      "type": "white-rice-precooked",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0ae79260107c454de1fb1",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69b98437d378378da7aba693",
+      "name": "Épices à la chinoise",
+      "type": "chinese-five-spice",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDéchirez légèrement le sachet de riz précuit. Faites-le chauffer au micro-ondes 1-2 min (voir L'ASTUCE), puis retirez-le : attention, c'est chaud. \nCoupez l'oignon en demi-lunces.\nCoupez le céleri en tranches. \nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût) avec une râpe. \n\nL'ASTUCE DU CHEF : Sans micro-ondes, versez le contenu du sachet dans une casserole avec 1 cs d'eau par personne. Faites chauffer 2-3 min à feu moyen en mélangeant régulièrement."
+    },
+    {
+      "index": 2,
+      "text": "Dans un petit bol, mélangez la sauce soja, le beurre de cacahuète, du poivre et, par personne : ½ cc d'épices à la chinoise (ça pique ! Dosez-les selon votre goût), ½ cs de sucre et ½ cs de vinaigre de vin rouge (ou vinaigre de cidre). \nCoupez le poulet en dés d'environ 2 cm. \nDans une sauteuse ou un wok, faites chauffer un filet d'huile de tournesol à feu vif. \nFaites-y dorer le poulet 1-2 min de chaque côté, ou jusqu’à ce qu'il soit doré mais pas complètement cuit."
+    },
+    {
+      "index": 3,
+      "text": "Incorporez l'ail, le gingembre, l'oignon et le céleri et faites-les sauter 1-2 min, ou jusqu'à ce qu'ils soient légèrement grillés.\nAjoutez le riz (en séparant les grains avec une spatule) et les petits pois, puis faites sauter le tout 2-3 min en mélangeant.\nVersez la sauce et mélangez bien pour que la sauce enrobe bien tous les éléments.\nVérifiez la cuisson du poulet. Celui-ci doit être cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Sortez du feu. Rectifiez l'assaisonnement en sel et poivre, si nécessaire.\nServez le riz sauté dans des assiettes creuses."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T14:06:05+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:20:17+00:00",
+  "archivedAt": "2026-11-26T20:23:14.356Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810438e0591044bd047c?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,170 @@
+{
+  "id": "6aa18115548a82de3e1b3b03",
+  "uuid": "01c509f8-8a85-4d00-ae08-3bf5ebfea4d3",
+  "uniqueRecipeCode": "QFR29803990-93",
+  "name": "Mafé revisité au poulet, cacahuètes & gingembre",
+  "headline": "avec des épices africaines & du riz",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/mafe-revisite-au-poulet-cacahuetes-and-gingembre-6aa18115548a82de3e1b3b03",
+  "slug": "mafe-revisite-au-poulet-cacahuetes-and-gingembre",
+  "imagePath": "/image/HF_Y25_R209_W21_FR_QFR29803990-59_MAIN_high-c621f6b7.jpg",
+  "cuisines": [
+    "Africaine"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "worldwide",
+    "high-protein",
+    "spicy",
+    "world-flavors",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Éplucheur",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b0da1947779861eb",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 2,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 175,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nRâpez le gingembre, si vous le souhaitez avec la peau (ça pique ! Dosez-le selon votre goût) et l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, préparez le bouillon avec de l'eau chaude.\nCiselez les oignons.\nÉpluchez la carotte et coupez-la en demi-lunes (plus elle sera finement coupée, plus elle cuira vite).\nRecoupez le poulet en dés de 1-2 cm (voir L'ASTUCE).\nFaites chauffer un filet d'huile de tournesol dans une sauteuse. Faites-y revenir les oignons et la carotte 3-5 min à feu moyen-vif.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez l'ail, le gingembre, le sucre et, par personne : ⅓ sachet d'épices africaines et ¼ sachet de concentré de tomates. Faites cuire 1 min. Déglacez en versant le bouillon et ajoutez le beurre de cacahuètes.\nBaissez le feu, ajoutez le poulet et faites mijoter 5-6 min à couvert et à feu moyen, ou jusqu'à ce qu'il soit cuit à cœur et que la carotte soit fondante. Salez légèrement et poivrez.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau si la sauce épaissit trop. Si vous avez plus de temps, laissez mijoter la sauce un peu plus longtemps."
+    },
+    {
+      "index": 4,
+      "text": "Pendant que la sauce mijote, concassez grossièrement les cacahuètes.\nServez le riz dans des assiettes creuses et le mafé à côté ou par-dessus.\nSaupoudrez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-14T08:29:28+00:00",
+  "archivedAt": "2026-11-26T20:23:18.987Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18115548a82de3e1b3b03?country=FR&locale=fr-FR"
+}

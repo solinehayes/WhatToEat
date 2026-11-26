@@ -1,0 +1,195 @@
+{
+  "id": "6aa1810638e0591044bd048e",
+  "uuid": "dfac7182-7b16-4186-b14b-a476af41666b",
+  "uniqueRecipeCode": "RFR29804011-43",
+  "name": "Bowl Oriental : freekeh, légumes rôtis & chèvre",
+  "headline": "avec des amandes effilées & de la menthe",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/bowl-oriental-freekeh-legumes-rotis-and-chevre-6aa1810638e0591044bd048e",
+  "slug": "bowl-oriental-freekeh-legumes-rotis-and-chevre",
+  "imagePath": "/image/HF_Y24_R215_W44_FR_RFR29804011-14_edit_Main_high-e8683881.jpg",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "air-fryer",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "spelt",
+    "gluten",
+    "nuts",
+    "almonds",
+    "milk",
+    "traces-of-soya",
+    "traces-of-gluten",
+    "traces-of-khorasan",
+    "traces-of-kamut",
+    "traces-of-mustard",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-rye",
+    "traces-of-barley",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Poêle",
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "689e845a83f90c073abb3ec8",
+      "name": "Freekeh",
+      "type": "freekeh",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nÉpluchez la patate douce et la carotte, puis coupez-les en dés de 1 cm (plus ils seront petits, plus ils cuiront vite).\nÉpluchez et coupez l’oignon en dés de 2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Mélangez les légumes avec ⅓ sachet d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût) sur une plaque recouverte de papier sulfurisé. Ajoutez la gousse d'ail (non épluchée) sur la plaque. \nVersez un filet d'huile d’olive, salez et poivrez. Mélangez bien et enfournez le tout 20-25 min, ou jusqu'à ce que les légumes soient tendres. Laissez-les refroidir hors du four après cuisson.\n\nMAKE IT AIRFRYER : Placez les légumes dans le panier avec un filet d’huile d’olive, les épices, du sel et du poivre. Faites cuire 20-22 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, portez une grande casserole d’eau à ébullition. Émiettez ¼ cube de bouillon par personne par-dessus.\nAjoutez le freekeh et faites-le cuire 20-25 min.\nEffeuillez, puis ciselez le persil et la menthe.\nCoupez le citron en deux et pressez-en le jus.\n\nL'ASTUCE DU CHEF : Pour ciseler la menthe comme un(e) pro, empilez les feuilles et enroulez-les sur elles-mêmes pour former un rouleau, puis taillez-les finement au couteau."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une petite poêle à feu moyen-vif. Faites-y griller les amandes effilées 2-3 min en remuant, ou jusqu'à ce qu'elles soient dorées.\nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique avec quelques gouttes de jus de citron dans un saladier. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Pour une vinaigrette plus gourmande, augmentez si vous le souhaitez la quantité d'huile ainsi qu'une pointe de miel."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque le freekeh est cuit, égouttez-le et passez-le brièvement sous l'eau froide. Veillez à ce qu'il soit bien égoutté (voir L'ASTUCE).\nÉcrasez bien la gousse d'ail avec une fourchette afin d'en faire sortir la pulpe. Ajoutez le persil, la menthe, la salade, le freekeh, l'ail confit et les légumes rôtis dans le saladier. Mélangez bien le tout.\n\nLE SAVIEZ-VOUS ? Le freekeh garde une texture croquante (al dente) même lorsqu'il est bien cuit."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade de freekeh dans les assiettes.\nÉmiettez le chèvre frais par-dessus. Parsemez d'amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:08+00:00",
+  "hellofreshUpdatedAt": "2026-11-18T14:02:49+00:00",
+  "archivedAt": "2026-11-26T20:23:14.351Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810638e0591044bd048e?country=FR&locale=fr-FR"
+}

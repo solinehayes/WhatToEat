@@ -1,0 +1,174 @@
+{
+  "id": "6aad350b885da1fe04a06102",
+  "uuid": "0eb2029c-4129-4144-afda-e88bbb31e616",
+  "uniqueRecipeCode": "QFR61749-5",
+  "name": "Mijoté de poulet & légumes confits sucré-salé",
+  "headline": "avec des amandes, du persil & de la semoule",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/mijote-de-poulet-and-legumes-confits-sucre-sale-6aad350b885da1fe04a06102",
+  "slug": "mijote-de-poulet-and-legumes-confits-sucre-sale",
+  "imagePath": "/image/HF_Y26_R227_W49_FR_QFR61749-5_main_high-6fc6036d.jpg",
+  "cuisines": [
+    "Moroccan"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "season-winter",
+    "season-autumn"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "almonds",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Éplucheur",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfc2b9d07cd5d38d7bc3",
+      "name": "Chutney d'abricots",
+      "type": "apricot-chutney",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nFaites fondre le beurre avec ½ cc d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût) dans une casserole à feu moyen-vif. \nLorsque le beurre commence à mousser, ajoutez-y la semoule et le bouillon. Mélangez bien. \nCouvrez et laissez reposer un peu jusqu'à ce qu'elle gonfle et que toute l'eau ait été absorbée."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail. Coupez l'oignon en fines demi-lunes. \nÉpluchez la carotte et coupez-la en fines demi-lunes. \nCoupez le poulet en dés de 1½ cm.\nFaites chauffer un petit filet d’huile d’olive à feu moyen-vif dans une sauteuse. Ajoutez-y l'oignon et la carotte. Faites-les revenir 6-8 min, ou jusqu'à ce qu'ils soient dorés et fondants.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le poulet et faites-le dorer 2-3 min de tous les côtés. Il ne doit pas encore être tout à fait cuit à ce stade.\nBaissez le feu sur moyen, ajoutez ½ cc d'épices du Moyen-Orient par personne et l'ail. Poursuivez la cuisson 1 min. Déglacez en versant 1 cc de vinaigre balsamique blanc (ou de riz) par personne.\nAjoutez la crème et le chutney d'abricots. Faites réduire 2-3 min, ou jusqu'à ce que la sauce épaississe et que le poulet soit cuit à cœur. Salez et poivrez.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 4,
+      "text": "Ajustez la consistance de la sauce si nécessaire : si elle est trop épaisse, versez un petit peu d'eau, au contraire, si elle est trop liquide, faites-la réduire un peu.\nÉgrainez la semoule avec une fourchette, arrosez-la d'un filet d'huile d'olive, puis mélangez. Servez la semoule dans les assiettes.\nPlacez le mijoté de poulet par-dessus. \nSaupoudrez de persil et d'amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-18T12:57:20+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:31:34+00:00",
+  "archivedAt": "2026-11-26T20:23:21.545Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aad350b885da1fe04a06102?country=FR&locale=fr-FR"
+}

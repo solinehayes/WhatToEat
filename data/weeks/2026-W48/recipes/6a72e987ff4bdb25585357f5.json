@@ -1,0 +1,173 @@
+{
+  "id": "6a72e987ff4bdb25585357f5",
+  "uuid": "92653b39-7b04-4eda-b4db-5c43615efc5e",
+  "uniqueRecipeCode": "PFR59670-4",
+  "name": "Cabillaud sauce au beurre & câpres",
+  "headline": "avec des grenailles & du poireau vinaigrette",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-sauce-au-beurre-and-capres-6a72e987ff4bdb25585357f5",
+  "slug": "cabillaud-sauce-au-beurre-and-capres",
+  "imagePath": "/image/HF_Y26_R290_W48_FR_PFR59670-4_main_high-c2d73ae3.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "pescatarian",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse avec couvercle",
+    "Bol",
+    "Poêle",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfb8b0da19477798636a",
+      "name": "Câpres",
+      "type": "capers",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nPréparez le bouillon avec de l'eau chaude. \nLavez et coupez les grosses grenailles en 2 et laissez les autres entières.\nDisposez-les sur une plaque recouverte de papier sulfurisé, arrosez-les avec un filet d’huile d’olive par personne, puis salez et poivrez. Enfournez-les 30-35 min. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poireau en deux dans la longueur, lavez-le puis coupez-le  en tronçons de 5 cm. \nCiselez l’échalote et l’ail. \nFaites chauffer une noix de beurre dans une sauteuse à feu moyen-vif. Faites-y colorer le poireau, l'ail et la moitié de l'échalote 3-4 min. Versez le bouillon.\nPortez à faible ébullition et faites cuire 15-18 min, ou jusqu'à ce que le poireau soit fondant. Égouttez-le si nécessaire en fin de cuisson.\n\nL'ASTUCE DU CHEF : Ajoutez un filet d'eau si le bouillon s'évapore totalement."
+    },
+    {
+      "index": 3,
+      "text": "Pour préparer une vinaigrette, dans un bol, mélangez un filet d'huile d'olive avec le reste d'échalote (vous la mangez cru ! Dosez selon le goût) et, par personne : 1 cc de vinaigre balsamique et 1 cc de moutarde, du sel et du poivre.\nCoupez le citron en quartiers.\nEffeuillez et hachez finement le persil."
+    },
+    {
+      "index": 4,
+      "text": "Épongez le cabillaud avec de l’essuie-tout. Salez et poivrez. Ajoutez 1 cs de farine sur chaque filet et enrobez-le bien dedans.\nLorsque les pommes de terre et les poireaux sont presque prêts, faites fondre une noix de beurre dans une poêle à feu moyen-vif et faites-y dorer le cabillaud 2-3 min par côté, ou jusqu'à ce qu'il soit doré et cuit à cœur.\nReservez-le hors de la poêle, puis gardez-le pour la prochaine étape."
+    },
+    {
+      "index": 5,
+      "text": "Dans la poêle du cabillaud, ajoutez ½ cs de beurre par personne ainsi que les câpres, le persil et quelques gouttes de jus de citron (selon le goût) et portez à feu moyen-vif.\nFaites cuire les câpres 2-3 min et attendez que le beurre se colore et mousse un peu.\n\nL'ASTUCE DU CHEF : Vous pouvez réduire la quantité de câpres si vous le souhaitez."
+    },
+    {
+      "index": 6,
+      "text": "Disposez le cabillaud dans les assiettes, puis badigeonnez-le de la sauce aux câpres.\nServez les grenailles et les poireaux à côté. Nappez le poireau avec la vinaigrette.\nPrésentez les quartiers de citron restants."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:43:04+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T09:17:26+00:00",
+  "archivedAt": "2026-11-14T18:59:11.586Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e987ff4bdb25585357f5?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "6a72e925e4ad299a8781ea64",
+  "uuid": "d4166f1d-f420-4134-9b35-3ef9495ee07b",
+  "uniqueRecipeCode": "QFR47044-7",
+  "name": "Tortelloni & lardons all'amatriciana piquante",
+  "headline": "avec des épinards & du fromage râpé",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/tortelloni-and-lardons-allamatriciana-piquante-6a72e925e4ad299a8781ea64",
+  "slug": "tortelloni-and-lardons-allamatriciana-piquante",
+  "imagePath": "/image/HF_Y25_R207_W46_FR_QFR47044-3_Main_2_high-814c18dc.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family",
+    "family-friendly",
+    "quick",
+    "spicy"
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "egg",
+    "wheat",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6862a58ab3c183c7dd032d2e",
+      "name": "Tortelloni aux champignons",
+      "type": "tortelloni-funghi",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez finement l’oignon et l’ail. \nAprès avoir lavé les épinards, déchirez-les grossièrement avec vos mains."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif à sec et faites-y revenir les lardons, l'ail et l'oignon 8-10 min. \nBaissez le feu et ajoutez la chair de tomates, le bouillon et, par personne : ¼ sachet de piri-piri (ça pique ! Dosez-le selon votre goût), ⅓ sachet d'origan séché et ½ cc de sucre. Salez et poivrez. \nMélangez régulièrement et laissez mijoter à feu moyen-doux 4-5 min, ou jusqu’à ce que la sauce ait légèrement réduit."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, portez une casserole d’eau salée à ébullition.\nFaites-y cuire les tortelloni 3-4 min, ou jusqu'à ce qu'ils soient tendres. Réservez ¼ louche d'eau de cuisson par personne, puis égouttez-les et réservez-les dans leur casserole. Arrosez d'un petit filet d'huile d'olive pour éviter qu'ils ne collent entre eux, mélangez.\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes permettra d'apporter du liant à votre sauce grâce à l'amidon qu'elle contient."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les épinards, les tortelloni et l'eau de cuisson réservée à la sauteuse. Prolongez la cuisson de 1-2 min à feu moyen-vif, ou jusqu'à ce que les épinards soient flétris et la sauce soit légèrement épaisse.\nServez les tortelloni dans des assiettes creuses.\nSaupoudrez de fromage."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:26+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:06+00:00",
+  "archivedAt": "2026-11-14T18:58:49.042Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e925e4ad299a8781ea64?country=FR&locale=fr-FR"
+}

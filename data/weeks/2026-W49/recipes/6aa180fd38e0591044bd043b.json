@@ -1,0 +1,167 @@
+{
+  "id": "6aa180fd38e0591044bd043b",
+  "uuid": "f121ffca-7664-403d-82f6-03f67e3ad0ef",
+  "uniqueRecipeCode": "RFR53218-7",
+  "name": "Burger au poulet parmigiana & crème de basilic",
+  "headline": "avec de l'origan & des crispy potatoes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/burger-au-poulet-parmigiana-and-creme-de-basilic-6aa180fd38e0591044bd043b",
+  "slug": "burger-au-poulet-parmigiana-and-creme-de-basilic",
+  "imagePath": "/image/HF_Y26_R209_W16_FR_RFR53218-3_Main_high-18bcb857.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "handhelds",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-summer"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole",
+    "Shallow Dish",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez puis coupez les pommes de terre en potatoes de 1 cm. Essuyez-les avec de l’essuie-tout pour qu'elles soient croustillantes.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les potatoes avec un filet d’huile d’olive, du sel et du poivre. \nEnfournez-les 25-30 min, ou jusqu’à ce qu’elles soient dorées.\nRemuez à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, dans une petite casserole, mélangez la moitié de la crème de basilic avec, par personne : ⅓ sachet de concentré de tomates, 50 ml d'eau, ½ cc d'origan séché et ½ cc de sucre. \nLaissez mijoter 3-4 min à feu doux, ou jusqu'à ce que la sauce épaississe légèrement."
+    },
+    {
+      "index": 4,
+      "text": "Ouvrez les filets de poulet en deux dans l’épaisseur sans les séparer totalement. Couvrez-les d’un film étirable et affinez-les en les « frappant » avec un rouleau, une casserole ou la paume de votre main.\nDans une assiette, mélangez la farine avec ½ cc d'origan séché par personne, du sel et du poivre. \nPassez les filets dans la farine jusqu’à ce qu’ils en soient enrobés."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un généreux filet d’huile de tournesol dans une poêle à feu moyen-vif, de manière à en recouvrir le fond. Lorsque l’huile est bien chaude, faites-y revenir le poulet 3-5 min de chaque côté, ou jusqu’à ce qu’il soit légèrement doré et cuit à cœur.\nRéservez les filets de poulet sur une plaque de cuisson. \nRépartissez la sauce tomate sur les filets et saupoudrez de fromage râpé. \nEnfournez le tout 5-7 min dans la partie haute du four, ou jusqu'à ce qu'il soit légèrement gratiné."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les pains burger en deux, puis enfournez-les 2-4 min pour les toaster si vous n’avez pas de grille-pain. \nTartinez chaque face de pain avec le reste de crème de basilic. Placez le poulet parmigiana au centre et ajoutez un peu de salade par-dessus. \nServez le burger dans les assiettes, puis placez les potatoes et le reste de la salade à côté ou dans un petit bol."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:53:51+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:43+00:00",
+  "archivedAt": "2026-11-26T20:23:12.412Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180fd38e0591044bd043b?country=FR&locale=fr-FR"
+}

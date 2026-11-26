@@ -1,0 +1,153 @@
+{
+  "id": "6a72e972ff4bdb25585357a6",
+  "uuid": "cbc97fe0-5e97-46fd-bc60-0adc574731c5",
+  "uniqueRecipeCode": "RFR17246-40",
+  "name": "Gratin de pâtes aux lardons & crème de gouda",
+  "headline": "avec du thym & une salade",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/gratin-de-pates-aux-lardons-and-creme-de-gouda-6a72e972ff4bdb25585357a6",
+  "slug": "gratin-de-pates-aux-lardons-and-creme-de-gouda",
+  "imagePath": "/image/HF_Y25_R203_W04_FR_RFR17246-16_Main_PR_-2high-08ff3f81.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick-prep"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Sauteuse",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa3ab829900d230832dcc05",
+      "name": "Casarecce",
+      "type": "casarecce",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9df0a0e3fda82a4d31790",
+      "name": "Carotte râpée",
+      "type": "carrot-sliced",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nPortez une casserole d'eau salée à ébullition. \nFaites-y cuire les casarecce 7-9 min.\nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'ail et l'oignon. \nFaites chauffer une sauteuse à sec à feu moyen-vif. Ajoutez-y l'oignon et les lardons. Faites-les dorer 6-7 min.\nDéglacez avec ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nAjoutez l'ail et ¼ sachet de thym séché par personne. \nMélangez 1 min, puis versez la crème et la moitié du gouda et faites réduire 2-3 min, ou jusqu'à ce que le mélange épaississe."
+    },
+    {
+      "index": 3,
+      "text": "Une fois les pâtes cuites, ajoutez-les avec l'eau de cuisson réservée dans la sauteuse des lardons. \nMélangez 1 min à feu moyen-vif, ou jusqu'à ce qu'elles soient bien enrobées de sauce et qu'elles en absorbent une partie.\nVersez le contenu de la sauteuse dans un plat à four. Parsemez le reste du gouda râpé par-dessus.\nEnfournez le tout 5-6 min dans la partie haute du four, ou jusqu'à ce que le fromage soit gratiné."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, coupez la salade en fines lanières. Ciselez le persil.\nFaites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre de cidre avec la moitié du persil, du sel et du poivre dans un saladier. \nJuste avant de servir, ajoutez la salade et la carotte râpée au saladier. Mélangez bien.\nServez le gratin de pâtes lardons-fromage dans les assiettes. Saupoudrez-le de persil.\nDisposez la salade de crudités à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:43+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:14+00:00",
+  "archivedAt": "2026-11-14T18:59:07.871Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e972ff4bdb25585357a6?country=FR&locale=fr-FR"
+}

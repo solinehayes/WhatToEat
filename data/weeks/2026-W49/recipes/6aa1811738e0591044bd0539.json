@@ -1,0 +1,162 @@
+{
+  "id": "6aa1811738e0591044bd0539",
+  "uuid": "e000f6d0-f1e9-4bcf-9aa6-3679b69fbdee",
+  "uniqueRecipeCode": "QFR29804325-58",
+  "name": "Galette bretonne complète au jambon & gouda",
+  "headline": "avec une salade aux noix & carotte râpée",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d'origine France.*\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/galette-bretonne-complete-au-jambon-and-gouda-6aa1811738e0591044bd0539",
+  "slug": "galette-bretonne-complete-au-jambon-and-gouda",
+  "imagePath": "/image/HF_Y25_R221_W41_FR_QFR29804325-39_Main_high-a6445534.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "egg-free",
+    "regional-specialty",
+    "soup-stew",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-milk",
+    "traces-of-egg",
+    "traces-of-wheat",
+    "traces-of-gluten",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Râpe",
+    "Saladier",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6786cfa606d8a534f0e43c45",
+      "name": "Galette de blé noir",
+      "type": "buckwheat-crepe",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nÉpluchez et râpez la carotte.\nFaites une vinaigrette en mélangeant la moutarde avec un filet de vinaigre balsamique et d’huile d’olive dans un saladier. Salez et poivrez. \nJuste avant de servir, ajoutez la salade et la carotte, puis mélangez."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre dans une poêle à feu moyen-vif. \nPlacez-y une première galette, puis disposez 1½ tranches de jambon par-dessus.\n\nL'ASTUCE DU CHEF : Si vous êtes nombreux, utilisez plusieurs poêles pour cuire vos galettes plus rapidement."
+    },
+    {
+      "index": 3,
+      "text": "Cassez un œuf sur le jambon et saupoudrez d'un peu de gouda râpé.\nSalez et poivrez, puis repliez les bords de la galette au centre pour former un carré.\nCouvrez et faites cuire 3-4 min, ou jusqu’à ce que le blanc de l’œuf soit opaque et ferme.\nFaites la même chose avec les autres galettes (comptez-en 1 par personne)."
+    },
+    {
+      "index": 4,
+      "text": "Servez les galettes dans les assiettes.\nDisposez la salade à côté et saupoudrez-la de noix. \n\nL'ASTUCE DU CHEF : Il vous reste des galettes ? Si vous êtes gourmands et que vous souhaitez respecter la tradition bretonne, faites des galettes au beurre demi-sel. Faites fondre un peu de beurre sur la poêle, déposez-y la galette et à nouveau une noix de beurre en la faisant fondre sur toute la galette. Repliez-la. C’est prêt !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:36:49+00:00",
+  "archivedAt": "2026-11-26T20:23:18.981Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811738e0591044bd0539?country=FR&locale=fr-FR"
+}

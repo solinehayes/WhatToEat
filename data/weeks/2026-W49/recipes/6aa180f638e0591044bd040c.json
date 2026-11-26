@@ -1,0 +1,172 @@
+{
+  "id": "6aa180f638e0591044bd040c",
+  "uuid": "4697a008-eeb9-435f-b073-62f908f39e44",
+  "uniqueRecipeCode": "QFR18637-40",
+  "name": "Pizza naan Océane : thon & olives Kalamata",
+  "headline": "avec de l'origan, du fromage & de la salade",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/pizza-naan-oceane-thon-and-olives-kalamata-6aa180f638e0591044bd040c",
+  "slug": "pizza-naan-oceane-thon-and-olives-kalamata",
+  "imagePath": "/image/HF_Y26_R250_W11_FR_QFR18637-36_Main_high-a9da02b4.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "world-flavors",
+    "pork-free",
+    "soup-stew",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette.\nPréchauffez le four à 230°C (210°C chaleur tournante).\nCiselez l’ail et l’échalote. Rincez et coupez les olives en 4. \nÉgouttez le thon, puis émiettez-le avec une fourchette dans un bol. Mélangez-le avec un filet d'huile d'olive. \nCoupez la salade en lanières et le concombre en demi-lunes. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir l'échalote et l’ail 2-3 min.\nDéglacez avec ½ cs de vinaigre balsamique noir par personne.\nAjoutez la chair de tomates et, par personne : ½ cc de sucre, ½ cc d'origan séché et 3 cs d’eau. Salez et poivrez. Faites cuire 3-4 min supplémentaires."
+    },
+    {
+      "index": 3,
+      "text": "Placez les naans sur une plaque recouverte de papier sulfurisé et humidifiez-les légèrement (cela les rendra plus moelleux).\nÉtalez la sauce sur les naans en laissant un bord de 5 mm. Répartissez le thon par-dessus et saupoudrez de fromage râpé. Répartissez les olives (selon votre goût) et parsemez d'une pincée d'origan séché.\nEnfournez le tout 7-10 min, ou jusqu’à ce que le fromage soit fondu et gratiné."
+    },
+    {
+      "index": 4,
+      "text": "Pendant que la pizza cuit, faites une vinaigrette en mélangeant un peu de moutarde avec de l’huile d’olive et du vinaigre balsamique dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade et le concombre, puis mélangez bien.\nCoupez chaque pizza en parts et servez-les dans les assiettes. Servez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:53:50+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T13:39:09+00:00",
+  "archivedAt": "2026-11-26T20:23:11.144Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180f638e0591044bd040c?country=FR&locale=fr-FR"
+}

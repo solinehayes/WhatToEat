@@ -1,0 +1,153 @@
+{
+  "id": "6a72e92ae4ad299a8781ea6b",
+  "uuid": "174a1c79-e1da-4fef-94fa-c75c0abd46b3",
+  "uniqueRecipeCode": "QFR29803857-77",
+  "name": "Bowl Énergie : crevettes, poireau & persil",
+  "headline": "avec un beurre au curry & des noix de cajou",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-energie-crevettes-poireau-and-persil-6a72e92ae4ad299a8781ea6b",
+  "slug": "bowl-energie-crevettes-poireau-and-persil",
+  "imagePath": "/image/HF_Y25_R204_W49_FR_QFR29803857-65_Main_high-cd8e87f0.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "classic",
+    "family-friendly",
+    "quick",
+    "spicy",
+    "calorie-smart",
+    "healthy",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "crustaceans",
+    "cashew_nuts",
+    "nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-pistachio",
+    "traces-of-peanuts",
+    "traces-of-macadamia",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Poêle avec couvercle",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6ad7841c488a1587d387263e",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour le riz.\nCoupez les poireaux en deux dans l'épaisseur, lavez-les bien, puis coupez-les en fines demi-lunes. \nFaites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce qu'il soit tendre. Égouttez-le, ajoutez une petite noix de beurre et une pincée de curry (ça pique ! Dosez-le selon votre goût). Mélangez et réservez à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir les poireaux 1-2 min.\nCouvrez, baissez le feu sur moyen et faites cuire 8-10 min de plus, ou jusqu’à ce que les légumes soient fondants. Remuez de temps à autre. Salez et poivrez.\nEffeuillez et ciselez le persil. Ciselez l'ail.\nÉpongez les crevettes avec de l'essuie-tout.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d’eau ou d’huile d’olive si vous trouvez que le mélange s'assèche trop."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une autre poêle à feu vif et faites-y torréfier les noix de cajou à sec jusqu’à ce qu’elles commencent à dorer. Réservez-les hors de la poêle.\nRemettez la poêle à feu moyen avec 10 g de beurre par personne et un filet d'huile d'olive pour qu'il ne brûle pas. Ajoutez l’ail et, par personne : ½ sachet de curry. Faites cuire 1 min en remuant.\nPlacez les crevettes et faites-les cuire 2-3 min.\nCoupez le feu, saupoudrez la moitié du persil, le vinaigre balsamique blanc (ou de riz) et 1½ cs d'eau par personne. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des assiettes creuses et disposez la fondue de légumes par-dessus. Placez les crevettes sur les légumes et arrosez avec la sauce au beurre.\nSaupoudrez avec le persil restant et les noix de cajou.\nAjustez l’assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:41:31+00:00",
+  "hellofreshUpdatedAt": "2026-11-11T14:48:09+00:00",
+  "archivedAt": "2026-11-14T18:58:49.265Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e92ae4ad299a8781ea6b?country=FR&locale=fr-FR"
+}

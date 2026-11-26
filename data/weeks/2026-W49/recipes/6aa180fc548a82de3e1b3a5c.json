@@ -1,0 +1,150 @@
+{
+  "id": "6aa180fc548a82de3e1b3a5c",
+  "uuid": "5bf14a74-94b5-4af9-9622-89d205d1713d",
+  "uniqueRecipeCode": "FNL2450-31",
+  "name": "Linguine alla boscaiola & lardons fumés",
+  "headline": "avec du pecorino AOP, du persil & des champis",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d'origine France.*\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-alla-boscaiola-and-lardons-fumes-6aa180fc548a82de3e1b3a5c",
+  "slug": "linguine-alla-boscaiola-and-lardons-fumes",
+  "imagePath": "/image/HF_Y24_R235_W46_FR_FNL2450-23_Main_high-581efa58.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "pasta-noodles",
+    "mediterranean",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pâtes.\nCiselez l'ail et l'échalote. Nettoyez les champignons avec un essuie-tout humide, puis coupez-les en morceaux.\nEffeuillez et ciselez le persil.\nFaites cuire les linguine 6-8 min dans la casserole. Réservez un peu d'eau de cuisson, puis égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une poêle à sec et à feu moyen-vif. Faites-y revenir les lardons 6-8 min, ou jusqu'à ce qu'ils soient dorés.\nRéservez-les sur de l'essuie-tout."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans la même poêle à feu moyen-vif. Faites-y cuire les champignons 3-4 min. Remuez régulièrement.\nÀ feu moyen, ajoutez l'échalote et l'ail. Faites revenir 1-2 min de plus. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les pâtes, l'eau de cuisson des pâtes, les lardons et la crème à la poêle.\nMélangez bien et laissez la sauce réduire 3-4 min à feu moyen-vif, ou jusqu'à ce qu'elle épaississe. \nRectifiez l'assaisonnement selon votre goût."
+    },
+    {
+      "index": 5,
+      "text": "Hors du feu, incorporez ½ cs de beurre par personne, ainsi que la moitié du persil et du pecorino râpé (selon votre goût).\nAjustez l'assaisonnement selon votre goût et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez les linguine dans les assiettes.\nSaupoudrez du reste de persil et de pecorino râpé, si vous le souhaitez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:53:51+00:00",
+  "hellofreshUpdatedAt": "2026-11-20T13:52:39+00:00",
+  "archivedAt": "2026-11-26T20:23:12.404Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa180fc548a82de3e1b3a5c?country=FR&locale=fr-FR"
+}

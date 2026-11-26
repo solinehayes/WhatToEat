@@ -1,0 +1,195 @@
+{
+  "id": "6aa1812a00c1712eb5d573e5",
+  "uuid": "b1992a33-0ce3-43b9-902a-e207416a6298",
+  "uniqueRecipeCode": "PFR60242-4",
+  "name": "Tagliatelle en fête : crevettes & grana padano",
+  "headline": "avec une sauce façon bisque au piri-piri",
+  "description": "Ho ho ho, les fêtes de fin d'année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/tagliatelle-en-fete-crevettes-and-grana-padano-6aa1812a00c1712eb5d573e5",
+  "slug": "tagliatelle-en-fete-crevettes-and-grana-padano",
+  "imagePath": "/image/HF_Y26_R292_W49_FR_PFR60242-4_main_enlarge_shrimps_edit_high-5be5a1c6.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "spicy",
+    "pescatarian",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free",
+    "season-winter",
+    "season-spring"
+  ],
+  "allergens": [
+    "celery",
+    "crustaceans",
+    "milk",
+    "wheat",
+    "gluten",
+    "egg",
+    "nuts",
+    "almonds",
+    "traces-of-mustard",
+    "traces-of-walnuts",
+    "traces-of-fish",
+    "traces-of-nuts",
+    "traces-of-milk",
+    "traces-of-soya",
+    "traces-of-crustaceans",
+    "traces-of-molluscs",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Poêle avec couvercle",
+    "Bol",
+    "Mixeur plongeant",
+    "Essuie-tout",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0ae3d447dd9a85ddae879",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc6df6297bb5beef132",
+      "name": "Crevettes",
+      "type": "shrimp",
+      "amount": 260,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67f8767b0d0527cba53be195",
+      "name": "Tagliatelle fraîches",
+      "type": "fresh-tagliatelle",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez la carotte et coupez-la en fines demi-lunes.\nCoupez le céleri en petits dés.\nCiselez finement l'oignon et l'ail. \nEffeuillez et ciselez finement le persil."
+    },
+    {
+      "index": 2,
+      "text": "Dans une grande poêle, faites chauffer un filet d'huile d'olive à feu moyen-vif. Faites revenir l'oignon, la carotte et le céleri avec du sel et du poivre 4-5 min, ou jusqu'à ce qu'ils colorent.\nAjoutez l'ail et, par personne : ¼ cube de bouillon émietté, ⅓ de concentré de tomate et ⅓ sachet de piri-piri (ça pique ! Dosez-le selon votre goût), puis poursuivez la cuisson 2-3 min.\nVersez l'ensemble dans un récipient à bords hauts. Conservez la poêle."
+    },
+    {
+      "index": 3,
+      "text": "Coupez grossièrement 2 crevettes par personne et ajoutez-les dans le récipient. \nAjoutez un filet d'huile d'olive et 3 cs d'eau par personne. \nMixez l'ensemble avec un mixeur plongeant jusqu'à obtenir une pâte lisse. \nÉpongez les crevettes restantes avec de l’essuie-tout.\nFaites cuire les crevettes dans la poêle à feu moyen-vif 2-3 min, ou jusqu'à ce qu'elles soient opaques et rosées au cœur. Salez et poivrez, puis réservez-les dans un bol."
+    },
+    {
+      "index": 4,
+      "text": "Portez une casserole d'eau salée à ébullition pour les pâtes. \nPendant ce temps, versez les légumes mixés dans la poêle des crevettes. Faites revenir à feu moyen-doux 3-4 min, ou jusqu'à obtenir une texture assez épaisse proche du concentré de tomate. \nAjoutez la crème, puis prolongez la cuisson de 1-2 min, ou jusqu'à avoir une texture nappante. Réservez à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Faites cuire les tagliatelle dans l'eau bouillante 2-3 min. Ces pâtes fraîches peuvent coller un peu. Utilisez deux fourchettes pour les délier pendant la cuisson. Réservez 50 ml d'eau de cuisson par personne, puis égouttez-les.\nAjoutez les pâtes dans la poêle avec la sauce.\nVersez l'eau de cuisson, puis mélangez à feu moyen-vif 1-2 min, ou jusqu'à ce que la sauce enrobe bien les pâtes. Rectifiez l'assaisonnement en sel et poivre, si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pâtes dans des assiettes creuses. \nGarnissez de copeaux de Grana Padano. \nDéposez par-dessus les crevettes et saupoudrez de persil et d'amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T13:16:52+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:51:25+00:00",
+  "archivedAt": "2026-11-26T20:23:20.305Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812a00c1712eb5d573e5?country=FR&locale=fr-FR"
+}

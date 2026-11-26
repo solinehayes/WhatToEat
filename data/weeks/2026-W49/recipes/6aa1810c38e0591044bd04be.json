@@ -1,0 +1,174 @@
+{
+  "id": "6aa1810c38e0591044bd04be",
+  "uuid": "2c833088-adf1-42e4-a3cb-ca1939378208",
+  "uniqueRecipeCode": "QFR61504-3",
+  "name": "Tacos de crevettes marinées au citron-coriandre",
+  "headline": "garnis de crudités, paprika & fromage frais",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/tacos-de-crevettes-marinees-au-citron-coriandre-6aa1810c38e0591044bd04be",
+  "slug": "tacos-de-crevettes-marinees-au-citron-coriandre",
+  "imagePath": "/image/HF_Y26_R217_W49_FR_QFR61504-3_main_high-d5c7cdd3.jpg",
+  "cuisines": [
+    "Mexicaine"
+  ],
+  "tags": [
+    "pescatarian",
+    "worldwide",
+    "quick",
+    "healthy",
+    "extra-vegetables",
+    "dinner-bowls",
+    "latin-american-faves",
+    "pork-free",
+    "season-summer",
+    "season-spring"
+  ],
+  "allergens": [
+    "milk",
+    "crustaceans",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-oats",
+    "traces-of-gluten",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-spelt"
+  ],
+  "utensils": [
+    "Râpe",
+    "Bol",
+    "Mixeur plongeant",
+    "Poêle",
+    "Papier aluminium",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 1,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6b0044ec7c4aac4b89b06dd5",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6b04601e7c4aac4b89b0de5d",
+      "name": "Mini tortillas",
+      "type": "mini-tortillas",
+      "amount": 8,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 180°C (160°C chaleur tournante).\nCoupez le concombre en fines demi-lunes.\nLavez les radis et équeutez-les, puis coupez-les en rondelles.\nCiselez l'ail. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nÉmiettez le fromage à la grecque."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l'oignon en très fines demi-lunes et mettez la moitié dans un bol. Ajoutez une pincée de sel et de sucre, puis 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Mélangez et laissez reposer.\nDans un récipient à bords hauts, placez la coriandre, une pincée d'ail (vous le mangez cru ! Dosez selon le goût), un filet d'huile d'olive, une pincée de zeste et le jus de ½ citron par personne.\nRéduisez le tout avec un mixeur plongeant jusqu’à obtenir une sauce homogène. Ajustez en sel et en poivre."
+    },
+    {
+      "index": 3,
+      "text": "Épongez les crevettes avec de l’essuie-tout.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen.\nFaites-y cuire les crevettes, le reste de l'ail et de l'oignon et ⅓ de sachet de paprika fumé par personne 4-5 min, ou jusqu'à ce que les crevettes soient cuites à cœur. Salez et poivrez.\nSortez les tortillas de leur sachet et enveloppez-les dans du papier d’aluminium. Enfournez-les 3-5 min.\n\nL'ASTUCE DU CHEF : Si vous avez un micro-ondes, percez le sachet en plastique des tortillas et réchauffez 35-40 secondes avant de servir."
+    },
+    {
+      "index": 4,
+      "text": "Garnissez les tortillas de quelques rondelles de concombre et de radis, ainsi que de pickles d'oignon.\nVersez la sauce par-dessus et garnissez avec les crevettes et le fromage à la grecque.\nServez les tortillas dans les assiettes. Mélangez le reste des crudités avec un filet d'huile d'olive et de vinaigre, puis servez à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-14T08:45:57+00:00",
+  "hellofreshUpdatedAt": "2026-11-25T12:48:12+00:00",
+  "archivedAt": "2026-11-26T20:23:16.229Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1810c38e0591044bd04be?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "6a72e98debec54be3cd9b786",
+  "uuid": "22bbadef-c7f6-4230-98ca-1f57b481cc60",
+  "uniqueRecipeCode": "PFR18797-4",
+  "name": "Filet mignon & sauce fromagère au camembert",
+  "headline": "avec une purée de panais & du persil",
+  "description": "Laissez-vous tenter par cette recette élégante et gourmande à base de filet mignon.\nCelui-ci s'accompagne d'une sauce onctueuse au camembert et au vieux gouda, ainsi que d'une purée aux herbes fraîches et d'une salade croquante aux noisettes. On se croirait au restaurant !",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-and-sauce-fromagere-au-camembert-6a72e98debec54be3cd9b786",
+  "slug": "filet-mignon-and-sauce-fromagere-au-camembert",
+  "imagePath": "/image/HF_Y26_R294_W48_FR_PFR18797-4_main_high-9458682f.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "certified-regional-product"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "milk",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Papier aluminium",
+    "Sauteuse",
+    "Essuie-tout",
+    "Saladier",
+    "Fouet",
+    "Passoire",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c209c6d10cd16eab69d",
+      "name": "Camembert",
+      "type": "french-camembert",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nSortez la viande du réfrigérateur.\nÉpluchez les pommes de terre et le panais et coupez-les en dés de 1½ cm. \nMettez-les dans une casserole, ajoutez-y du sel et un grand volume d'eau.\nPortez à ébullition et faites cuire 16-20 min, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épongez la viande avec un essuie-tout, puis salez et poivrez-la.\nFaites chauffer ½ cc beurre par personne et un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y dorer le porc de tous les côtés 11-13 min en l'arrosant avec le mélange huile-beurre. Réservez-le hors de la poêle dans une assiette recouverte d’aluminium. Conservez un peu du jus de cuisson dans la sauteuse."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, effeuillez le persil, puis ciselez-le ainsi que l'échalote.\nConcassez les noisettes.\nDans un saladier, faites une vinaigrette en mélangeant un peu de moutarde avec du vinaigre balsamique et un filet d’huile d'olive. Salez et poivrez.\nAjoutez la salade et les noisettes au moment de servir."
+    },
+    {
+      "index": 4,
+      "text": "Retirez la croûte du camembert (vous pouvez également la conserver, mais la sauce contiendra des morceaux et il sera alors préférable de la mixer par la suite). Coupez-le en petits dés. \nRemettez la sauteuse de la viande à feu moyen et faites-y revenir l'échalote 1-2 min.\nAjoutez la crème, le gouda, le camembert et 30 ml d'eau par personne. Faites réduire 5-6 min en remuant occasionnellement au fouet jusqu'à obtenir une sauce épaisse, puis salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez les pommes de terre et le panais, puis écrasez-les avec un presse-purée.\nAjoutez-y 1 cc de beurre par personne, la moitié du persil et, si nécessaire, un filet de lait pour l’onctuosité. Poivrez et mélangez. Réservez à couvert jusqu'au service."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les morceaux de filet mignon en deux.\nDisposez la purée au centre de l'assiette, faites un petit puits, versez la sauce fromagère par-dessus et disposez la viande sur le tout.\nParsemez du reste de persil.\nServez la salade dans un bol à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-09T00:40:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-03T18:08:19+00:00",
+  "archivedAt": "2026-11-14T18:59:12.789Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e98debec54be3cd9b786?country=FR&locale=fr-FR"
+}

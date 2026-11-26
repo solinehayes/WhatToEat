@@ -1,0 +1,183 @@
+{
+  "id": "6aa18135548a82de3e1b3c83",
+  "uuid": "d2c7bb42-2b50-48fb-8217-4440da317941",
+  "uniqueRecipeCode": "BFR29804025-12",
+  "name": "Tourte au confit de canard & salade d'orange",
+  "headline": "avec du thym séché & des amandes effilées",
+  "description": "Ho ho ho, les fêtes de fin d'année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/tourte-au-confit-de-canard-and-salade-dorange-6aa18135548a82de3e1b3c83",
+  "slug": "tourte-au-confit-de-canard-and-salade-dorange",
+  "imagePath": "/image/HF_Y26_R230_W53_FR_BFR29804025-9_Main__high-504c2bbb.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "premium-ingredient",
+    "ineligible-for-recommendation",
+    "egg-free",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Petit bol",
+    "Sauteuse",
+    "Saladier"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nConservez la pâte à tarte au frais jusqu'à utilisation.\nPréchauffez le four à 210°C (190°C chaleur tournante). Mettez le canard dans un plat à four rectangulaire moyen (environ 18 x 22 cm pour 2 personnes).\nDans un petit bol, conservez 1 cs de gras de canard par personne : vous allez l'utiliser pour cuire les légumes.\nEnfournez le confit de canard environ 15 min."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l’ail et coupez l’oignon et la carotte en fines demi-lunes.\nFaites chauffer 1 cs de gras de canard par personne dans une sauteuse à feu moyen. Faites-y revenir l’oignon, l'ail et les carottes 8-10 min, ou jusqu’à ce qu’elles soient fondantes (voir L’ASTUCE).\nDéglacez avec ½ cs de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nAjoutez la crème et le thym séché. Laissez réduire 1-2 min, ou jusqu’à avoir une sauce nappante. Salez et poivrez, puis réservez hors du feu.\n\nL'ASTUCE DU CHEF : Versez un filet d'eau si les légumes accrochent."
+    },
+    {
+      "index": 3,
+      "text": "Effilochez la viande avec deux fourchettes, puis ajoutez-la à la sauteuse.\nBattez l'œuf dans un petit bol.\nRépartissez la garniture au confit de canard et aux carottes au fond du plat à four. Salez et poivrez. Couvrez avec la pâte et appuyez légèrement pour souder les bords (voir L'ASTUCE). \nBadigeonnez la tourte d’œuf, puis enfournez-la 25-30 min, ou jusqu’à ce que la pâte soit dorée et croustillante.\n\nL'ASTUCE DU CHEF : Si vous êtes plus de 3 à table, superposez les pâtes à tarte afin de recouvrir le plat."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez les extrémités de l’orange et posez-la à la verticale sur votre planche.\nÔtez l’écorce au couteau d’office de haut en bas en veillant à enlever le blanc amer qui adhère à l’écorce pour ne laisser apparaître que la chair du fruit à vif. Coupez l'orange en fines rondelles, puis chaque rondelle en deux dés."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, mélangez ½ cc de moutarde par personne avec un filet d'huile d'olive et de vinaigre de vin.\nJuste avant de servir, ajoutez la salade, l'orange et les amandes effilées. Salez et poivrez. Mélangez délicatement."
+    },
+    {
+      "index": 6,
+      "text": "Laissez la tourte refroidir un peu avant de la couper : ainsi les parts se tiendront mieux.\nServez la tourte dans les assiettes avec la salade à l'orange et aux amandes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-18T16:28:36+00:00",
+  "archivedAt": "2026-11-26T20:23:20.301Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18135548a82de3e1b3c83?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "6a72e962ebec54be3cd9b73b",
+  "uuid": "e6a88180-2063-472d-9d92-1e28284c1915",
+  "uniqueRecipeCode": "RFR29803885-75",
+  "name": "Risotto verde au pesto, épinards & chèvre",
+  "headline": "avec des graines de courge torréfiées",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/risotto-verde-au-pesto-epinards-and-chevre-6a72e962ebec54be3cd9b73b",
+  "slug": "risotto-verde-au-pesto-epinards-and-chevre",
+  "imagePath": "/image/HF_Y25_R206_W29_FR_RFR29803885-63_Main_high-55f113e7.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "cashew_nuts",
+    "milk",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Poêle avec couvercle",
+    "Râpe"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6421532320d75c77facda436",
+      "name": "Pesto au basilic et cajous",
+      "type": "green-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez 350 ml d'eau à ébullition par personne dans une casserole et émiettez ¼ cube de bouillon par personne au-dessus. Pendant ce temps, faites chauffer une grande poêle à feu vif et faites-y griller les graines de courge à sec, jusqu'à ce qu'elles commencent à sauter. Réservez-les hors de la poêle.\n\nLE SAVIEZ-VOUS ? Torréfier un aliment en le chauffant permet de lui retirer son humidité et ainsi de concentrer sa saveur."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez le citron en quartiers.\nCiselez finement l’ail et l'oignon."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans la poêle utilisée pour les graines à feu moyen-vif. Faites-y revenir l’ail, l'oignon et le riz 1 min en remuant.\nAjoutez ⅓ du bouillon et laissez les grains de riz s’en imbiber lentement. Remuez régulièrement.\n\nL'ASTUCE DU CHEF : Le secret d'un bon risotto est de le cuire à feu doux et de le remuer continuellement."
+    },
+    {
+      "index": 4,
+      "text": "Dès que les grains de riz ont absorbé le bouillon, ajoutez-en à nouveau ⅓, puis répétez l’opération avec le reste de bouillon.\nFaites cuire le risotto 15-20 min à feu doux en remuant régulièrement. Versez éventuellement de l’eau ou du bouillon pour faire cuire les grains de riz davantage."
+    },
+    {
+      "index": 5,
+      "text": "Incorporez le pesto et une noix de beurre au risotto.\nAprès avoir lavé les épinards, ajoutez-les à la poêle et poursuivez la cuisson 1 min pour qu'ils commencent à flétrir.\nAjoutez une petite pincée de zestes de citron (selon votre goût) et mélangez bien. Poivrez généreusement.\n\nL'ASTUCE DU CHEF : Essayez de ne pas trop saler le plat, le pesto et le bouillon étant déjà salés !"
+    },
+    {
+      "index": 6,
+      "text": "Disposez la salade dans les assiettes et servez le risotto par-dessus. Si vous n'aimez pas la salade chaude, vous pouvez la servir à part avec un filet d'huile d'olive.\nÉmiettez le chèvre frais sur le plat et saupoudrez de graines de courge. Servez avec un quartier de citron par personne et pressez le jus selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:27+00:00",
+  "hellofreshUpdatedAt": "2026-11-13T09:04:10+00:00",
+  "archivedAt": "2026-11-14T18:59:04.530Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e962ebec54be3cd9b73b?country=FR&locale=fr-FR"
+}

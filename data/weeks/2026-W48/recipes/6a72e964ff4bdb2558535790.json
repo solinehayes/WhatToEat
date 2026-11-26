@@ -1,0 +1,164 @@
+{
+  "id": "6a72e964ff4bdb2558535790",
+  "uuid": "32b5ef2b-f85a-4552-8fbf-e4778afb36f9",
+  "uniqueRecipeCode": "RFR45063-12",
+  "name": "Dinde & endives caramélisées façon brasserie",
+  "headline": "avec du sarasson, des noix & une purée",
+  "description": "Ingrédient à la une dans votre Box ! Le sarasson est un mélange battu à base de lait lentement écaillé associé à quelques louches de crème, ce qui lui donne sa texture si onctueuse. Aujourd'hui, découvrez le sarasson parfumé à l'échalote et au cerfeuil de la Laiterie du Forez, une entreprise familiale dans la Loire, où savoir-faire et innovation se rencontrent.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-and-endives-caramelisees-facon-brasserie-6a72e964ff4bdb2558535790",
+  "slug": "dinde-and-endives-caramelisees-facon-brasserie",
+  "imagePath": "/image/HF_Y25_R219_W42_FR_RFR45063-2_edit_cream_Main_high-86af5dc0.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "healthy",
+    "high-protein"
+  ],
+  "allergens": [
+    "walnuts",
+    "nuts",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf49b0da1947779861ee",
+      "name": "Endive",
+      "type": "chicory",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "675727af8e49d3d7ba0b3392",
+      "name": "Sarasson aux herbes",
+      "type": "herbed-cottage-cheese",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nEnlevez la partie dure et amère de la base des endives en y prélevant un cône. Coupez-les en deux dans l'épaisseur.\nCiselez finement l'oignon. \n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de vos endives soient légèrement abîmées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre le beurre dans une grande poêle à feu moyen. Ajoutez-y ½ cs de sucre par personne et remuez jusqu'à ce qu'il soit presque dissous.\nPlacez les endives, salez et poivrez. Faites-les revenir 5 min, ou jusqu'à ce qu'elles soient enrobées de beurre et un peu flétries sur les bords.\nSaupoudrez les noix, couvrez et laissez cuire 10-12 min de plus, ou jusqu'à ce qu'elles soient ramollies et dorées."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, épluchez les pommes de terre et coupez-les en dés de taille égale. Mettez-les dans une casserole avec une pincée de sel et versez de l'eau à hauteur.\nPortez à ébullition et faites cuire 15-17 min. Contrôlez la cuisson avec la pointe d'un couteau. \nRéservez un peu d’eau de cuisson, puis égouttez-les et réservez-les à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle à feu moyen-vif avec un généreux filet d'huile d'olive.\nFaites-y cuire la dinde 4-6 min de chaque côté avec les oignons, ou jusqu’à ce que la dinde soit doré à l'extérieur, ainsi qu'opaque et cuite à cœur. Salez et poivrez, puis réservez-le jusqu'au service dans une assiette recouverte d’aluminium (conservez les oignons dans la poêle)."
+    },
+    {
+      "index": 5,
+      "text": "Ciselez la ciboulette. \nÉcrasez les pommes de terre avec un presse-purée.\nAjoutez à la purée un peu d’eau de cuisson pour l’onctuosité (ou un filet de lait) ainsi que la ciboulette.\nRâpez un peu de muscade, selon le goût, par-dessus.\nSalez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée et les endives caramélisées dans les assiettes. \nPrésentez l'escalope de dinde avec les oignons à côté. \nServez avec une cuillerée de sarasson."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-08-05T07:42:29+00:00",
+  "hellofreshUpdatedAt": "2026-10-21T11:59:12+00:00",
+  "archivedAt": "2026-11-14T18:59:06.016Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6a72e964ff4bdb2558535790?country=FR&locale=fr-FR"
+}
