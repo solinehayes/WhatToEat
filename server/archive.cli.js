@@ -13,7 +13,8 @@
  */
 
 const { fetchMenu } = require('./hellofresh');
-const { archiveWeek, archiveMissingImages } = require('./archive');
+const { archiveWeek, archiveMissingImages, isWeekArchived } = require('./archive');
+const { syncToSupabase, isConfigured } = require('./supabase-sync');
 
 function parseArgs(argv) {
   const args = { force: false, images: false, concurrency: 4, week: null };
@@ -56,16 +57,32 @@ function parseArgs(argv) {
 
   if (res.skipped) {
     console.log(`${week} already archived — nothing to do.`);
-    process.exit(0);
   }
 
-  console.log(
-    `${res.week}: ${res.written}/${res.recipeCount} recipe(s) written, ${res.failed.length} failed; ` +
-      `${res.images} image(s) written, ${res.imagesFailed.length} failed.`
-  );
-  for (const f of res.failed) console.log(`  ✗ ${f.name} (${f.id}): ${f.error}`);
-  for (const f of res.imagesFailed) console.log(`  ✗ image ${f.name} (${f.id}): ${f.error}`);
-  process.exit(res.failed.length || res.imagesFailed.length ? 1 : 0);
+  if (!res.skipped) {
+    console.log(
+      `${res.week}: ${res.written}/${res.recipeCount} recipe(s) written, ${res.failed.length} failed; ` +
+        `${res.images} image(s) written, ${res.imagesFailed.length} failed.`
+    );
+    for (const f of res.failed) console.log(`  ✗ ${f.name} (${f.id}): ${f.error}`);
+    for (const f of res.imagesFailed) console.log(`  ✗ image ${f.name} (${f.id}): ${f.error}`);
+  }
+
+  // Mirror the week to Supabase too (idempotent, so also after a skip).
+  let syncFailed = false;
+  if (isConfigured() && isWeekArchived(res.week)) {
+    try {
+      const s = await syncToSupabase({ weeks: [res.week], manualIds: [] });
+      console.log(`Supabase: ${s.recipes} recipe(s) synced, ${s.images} image(s) uploaded.`);
+      s.imagesFailed.forEach((f) => console.log(`  ✗ ${f}`));
+    } catch (err) {
+      syncFailed = true;
+      console.error(`Supabase sync failed: ${err.message}`);
+    }
+  }
+
+  const failed = !res.skipped && (res.failed.length || res.imagesFailed.length);
+  process.exit(failed || syncFailed ? 1 : 0);
 })().catch((err) => {
   console.error(err.message || err);
   process.exit(1);

@@ -7,7 +7,8 @@
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon --quiet index.js",
-    "archive": "node archive.cli.js"
+    "archive": "node archive.cli.js",
+    "sync": "node supabase-sync.cli.js"
   },
   "dependencies": {
     "express": "^4.19.2",

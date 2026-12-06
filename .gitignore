@@ -6,3 +6,5 @@ client/dist/
 
 # data/ is the recipe archive — keep it. Only ignore in-progress snapshots.
 data/weeks/*/menu.partial.json
+.env.local
+*.local

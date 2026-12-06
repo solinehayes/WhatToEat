@@ -8,7 +8,8 @@
     "dev": "concurrently -n server,client -c green,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
     "build": "npm --prefix client run build",
     "start": "node server/index.js",
-    "archive": "npm --prefix server run archive --"
+    "archive": "npm --prefix server run archive --",
+    "sync": "npm --prefix server run sync --"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"

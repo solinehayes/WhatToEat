@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { getArchivedWeeks, getArchivedRecipes, setRecipeRating } from '../api.js';
+import { getArchivedWeeks, getArchivedRecipes, setRecipeRating, hasLocalServer } from '../api.js';
 import { formatWeek, foldText, SEASON_OPTIONS } from '../lib/format.js';
 import ArchiveCard from './ArchiveCard.jsx';
 import ArchiveRecipeDetail from './ArchiveRecipeDetail.jsx';
@@ -26,6 +26,16 @@ export default function ArchivePage({
   const [weekId, setWeekId] = useState('all'); // all | manual | <ISO week>
   const [openRecipe, setOpenRecipe] = useState(null); // { id, week } | null — detail view
   const [flash, setFlash] = useState(null); // { text, error?, open?: { id, week } }
+  // Saving from a URL needs the local Express server (absent on the deployed site).
+  const [canSaveFromUrl, setCanSaveFromUrl] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    hasLocalServer().then((ok) => alive && setCanSaveFromUrl(ok));
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const load = useCallback(
     () =>
@@ -67,7 +77,9 @@ export default function ArchivePage({
       text: res.alreadySaved
         ? `« ${res.name} » était déjà sauvegardée.`
         : `« ${res.name} » a été sauvegardée.` +
-          (res.imageError ? ' (image non récupérée)' : ''),
+          (res.imageError ? ' (image non récupérée)' : '') +
+          (res.syncError ? ` Copie vers Supabase échouée : ${res.syncError}` : ''),
+      error: Boolean(res.syncError),
       open: { id: res.id, week: res.week },
     });
     load().catch((err) => setFlash({ text: err.message, error: true }));
@@ -117,7 +129,7 @@ export default function ArchivePage({
 
   return (
     <>
-      <SaveRecipeForm onSaved={onSaved} />
+      {canSaveFromUrl && <SaveRecipeForm onSaved={onSaved} />}
 
       {flash && (
         <div className={`flash${flash.error ? ' flash--error' : ''}`} role="status">

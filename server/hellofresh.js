@@ -1,7 +1,6 @@
 'use strict';
 
 const fetch = require('node-fetch');
-const { isPantry } = require('./pantry');
 
 const MENU_URL = 'https://www.hellofresh.fr/menus';
 const RECIPE_URL = (id) =>
@@ -12,8 +11,6 @@ const RECIPE_URL = (id) =>
 // rebuild the URL from `imagePath` (e.g. "/image/HF_....jpg").
 const MEDIA_BASE = 'https://media.hellofresh.com';
 const CARD_TRANSFORM = 'w_640,q_auto,f_auto,c_limit,fl_lossy';
-const THUMB_TRANSFORM = 'w_256,q_auto,f_auto,c_fill,h_192';
-const INGREDIENT_TRANSFORM = 'w_128,q_auto,f_auto';
 // Archived copy of a recipe's main image: forced JPEG so the file extension is
 // stable, ~25 KB at this width.
 const ARCHIVE_IMAGE_TRANSFORM = 'w_480,q_auto,f_jpg,c_limit';
@@ -41,26 +38,8 @@ const BROWSER_HEADERS = {
   'Accept-Language': 'fr-FR,fr;q=0.9,en;q=0.8',
 };
 
-const DEFAULT_SERVINGS = 2;
-const MIN_SERVINGS = 1;
-const MAX_SERVINGS = 6; // HelloFresh publishes explicit quantities for 1..6
-const MENU_TTL_MS = 30 * 60 * 1000; // 30 min
-const RECIPE_TTL_MS = 6 * 60 * 60 * 1000; // 6 h
-const PACK_UNITS = new Set(['pièce(s)', 'sachet(s)', 'paquet(s)', 'pot(s)', 'bouquet(s)', 'tranche(s)']);
-
 /** @type {{ token: string, expiresAt: number } | null} */
 let tokenCache = null;
-/** @type {{ data: object, at: number } | null} */
-let menuCache = null;
-/** raw recipe API responses, keyed by id (servings applied on read) */
-/** @type {Map<string, { data: object, at: number }>} */
-const recipeCache = new Map();
-
-function clampServings(n) {
-  const v = Math.round(Number(n));
-  if (!Number.isFinite(v)) return DEFAULT_SERVINGS;
-  return Math.min(MAX_SERVINGS, Math.max(MIN_SERVINGS, v));
-}
 
 class UpstreamError extends Error {
   constructor(message, status = 502) {
@@ -79,15 +58,6 @@ function parseDuration(iso) {
   const mins = Number(m[2] || 0);
   const total = hours * 60 + mins;
   return total || null;
-}
-
-function slugify(str) {
-  return String(str || '')
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '') // strip combining diacritics
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/(^-|-$)/g, '');
 }
 
 function extractNextData(html) {
@@ -168,16 +138,6 @@ async function fetchMenu() {
   return { week: sp.activeWeek || sp.currentWeek || null, recipes };
 }
 
-/** Cached menu getter. */
-async function getMenu() {
-  if (menuCache && Date.now() - menuCache.at < MENU_TTL_MS) {
-    return menuCache.data;
-  }
-  const data = await fetchMenu();
-  menuCache = { data, at: Date.now() };
-  return data;
-}
-
 async function getToken() {
   if (tokenCache && Date.now() < tokenCache.expiresAt) {
     return tokenCache.token;
@@ -213,65 +173,6 @@ async function fetchRecipeRaw(id) {
   return res.json();
 }
 
-/** Raw recipe API response, cached per id. */
-async function getRawRecipe(id) {
-  const cached = recipeCache.get(id);
-  if (cached && Date.now() - cached.at < RECIPE_TTL_MS) {
-    return cached.data;
-  }
-  const raw = await fetchRecipeRaw(id);
-  recipeCache.set(id, { data: raw, at: Date.now() });
-  return raw;
-}
-
-/** Shape a raw recipe for the UI, with quantities for `servings` people. */
-function shapeRecipe(raw, id, servings) {
-  const s = clampServings(servings);
-  const lookup = new Map((raw.ingredients || []).map((ing) => [ing.id, ing]));
-
-  const yieldsList = Array.isArray(raw.yields) ? raw.yields : [];
-  let entry = yieldsList.find((y) => y.yields === s);
-  let scale = 1;
-  if (!entry) {
-    // Out of the published 1..6 range: scale linearly from the closest entry.
-    const base =
-      yieldsList.find((y) => y.yields === DEFAULT_SERVINGS) ||
-      yieldsList.find((y) => y.yields === 1) ||
-      yieldsList[0];
-    if (base) {
-      entry = base;
-      scale = s / (base.yields || 1);
-    }
-  }
-
-  const ingredients = ((entry && entry.ingredients) || []).map((line) => {
-    const meta = lookup.get(line.id) || {};
-    return {
-      id: line.id,
-      type: meta.type || null,
-      slug: meta.slug || null,
-      name: meta.name ? meta.name.trim() : line.id,
-      image: mediaUrl(imagePathOf(meta), INGREDIENT_TRANSFORM),
-      amount:
-        typeof line.amount === 'number' ? round2(line.amount * scale) : null,
-      unit: line.unit || null,
-    };
-  });
-
-  return {
-    id: raw.id || id,
-    name: raw.name,
-    headline: raw.headline || '',
-    url:
-      raw.websiteUrl ||
-      raw.canonicalLink ||
-      (raw.slug ? `https://www.hellofresh.fr/recipes/${raw.slug}-${id}` : null),
-    image: mediaUrl(imagePathOf(raw), THUMB_TRANSFORM),
-    servings: s,
-    ingredients,
-  };
-}
-
 /** Download a recipe's main image (JPEG) for the archive. Returns a Buffer. */
 async function fetchArchiveImage(imagePath) {
   const url = mediaUrl(imagePath, ARCHIVE_IMAGE_TRANSFORM);
@@ -289,125 +190,8 @@ async function fetchArchiveImage(imagePath) {
   return res.buffer();
 }
 
-/** Full recipe reduced to what the UI needs, for `servings` people (default 2). */
-async function getRecipe(id, servings = DEFAULT_SERVINGS) {
-  const raw = await getRawRecipe(id);
-  return shapeRecipe(raw, id, servings);
-}
-
-function round2(n) {
-  return Math.round((n + Number.EPSILON) * 100) / 100;
-}
-
-/**
- * Resolve each selection to a shaped recipe (live upstream fetch) and aggregate.
- * Each selection carries its own serving count.
- *
- * @param {Array<{ id: string, servings?: number }>} selections
- */
-async function buildShoppingList(selections) {
-  const recipes = await Promise.all(
-    selections.map((sel) => getRecipe(sel.id, sel.servings))
-  );
-  return aggregateShoppingList(recipes);
-}
-
-/**
- * Aggregate the ingredients of several already-shaped recipes into a single
- * shopping list. Common pantry staples are split into their own section. The
- * recipes may come from any source (live upstream or the local archive) as long
- * as each has `{ name, url, image, servings, ingredients[] }` with ingredients
- * shaped `{ id, type, slug?, name, image?, amount, unit }`.
- *
- * @param {Array<{ name: string, url?: string, image?: string|null, servings: number, ingredients: any[] }>} recipes
- */
-function aggregateShoppingList(recipes) {
-  /** @type {Map<string, any>} */
-  const groups = new Map();
-
-  for (const recipe of recipes) {
-    for (const ing of recipe.ingredients) {
-      const key =
-        ing.type || ing.slug || slugify(ing.name) || ing.id;
-      let g = groups.get(key);
-      if (!g) {
-        g = {
-          key,
-          name: ing.name,
-          image: ing.image,
-          type: ing.type,
-          byUnit: new Map(),
-          toTaste: false,
-          recipes: new Set(),
-        };
-        groups.set(key, g);
-      }
-      if (!g.image && ing.image) g.image = ing.image;
-      g.recipes.add(recipe.name);
-      if (ing.amount == null || ing.unit == null) {
-        g.toTaste = true;
-      } else {
-        g.byUnit.set(ing.unit, round2((g.byUnit.get(ing.unit) || 0) + ing.amount));
-      }
-    }
-  }
-
-  const items = [];
-  const pantryByName = new Map();
-
-  for (const g of groups.values()) {
-    if (isPantry(g.type)) {
-      if (!pantryByName.has(g.name)) {
-        pantryByName.set(g.name, { name: g.name, image: g.image });
-      }
-      continue;
-    }
-    const quantities = [...g.byUnit.entries()].map(([unit, amount]) => {
-      const q = { amount, unit };
-      if (PACK_UNITS.has(unit) && Math.ceil(amount) !== amount) {
-        q.buy = Math.ceil(amount);
-      }
-      return q;
-    });
-    items.push({
-      name: g.name,
-      image: g.image,
-      quantities,
-      toTaste: g.toTaste && quantities.length === 0,
-      recipes: [...g.recipes],
-    });
-  }
-
-  items.sort((a, b) => a.name.localeCompare(b.name, 'fr'));
-  const pantry = [...pantryByName.values()].sort((a, b) =>
-    a.name.localeCompare(b.name, 'fr')
-  );
-
-  return {
-    items,
-    pantry,
-    recipes: recipes.map((r) => ({
-      name: r.name,
-      url: r.url,
-      image: r.image,
-      servings: r.servings,
-    })),
-    totalServings: recipes.reduce((sum, r) => sum + r.servings, 0),
-  };
-}
-
 module.exports = {
-  getMenu,
-  getRecipe,
-  buildShoppingList,
-  aggregateShoppingList,
-  round2,
-  clampServings,
   UpstreamError,
-  DEFAULT_SERVINGS,
-  MIN_SERVINGS,
-  MAX_SERVINGS,
-  // lower-level, used by the archive
   fetchMenu,
   fetchRecipeRaw,
   fetchArchiveImage,

@@ -1,0 +1,65 @@
+# Weekly snapshot of the HelloFresh menu into data/weeks/, committed to the repo
+# and mirrored to Supabase.
+# Runs twice a week (the second run retries failures / catches a late menu
+# switch); a week that is already archived is skipped. Can also be launched by
+# hand: Actions → "Archive weekly menu" → Run workflow.
+name: Archive weekly menu
+
+on:
+  schedule:
+    - cron: '0 6 * * 3' # Wednesday 06:00 UTC
+    - cron: '0 6 * * 6' # Saturday 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-fetch and overwrite the current week'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-week
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+
+      - name: Install server dependencies
+        run: npm ci --prefix server
+
+      # Also mirrors the week to Supabase when the two secrets are set
+      # (Settings → Secrets and variables → Actions).
+      - name: Archive current week
+        id: archive
+        run: node server/archive.cli.js ${{ inputs.force && '--force' || '' }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+
+      # Commit whatever was written, even if some recipes/images failed: the next
+      # run only re-fetches what is missing.
+      - name: Commit new data
+        if: always() && steps.archive.outcome != 'skipped'
+        run: |
+          git add data/weeks
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          week=$(git diff --cached --name-only | sed -n 's#^data/weeks/\([^/]*\)/.*#\1#p' | sort -u | paste -sd ' ')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Archive HelloFresh menu ${week}"
+          git push

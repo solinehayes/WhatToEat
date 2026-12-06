@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
-import { getMenu, getShoppingList, getArchiveStatus } from './api.js';
+import { getMenu, getShoppingList } from './api.js';
 import FilterBar from './components/FilterBar.jsx';
 import RecipeGrid from './components/RecipeGrid.jsx';
 import SelectionBar from './components/SelectionBar.jsx';
 import ShoppingList from './components/ShoppingList.jsx';
 import ArchivePage from './components/ArchivePage.jsx';
 
-export default function App() {
+export default function App({ username, onSignOut }) {
   const [week, setWeek] = useState(null);
   const [recipes, setRecipes] = useState([]);
   const [status, setStatus] = useState('loading'); // loading | ready | error
@@ -18,15 +18,13 @@ export default function App() {
 
   const [filter, setFilter] = useState('veggieFish'); // veggieFish | all
   // recipe id -> { servings, week, name, image, url }
-  // `week` null/undefined = a live week recipe; an ISO week or "manual" = a saved one.
+  // `week` = the ISO week the recipe was picked from, or "manual".
   const [selections, setSelections] = useState(() => new Map());
 
   const [view, setView] = useState('menu'); // menu | list | archive
   const [listState, setListState] = useState('idle'); // idle | loading | error
   const [shoppingList, setShoppingList] = useState(null);
   const [listError, setListError] = useState(null);
-
-  const [archiveState, setArchiveState] = useState('unknown'); // unknown | saving | saved
 
   useEffect(() => {
     let alive = true;
@@ -47,40 +45,13 @@ export default function App() {
     };
   }, []);
 
-  // Reflect whether this week's recipes have been snapshotted to the local
-  // archive yet. The server starts that in the background on the first /api/menu.
-  useEffect(() => {
-    if (status !== 'ready' || !week) return undefined;
-    let alive = true;
-    let timer;
-
-    const check = (scheduleRetry) =>
-      getArchiveStatus()
-        .then(({ archivedWeeks }) => {
-          if (!alive) return;
-          if (archivedWeeks.includes(week)) {
-            setArchiveState('saved');
-          } else {
-            setArchiveState('saving');
-            if (scheduleRetry) timer = setTimeout(() => check(false), 45000);
-          }
-        })
-        .catch(() => {});
-
-    check(true);
-    return () => {
-      alive = false;
-      clearTimeout(timer);
-    };
-  }, [status, week]);
-
   const visibleRecipes = useMemo(() => {
     if (filter === 'all') return recipes;
     return recipes.filter((r) => r.isVeggie || r.isFish);
   }, [recipes, filter]);
 
-  // `week` null = a live week recipe; an ISO week or "manual" = a saved recipe.
-  function toggle(recipe, week = null) {
+  // `week` = the ISO week the recipe was picked from, or "manual".
+  function toggle(recipe, week) {
     setSelections((prev) => {
       const next = new Map(prev);
       if (next.has(recipe.id)) {
@@ -178,6 +149,12 @@ export default function App() {
           >
             Recettes sauvegardées
           </button>
+          <span className="sitenav__user">
+            {username}
+            <button type="button" className="sitenav__logout" onClick={onSignOut}>
+              Se déconnecter
+            </button>
+          </span>
         </nav>
 
         {view === 'menu' ? (
@@ -206,7 +183,7 @@ export default function App() {
       {view === 'menu' && (
         <>
           {status === 'loading' && (
-            <p className="notice">Chargement du menu HelloFresh…</p>
+            <p className="notice">Chargement du menu…</p>
           )}
 
           {status === 'error' && (
@@ -223,12 +200,11 @@ export default function App() {
                 onChange={setFilter}
                 week={week}
                 count={visibleRecipes.length}
-                archiveState={archiveState}
               />
               <RecipeGrid
                 recipes={visibleRecipes}
                 selections={selections}
-                onToggle={toggle}
+                onToggle={(recipe) => toggle(recipe, week)}
                 onServings={setServings}
                 minServings={MIN_SERVINGS}
                 maxServings={MAX_SERVINGS}

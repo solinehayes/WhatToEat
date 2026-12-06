@@ -116,18 +116,6 @@ img {
   color: var(--ink);
 }
 
-.filterbar__archive {
-  font-size: 0.82rem;
-}
-
-.filterbar__archive--saving {
-  color: var(--muted);
-}
-
-.filterbar__archive--saved {
-  color: var(--green-dark);
-}
-
 /* ---------- grid + cards ---------- */
 .grid {
   display: grid;
@@ -556,6 +544,97 @@ img {
 .sitenav button.is-active {
   background: var(--green);
   color: #fff;
+}
+
+.sitenav {
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.sitenav__user {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.sitenav .sitenav__logout {
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  padding: 8px 10px;
+}
+
+/* ---------- login page ---------- */
+.login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.login__card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login__card h1 {
+  margin: 0 0 4px;
+}
+
+.login__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.login__field input {
+  font: inherit;
+  font-weight: 400;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.login__field input:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+}
+
+.login__error {
+  margin: 0;
+  color: #b42318;
+}
+
+.login__submit {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  background: var(--green);
+  color: #fff;
+  cursor: pointer;
+}
+
+.login__submit:hover:not(:disabled) {
+  background: var(--green-dark);
+}
+
+.login__submit:disabled {
+  opacity: 0.6;
+  cursor: default;
 }
 
 /* ---------- saved-recipes page ---------- */

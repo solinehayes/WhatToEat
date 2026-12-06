@@ -26,7 +26,6 @@ const {
   fetchArchiveImage,
   imagePathOf,
   parseDuration,
-  round2,
   UpstreamError,
 } = require('./hellofresh');
 
@@ -393,7 +392,6 @@ async function saveRecipeFromUrl(input, season) {
       const rec = readJson(file);
       rec.season = wanted;
       writeJson(file, rec);
-      recipesCache = null;
       saved = wanted;
     }
     return { id, week: existing.week, name: existing.name, season: saved, alreadySaved: true };
@@ -405,7 +403,6 @@ async function saveRecipeFromUrl(input, season) {
   const file = recipeFile(MANUAL, id);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   writeJson(file, recipe);
-  recipesCache = null;
 
   const res = { id, week: MANUAL, name: recipe.name, season: wanted, alreadySaved: false };
   try {
@@ -457,126 +454,6 @@ function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
-/** `[{ week, season, month, weekStart, recipeCount }]`, newest week first. */
-function listArchivedWeekMeta() {
-  return listArchivedWeeks()
-    .map((week) => {
-      const m = readJson(menuPath(week));
-      return {
-        week,
-        season: m.season,
-        month: m.month,
-        weekStart: m.weekStart,
-        recipeCount: m.recipeCount,
-      };
-    })
-    .sort((a, b) => b.week.localeCompare(a.week));
-}
-
-let recipesCache = null; // { key, data }
-
-/**
- * One entry per (week, course) across the whole archive — enough to render the
- * grid. Cached until a week's menu.json changes.
- */
-function listArchivedRecipes() {
-  const weeks = listArchivedWeeks();
-  const mtime = (file) => {
-    try {
-      return fs.statSync(file).mtimeMs;
-    } catch {
-      return 0;
-    }
-  };
-  // A dir's mtime changes when files are added to it (backfilled images,
-  // recipes saved by hand).
-  const key = weeks
-    .map((w) => `${w}:${mtime(menuPath(w))}:${mtime(path.join(weekDir(w), 'images'))}`)
-    .concat(
-      `${MANUAL}:${mtime(path.join(groupDir(MANUAL), 'recipes'))}:${mtime(path.join(groupDir(MANUAL), 'images'))}`
-    )
-    .join('|');
-  if (recipesCache && recipesCache.key === key) return recipesCache.data;
-
-  const data = [];
-  for (const week of weeks) {
-    let menu;
-    try {
-      menu = readJson(menuPath(week));
-    } catch {
-      continue;
-    }
-    for (const course of menu.courses || []) {
-      let rec = {};
-      try {
-        rec = readJson(recipeFile(week, course.id));
-      } catch {
-        // partial week / missing file — fall back to the course fields
-      }
-      data.push({
-        week,
-        season: menu.season,
-        month: menu.month,
-        weekStart: menu.weekStart,
-        position: course.position,
-        id: course.id,
-        name: rec.name || course.name,
-        headline: rec.headline || '',
-        slug: rec.slug || course.slug || null,
-        url: rec.url || null,
-        image: fs.existsSync(imageFile(week, course.id))
-          ? `/api/archive/images/${week}/${course.id}.jpg`
-          : null,
-        tags: rec.tags || course.tags || [],
-        isVeggie: course.isVeggie,
-        isFish: course.isFish,
-        prepTimeMin: rec.prepTimeMin != null ? rec.prepTimeMin : null,
-        totalTimeMin: rec.totalTimeMin != null ? rec.totalTimeMin : null,
-      });
-    }
-  }
-
-  // Saved by hand: newest first, listed before the weeks ("manual" > "2026-…").
-  const manual = [];
-  for (const id of listManualIds()) {
-    try {
-      manual.push(readJson(recipeFile(MANUAL, id)));
-    } catch {
-      // half-written / corrupt file — skip
-    }
-  }
-  manual.sort((a, b) => String(b.archivedAt).localeCompare(String(a.archivedAt)));
-  manual.forEach((rec, i) => {
-    const tags = rec.tags || [];
-    data.push({
-      week: MANUAL,
-      season: rec.season || null,
-      month: null,
-      weekStart: null,
-      addedAt: rec.archivedAt || null,
-      position: i + 1,
-      id: rec.id,
-      name: rec.name,
-      headline: rec.headline || '',
-      slug: rec.slug || null,
-      url: rec.url || null,
-      image: fs.existsSync(imageFile(MANUAL, rec.id))
-        ? `/api/archive/images/${MANUAL}/${rec.id}.jpg`
-        : null,
-      tags,
-      isVeggie: tags.includes('veggie'),
-      isFish: tags.includes('pescatarian'),
-      prepTimeMin: rec.prepTimeMin != null ? rec.prepTimeMin : null,
-      totalTimeMin: rec.totalTimeMin != null ? rec.totalTimeMin : null,
-    });
-  });
-
-  data.sort((a, b) => b.week.localeCompare(a.week) || a.position - b.position);
-
-  recipesCache = { key, data };
-  return data;
-}
-
 /**
  * The full archived recipe for the detail view, merged with its week's
  * season/date. Searches the given week (or MANUAL), or every week (newest first)
@@ -608,57 +485,6 @@ function readArchivedRecipe(id, week) {
   return null;
 }
 
-/**
- * A saved recipe shaped like `getRecipe()` so it can feed `aggregateShoppingList`.
- * Archived amounts are stored for `ARCHIVE_SERVINGS` (2) only, so other serving
- * counts are scaled linearly (the raw per-yield table isn't kept). `id`/`week`
- * must already be validated. Returns null when the recipe isn't archived.
- */
-function readArchivedRecipeForList(id, week, servings = ARCHIVE_SERVINGS) {
-  const rec = readArchivedRecipe(id, week);
-  if (!rec) return null;
-  const scale = servings / ARCHIVE_SERVINGS;
-  const ingredients = (rec.ingredients || []).map((ing) => ({
-    id: ing.id,
-    name: ing.name,
-    type: ing.type,
-    amount: ing.amount == null ? null : round2(ing.amount * scale),
-    unit: ing.unit,
-  }));
-  return {
-    name: rec.name,
-    url: rec.url || null,
-    image: fs.existsSync(imageFile(rec.week, id))
-      ? `/api/archive/images/${rec.week}/${id}.jpg`
-      : null,
-    servings,
-    ingredients,
-  };
-}
-
-let running = false;
-
-/**
- * Fire-and-forget archive of the current week. Safe to call unawaited from a
- * request handler: it never throws and no-ops if already done or in progress.
- */
-function archiveCurrentWeekInBackground(week) {
-  if (running || !week || isWeekArchived(week)) return;
-  running = true;
-  archiveWeek(week)
-    .then((res) => {
-      if (res.skipped) return;
-      let msg = `[archive] ${res.week}: ${res.written} recipe(s), ${res.images} image(s) written`;
-      if (res.failed.length) msg += `, ${res.failed.length} recipe(s) failed (menu.partial.json)`;
-      if (res.imagesFailed.length) msg += `, ${res.imagesFailed.length} image(s) failed`;
-      console.log(msg);
-    })
-    .catch((err) => console.error('[archive] failed:', err.message))
-    .finally(() => {
-      running = false;
-    });
-}
-
 module.exports = {
   MANUAL,
   dataDir,
@@ -666,15 +492,11 @@ module.exports = {
   imageFile,
   isWeekArchived,
   listArchivedWeeks,
-  listArchivedWeekMeta,
-  listArchivedRecipes,
   readArchivedRecipe,
-  readArchivedRecipeForList,
   isoWeekToMonday,
   seasonOf,
   normalizeRecipe,
   archiveWeek,
   archiveMissingImages,
   saveRecipeFromUrl,
-  archiveCurrentWeekInBackground,
 };
