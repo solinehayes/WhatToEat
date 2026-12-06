@@ -1,0 +1,157 @@
+{
+  "id": "6aa1812038e0591044bd05a7",
+  "uuid": "6e328a65-2a4d-4f43-83bd-bc0f1e9f7800",
+  "uniqueRecipeCode": "QFR19212-12",
+  "name": "Texas BBQ burger au bœuf & gouda",
+  "headline": "avec une sauce au ketchup smoky",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/texas-bbq-burger-au-boeuf-and-gouda-6aa1812038e0591044bd05a7",
+  "slug": "texas-bbq-burger-au-boeuf-and-gouda",
+  "imagePath": "/image/HF_Y26_R242_W20_FR_QFR19212-6_main_quick_edit_high-37f07b89.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "super-quick",
+    "season-spring",
+    "season-summer"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "wheat",
+    "gluten",
+    "mustard",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Saladier",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nDans un saladier, mélangez le bœuf haché, du sel, du poivre et ½ cc d'épices BBQ par personne (selon votre goût).\nFaçonnez des steaks (un par personne) d’environ 1 cm d’épaisseur avec vos mains.\nCoupez le concombre et l'oignon en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Dans une poêle, faites chauffer un filet d'huile d'olive à feu moyen-vif et faites-y cuire l'oignon et les steaks 2-3 min d'un côté.\nRetournez-les, saupoudrez chaque steak de gouda et versez 1 cs d'eau à côté dans la poêle. Faites cuire 2-3 min à couvert, afin de faire fondre le fromage.\nPendant ce temps, ouvrez les pains burger en deux dans l'épaisseur. Étalez une noix de beurre sur les faces intérieures des pains. \nEnfournez-les 4-6 min côté mie vers le haut sur une plaque recouverte de papier sulfurisé."
+    },
+    {
+      "index": 3,
+      "text": "Coupez la salade en fines lanières.\nFaites une vinaigrette en mélangeant de l'huile d'olive et du vinaigre balsamique avec du sel et du poivre dans un saladier. Ajoutez la salade (conservez-en un peu pour les burgers) et le concombre, puis mélangez.\nDans un petit bol, mélangez le ketchup avec l'aïoli et 1 cc d'épices BBQ par personne (selon votre goût). \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Étalez la sauce sur les faces intérieures des pains burger. \nSur le pain du bas, placez successivement un steak recouvert de fromage, un peu de salade et les oignons confits. Refermez les burgers. \nServez-les dans les assiettes avec la salade au concombre à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T18:42:34+00:00",
+  "archivedAt": "2026-11-30T18:08:36.620Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812038e0591044bd05a7?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "6aa1811d38e0591044bd0578",
+  "uuid": "fa4ce3c6-aa83-4919-a55b-41abe034d472",
+  "uniqueRecipeCode": "RFR49716-17",
+  "name": "Poké bowl : thon, spicy sriracha & edamame",
+  "headline": "garni de crudités & de cacahuètes",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/poke-bowl-thon-spicy-sriracha-and-edamame-6aa1811d38e0591044bd0578",
+  "slug": "poke-bowl-thon-spicy-sriracha-and-edamame",
+  "imagePath": "/image/HF_Y26_R224_W20_FR_RFR49716-7_main_edit3_high-b71e741a.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "healthy",
+    "extra-vegetables",
+    "season-winter",
+    "season-spring",
+    "season-autumn",
+    "season-summer"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "fish",
+    "peanuts",
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Éplucheur",
+    "Bol",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69738789bcdfd65d69c2bfb7",
+      "name": "Edamame",
+      "type": "frozen-edamame-beans",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition. \nFaites-y cuire le riz 12-15 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le, mélangez avec 1 cc de vinaigre de riz (ou de vin blanc) par personne et réservez à couvert jusqu’au service.\nPendant ce temps, coupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines lanières."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'oignon (voir L'ASTUCE).\nÉpluchez et râpez la carotte avec une râpe à gros grains.\n\nL'ASTUCE DU CHEF : Vous allez déguster l'oignon cru, il est donc important de le couper très finement, et de le doser selon votre goût !"
+    },
+    {
+      "index": 3,
+      "text": "Mélangez la mayonnaise avec la sriracha dans un bol (ça pique ! Dosez-la selon votre goût). \nÉgouttez le thon, puis émiettez-le avec une fourchette. \nDans un grand bol, mélangez ⅓ de la mayo-sriracha, la quantité indiquée d'oignon cru (selon le goût) et le thon. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans les assiettes. Ajoutez le thon, les edamames, la carotte et l'avocat par-dessus. \nGarnissez avec la sauce soja et les cacahuètes. \nParsemez de sauce mayo-sriracha."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:27+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T14:14:06+00:00",
+  "archivedAt": "2026-11-30T18:08:35.153Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811d38e0591044bd0578?country=FR&locale=fr-FR"
+}

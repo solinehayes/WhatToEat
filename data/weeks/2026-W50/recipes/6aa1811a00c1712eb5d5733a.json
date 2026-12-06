@@ -1,0 +1,150 @@
+{
+  "id": "6aa1811a00c1712eb5d5733a",
+  "uuid": "0f8750c4-7b96-4443-ba10-db4fd8ac8c14",
+  "uniqueRecipeCode": "RFR24398-13",
+  "name": "Pommes de terre farcies au saumon fumé & aneth",
+  "headline": "avec une sauce aigrelette & une salade",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/pommes-de-terre-farcies-au-saumon-fume-and-aneth-6aa1811a00c1712eb5d5733a",
+  "slug": "pommes-de-terre-farcies-au-saumon-fume-and-aneth",
+  "imagePath": "/image/HF_Y25_R232_W50_FR_RFR24398-2_Main_cutlery_edit2_high-a989371e.jpg",
+  "cuisines": [
+    "Skandinavisk"
+  ],
+  "tags": [
+    "calorie-smart",
+    "egg-free",
+    "healthy",
+    "high-protein",
+    "quick-prep",
+    "ineligible-for-recommendation",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "fish"
+  ],
+  "utensils": [
+    "Casserole",
+    "Bol",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "675727af8e49d3d7ba0b3392",
+      "name": "Sarasson aux herbes",
+      "type": "herbed-cottage-cheese",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez soigneusement les pommes de terre. \nMettez-les dans une casserole et portez l'eau à ébullition.\nFaites-les cuire avec leur peau 35 min, ou jusqu'à ce qu'elles soient tendres à cœur et que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez le concombre en fines demi-lunes.\nEffeuillez l'aneth et ciselez-le ainsi que la ciboulette. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nDans un bol, mélangez ½ cc de moutarde par personne avec les herbes, le sarasson et une pincée de zeste de citron (selon votre goût). Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Faites bouillir une autre petite casserole d'eau.\nPlongez les œufs 6 min dans l’eau bouillante. Remplissez un bol d’eau froide pour y plonger les œufs après cuisson.\nUne fois refroidis, écalez-les (dans l'eau c'est plus facile).\nFaites une vinaigrette en mélangeant ½ cc de moutarde par personne, du vinaigre de vin et un filet d’huile d’olive dans un saladier. Salez, poivrez et mélangez. Ajoutez le concombre et la salade au moment de servir."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les œufs en quartiers et le saumon fumé en fines lanières.\nLorsque les pommes de terre sont cuites, coupez-les en deux et saupoudrez-les d'une pincée de poivre. \nPrésentez dans chaque assiette 3 moitiés de pommes de terre. Garnissez-les de crème aigrelette, de lanières de saumon et de quartiers d'œuf. \nAssaisonnez avec quelques gouttes de jus de citron au goût. \nServez la salade sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:07+00:00",
+  "archivedAt": "2026-11-30T18:08:31.178Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811a00c1712eb5d5733a?country=FR&locale=fr-FR"
+}

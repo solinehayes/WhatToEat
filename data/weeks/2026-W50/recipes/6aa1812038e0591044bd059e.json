@@ -1,0 +1,197 @@
+{
+  "id": "6aa1812038e0591044bd059e",
+  "uuid": "7d4ad5b5-76a8-43b8-9a09-e2cb2150da4d",
+  "uniqueRecipeCode": "RFR60499-4",
+  "name": "Wellington de A à Z au butternut & champignons",
+  "headline": "avec du romarin, des noix & une salade",
+  "description": "Chaque semaine, découvrez une nouvelle technique de chef à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/wellington-de-a-a-z-au-butternut-and-champignons-6aa1812038e0591044bd059e",
+  "slug": "wellington-de-a-a-z-au-butternut-and-champignons",
+  "imagePath": "/image/HF_Y26_R218_W53_FR_RFR60499-2_smaller_wellington_edit_high-075d16c8.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "christmas",
+    "veggie",
+    "lto",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "walnuts",
+    "nuts",
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Bol"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ac3984db89f8537d5ab679e",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 3,
+      "unit": "cs"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 210°C (190°C chaleur tournante).\nCiselez l'ail et l'oignon. Épluchez le butternut et coupez-le en deux. Évidez-le et séparez la partie ronde (avec les graines) de la partie longue.\nDisposez les morceaux longs dans un plat à four. Arosez-les d'un filet d'huile d'olive, ½ cc de miel par personne, du sel et du poivre.  Enfournez-les 25 min, ou jusqu'à ce qu'ils soient presque fondants. Découpez le reste en dés."
+    },
+    {
+      "index": 2,
+      "text": "Nettoyez les champignons avec un essuie-tout humide, puis hachez-les finement.\nFaites chauffer une poêle avec un filet d'huile d'olive à feu moyen-vif.\nFaites revenir les oignons et les champignons 4-5 min, ou jusqu'à ce qu'ils colorent. Salez et poivrez.\nHachez les noix et ajoutez-les ainsi que l'ail et ¼ sachet de romarin séché par personne dans la poêle, puis laissez cuire 4-5 min de plus.\nDéglacez avec ½ cs de vinaigre balsamique blanc (ou de riz) par personne et laissez refroidir."
+    },
+    {
+      "index": 3,
+      "text": "Une fois les butternuts précuits, étalez la pâte sur une plaque recouverte de papier sulfurisé et coupez-la en deux.\nRecouvrez-les de 1 cc de moutarde par personne.\nDéposez un peu de champignons au centre de chaque moitié, puis le butternut rôti. \nRecouvrez du reste de champignons et repliez la pâte pour recouvrir entièrement le butternut. \nAjoutez les dés de butternut à côté et arrosez-les d'un filet d'huile d'olive, de sel et de poivre. \nEnfournez-les 30 min, ou jusqu'à ce que la pâte soit bien dorée."
+    },
+    {
+      "index": 4,
+      "text": "Préparez le bouillon avec de l'eau chaude.\nCiselez l'échalote.\nDans la poêle des champignons, faites chauffer un filet d'huile d'olive à feu moyen. Faites revenir l'échalote 2-3 min. Poivrez. Ajoutez, par personne: ½ cs de vinaigre balsamique blanc (ou de riz) et ½ cc de moutarde.\nMélangez bien, puis versez le bouillon. Laissez réduire 3-4 min, ou jusqu'à épaississement. Ajoutez le beurre dans la poêle petit à petit, jusqu'à ce que la sauce soit bien lustrée."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre avec du sel et du poivre.\nJuste avant de servir, ajoutez la salade et les dés de butternut. Mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Pour s'assurer que le Wellington est cuit, insérez un couteau jusqu'au butternut : s'il n'y a pas de résistance, c'est prêt.\nServez un Wellington par personne dans les assiettes avec la salade à côté dans un bol.\nArrosez de sauce à l'échalote."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-25T14:35:58+00:00",
+  "archivedAt": "2026-11-30T18:08:36.619Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812038e0591044bd059e?country=FR&locale=fr-FR"
+}

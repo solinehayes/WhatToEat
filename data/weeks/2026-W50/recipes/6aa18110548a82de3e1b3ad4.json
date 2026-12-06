@@ -1,0 +1,163 @@
+{
+  "id": "6aa18110548a82de3e1b3ad4",
+  "uuid": "8759f9db-96f7-467c-bea1-8c52d53384e5",
+  "uniqueRecipeCode": "QFR37462-28",
+  "name": "Orzo « Rojo » au poulet & chorizo",
+  "headline": "avec des poivrons grillés & du persil",
+  "description": "Ingrédient à la une dans votre Box ! Aujourd’hui, cuisinez avec nos poivrons grillés. Originaires des Pouilles et séchés sous le soleil méditerranéen, ces poivrons grillés apportent une touche ensoleillée et authentique à ce plat.",
+  "url": "https://www.hellofresh.fr/recipes/orzo-rojo-au-poulet-and-chorizo-6aa18110548a82de3e1b3ad4",
+  "slug": "orzo-rojo-au-poulet-and-chorizo",
+  "imagePath": "/image/HF_Y25_R220_W17_FR_QFR37462-5_Main_F2_high-1ee55d9b.jpg",
+  "cuisines": [
+    "Espagnole"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa79dd60e8238019825d4b5",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeeb9d07cd5d38d7c55",
+      "name": "Poivrons grillés",
+      "type": "grilled-peppers",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition avec le cube de bouillon pour l'orzo.\nFaites-le cuire 10-12 min, ou jusqu'à ce qu'il soit tendre, puis égouttez-le et réservez-le.\n\nLE SAVIEZ-VOUS ? L'orzo est une variété de pâte dont le nom provient de sa forme, le mot « orzo » signifiant « orge » en italien."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'oignon et l'ail. Effeuillez et ciselez le persil.\nCoupez le citron en quartiers. Égouttez les poivrons grillés, rincez-les à l'eau, puis égouttez-les de nouveau et coupez-les en petits dés de 5 mm. Recoupez le poulet en plus petits dés.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y colorer l'oignon et les dés de chorizo 2-3 min.\nAjoutez le poulet, l'ail et la moitié du persil et, par personne : ⅓ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût) et ¼ sachet de concentré de tomates. Poursuivez la cuisson 4-5 min en remuant, ou jusqu’à ce que le poulet soit cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez l'orzo, les poivrons grillés et ½ cc de sucre par personne à la poêle avec un filet d'eau (voir L'ASTUCE) et réchauffez l'orzo 2-3 min en mélangeant constamment.\nAjustez l'assaisonnement en sel et poivre selon votre goût.  \nServez l'orzo dans les assiettes et arrosez de quelques gouttes de jus de citron. Parsemez du reste de persil et ajoutez les quartiers de citron restants à côté. \n\nL'ASTUCE DU CHEF : Si l'orzo s'assèche trop, ajoutez un peu plus d'eau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-30T13:57:58+00:00",
+  "archivedAt": "2026-11-30T18:08:22.936Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18110548a82de3e1b3ad4?country=FR&locale=fr-FR"
+}

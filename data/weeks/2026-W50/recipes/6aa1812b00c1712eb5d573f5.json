@@ -1,0 +1,203 @@
+{
+  "id": "6aa1812b00c1712eb5d573f5",
+  "uuid": "3ab2dee7-785f-4bff-80d8-bd2264212e1b",
+  "uniqueRecipeCode": "RFR23516-29",
+  "name": "Riz sauté aux émincés veggie & spicy sriracha",
+  "headline": "garni d'oignons frits, crudités & citron",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/riz-saute-aux-eminces-veggie-and-spicy-sriracha-6aa1812b00c1712eb5d573f5",
+  "slug": "riz-saute-aux-eminces-veggie-and-spicy-sriracha",
+  "imagePath": "/image/HF_Y26_R210_W09_FR_RFR23516-19_Main_2high-96eb3eb5.jpg",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "egg-free",
+    "extra-vegetables",
+    "healthy",
+    "spicy",
+    "veggie",
+    "worldwide",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Éplucheur",
+    "Wok ou sauteuse",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6b040e9e52c1d26f868be9fb",
+      "name": "Émincés veggie façon poulet",
+      "type": "vegan-chicken-pieces",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "64073c3f683721c9a32b07c2",
+      "name": "Pâte épicée javanaise",
+      "type": "indonesian-spicy-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le riz 10-12 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l’ail ainsi que le blanc et le vert de l'oignon nouveau séparément. Épluchez et coupez la carotte en petits dés de 5 mm (voir L'ASTUCE).\nCoupez le concombre en demi-lunes. Coupez le citron en quartiers.\nCoupez les émincés végétariens en plus petits dés.\n\nL'ASTUCE DU CHEF : Plus la carotte sera coupée finement, plus elle cuira rapidement !"
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une noisette de beurre dans un grand wok ou une sauteuse à feu moyen-vif.\nFaites-y revenir les émincés végétariens avec la moitié de l'ail 3-4 min de tous les côtés. Salez, poivrez, puis réservez hors du wok et à couvert jusqu'au service.\nFaites une vinaigrette en mélangeant un petit filet d'huile de tournesol et de vinaigre balsamique avec du sel et du poivre dans un saladier. Incorporez le concombre et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Remettez le wok ou la sauteuse à feu moyen-vif avec un mince filet d'huile de tournesol.\nFaites-y revenir le blanc de l'oignon nouveau, le reste de l'ail et la carotte 2-3 min. Poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites chauffer un petit filet d’huile de tournesol dans une poêle à feu moyen-vif. Cassez-y les œufs et faites-les cuire 2-4 min (le blanc doit être cuit et le jaune encore coulant). Salez et poivrez.\nÀ feu moyen, ajoutez au wok la moitié du vert de l'oignon nouveau, le riz, la sauce soja, ½ sachet de pâte javanaise par personne (ça pique ! Dosez-la selon votre goût) et un filet d'eau (2-3 cs par personne).\nFaites sauter le tout 1-2 min à feu vif en mélangeant activement."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses avec l'œuf au-dessus. Présentez les émincés veggie à côté. Saupoudrez du reste de vert de l'oignon nouveau et d'une pincée d'oignons frits. \nArrosez d'un peu de jus de citron et de sauce sriracha (ça pique ! Dosez-la selon votre goût) et rectifiez l'assaisonnement en sel et en poivre, selon votre goût. Servez la salade de concombre sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T14:33:27+00:00",
+  "archivedAt": "2026-11-30T18:08:41.181Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812b00c1712eb5d573f5?country=FR&locale=fr-FR"
+}

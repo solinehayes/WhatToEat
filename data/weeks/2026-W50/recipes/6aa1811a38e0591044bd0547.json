@@ -1,0 +1,136 @@
+{
+  "id": "6aa1811a38e0591044bd0547",
+  "uuid": "f92c127d-7fe3-4ecb-953e-a7fefdf8b93a",
+  "uniqueRecipeCode": "RFR60401-9",
+  "name": "Dessert : poire & sauce chocolat de Cyril Lignac",
+  "headline": "une touche sucrée pour les fêtes | 2 portions",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/dessert-poire-and-sauce-chocolat-de-cyril-lignac-6aa1811a38e0591044bd0547",
+  "slug": "dessert-poire-and-sauce-chocolat-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-7417_Q4_26_HF_DECEMBER_Drop_Chef_partnershipxCyril-Lignac_Menu_Overlay_Print_01-c37a2740.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "quick-prep",
+    "egg-free",
+    "veggie",
+    "family-friendly"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "soya",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "traces-of-brazil_nuts",
+    "traces-of-gluten",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-hazelnuts",
+    "traces-of-wheat",
+    "traces-of-pecan_nuts",
+    "traces-of-macadamia",
+    "traces-of-milk",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Petit bol",
+    "Casserole",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c00ab9d07cd5d38d7cb7",
+      "name": "Poire",
+      "type": "pear",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6985b9729afd98da6d7ad258",
+      "name": "Pépites de chocolat noir",
+      "type": "dark-chocolate-chips",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "64073bcb683721c9a32b0769",
+      "name": "Miel de fleurs",
+      "type": "honey",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64062ea8af4af6d531d50df6",
+      "name": "Sucre",
+      "type": "sucre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 40,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210 °C (190 °C chaleur tournante). \nÉpluchez et épépinez les poires par le fond. \nSéparez le blanc du jaune d’un œuf et mélangez dans un petit bol le jaune d’œuf avec 1 cs d’eau. Placez le mélange au réfrigérateur."
+    },
+    {
+      "index": 2,
+      "text": "Déroulez la pâte à tarte avec son papier sulfurisé.\nAvec une tasse, coupez un disque de pâte par personne, un peu plus large que la base de la poire. \nAvec le reste de pâte, coupez trois bandes par personne dans la longueur.\nMettez les poires sur les disques, puis enroulez-les dans les bandes de pâte en commençant par le bas et en remontant jusqu’à la queue de la poire."
+    },
+    {
+      "index": 3,
+      "text": "Avec un pinceau, nappez les poires feuilletées de jaune d'œuf. \nEnfournez-les 20 min sur une plaque recouverte de papier sulfurisé. \nFaites bouillir le lait avec la crème et le sucre dans une casserole. Versez le chocolat par-dessus en plusieurs fois. \nMélangez jusqu’à obtenir une texture lisse."
+    },
+    {
+      "index": 4,
+      "text": "Une fois les poires cuites, disposez-les dans chaque assiette. \nAvec un pinceau, nappez les poires d'un peu de miel pour les faire briller. \nServez le tout avec une généreuse quantité de sauce au chocolat."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-25T13:38:04+00:00",
+  "archivedAt": "2026-11-30T18:08:31.182Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811a38e0591044bd0547?country=FR&locale=fr-FR"
+}

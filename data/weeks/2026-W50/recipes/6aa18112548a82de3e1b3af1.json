@@ -1,0 +1,185 @@
+{
+  "id": "6aa18112548a82de3e1b3af1",
+  "uuid": "aa22e96c-d90d-42f5-b156-9c55ae940f67",
+  "uniqueRecipeCode": "RFR22660-31",
+  "name": "Burger au portobello sauce BBQ & cheddar",
+  "headline": "avec des oignons frits & des frites au four",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/burger-au-portobello-sauce-bbq-and-cheddar-6aa18112548a82de3e1b3af1",
+  "slug": "burger-au-portobello-sauce-bbq-and-cheddar",
+  "imagePath": "/image/HF_Y24_R233_W48_FR_RFR22660-18_Main_F3_high-3099e9d0.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "air-fryer",
+    "season-summer",
+    "season-autumn",
+    "season-winter",
+    "season-spring"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "barley",
+    "soya",
+    "gluten",
+    "mustard",
+    "wheat",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-walnuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Essuie-tout",
+    "Spatule",
+    "Poêle avec couvercle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6911bdf17071e7616aa80819",
+      "name": "Sauce Worcestershire",
+      "type": "worcester-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez et coupez les pommes de terre en frites de 1 cm. Épongez-les avec de l'essuie-tout. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec de l'huile d’olive, du sel et du poivre. \nEnfournez-les 25-30 min, ou jusqu'à ce qu'elles soient dorées. Remuez à mi-cuisson.\n\nMAKE IT AIRFRYER : Placez les frites dans le panier avec un filet d’huile d’olive, du sel et du poivre. Faites cuire 18-22 min à 180°C, en secouant le panier toutes les 5-6 min."
+    },
+    {
+      "index": 2,
+      "text": "Ôtez le pied des portobellos. \nÉmincez l'ail. \nPendant ce temps, faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y dorer les portobellos 8-10 min côté creux vers le bas, en les pressant délicatement avec une spatule. Ajoutez l'ail et faites revenir 1-2 min de plus. \nAssaisonnez avec ½ cc du mélange d'épices BBQ par personne."
+    },
+    {
+      "index": 3,
+      "text": "Retournez les portobellos et garnissez-les de fromage râpé.\nRetirez la poêle du feu, déglacez avec la sauce Worcestershire, couvrez immédiatement et laissez cuire jusqu’au service."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, ouvrez les pains burger.\nEnfournez-les 2-4 min à côté des frites, ou jusqu'à ce qu'ils soient chauds et légèrement dorés."
+    },
+    {
+      "index": 5,
+      "text": "Dans un petit bol, mélangez le ketchup avec 1 cc du mélange d'épices BBQ par personne. \nÉtalez la moitié de la sauce BBQ sur la base des pains burger.\nAjoutez quelques feuilles de salade et les portobellos, côté creux vers le haut.\nSaupoudrez avec les oignons frits."
+    },
+    {
+      "index": 6,
+      "text": "Servez les burgers dans les assiettes. Ajoutez les frites à côté et servez le reste de la sauce BBQ dans un petit bol.\nMélangez la salade avec un filet de vinaigre balsamique et d'huile d'olive et servez-la à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:47+00:00",
+  "archivedAt": "2026-11-30T18:08:28.176Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18112548a82de3e1b3af1?country=FR&locale=fr-FR"
+}

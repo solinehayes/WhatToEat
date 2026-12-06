@@ -1,0 +1,159 @@
+{
+  "id": "6ad8b382b5fa4987304be5b5",
+  "uuid": "c3ba549d-188a-48e1-b9be-70a7ad2607da",
+  "uniqueRecipeCode": "RFR63760-2",
+  "name": "Sushi dot cake : avocat, edamame & thon",
+  "headline": "avec une mayo-sriracha & du sésame",
+  "description": "Une recette repérée sur les réseaux sociaux ? À vous d’essayer ! De votre écran à votre assiette, il n’y a qu’un pas. Retrouvez les plats tendance du moment dans votre Box et reproduisez-les en toute simplicité. Il ne vous reste plus qu’à suivre la fiche recette et à vous régaler !",
+  "url": "https://www.hellofresh.fr/recipes/sushi-dot-cake-avocat-edamame-and-thon-6ad8b382b5fa4987304be5b5",
+  "slug": "sushi-dot-cake-avocat-edamame-and-thon",
+  "imagePath": "/image/HF_Y26_R258_W50_FR_RFR63760-2_main_high-f8ca2f5e.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "spicy",
+    "season-winter",
+    "season-spring",
+    "season-autumn",
+    "season-summer"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "fish",
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Éplucheur",
+    "Bol"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64143d226b23cefedf01c922",
+      "name": "Riz à sushi",
+      "type": "sushi-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69738789bcdfd65d69c2bfb7",
+      "name": "Edamame",
+      "type": "frozen-edamame-beans",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire. \nDans une casserole, ajoutez le riz, 150 ml d’eau par personne et une pincée de sel. Portez à ébullition, remuez une fois, couvrez, puis baissez le feu à doux et laissez cuire 15 min. Retirez du feu et laissez reposer 10 min à couvert, ou jusqu'à ce qu'il soit tendre. Ajoutez ½ cc de vinaigre de riz par personne, puis mélangez."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines lanières. \nCiselez le blanc et le vert de l'oignon nouveau séparément.\nÉpluchez et taillez la carotte en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux. \nDans un saladier, mélangez la carotte avec un filet de vinaigre balsamique et d'huile d'olive, du sel et du poivre."
+    },
+    {
+      "index": 3,
+      "text": "Mélangez la mayonnaise avec la sriracha dans un bol (ça pique ! Dosez-la selon votre goût). \nÉgouttez le thon, puis émiettez-le avec une fourchette. \nDans un grand bol, mélangez ⅓ de la mayo-sriracha, le blanc de l'oignon nouveau (selon le goût) et le thon. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Dans un ramequin rond, assemblez vos sushi dot cake. Commencez avec une couche de riz (environ les ⅔), quelques edamames, de l'avocat, du thon-sriracha et terminez avec une fine couche de riz.\nUtilisez le dos d'une cuillère pour tasser les ingrédients en les pressant légèrement."
+    },
+    {
+      "index": 5,
+      "text": "Répartissez les graines de sésame et le vert de l'oignon nouveau sur une assiette plate. \nRetournez délicatement le ramequin contenant le riz sur l’assiette recouverte de graines de sésame.\nSoulevez doucement afin que les graines de sésame adhèrent à la surface du riz et forment une couche uniforme sur toute sa surface."
+    },
+    {
+      "index": 6,
+      "text": "Servez un sushi dot cake par personne à table. \nPrésentez le reste de la mayo-sriracha par-dessus.\nArrosez le tout de sauce soja (selon le goût). \nServez avec la salade de carottes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-21T12:44:07+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T15:32:55+00:00",
+  "archivedAt": "2026-11-30T18:09:06.826Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ad8b382b5fa4987304be5b5?country=FR&locale=fr-FR"
+}

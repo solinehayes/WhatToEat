@@ -1,0 +1,148 @@
+{
+  "id": "6aa1816e38e0591044bd08cf",
+  "uuid": "3e4699ce-dbe9-4656-ba34-d41cb353f84c",
+  "uniqueRecipeCode": "RFR47038-3",
+  "name": "Ravioli aux champignons & lardons fumés",
+  "headline": "avec une sauce au butternut & à la sauge",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/ravioli-aux-champignons-and-lardons-fumes-6aa1816e38e0591044bd08cf",
+  "slug": "ravioli-aux-champignons-and-lardons-fumes",
+  "imagePath": "/image/HF_Y26_R236_W50_FR_RFR47038-3_main_high-7dd7963b.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "egg",
+    "wheat",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 40,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0d83f7ab566d48263c203",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6862a58ab3c183c7dd032d2e",
+      "name": "Tortelloni aux champignons",
+      "type": "tortelloni-funghi",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPelez, puis coupez la quantité indiquée de butternut en deux. Évidez-le et coupez-le en tranches de 1 cm d’épaisseur, puis en dés de 1 cm.\n\nL'ASTUCE DU CHEF : Vous pouvez passer le butternut quelques min au micro-ondes pour attendrir sa peau et la retirer plus facilement !"
+    },
+    {
+      "index": 2,
+      "text": "Coupez l’échalote en demi-lunes et ciselez l'ail.\nEffeuillez et ciselez la sauge.\n\nL'ASTUCE DU CHEF : Pour ciseler la sauge comme un(e) pro, empilez les feuilles de sauge et enroulez-les sur elles-mêmes pour former un rouleau, puis taillez-les finement avec votre couteau."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d’olive dans une sauteuse à feu moyen-vif. Faites-y revenir l’échalote, la moitié de la sauge, l’ail et les lardons 3-4 min avec ⅓ sachet de paprika fumé par personne, ou jusqu'à ce qu'ils soient dorés. Réservez-les dans une assiette. \nAjoutez un filet d'huile d'olive à la sauteuse et faites-y colorer les dés de butternut 3-4 min, puis couvrez d'eau à mi-hauteur. Faites cuire à couvert 15-18 min, ou jusqu'à ce que le butternut soit tendre."
+    },
+    {
+      "index": 4,
+      "text": "Portez une casserole d'eau salée à ébullition.\nLorsque le butternut est cuit, mixez un tiers du butternut avec la crème. (Si vous obtenez une texture trop épaisse, vous pouvez ajouter un filet d'eau).\nVersez la sauce dans la sauteuse et ajoutez-y les lardons."
+    },
+    {
+      "index": 5,
+      "text": "Faites cuire les raviolis 3-4 min dans la casserole d'eau, ou jusqu'à ce qu'ils remontent à la surface.\nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les.\nAjoutez les raviolis, l'eau de cuisson réservée et le fromage râpé dans la poêle. Mélangez pour enrober le tout.\nRectifiez l'assaisonnement si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez le reste des dés de butternut aux raviolis, puis servez-les dans les assiettes.\nSaupoudrez avec le reste de sauge (selon votre goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:56:02+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T15:16:26+00:00",
+  "archivedAt": "2026-11-30T18:09:06.793Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816e38e0591044bd08cf?country=FR&locale=fr-FR"
+}

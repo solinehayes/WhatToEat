@@ -1,0 +1,165 @@
+{
+  "id": "6aa1812c548a82de3e1b3bf3",
+  "uuid": "11208dac-fda4-4f6e-84ee-a8496f371356",
+  "uniqueRecipeCode": "RFR45262-19",
+  "name": "Poulet grillé, freekeh & poireau fondant",
+  "headline": "avec du fromage frais & du persil",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-grille-freekeh-and-poireau-fondant-6aa1812c548a82de3e1b3bf3",
+  "slug": "poulet-grille-freekeh-and-poireau-fondant",
+  "imagePath": "/image/HF_Y25_R223_W41_FR_RFR45262-2_Main_high-3341cec0.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "spicy",
+    "healthy",
+    "high-protein",
+    "calorie-smart",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "spelt",
+    "gluten",
+    "milk",
+    "traces-of-soya",
+    "traces-of-gluten",
+    "traces-of-khorasan",
+    "traces-of-kamut",
+    "traces-of-mustard",
+    "traces-of-oats",
+    "traces-of-wheat",
+    "traces-of-rye",
+    "traces-of-barley",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Poêle avec couvercle",
+    "Bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "689e845a83f90c073abb3ec8",
+      "name": "Freekeh",
+      "type": "freekeh",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour le freekeh.\nRincez le freekeh, puis ajoutez-le dans la casserole d'eau bouillante et faites-le cuire 20-25 min. Égouttez-le.\nPréparez le bouillon avec de l'eau chaude.\n\nLE SAVIEZ-VOUS ? Le freekeh garde une texture croquante (al dente) même lorsqu'il est bien cuit."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien les poireaux et coupez-les en demi-lunes. Ciselez l'ail. \nEffeuillez et ciselez le persil.\nRecoupez les plus gros dés de poulet en plus petits dés. Salez et poivrez-les.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une noisette de beurre dans une poêle à feu moyen-vif. Faites-y revenir le poireau 1-2 min.\nBaissez le feu sur moyen, ajoutez l'ail et ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne, couvrez et faites cuire 8-10 min de plus, ou jusqu’à ce que le poireau soit fondant. Remuez de temps à autre. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Réservez les poireaux dans un bol et remettez la poêle à feu vif avec un filet d'huile d'olive. \nFaites-y colorer le poulet 3-4 min de chaque côté.\nBaissez le feu sur moyen. Ajoutez la fondue de poireaux. \nVersez le bouillon, puis ajoutez ½ sachet d’épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne. Laissez mijoter 1-2 min, ou jusqu'à ce que le poulet soit cuit à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Égrainez le freekeh avec une fourchette et ajoutez-le à la poêle. Mélangez et réajustez l'assaisonnement en sel et poivre. \nLaissez mijoter 3-4 min, ou jusqu'à ce que la sauce nappe le freekeh.\nÉmiettez le fromage à la grecque."
+    },
+    {
+      "index": 6,
+      "text": "Servez le freekeh au poulet dans des assiettes creuses.\nSaupoudrez avec le persil et le fromage à la grecque. \nAjustez l’assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-04T12:14:05+00:00",
+  "archivedAt": "2026-11-30T18:08:41.267Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812c548a82de3e1b3bf3?country=FR&locale=fr-FR"
+}

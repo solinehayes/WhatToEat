@@ -1,0 +1,165 @@
+{
+  "id": "6aa1812200c1712eb5d5739a",
+  "uuid": "d027acec-c31b-4e06-99ed-ebfda6059f29",
+  "uniqueRecipeCode": "QFR46663-14",
+  "name": "Croque savoyard : raclette, lard & oignon",
+  "headline": "avec une salade de pomme",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/croque-savoyard-raclette-lard-and-oignon-6aa1812200c1712eb5d5739a",
+  "slug": "croque-savoyard-raclette-lard-and-oignon",
+  "imagePath": "/image/HF_Y26_R238_W09_FR_QFR46663-7_Main_edit_high-de96e31d.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick",
+    "certified-regional-product",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Poêle",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "66f81506acc2c87562465d8b",
+      "name": "Fromage à raclette",
+      "type": "raclette-cheese",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1ef0d77fe6809080e384d",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nCoupez les oignons en fines demi-lunes. \nFaites chauffer une sauteuse à sec à feu moyen-vif. Faites-y revenir la poitrine fumée 3-4 min. Réservez hors de la poêle. \nFaites revenir les oignons 5-6 min dans les sucs de cuisson, ou jusqu'à ce qu'ils commencent à brunir.  Ajoutez, par personne : ½ cc de vinaigre balsamique noir, ⅓ sachet de thym séché et ½ cc de sucre. Laissez confire 3-4 min de plus.\n\nL'ASTUCE DU CHEF : Versez un peu de beurre ou d'huile si la sauteuse accroche trop."
+    },
+    {
+      "index": 2,
+      "text": "Étalez une fine couche de moutarde (selon le goût) sur une tranche de pain par personne. Répartissez la poitrine fumée, puis le fromage à raclette par-dessus. Finissez avec un peu de confit d'oignon. \nPlacez une tranche de pain par-dessus pour former un croque par personne.\nFaites chauffer une noisette de beurre dans une poêle à feu moyen-vif. Faites-y revenir les croques 3-4 min de chaque côté, ou jusqu'à ce qu'ils soient bien dorés et que le fromage soit fondu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez la salade grossièrement en lanières. Épluchez et râpez la carotte avec une râpe à gros grains.\nCoupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en tranches.\nFaites une vinaigrette en mélangeant un peu de vinaigre balsamique avec un filet d’huile d'olive dans un saladier. Salez et poivrez. Ajoutez la salade, la carotte et la pomme au saladier au moment de servir.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les croques en deux. Servez-en deux moitiés par personne dans les assiettes.\nServez avec la salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T15:19:54+00:00",
+  "archivedAt": "2026-11-30T18:08:37.992Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812200c1712eb5d5739a?country=FR&locale=fr-FR"
+}

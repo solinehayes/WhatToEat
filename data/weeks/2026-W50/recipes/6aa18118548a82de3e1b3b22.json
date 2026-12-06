@@ -1,0 +1,158 @@
+{
+  "id": "6aa18118548a82de3e1b3b22",
+  "uuid": "11df1f9b-eb6a-40f6-9db8-3dabab527c99",
+  "uniqueRecipeCode": "RFR21298-20",
+  "name": "Pizza Bella Festa : coppa & stracciatella",
+  "headline": "avec de la crème de basilic",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/pizza-bella-festa-coppa-and-stracciatella-6aa18118548a82de3e1b3b22",
+  "slug": "pizza-bella-festa-coppa-and-stracciatella",
+  "imagePath": "/image/HF_Y25_R227_W24_FR_RFR21298-15_MAIN_edit_high-3aa99ff8.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "quick",
+    "mediterranean",
+    "soup-stew",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6503359232e9107c6db92035",
+      "name": "Pâte à pizza",
+      "type": "pizza-dough",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6438256b184668ed677d9e31",
+      "name": "Coppa",
+      "type": "coppa-di-parma",
+      "amount": 5,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 0.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nDans un bol, mélangez la passata (environ 100 g par personne) avec, par personne : ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) et ½ cc de sucre. \nSalez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Déroulez la pâte à pizza sur une plaque de cuisson. \nÉtalez la sauce tomate par-dessus en laissant un bord de 1 cm.\nEnfournez la pizza 15-18 min, ou jusqu'à ce que la pâte soit bien cuite (soulevez-la légèrement pour vérifier la cuisson en dessous)."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, écrasez la burrata avec une fourchette.\nAjoutez-y un mince filet de lait et continuez à écraser jusqu'à obtenir une consistance onctueuse semblable à la stracciatella.\nVersez un filet d'huile d'olive. Salez et poivrez.\nRéservez au réfrigérateur jusqu'au service."
+    },
+    {
+      "index": 4,
+      "text": "Faites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre balsamique dans un saladier. Salez et poivrez. \nDéchirez grossièrement la coppa."
+    },
+    {
+      "index": 5,
+      "text": "Disposez des petits tas de stracciatella sur la pizza. Disposez-y un peu de salade et enfin la coppa. \nGarnissez la pizza avec la crème de basilic."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez le reste de la salade au saladier et mélangez.\nCoupez la pizza en parts et servez-les dans les assiettes.\nAccompagnez avec la salade."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-09T12:04:29+00:00",
+  "archivedAt": "2026-11-30T18:08:29.749Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18118548a82de3e1b3b22?country=FR&locale=fr-FR"
+}

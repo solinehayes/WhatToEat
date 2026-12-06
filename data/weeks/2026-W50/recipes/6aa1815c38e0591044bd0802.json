@@ -1,0 +1,152 @@
+{
+  "id": "6aa1815c38e0591044bd0802",
+  "uuid": "a06fe565-528f-4e9c-b14f-7e9696a81866",
+  "uniqueRecipeCode": "QFR27746-16",
+  "name": "Nouilles de riz express au porc & sauce sucrée",
+  "headline": "avec des légumes sautés & des cacahuètes",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-de-riz-express-au-porc-and-sauce-sucree-6aa1815c38e0591044bd0802",
+  "slug": "nouilles-de-riz-express-au-porc-and-sauce-sucree",
+  "imagePath": "/image/HF_Y24_R226_W51_FR_QFR27746-1_Mainplant-based-mincehigh-cfa945e3.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "super-quick",
+    "worldwide",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "soya",
+    "sesame",
+    "peanuts",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Wok ou sauteuse avec couvercle",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6691c4d4857799fb13525473",
+      "name": "Mélange de légumes découpés",
+      "type": "winter-veggie-mix",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition pour les nouilles.\nCiselez l'ail. Coupez l'oignon en fines demi-lunes. \nFaites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu vif. \nFaites-y sauter la chair à saucisse, le mélange de légumes et l'oignon 4-6 min.\nAjoutez l'ail et faites sauter 1 min de plus."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les nouilles 4-8 min dans la casserole, ou jusqu'à ce qu'elles soient presque cuites ou al dente.\nÉgouttez-les et rincez-les à l'eau froide pour éviter qu'elles ne collent entre elles. Égouttez-les à nouveau."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, mélangez la sauce asiatique sucrée avec l'huile de sésame, la moitié de la sauce soja et un filet d'eau (voir L'ASTUCE). \nAjoutez la sauce au wok et laissez réduire 1 min en remuant.\n\nL'ASTUCE DU CHEF : N'ajoutez pas toute la sauce soja d'un coup, le porc est déjà salé. Goûtez avant d'en ajouter davantage."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les nouilles dans le wok et mélangez bien, pour que la sauce enrobe les nouilles.\nServez dans des assiettes creuses et parsemez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:42+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T14:48:58+00:00",
+  "archivedAt": "2026-11-30T18:09:06.688Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815c38e0591044bd0802?country=FR&locale=fr-FR"
+}

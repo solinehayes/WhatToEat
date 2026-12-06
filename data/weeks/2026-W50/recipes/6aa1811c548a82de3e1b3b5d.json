@@ -1,0 +1,179 @@
+{
+  "id": "6aa1811c548a82de3e1b3b5d",
+  "uuid": "5e6cfc26-9fae-4960-96c3-e49bb0c9ab79",
+  "uniqueRecipeCode": "RFR54880-3",
+  "name": "Crevettes à la sauce hoisin sucrée & brocoli",
+  "headline": "avec du riz & des cacahuètes",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/crevettes-a-la-sauce-hoisin-sucree-and-brocoli-6aa1811c548a82de3e1b3b5d",
+  "slug": "crevettes-a-la-sauce-hoisin-sucree-and-brocoli",
+  "imagePath": "/image/HF_Y26_R206_W50_FR_RFR54880-3_main_high-3bcadf5d.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "worldwide",
+    "family-friendly",
+    "spicy",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "crustaceans",
+    "sesame",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Écumoire",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c008b0da19477798647b",
+      "name": "Sauce au chili sucrée et épicée",
+      "type": "sweet-and-spicy-chili-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51215a0a0603e5708dcbd",
+      "name": "Eau",
+      "type": "eau-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nCoupez les bouquets de brocoli en fleurettes et les tiges en morceaux.\nPlongez-les dans l'eau 5-6 min, puis égouttez-les avec une écumoire en conservant l'eau de cuisson dans la casserole.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l'oignon nouveau en tronçons de 3 cm. Réservez un peu de la partie verte pour le dressage et ciselez-la finement.\nCiselez l'ail."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une sauteuse ou un wok à feu moyen-vif avec un filet d'huile de tournesol. Ajoutez le blanc d'oignon nouveau et faites revenir 2-3 min. Incorporez le brocoli, l'ail, puis déglacez avec la moitié de la sauce soja. Poursuivez la cuisson 2-3 min. \nRéservez les légumes hors de la sauteuse à couvert. Gardez la sauteuse pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Épongez les crevettes avec de l’essuie-tout. Saupoudrez-les de farine. Salez et poivrez.\nFaites chauffer un filet d'huile de tournesol dans la sauteuse des légumes à feu moyen-vif. Faites-y revenir les crevettes, 3-4 min. \nRéduisez à feu moyen. Versez la sauce hoisin, la sauce chili sucrée-épicée (ça pique ! Dosez-la selon votre goût), le reste de la sauce soja et la quantité d'eau indiquée. Mélangez 1-2 min, ou jusqu'à ce que la sauce enrobe bien les crevettes."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez l'huile de sésame au riz.\nSalez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nDisposez par-dessus les crevettes d'un côté et les légumes de l'autre.\nSaupoudrez de vert d'oignon nouveau et de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-21T09:22:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-11T12:49:15+00:00",
+  "archivedAt": "2026-11-30T18:08:32.838Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811c548a82de3e1b3b5d?country=FR&locale=fr-FR"
+}

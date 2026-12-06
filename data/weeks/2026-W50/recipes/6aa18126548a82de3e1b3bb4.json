@@ -1,0 +1,158 @@
+{
+  "id": "6aa18126548a82de3e1b3bb4",
+  "uuid": "056d08e0-5321-41a4-9540-e4324d72fbc7",
+  "uniqueRecipeCode": "QFR29803712-48",
+  "name": "Spaghetti au ragù bianco de bœuf & poireau",
+  "headline": "avec une crème de basilic & du fromage râpé",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/spaghetti-au-ragu-bianco-de-boeuf-and-poireau-6aa18126548a82de3e1b3bb4",
+  "slug": "spaghetti-au-ragu-bianco-de-boeuf-and-poireau",
+  "imagePath": "/image/HF_Y24_R201_W41_FR_QFR29803712-16_MAIN_high-395cab87.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Spatule",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "674663f0fb7a3ff84744c54e",
+      "name": "Spaghetti",
+      "type": "spaghetti",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 75,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude. Portez une casserole d’eau salée à ébullition pour les pâtes.\nCiselez finement l’ail et l’oignon.\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nFaites cuire les spaghetti 9-11 min. Réservez 1-2 cs d’eau de cuisson par personne, puis égouttez-les."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une grande sauteuse à feu moyen-vif. Faites-y revenir le bœuf haché 3-4 min en émiettant bien la viande avec une spatule. Réservez-la hors de la sauteuse. Enlevez le surplus de gras si nécessaire. \nAjoutez l'oignon, l'ail et le poireau et faites-les revenir 3-4 min.\nDéglacez avec le vinaigre balsamique blanc (ou du vin blanc si vous en avez), et ajoutez ⅓ sachet d'origan séché par personne. Faites revenir 4-6 min. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "À feu moyen-doux, versez le bouillon et la moitié du mascarpone dans la sauteuse. Faites mijoter 3-5 min.\nAjoutez les spaghetti, la viande hachée, la crème de basilic, le reste du mascarpone et l’eau de cuisson. Faites réchauffer le tout 1-2 min."
+    },
+    {
+      "index": 4,
+      "text": "Servez les spaghetti et ragù bianco de bœuf dans des assiettes creuses.\nPoivrez et saupoudrez de fromage râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-30T14:00:33+00:00",
+  "archivedAt": "2026-11-30T18:08:39.519Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18126548a82de3e1b3bb4?country=FR&locale=fr-FR"
+}

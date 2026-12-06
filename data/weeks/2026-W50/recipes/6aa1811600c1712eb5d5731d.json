@@ -1,0 +1,172 @@
+{
+  "id": "6aa1811600c1712eb5d5731d",
+  "uuid": "81875666-1ea7-4db3-9bf9-8a4dda651a7d",
+  "uniqueRecipeCode": "RFR57558-3",
+  "name": "Involtini : roulé de dinde au pecorino-épinards",
+  "headline": "avec des légumes rôtis & des pignons de pin",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/involtini-roule-de-dinde-au-pecorino-epinards-6aa1811600c1712eb5d5731d",
+  "slug": "involtini-roule-de-dinde-au-pecorino-epinards",
+  "imagePath": "/image/HF_Y26_R219_W50_FR_RFR57558-3_main_high-fee5bfb3.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "healthy",
+    "extra-vegetables",
+    "high-protein",
+    "spicy",
+    "season-autumn",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Saladier",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre et la carotte, puis coupez-les en dés de 2 cm.\nSur une plaque recouverte de papier sulfurisé, mélangez les légumes avec un filet d'huile d'olive, ½ cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût), du sel et du poivre.\nEnfournez-les 30-40 min, ou jusqu'à ce qu'ils soient dorés."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'ail et l'oignon.\nAprès avoir lavé les épinards, hachez-les finement.\nDans un saladier, ajoutez la moitié des épinards, le pecorino, les pignons, la moitié de l'ail, un filet d'huile d'olive, du sel et du poivre. Mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Couvrez les tranches de dinde d’un film étirable et affinez-les en les « frappant » avec un rouleau ou votre main.\nMettez le mélange d'épinards sur la dinde, puis roulez fermement le tout.\n\nL'ASTUCE DU CHEF : Utilisez des cure-dents pour maintenir les roulés."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une casserole à feu moyen-vif.\nFaites revenir l'oignon, le reste d'ail et 1 cc d'épices à l'italienne par personne 3-4 min.\nAjoutez les roulés de dinde, puis snackez-les 1 min sur chaque face, ou jusqu'à ce qu'ils soient colorés.\nDéglacez la casserole avec ½ cc de vinaigre balsamique blanc (ou du vin blanc) par personne."
+    },
+    {
+      "index": 5,
+      "text": "Versez dans la casserole la chair de tomates et, par personne : ½ cc de sucre et ¼ cube de bouillon émietté. Laissez mijoter à couvert à feu moyen 10-15 min, ou jusqu'à ce que la sauce ait légèrement réduit et la viande soit cuite à cœur.\nRetournez la viande à mi-temps.\nAjoutez le reste d'épinards et faites-les cuire 1-2 min, ou jusqu'à ce qu'ils flétrissent."
+    },
+    {
+      "index": 6,
+      "text": "Servez les légumes rôtis d'un côté des assiettes creuses.\nVersez la sauce de l'autre côté et disposez les rouleaux de dinde par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-17T09:15:57+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:44+00:00",
+  "archivedAt": "2026-11-30T18:08:28.080Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811600c1712eb5d5731d?country=FR&locale=fr-FR"
+}

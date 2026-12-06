@@ -1,0 +1,152 @@
+{
+  "id": "6aa1812100c1712eb5d57376",
+  "uuid": "84e548a5-3cf5-495e-8563-be9d6aec7491",
+  "uniqueRecipeCode": "RFR29804031-70",
+  "name": "Saucisse-lentilles façon petit salé",
+  "headline": "avec des lardons & du laurier",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/saucisse-lentilles-facon-petit-sale-6aa1812100c1712eb5d57376",
+  "slug": "saucisse-lentilles-facon-petit-sale",
+  "imagePath": "/image/HF_Y25_R233_W17_FR_RFR29804031-29_Main_high-0303a7e2.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "bistrot",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Poêle",
+    "Passoire"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000b9d07cd5d38d7c99",
+      "name": "Lentilles vertes",
+      "type": "green-lentils",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 0.75,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'oignon et l'ail.\nÉpluchez et coupez la carotte en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre 1 cc de beurre par personne dans une grande casserole ou une marmite à feu moyen. Faites-y revenir l'oignon, les lardons et la carotte 3-5 min.\nAjoutez l'ail et poursuivez la cuisson 1 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les lentilles et le laurier, puis versez, par personne : 225 ml d’eau froide, ¼ cube de bouillon émietté et ¼ sachet de thym séché (selon votre goût) dans la marmite. \nCouvrez et laissez cuire 35-50 min à feu doux, ou jusqu'à ce que les lentilles soient cuites. Vérifiez la cuisson en les goûtant (attention à ne pas vous brûler).\n\nL'ASTUCE DU CHEF : Versez de l'eau aux lentilles en cours de cuisson si besoin. Veillez à ce qu'elles n'accrochent pas."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer une poêle à feu moyen-vif. Faites-y dorer les saucisses à sec 3-4 min. Réservez-les hors du feu dans la poêle.\nPiquez les saucisses avec une fourchette.\nAu bout de 20 min de cuisson des lentilles, ajoutez les saucisses dans la casserole. Retournez à mi-cuisson."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les lentilles sont cuites (elles doivent être fondantes), réservez les saucisses hors de la casserole et ôtez le laurier. S'il reste de l'eau de cuisson aux lentilles, égouttez-les.\nCoupez les saucisses en tranches de 1 cm d'épaisseur. Attention à ne pas vous brûler.\nAjoutez 1 cs de crème par personne et les saucisses à la marmite, puis mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez les saucisses-lentilles façon petit salé dans les assiettes.\nAjustez l'assaisonnement en poivre selon votre goût (attention, les lardons et le bouillon sont déjà salés)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-04T12:14:04+00:00",
+  "archivedAt": "2026-11-30T18:08:38.000Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812100c1712eb5d57376?country=FR&locale=fr-FR"
+}

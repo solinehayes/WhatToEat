@@ -1,0 +1,146 @@
+{
+  "id": "6aa18127548a82de3e1b3bbb",
+  "uuid": "2edd35e5-0d57-42fb-9adf-8358c9234082",
+  "uniqueRecipeCode": "QFR59374-10",
+  "name": "Bowl rapide : galette de poisson pané & edamame",
+  "headline": "avec un coleslaw & une sauce asiatique épicée",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-rapide-galette-de-poisson-pane-and-edamame-6aa18127548a82de3e1b3bbb",
+  "slug": "bowl-rapide-galette-de-poisson-pane-and-edamame",
+  "imagePath": "/image/HF_Y26_R219_W43_FR_QFR59374-7_main_high-72efd211.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "super-quick",
+    "healthy",
+    "spicy",
+    "pescatarian",
+    "extra-vegetables",
+    "calorie-smart",
+    "air-fryer",
+    "season-autumn",
+    "season-summer",
+    "season-spring"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "fish",
+    "soya",
+    "egg",
+    "mustard",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6a0ef8aeab504c4de2b52347",
+      "name": "Galette de poisson",
+      "type": "fish-burger-breaded",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69738789bcdfd65d69c2bfb7",
+      "name": "Edamame",
+      "type": "frozen-edamame-beans",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nFaites-y colorer le poisson pané 2-3 min de chaque côté, ou jusqu'à ce qu'il soit doré et cuit à cœur.\n\nMAKE IT AIRFRYER : Placez le poisson pané dans le panier avec un filet d’huile d’olive. Faites cuire 8-10 min à 180°C, en le retournant à mi-cuisson pour qu’il soit bien doré et croustillant."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez le citron en quartiers.\nMélangez la sauce soja avec la sriracha (ça pique ! Dosez-la selon votre goût), l'aïoli et le jus de ¼ citron dans un petit bol.\nCoupez le concombre en fines demi-lunes.\nCoupez la salade en fines lanières.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, ajoutez le concombre, la salade, le mélange de carotte et chou et les edamames.\nArrosez d'un petit filet d'huile d'olive et la moitié de la sauce. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Disponez la salade dans des bols ou des assiettes.\nPlacez le poisson pané par-dessus. \nArrosez le reste de la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-30T09:24:42+00:00",
+  "archivedAt": "2026-11-30T18:08:39.523Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18127548a82de3e1b3bbb?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "6aa1811b38e0591044bd055c",
+  "uuid": "94f2de59-0aa8-4b23-8838-89dee9ee1e62",
+  "uniqueRecipeCode": "RFR29804551-23",
+  "name": "Le traditionnel boudin blanc aux pommes & purée",
+  "headline": "avec du cantal AOP & une sauce moutarde",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/le-traditionnel-boudin-blanc-aux-pommes-and-puree-6aa1811b38e0591044bd055c",
+  "slug": "le-traditionnel-boudin-blanc-aux-pommes-and-puree",
+  "imagePath": "/image/HF_Y25_R229_W51_FR_RFR29804551-12_Main_-2cutlery_edit2_high-18998f31.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "classic-plates",
+    "regional-specialty",
+    "season-autumn",
+    "season-spring",
+    "season-winter"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Poêle avec couvercle",
+    "Râpe",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1ef2f7ab566d48263e0ca",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073d179c6d10cd16eab71a",
+      "name": "Boudin blanc",
+      "type": "white-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nÉpluchez, puis coupez les pommes de terre en dés de 2 cm.\nCoupez les oignons en fines demi-lunes. Ciselez l'ail.\nLavez bien les pommes ou épluchez-les si vous le préférez, ôtez le trognon, puis coupez-les en huit quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les pommes de terre dans la casserole 12-15 min, ou jusqu'à ce que vous puissiez les écraser facilement.\nRéservez un peu d’eau de cuisson (environ ¼ louche pour 2 personnes), puis égouttez et réservez-les."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre 1 cs de beurre par personne dans une grande poêle à feu moyen-vif (utilisez 2 poêles si vous êtes nombreux à table).\nFaites-y revenir les pommes, les oignons et le boudin 6-8 min, ou jusqu'à ce qu'ils commencent à dorer.\nRetournez le boudin et les pommes, puis ajoutez le sucre, l'ail et 1 cs d'eau par personne.\nPoursuivez la cuisson 8-10 min à feu moyen, ou jusqu'à ce que les pommes et les oignons soient fondants et colorés. Veillez à ce qu'ils ne brûlent pas. Déglacez la poêle avec le vinaigre balsamique noir et mélangez. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Râpez le cantal.\nLorsque les pommes de terre sont cuites, écrasez-les avec un presse-purée. Ajoutez ½ cs de beurre par personne ainsi qu'un filet de lait et l'eau de cuisson réservée pour l'onctuosité.\nAjoutez-y le cantal râpé et ¼ sachet de thym séché par personne (selon votre goût). Salez, poivrez et mélangez jusqu’à ce que le cantal soit bien incorporé. Réservez à couvert jusqu'au service."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les pommes, les oignons et le boudin sont cuits, réservez-les à couvert, hors de la poêle.\nAjoutez la crème et ½ cc de moutarde par personne à la poêle. Salez et poivrez.\nRemuez et laissez réduire 3-5 min à feu moyen, ou jusqu'à ce que la sauce épaississe un peu.\n\nL'ASTUCE DU CHEF : Si la sauce est trop liquide, prolongez la cuisson de quelques minutes. Si elle ne l’est pas assez, ajoutez un petit filet d’eau."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans les assiettes à côté du boudin blanc, des oignons et des pommes.\nVersez la sauce par-dessus.\nAjustez l'assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:07+00:00",
+  "archivedAt": "2026-11-30T18:08:32.874Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811b38e0591044bd055c?country=FR&locale=fr-FR"
+}

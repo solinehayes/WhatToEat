@@ -1,0 +1,175 @@
+{
+  "id": "6aa18111548a82de3e1b3ae4",
+  "uuid": "57504e26-e207-49b8-901a-c0b38433108b",
+  "uniqueRecipeCode": "RFR30946-13",
+  "name": "Soupe d'hiver au chou, céleri & lardons",
+  "headline": "garnie de fromage frais & croûtons à l'ail",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-dhiver-au-chou-celeri-and-lardons-6aa18111548a82de3e1b3ae4",
+  "slug": "soupe-dhiver-au-chou-celeri-and-lardons",
+  "imagePath": "/image/HF_Y24_R231_W46_FR_RFR30946-1_Main_high-d5afc8d7.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "extra-vegetables",
+    "healthy",
+    "season-winter"
+  ],
+  "allergens": [
+    "celery",
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0aec6444e7a7ab4bd6632",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "64073f16df6297bb5beef2b7",
+      "name": "Chou vert frisé",
+      "type": "savoy-cabbage",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64396863c26f2e77c4a9e545",
+      "name": "Herbes de Provence",
+      "type": "provencal-herbs",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'oignon et l'ail.\nÉpluchez et coupez la carotte en fines demi-lunes. Coupez 30-35 g de céleri branche par personne, puis coupez-le en très petits dés de 5 mm. \nRetirez le cœur blanc du chou (comptez environ 150 g par personne), puis coupez les feuilles en fines lanières.\nÉpluchez les pommes de terre et coupez-les en dés de 2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une grande casserole ou une marmite à sec et à feu moyen-vif.\nAjoutez-y les lardons. Faites-les dorer 1-2 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez-y l'oignon, la carotte et le céleri. Prolongez la cuisson de 2-3 min, ou jusqu'à ce qu'ils commencent à colorer.\nDéglacez avec le vinaigre de vin rouge (ou vinaigre de cidre) et mélangez quelques secondes."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les pommes de terre, mouillez à hauteur, puis ajoutez le chou, la moitié de l'ail et, par personne : ½ cc de moutarde et ½ cc d'herbes de Provence.\nFaites cuire 22-25 min, ou jusqu'à ce que les légumes (notamment la carotte et le céleri) soient fondants.\n\nL'ASTUCE DU CHEF : Ajoutez un petit filet d'eau ou de bouillon si la soupe est trop épaisse. Attention, cela peut augmenter votre consommation de sel."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, déchirez ou coupez 1 tranche de pain par personne en petits dés d'environ 1½ cm et mélangez-les dans un bol avec le reste d'ail et, par personne : ½ cc d'huile d’olive, ½ cc d'herbes de Provence, du sel et du poivre.\nFaites chauffer une poêle à feu moyen-vif et faites-y dorer les croûtons 6-8 min, ou jusqu’à ce qu’ils soient croustillants."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez le fromage frais aux herbes dans la soupe, rectifiez l'assaisonnement en sel et poivre et mélangez bien.\nServez la soupe dans de grands bols ou des assiettes creuses. \nSaupoudrez-la de croûtons à l'ail et dégustez aussitôt pour garder les croûtons croustillants !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:47+00:00",
+  "archivedAt": "2026-11-30T18:08:24.828Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18111548a82de3e1b3ae4?country=FR&locale=fr-FR"
+}

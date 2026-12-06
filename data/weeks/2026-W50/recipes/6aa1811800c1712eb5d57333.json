@@ -1,0 +1,167 @@
+{
+  "id": "6aa1811800c1712eb5d57333",
+  "uuid": "9549b129-b275-4ce4-8457-52808bfec1b8",
+  "uniqueRecipeCode": "QFR60148-8",
+  "name": "Nuggets de poulet fusion & mayo-sriracha",
+  "headline": "avec du riz & une vinaigrette sésame-piment",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nuggets-de-poulet-fusion-and-mayo-sriracha-6aa1811800c1712eb5d57333",
+  "slug": "nuggets-de-poulet-fusion-and-mayo-sriracha",
+  "imagePath": "/image/HF_Y26_R224_W42_FR_QFR60148-6_main_high-fba378b1.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "quick",
+    "season-winter",
+    "season-autumn",
+    "season-spring"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "sesame",
+    "egg",
+    "mustard",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Shallow Dish",
+    "Poêle",
+    "Petit bol",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69b98437d378378da7aba693",
+      "name": "Épices à la chinoise",
+      "type": "chinese-five-spice",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce que le riz soit tendre.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nÉgouttez le riz, mélangez-le avec 1 pincée de zestes de citron et réservez-le à couvert.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Saupoudrez le poulet avec ½ sachet du mélange d'épices à la chinoise par personne. Enrobez-le bien.\nDans une assiette creuse, mélangez la farine avec du sel et du poivre. \nDans une deuxième assiette, battez l'œuf et dans une troisième, mélangez la chapelure panko avec une bonne pincée de sel et de poivre.\nTrempez successivement le poulet dans la farine, puis dans l'œuf et enfin dans la chapelure, en veillant à ce qu'il soit entièrement recouvert."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un généreux filet d'huile de tournesol dans une grande poêle.\nFaites-y cuire le poulet 3-4 min de chaque côté, ou jusqu'à ce qu'il soit doré et cuit à cœur.\nRéservez-le sur une assiette recouverte d'essuie-tout.\nCoupez la salade en 4 quartiers et le concombre en demi-lunes. \nDans un petit bol, mélangez l'huile de sésame, quelques gouttes de jus de citron, du sel et du poivre. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez la mayonnaise avec la sriracha (ça pique ! Dosez-la selon votre goût). \nDans une assiette creuse ou un bol, ajoutez le riz en base.\nDéposez les poulets frits au centre et les crudités sur le côté. Arosez ces dernières de sauce sésame.\nServez avec la mayo-sriracha."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:26+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T14:51:34+00:00",
+  "archivedAt": "2026-11-30T18:08:29.797Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1811800c1712eb5d57333?country=FR&locale=fr-FR"
+}

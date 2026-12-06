@@ -1,0 +1,154 @@
+{
+  "id": "6ac7a260bf081614eb6d890c",
+  "uuid": "6e0b4c2e-7f57-4fce-8c9f-3602893fc970",
+  "uniqueRecipeCode": "RFR60394-14",
+  "name": "Poulet aux marrons de Cyril Lignac",
+  "headline": "garni de copeaux de champignon & ciboulette",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/poulet-aux-marrons-de-cyril-lignac-6ac7a260bf081614eb6d890c",
+  "slug": "poulet-aux-marrons-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-7417_Q4_26_HF_DECEMBER_Drop_Chef_partnershipxCyril-Lignac_Menu_Overlay_Print_04-032a6d74.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "family",
+    "season-winter"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "64f199da71b62ce128332348",
+      "name": "Marrons",
+      "type": "chestnuts",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre et coupez-les en rondelles de 5 mm.\nPlacez les pommes de terre sur une plaque recouverte de papier sulfurisé. Arrosez d’un filet d'huile d’olive et d'une noisette de beurre. \nSalez, poivrez et mélangez bien. Enfournez-les 15-25 min. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez un champignon en très fins copeaux pour le dressage et coupez le reste en quartiers (ou en 8 pour les plus gros) et les marrons en deux. \nCiselez l'échalote et l'ail. \nCiselez la ciboulette.\nCoupez les filets de poulet en dés."
+    },
+    {
+      "index": 3,
+      "text": "Dans une poêle, faites chauffer un filet d'huile d'olive à feu moyen-vif avec une noisette de beurre. Faites-y revenir l'échalote 1-2 min, puis ajoutez les dés de poulet 4-5 min, ou jusqu'à ce qu'ils soient bien dorés et cuits à cœur (ils ne doivent plus être rosés).\nSalez et poivrez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Déglacez les sucs du poulet avec ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nAjoutez les champignons. Colorez le tout 5-6 min, puis incorporez les marrons et l'ail.  Faites de nouveau revenir le tout 3 min."
+    },
+    {
+      "index": 5,
+      "text": "À feu moyen, déglacez la garniture avec la crème, ¼ cube de bouillon par personne. \nAjoutez la moitié de la ciboulette ciselée à la poêle et laissez mijoter 1-2 min, ou jusqu'à ce que la sauce soit légèrement épaisse."
+    },
+    {
+      "index": 6,
+      "text": "Servez le mijoté de poulet aux marrons dans les assiettes.\nAjoutez les pommes de terre sur le côté. \nDécorez les assiettes avec le reste de ciboulette et les copeaux de champignons. \nRectifiez l'assaisonnement selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T14:02:36+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:45+00:00",
+  "archivedAt": "2026-11-30T18:09:06.774Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7a260bf081614eb6d890c?country=FR&locale=fr-FR"
+}

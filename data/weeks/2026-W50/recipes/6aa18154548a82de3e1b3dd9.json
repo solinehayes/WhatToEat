@@ -1,0 +1,194 @@
+{
+  "id": "6aa18154548a82de3e1b3dd9",
+  "uuid": "67b4ca0e-88c3-4ffc-8ba6-0e6a285f38d7",
+  "uniqueRecipeCode": "PFR44989-14",
+  "name": "Mijoté de veau au coin du feu, purée & champis",
+  "headline": "garni d'huile saveur truffe & ciboulette",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/mijote-de-veau-au-coin-du-feu-puree-and-champis-6aa18154548a82de3e1b3dd9",
+  "slug": "mijote-de-veau-au-coin-du-feu-puree-and-champis",
+  "imagePath": "/image/HF_Y25_R291_W50_FR_PFR44989-2_Main_edit_high-25c8d263.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "premium-ingredient",
+    "regional-specialty",
+    "pork-free",
+    "curries",
+    "season-winter",
+    "season-autumn",
+    "season-spring"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Casserole",
+    "Presse-purée",
+    "Passoire"
+  ],
+  "prepTimeMin": 80,
+  "totalTimeMin": 40,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67eb2f2d04b78afaf8eb4ff4",
+      "name": "Sauté de veau",
+      "type": "diced-veal-loin",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123381b4b295e66f0260",
+      "name": "Vinaigre de vin blanc",
+      "type": "vinaigre-de-vin-blanc-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en deux ou en quatre pour les plus gros.\nCiselez finement l'ail et l'oignon. Épluchez les carottes et coupez-les en demi-lunes de 3-4 mm."
+    },
+    {
+      "index": 2,
+      "text": "Épongez le veau avec de l’essuie-tout. Salez et poivrez. Faites chauffer un généreux filet d'huile de tournesol et une noix de beurre dans une marmite ou une grande casserole à feu vif. Faites-y dorer le veau de tous les côtés 3-4 min pour le colorer. Réservez les morceaux dans un récipient hors du feu.\nBaissez le feu et ajoutez l'oignon, l'ail, la carotte, et les champignons à la marmite. Faites-les dorer 3-5 min dans les sucs de la viande à feu moyen-vif. Remettez la viande dans la marmite et déglacez avec le vinaigre balsamique blanc (ou du vin blanc si vous en avez)."
+    },
+    {
+      "index": 3,
+      "text": "À feu moyen-vif, ajoutez la farine tout en continuant de mélanger.\nVersez le bouillon et grattez le fond et les bords de la marmite pour décoller les sucs de cuisson. Ajoutez le laurier. \nBaissez le feu, couvrez et laissez mijoter 1h-1h10 à feu moyen-doux. Remuez de temps à autre et versez éventuellement un trait d'eau si le mijoté accroche. \n\nL'ASTUCE DU CHEF : Si vous n’êtes pas pressés, vous pouvez prolonger la cuisson de 1h afin que la viande soit bien tendre."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, portez une casserole d'eau à ébullition.\nÉpluchez les pommes de terre et coupez-les en dés de 2 cm. Faites-les cuire dans l'eau bouillante salée 12-15 min. Égouttez-les en conservant une louche d'eau de cuisson. Réduisez-les en purée avec un presse-purée. Ajoutez un filet d'eau de cuisson pour l’onctuosité. Salez et poivrez. Versez l'huile saveur truffe. Mélangez bien et réservez."
+    },
+    {
+      "index": 5,
+      "text": "Ciselez la ciboulette.\nUne fois la viande cuite, ajoutez la crème et 1 cc de moutarde par personne à la marmite.\nGoutez la sauce, et réctifiez l'assaisonnement si nécessaire."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans des assiettes creuses.\nAjoutez le mijoté de veau aux champignons sur le dessus. Parsemez de ciboulette.\nDégustez sans attendre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:23+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:08+00:00",
+  "archivedAt": "2026-11-30T18:09:00.630Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18154548a82de3e1b3dd9?country=FR&locale=fr-FR"
+}

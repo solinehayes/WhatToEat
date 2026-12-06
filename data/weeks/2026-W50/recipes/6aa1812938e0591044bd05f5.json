@@ -1,0 +1,189 @@
+{
+  "id": "6aa1812938e0591044bd05f5",
+  "uuid": "696fc246-cf64-404e-9845-2cf9612d50fb",
+  "uniqueRecipeCode": "QFR59623-4",
+  "name": "Bowl de tofu sauce BBQ & portobellos",
+  "headline": "avec du riz & du coleslaw",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-tofu-sauce-bbq-and-portobellos-6aa1812938e0591044bd05f5",
+  "slug": "bowl-de-tofu-sauce-bbq-and-portobellos",
+  "imagePath": "/image/HF_Y26_R244_W50_FR_QFR59623-4_main_high-493a5eef.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "season-autumn",
+    "season-winter",
+    "season-spring"
+  ],
+  "allergens": [
+    "soya",
+    "egg",
+    "mustard",
+    "gluten",
+    "wheat",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-almonds",
+    "traces-of-peanuts",
+    "traces-of-gluten",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-rye",
+    "traces-of-spelt",
+    "traces-of-brazil_nuts",
+    "traces-of-oats",
+    "traces-of-nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-macadamia",
+    "traces-of-barley",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Saladier",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69c17d13814691069108b584",
+      "name": "Chou rouge",
+      "type": "red-cabbage",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad0d8407ab566d48263c20a",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6993594728cd689c41ea96da",
+      "name": "Sauce BBQ façon Carolina Gold",
+      "type": "south-carolina-style-bbq-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69d4d3eb4604fa2f60f04e3a",
+      "name": "Oignons frits",
+      "type": "fried-onion",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nPendant ce temps, épluchez et râpez la carotte avec une râpe à gros grains.\nCoupez le chou rouge en très fines lanières.\nCiselez l'ail.\nNettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches."
+    },
+    {
+      "index": 2,
+      "text": "Égouttez le tofu, disposez-le entre quelques feuilles d'essuie-tout et posez une sauteuse (ou un objet lourd) par-dessus. Appuyez un peu sur le fond de la sauteuse avec vos mains pour presser le tofu et lui retirer une partie de son eau. Laissez la sauteuse sur le tofu jusqu'à son utilisation.\nCoupez le tofu en dés de 1-2 cm. \nDans un saladier, versez la mayonnaise et, par personne : ½ cc de moutarde, 1 cc de vinaigre balsamique, du sel et du poivre.\nAjoutez le chou rouge et la carotte, puis mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif. Faites-y revenir le tofu et les portobellos 5-7 min, ou jusqu'à ce qu'ils soient dorés.\nAjoutez l'ail et ⅓ sachet de paprika fumé par personne. Faites revenir 1 min de plus.\nDéglacez le contenu de la sauteuse avec la sauce BBQ façon Carolina Gold et la sauce soja. Poivrez. Faites chauffer 1 min."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans les assiettes creuses.\nRépartissez le tofu, les portobellos et le coleslaw sur le riz. \nGarnissez avec les oignons frits."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-22T15:52:41+00:00",
+  "hellofreshUpdatedAt": "2026-11-25T14:12:20+00:00",
+  "archivedAt": "2026-11-30T18:08:41.285Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812938e0591044bd05f5?country=FR&locale=fr-FR"
+}

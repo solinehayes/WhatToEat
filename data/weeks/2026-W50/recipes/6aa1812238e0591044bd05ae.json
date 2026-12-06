@@ -1,0 +1,177 @@
+{
+  "id": "6aa1812238e0591044bd05ae",
+  "uuid": "39338494-4a9f-4594-814e-3e0f89465e62",
+  "uniqueRecipeCode": "PFR60232-4",
+  "name": "Le Ho ho ho : effiloché de canard à l'orange",
+  "headline": "avec des frites de légumes & un chutney",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/le-ho-ho-ho-effiloche-de-canard-a-lorange-6aa1812238e0591044bd05ae",
+  "slug": "le-ho-ho-ho-effiloche-de-canard-a-lorange",
+  "imagePath": "/image/HF_Y26_R292_W50_FR_PFR60232-4_main_edit_high-31eed2a6.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "christmas",
+    "season-winter",
+    "season-spring",
+    "season-autumn",
+    "season-summer"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986164",
+      "name": "Chutney piquant aux oignons",
+      "type": "spicy-onion-chutney",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6ac3990cb89f8537d5ab6853",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220 °C (200 °C chaleur tournante).\nÉpluchez les pommes de terre et la carotte, puis coupez-les en frites de 1 cm d'épaisseur.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive, du sel et du poivre. \nEnfournez-les 30-40 min, ou jusqu'à ce qu'elles soient dorées."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien l'orange et prélevez-en le zeste avec une râpe fine. Pressez le jus de ¼ d'orange par personne.\nDans une casserole, placez la cuisse de canard. Faites chauffer à feu moyen 7-8 min pour faire fondre la graisse et réchauffer la viande. \nLorsque la graisse est fondue, récupérez-la dans un bol en conservant la viande dans la casserole. Retirez les os et la peau et déchirez la chair entre vos doigts (attention à ne pas vous brûler)."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez le chutney d'oignon (ça pique ! Dosez-le selon votre goût), une pincée de zeste et le jus d'orange, du poivre et ½ cc de romarin séché par personne (selon le goût). \nFaites cuire à feu moyen-vif 3-4 min, ou jusqu'à ce que la sauce ait épaissi et enrobe bien la viande. Réservez à couvert. \nEffeuillez et ciselez finement le persil."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez la mayonnaise avec une pointe de moutarde, du persil, une pincée de zeste d'orange, ½ cc de vinaigre de vin (ou vinaigre de cidre) par personne, du sel et du poivre. \nOuvrez les pains burger en deux. Étalez un peu de graisse de canard sur chaque face (vous pouvez conserver le reste au réfrigérateur pour une autre utilisation). \nLorsqu'il reste 5 min de cuisson aux frites, ajoutez les pains côté mie vers le bas sur la plaque et renfournez le tout 4-6 min."
+    },
+    {
+      "index": 5,
+      "text": "Réalisez une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre avec du sel et du poivre. Ajoutez la salade et mélangez.\nDéposez un peu de salade sur les parties basses des pains.\nDéposez l'effiloché de canard par-dessus. \nAjoutez un peu de mayonnaise aux herbes sur les parties hautes, puis refermez les burgers."
+    },
+    {
+      "index": 6,
+      "text": "Servez les burgers dans les assiettes. \nAjoutez les frites et le reste de salade à côté. \nServez le petit bol de mayonnaise restante pour pouvoir y tremper les frites."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-17T01:13:53+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T10:59:46+00:00",
+  "archivedAt": "2026-11-30T18:08:37.977Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812238e0591044bd05ae?country=FR&locale=fr-FR"
+}
