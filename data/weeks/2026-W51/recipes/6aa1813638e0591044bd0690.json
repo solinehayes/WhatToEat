@@ -1,0 +1,154 @@
+{
+  "id": "6aa1813638e0591044bd0690",
+  "uuid": "2ea1ccc9-f169-4dad-b705-33036ea5e543",
+  "uniqueRecipeCode": "RFR18960-7",
+  "name": "Lieu & mijoté de haricots blancs au chorizo",
+  "headline": "avec du paprika fumé & du persil",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-and-mijote-de-haricots-blancs-au-chorizo-6aa1813638e0591044bd0690",
+  "slug": "lieu-and-mijote-de-haricots-blancs-au-chorizo",
+  "imagePath": "/image/HF_Y26_R235_W15_FR_RFR18960-4_Main_high-db80f4df.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "one-pot",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "fish",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Marmite à soupe ou grande casserole avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3baf4af6d531d50ad2",
+      "name": "Haricots blancs",
+      "type": "cannellini-beans",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6ad0d8427ab566d48263c215",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l'ail et coupez l'oignon en fines demi-lunes.\nPréparez le bouillon avec de l'eau chaude."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive dans une marmite à feu moyen-vif.\nFaites-y dorer l’oignon et les dés de chorizo 5-6 min, ou jusqu’à ce qu'ils soient dorés et légèrement fondants.\nÉgouttez les haricots blancs (½ boîte par personne) dans une passoire.\nAjoutez-les à la marmite avec la chair de tomate, le bouillon, l'ail et 1 cc de paprika fumé par personne."
+    },
+    {
+      "index": 3,
+      "text": "Baissez le feu sur moyen et couvrez.\nLaissez mijoter 10 min, ou jusqu’à ce que les légumes soient cuits."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, effeuillez et ciselez le persil. \nTamponnez les filets de lieu avec de l’essuie-tout et assaisonnez-les avec du poivre et du sel."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque les légumes sont cuits, ajoutez la crème dans la marmite et mélangez. \nDisposez les filets de poisson sur les haricots blancs, couvrez et faites mijoter à feu doux 5-6 min, ou jusqu'à ce qu'ils soient cuits à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Servez le mijoté dans des assiettes creuses avec un filet de poisson par personne. Rectifiez l’assaisonnement si besoin.\nParsemez de persil haché."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-18T18:14:02+00:00",
+  "archivedAt": "2026-12-06T18:15:15.590Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813638e0591044bd0690?country=FR&locale=fr-FR"
+}

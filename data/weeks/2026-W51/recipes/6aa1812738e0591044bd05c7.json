@@ -1,0 +1,141 @@
+{
+  "id": "6aa1812738e0591044bd05c7",
+  "uuid": "f3f6b225-1ed1-491b-8760-c46948d88656",
+  "uniqueRecipeCode": "RNL0767-35",
+  "name": "Farfalle tricolores crémeuses, poulet & poireau",
+  "headline": "garnies de fromage & épices à l'italienne",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/farfalle-tricolores-cremeuses-poulet-and-poireau-6aa1812738e0591044bd05c7",
+  "slug": "farfalle-tricolores-cremeuses-poulet-and-poireau",
+  "imagePath": "/image/HF_Y25_R207_W39_FR_RNL0767-18_Main_high-324b0514.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "family-friendly",
+    "quick",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-soya",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "685eae07fa95d35ec9724aa0",
+      "name": "Farfalle tricolores",
+      "type": "fiocchi-tricolore",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\n\nLE SAVIEZ-VOUS ? « Farfalle » est le pluriel de « farfalla », qui signifie « papillon »."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poireau en 2 dans l'épaisseur, lavez-le bien, puis coupez-le en demi-lunes.\nCiselez l'ail.\nRecoupez le poulet en plus petits dés de 1½ cm environ.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les farfalle dans la casserole 7-9 min.\nÉgouttez-les en conservant un peu d'eau de cuisson (environ ¼ louche par personne) et réservez-les.\nPendant ce temps, faites chauffer un filet d'huile d’olive dans une sauteuse à feu moyen-vif. Faites-y dorer le poulet et l'ail 2-4 min.\nDéglacez avec 1 cc de vinaigre balsamique blanc (ou de riz) par personne. Ajoutez le poireau et, par personne : 1-2 cs d'eau et ⅓ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût). Salez et poivrez, puis couvrez et faites cuire 5-7 min, ou jusqu'à ce que le poireau soit fondant et le poulet soit cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez la quantité indiquée de crème et le fromage frais aux herbes, puis remuez bien. Laissez réduire 1-3 min, ou jusqu'à ce que la sauce épaississe. Versez un peu d'eau de cuisson des pâtes si besoin et selon la consistance de la sauce.\nIncorporez les pâtes, salez et poivrez, puis faites-les réchauffer 1 min.\nServez les pâtes au poulet dans les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:36+00:00",
+  "archivedAt": "2026-12-06T18:15:09.734Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812738e0591044bd05c7?country=FR&locale=fr-FR"
+}

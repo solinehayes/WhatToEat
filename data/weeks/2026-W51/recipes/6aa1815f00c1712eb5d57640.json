@@ -1,0 +1,188 @@
+{
+  "id": "6aa1815f00c1712eb5d57640",
+  "uuid": "48bed5b8-51f3-4de2-a29f-af1fb72ca7c2",
+  "uniqueRecipeCode": "PFR60400-14",
+  "name": "Koulibiac saumon-champignons de Cyril Lignac",
+  "headline": "avec une sauce au beurre blanc",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/koulibiac-saumon-champignons-de-cyril-lignac-6aa1815f00c1712eb5d57640",
+  "slug": "koulibiac-saumon-champignons-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-7417_Q4_26_HF_DECEMBER_Drop_Chef_partnershipxCyril-Lignac_Menu_Overlay_Print_02-c034b5fb.jpg",
+  "cuisines": [
+    "Russe"
+  ],
+  "tags": [
+    "christmas",
+    "egg-free",
+    "premium-ingredient",
+    "pescatarian",
+    "season-autumn",
+    "season-winter",
+    "season-spring"
+  ],
+  "allergens": [
+    "fish",
+    "gluten",
+    "wheat",
+    "milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Poêle",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Petit bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). Faites chauffer une petite casserole d'eau. Une fois l'eau à ébulition, faites-y cuire ½ œuf par personne 9-10 min. \nNettoyez les champignons avec un essuie-tout humide, puis hachez-les en petits dés de 5 mm. Ciselez l'échalote et l'oignon. Effeuillez et ciselez les herbes. Dans une poêle à feu vif, faites fondre une noisette de beurre et faites revenir l'oignon et les champignons 5-6 min."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nRetirez doucement la peau du saumon avec un couteau pointu. Pour cela, inclinez légèrement la lame vers celle-ci, puis faites glisser la lame sur toute la longueur du filet en maintenant la peau avec votre main.\nCoupez-le en petits dés de taille égale afin qu'ils cuisent de façon homogène."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Hachez grossièrement l'œuf. \nDans un bol, mélangez 2 cs de riz par personne avec les champignons, une pincée de zeste de citron et les ¾ des herbes.\nSortez la pâte du réfrigérateur et étalez-la sur une plaque recouverte de papier sulfurisé.\nPlacez l'œuf au centre en formant une ligne droite d'une largeur de 10 cm maximum. Salez et poivrez. Placez des dés de saumon par-dessus, puis la farce au riz et aux champignons."
+    },
+    {
+      "index": 4,
+      "text": "Rabattez les extrémités au centre.\nSéparez le jaune du blanc d'un œuf et battez le jaune dans un petit bol. Badigeonnez la pâte, puis refermez-la en soudant fermement. Retournez le feuilleté et badigeonnez l'extérieur d'œuf.\nBadigeonnez la surface du feuilleté, puis enfournez le tout environ 15-20 min, ou jusqu'à ce qu'il soit bien doré."
+    },
+    {
+      "index": 5,
+      "text": "Dans une petite casserole, ajoutez à froid l'échalote et, par personne, 1 cs de vinaigre de vin rouge (ou vinaigre de cidre). Faites cuire à feu moyen-doux et faites-le réduire 2-3 min, ou jusqu'à ce que l'échalote devienne translucide. \nAjoutez 1 cs de beurre par personne (soyez généreux !) et mélangez bien, puis ajoutez la crème et le reste des herbes.\nCoupez le feu et réservez cette préparation dans la casserole jusqu'au service."
+    },
+    {
+      "index": 6,
+      "text": "Faites une vinaigrette en mélangeant un peu de moutarde avec de l'huile d'olive et du vinaigre de vin dans un saladier. Salez et poivrez. Juste avant de passer à table, ajoutez la salade.\nLaissez refroidir un peu le feuilleté avant de le couper en parts. Servez-les dans les assiettes avec la sauce et la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:48:26+00:00",
+  "archivedAt": "2026-12-06T18:15:27.069Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815f00c1712eb5d57640?country=FR&locale=fr-FR"
+}

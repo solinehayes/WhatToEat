@@ -1,0 +1,180 @@
+{
+  "id": "6aa1813038e0591044bd0638",
+  "uuid": "449294fd-5cc7-45e5-b10f-3f68bb08fa45",
+  "uniqueRecipeCode": "RFR46465-18",
+  "name": "Bowl de poulet & sauce zhoug-coriandre épicée",
+  "headline": "garni de boulgour, courge & noisettes",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-poulet-and-sauce-zhoug-coriandre-epicee-6aa1813038e0591044bd0638",
+  "slug": "bowl-de-poulet-and-sauce-zhoug-coriandre-epicee",
+  "imagePath": "/image/HF_Y25_R225_W45_FR_RFR46465-3_Mainhigh-363aed8f.jpg",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "spicy",
+    "healthy",
+    "high-protein",
+    "worldwide",
+    "season-autumn",
+    "season-winter",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-khorasan",
+    "traces-of-gluten",
+    "traces-of-kamut",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa3a5c038e0591044bd4354",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "66b104086e2625457a71bf5b",
+      "name": "Sauce zhoug piment-coriandre",
+      "type": "zhoug-style-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nCoupez le butternut en deux dans l'épaisseur, épluchez-le, puis évidez-le. Coupez-le en lanières de 1 cm de large.\nSur une plaque recouverte de papier sulfurisé, mélangez-le avec un filet d’huile d’olive et ¼ sachet d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût) par personne. Salez et poivrez.\nEnfournez-les 25-30 min, ou jusqu’à ce qu'il soit fondant et grillé."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez l'oignon et coupez-le en quatre.\nPréparez le bouillon en mélangeant, par personne : 175 ml d'eau chaude et ¼ cube de bouillon. \nCiselez l’ail.\nConcassez les noisettes. \nAprès 10 min de cuisson du butternut, ajoutez les quartiers d'oignons sur la plaque de cuisson."
+    },
+    {
+      "index": 3,
+      "text": "À feu moyen, faites fondre une noix de beurre dans une petite casserole avec ¼ sachet d'épices du Moyen-Orient par personne.\nAjoutez le boulgour, l'ail et faites revenir 1 min. \nVersez le bouillon et laissez cuire 15-17 min à feu moyen et à couvert, ou jusqu’à absorption complète du bouillon. Remuez régulièrement. Laissez reposer, puis égrainez-le avec une fourchette."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une poêle à feu vif et faites-y griller les noisettes 2-5 min, ou jusqu'à ce qu'elles soient dorées et parfumées.\nRéservez-les hors de la poêle et conservez celle-ci pour l'étape suivante."
+    },
+    {
+      "index": 5,
+      "text": "Recoupez le poulet en plus petits dés si nécessaire.\nFaites chauffer un filet d'huile d'olive à feu moyen-vif dans la poêle de l'étape 4. Faites-y dorer les dés de poulet sur tous les côtés 5-6 min, ou jusqu'à ce qu'ils soient cuits à cœur, puis salez et poivrez.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 6,
+      "text": "Servez le boulgour dans des assiettes creuses et garnissez-le de butternut rôti et d'oignons.\nAjoutez le poulet et la sauce zhoug au piment et à la coriandre par-dessus (ça pique ! Dosez-la selon votre goût). \nSaupoudrez de noisettes et de labneh."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:38+00:00",
+  "archivedAt": "2026-12-06T18:15:14.179Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813038e0591044bd0638?country=FR&locale=fr-FR"
+}

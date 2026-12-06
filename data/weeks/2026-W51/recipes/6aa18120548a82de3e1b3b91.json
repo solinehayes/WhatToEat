@@ -1,0 +1,160 @@
+{
+  "id": "6aa18120548a82de3e1b3b91",
+  "uuid": "134f4453-e30f-48bc-a601-8ac30d7cab2f",
+  "uniqueRecipeCode": "RFR33346-17",
+  "name": "Stir fry : bœuf & légumes au sésame",
+  "headline": "avec du chou chinois, du riz & du céleri",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/stir-fry-boeuf-and-legumes-au-sesame-6aa18120548a82de3e1b3b91",
+  "slug": "stir-fry-boeuf-and-legumes-au-sesame",
+  "imagePath": "/image/HF_Y25_R218_W07_FR_RFR33346-8_reduced_edit_Main_7_-remove-the-coriander_edit_high-bd982c84.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "healthy",
+    "quick",
+    "worldwide",
+    "spicy",
+    "season-spring",
+    "season-winter",
+    "calorie-smart",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "celery",
+    "gluten",
+    "wheat",
+    "soya",
+    "sesame",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Passoire",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf71b0da194777986282",
+      "name": "Chou chinois",
+      "type": "chinese-cabbage",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0ae6a444e7a7ab4bd6575",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nPendant ce temps, râpez finement le gingembre (ça pique ! Dosez-le selon votre goût) et l'ail.\nCoupez l'oignon en fines demi-lunes.\nCoupez ¼ de chou chinois par personne en fines lanières, et la quantité indiquée de céleri en fines tranches de 5 mm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un mince filet d'huile de tournesol dans un wok ou une sauteuse à feu moyen-vif.\nAjoutez-y l'oignon, l'ail et le gingembre et faites-les sauter 1-2 min.\nIncorporez le chou chinois et le céleri et prolongez la cuisson de 8-10 min, ou jusqu'à ce que les légumes soient légèrement fondants. Remuez régulièrement. Salez et poivrez. Réservez les légumes hors du wok ou de la sauteuse."
+    },
+    {
+      "index": 3,
+      "text": "Recoupez les émincés de bœuf en plus fines lanières si nécessaire.\nRemettez le wok ou la sauteuse à feu vif avec un généreux filet d'huile de tournesol.\nUne fois l'huile bien chaude, ajoutez-y les émincés de bœuf, salez et poivrez, puis faites-les revenir 2-3 min, ou jusqu'à ce qu'ils soient légèrement dorés, mais encore tendres."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les légumes dans le wok ou la sauteuse et mélangez le tout 1 min à feu vif.\nCoupez le feu et déglacez avec la sauce asiatique sucrée et l'huile de sésame. Remuez bien.\nServez le riz dans des assiettes creuses ou des bols. Placez la viande et les légumes sautés par-dessus.\nSaupoudrez de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:37+00:00",
+  "archivedAt": "2026-12-06T18:15:08.570Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18120548a82de3e1b3b91?country=FR&locale=fr-FR"
+}

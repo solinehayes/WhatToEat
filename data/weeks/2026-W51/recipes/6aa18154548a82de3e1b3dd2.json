@@ -1,0 +1,189 @@
+{
+  "id": "6aa18154548a82de3e1b3dd2",
+  "uuid": "7496651d-b41b-416a-a842-ea22bab1a180",
+  "uniqueRecipeCode": "QFR50152-11",
+  "name": "Coquillettes aux oignons confits & chèvre",
+  "headline": "avec un pangrattato aux noix & des champis",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/coquillettes-aux-oignons-confits-and-chevre-6aa18154548a82de3e1b3dd2",
+  "slug": "coquillettes-aux-oignons-confits-and-chevre",
+  "imagePath": "/image/HF_Y26_R236_W42_FR_QFR50152-8_main_high-49396f3a.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "veggie",
+    "spicy",
+    "quick",
+    "season-spring",
+    "season-winter",
+    "season-autumn",
+    "global-collab-recipe",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "walnuts",
+    "nuts",
+    "milk",
+    "traces-of-soya",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Poêle",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "693c131b353e00bd89ba0246",
+      "name": "Champignons de Paris émincés",
+      "type": "white-mushrooms-sliced",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf22b0da194777986164",
+      "name": "Chutney piquant aux oignons",
+      "type": "spicy-onion-chutney",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "6aabe9ff57d6feb9ca0b3762",
+      "name": "Coquillettes",
+      "type": "coquillettes",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez les oignons en fines demi-lunes. Ciselez l’ail. \nFaites chauffer un filet d'huile d’olive dans une sauteuse à feu moyen et faites-y dorer les oignons, les champignons et l’ail 2-3 min. \nBaissez le feu à doux, versez le chutney d'oignon (ça pique ! Dosez-le selon votre goût) et 1 cs d'eau par personne. Laissez mijoter 8-10 min en remuant régulièrement.\nSalez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, portez une casserole d'eau à ébullition pour les pâtes. \nFaites cuire les coquillettes 8 min dans la casserole. Égouttez-les. \nConcassez les noix. \nFaites chauffer un filet d’huile d’olive dans une petite poêle à feu moyen-vif. Faites-y dorer la chapelure, les noix et ½ cc d'origan séché par personne 2-5 min. Réservez le pangrattato dans un petit bol."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez la sauteuse des oignons avec ½ cs de vinaigre balsamique blanc (ou de riz) par personne. Faites cuire 1 min de plus. \nVersez la crème, la moitié du chèvre et, par personne : ¼ cube de bouillon émietté et ½ cc d'origan séché. \nAjoutez les pâtes et mélangez bien pour les recouvrir de sauce. \nCiselez la ciboulette."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes dans des assiettes creuses. \nRépartissez le reste du chèvre par-dessus. \nGarnissez avec la ciboulette et le pangrattato aux noix."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:23+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:37+00:00",
+  "archivedAt": "2026-12-06T18:15:23.001Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18154548a82de3e1b3dd2?country=FR&locale=fr-FR"
+}

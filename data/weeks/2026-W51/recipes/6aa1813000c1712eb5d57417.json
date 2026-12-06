@@ -1,0 +1,161 @@
+{
+  "id": "6aa1813000c1712eb5d57417",
+  "uuid": "c5802e83-64d8-4ece-b01f-39451b50a557",
+  "uniqueRecipeCode": "RFR17632-18",
+  "name": "Lieu au paprika, lard & purée de carotte",
+  "headline": "avec une sauce ravigote & une salade",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-au-paprika-lard-and-puree-de-carotte-6aa1813000c1712eb5d57417",
+  "slug": "lieu-au-paprika-lard-and-puree-de-carotte",
+  "imagePath": "/image/HF_Y25_R218_W43_FR_RFR17632-6_edit_Main_high-e36a8209.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "family-friendly",
+    "healthy",
+    "high-protein",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish",
+    "sulphites",
+    "mustard",
+    "egg"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Éplucheur",
+    "Poêle",
+    "Saladier",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6462c7f58c393b044d7447c9",
+      "name": "Paprika en poudre",
+      "type": "mild-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb19c6d10cd16eab626",
+      "name": "Sauce ravigote",
+      "type": "ravigote-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉpluchez les carottes et les pommes de terre, puis coupez-les en dés de 1-2 cm.\nPlacez-les dans une casserole, versez de l'eau à hauteur et salez.\nPortez à ébullition et faites cuire 15-17 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement.\nRéservez un peu d'eau de cuisson, puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Séparez les tranches de poitrine fumée et disposez-les sur une plaque recouverte de papier sulfurisé.\nEnfournez-les 8-10 min, ou jusqu'à ce qu'elles soient bien croustillantes.\nLaissez refroidir la poitrine fumée grillée, puis coupez-la en petites lanières.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 3,
+      "text": "Épongez le lieu avec de l'essuie-tout, puis assaisonnez d'une pincée de paprika et poivrez-le généreusement.\nLorsqu'il reste 5 min de cuisson aux légumes, faites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive et faites-y colorer le lieu 1-2 min de chaque côté, ou jusqu'à ce qu'il soit cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, dans un saladier, faites une vinaigrette en mélangeant un filet de vinaigre balsamique et un généreux filet d'huile d'olive. Salez et poivrez. \nAjoutez la salade au moment de servir."
+    },
+    {
+      "index": 5,
+      "text": "Écrasez les pommes de terre et les carottes avec un presse-purée.\nAjoutez une généreuse noix de beurre. Salez très légèrement, poivrez et mélangez. Si besoin, versez également un peu de liquide de cuisson pour l’onctuosité."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans les assiettes.\nAjoutez le lieu ainsi que la sauce ravigote et la salade.\nSaupoudrez le poisson de chips de poitrine fumée et de persil ciselé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:44+00:00",
+  "archivedAt": "2026-12-06T18:15:14.172Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813000c1712eb5d57417?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "6aa1813138e0591044bd0656",
+  "uuid": "7fafc191-b867-4b8a-ba4e-90c72c100ca9",
+  "uniqueRecipeCode": "QFR29804087-30",
+  "name": "Penne au bœuf haché & portobellos poêlés",
+  "headline": "avec du fromage râpé & du persil",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/penne-au-boeuf-hache-and-portobellos-poeles-6aa1813138e0591044bd0656",
+  "slug": "penne-au-boeuf-hache-and-portobellos-poeles",
+  "imagePath": "/image/HF_Y26_R232_W52_FR_QFR29804087-31_main_high-1897dd22.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Spatule",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "67a9438328281019731442f3",
+      "name": "Penne",
+      "type": "penne",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l’oignon et l’ail.\nNettoyez les portobellos avec un essuie-tout humide, puis coupez-les en fines tranches.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les penne 10-12 min dans l'eau bouillante.\nRéservez 3 cs d'eau de cuisson par personne, puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive et une noix de beurre dans une grande sauteuse à feu vif. Faites-y dorer l’oignon, l’ail et le bœuf haché 2-3 min. Émiettez la viande avec le dos d'une spatule.\nAjoutez les portobellos et la moitié du persil. Faites sauter le tout 5-7 min, ou jusqu’à ce que les portobellos aient relâché toute leur eau et soient dorés. Salez et poivrez.\nVersez la crème et ¼ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "À feu moyen-doux, ajoutez les penne, l'eau de cuisson réservée et le fromage râpé à la sauteuse pour lier la sauce. Remuez énergiquement et laissez chauffer 2 min, ou jusqu'à obtenir une sauce crémeuse.\nServez les penne forestières dans des assiettes creuses.\nSaupoudrez du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-12T12:41:04+00:00",
+  "archivedAt": "2026-12-06T18:15:14.177Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813138e0591044bd0656?country=FR&locale=fr-FR"
+}

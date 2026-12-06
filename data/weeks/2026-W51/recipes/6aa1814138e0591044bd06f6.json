@@ -1,0 +1,153 @@
+{
+  "id": "6aa1814138e0591044bd06f6",
+  "uuid": "e2c94f10-9b6a-416e-866d-8622ae6124cc",
+  "uniqueRecipeCode": "RFR34712-4",
+  "name": "Poires rôties de A à Z au chèvre frais & lard",
+  "headline": "avec une salade de butternut & noix",
+  "description": "Chaque semaine, découvrez une nouvelle technique culinaire à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/poires-roties-de-a-a-z-au-chevre-frais-and-lard-6aa1814138e0591044bd06f6",
+  "slug": "poires-roties-de-a-a-z-au-chevre-frais-and-lard",
+  "imagePath": "/image/HF_Y26_R206_W53_FR_RFR34712-2_Main__high-5061726a.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "season-autumn",
+    "season-winter",
+    "dinner-bowls",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c00ab9d07cd5d38d7cb7",
+      "name": "Poire",
+      "type": "pear",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 3,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez, évidez et coupez le butternut en dés de 1 cm. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive, du sel, du poivre et ¼ sachet de thym séché par personne. Enfournez-les 20-25 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Portez 5-10 cm d'eau à ébullition dans une casserole. Ajoutez-y 1 cc de miel par personne et mélangez.\nÉpluchez et coupez les poires en deux, puis ôtez-en le cœur avec une cuillère pour pouvoir les garnir à l'étape 4.\nPochez-les dans l'eau 8-10 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez le chèvre frais en dés de 2 cm.\nCoupez le pain de campagne en dés de 1 cm pour en faire des croûtons."
+    },
+    {
+      "index": 4,
+      "text": "Une fois les poires pochées, égouttez-les, puis garnissez-les de chèvre frais (attention à ne pas vous brûler). Enroulez les tranches de poitrine fumée autour des poires. Placez-les, ainsi que les croûtons, sur une autre plaque recouverte de papier sulfurisé.\nArrosez les croûtons d'huile d'olive. Salez et poivrez. Enfournez-les 10-12 min, ou jusqu'à ce que la poitrine et les croûtons soient dorés.\n\nL'ASTUCE DU CHEF : Vous pouvez mettre votre four en mode grill et prolonger la cuisson de 2-3 min pour bien dorer le tout."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre.\nJuste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Faites un petit nid de salade dans les assiettes.\nRépartissez le butternut rôti et les croûtons.\nDisposez les poires enlacées de lard par-dessus.\n\nL'ASTUCE DU CHEF : Si vous n'aimez pas la salade chaude, vous pouvez la servir à part dans un bol."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T13:39:41+00:00",
+  "archivedAt": "2026-12-06T18:15:20.663Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814138e0591044bd06f6?country=FR&locale=fr-FR"
+}

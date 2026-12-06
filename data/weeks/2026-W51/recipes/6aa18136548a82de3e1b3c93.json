@@ -1,0 +1,182 @@
+{
+  "id": "6aa18136548a82de3e1b3c93",
+  "uuid": "17673edf-206b-468a-9c24-8932b40338d8",
+  "uniqueRecipeCode": "RFR55371-11",
+  "name": "Porc grillé & salade épicée à la mangue",
+  "headline": "avec de la sriracha & des cacahuètes",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/porc-grille-and-salade-epicee-a-la-mangue-6aa18136548a82de3e1b3c93",
+  "slug": "porc-grille-and-salade-epicee-a-la-mangue",
+  "imagePath": "/image/HF_Y26_R220_W41_FR_RFR55371-9_main_edit2_high-a79b778f.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "coconut",
+    "worldwide",
+    "high-protein",
+    "spicy",
+    "season-summer",
+    "dinner-bowls",
+    "pan-asian-plates"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat",
+    "sesame",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff6b0da19477798643f",
+      "name": "Mangue",
+      "type": "mango",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez la mangue et taillez-la en fines tranches.\nCoupez la salade en fines lanières.\nCoupez le concombre en deux dans l'épaisseur, puis en deux dans la longueur. Coupez-le en fins bâtonnets.\nLavez bien le citron, prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nCiselez l'ail.\n\nL’ASTUCE DU CHEF : Il se peut que les premières feuilles de votre salade soient légèrement déshydratées ; pensez à les retirer avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, mélangez la sauce soja avec l'huile de sésame, la sriracha (ça pique ! Dosez-la selon votre goût), une pincée d'ail (vous le mangez cru ! Dosez selon le goût) et le jus de ¼ citron par personne. Salez et poivrez.\nAjoutez la mangue et le concombre, puis laissez mariner.\nConcassez les cacahuètes."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un mince filet d’huile d’olive et une noisette de beurre dans une poêle à feu moyen-vif. Faites-y dorer le porc des deux côtés 2-3 min en l'arrosant du mélange huile-beurre, ou jusqu'à ce qu'il soit cuit à cœur. \nAjoutez le reste de l'ail, une pincée de zeste et quelques gouttes de citron, poursuivez la cuisson 1 min. Salez et poivrez.\nCoupez le porc en lanières de 1 cm."
+    },
+    {
+      "index": 5,
+      "text": "Juste avant de servir, ajoutez la salade dans le saladier de crudités. Mélangez.\nIncorporez une pincée de zeste de citron dans le riz. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols. Posez une assiette à l'envers sur chaque bol, saisissez fermement l'assiette et le bol en les retournant délicatement. Soulevez doucement le bol.\nServez la salade à côté. Disposez les lanières de porc par-dessus et saupoudrez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:38+00:00",
+  "archivedAt": "2026-12-06T18:15:16.709Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18136548a82de3e1b3c93?country=FR&locale=fr-FR"
+}

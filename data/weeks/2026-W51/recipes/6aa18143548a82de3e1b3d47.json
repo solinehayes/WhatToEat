@@ -1,0 +1,146 @@
+{
+  "id": "6aa18143548a82de3e1b3d47",
+  "uuid": "8c210c47-706d-40e8-88c5-8173d880f0cc",
+  "uniqueRecipeCode": "RFR17639-12",
+  "name": "Fish burger & sauce ravigote",
+  "headline": "avec une salade au concombre",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/fish-burger-and-sauce-ravigote-6aa18143548a82de3e1b3d47",
+  "slug": "fish-burger-and-sauce-ravigote",
+  "imagePath": "/image/HF_Y26_R206_W40_FR_RFR17639-8_main_high-a40ee42b.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "pescatarian",
+    "season-winter",
+    "handhelds",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "mustard",
+    "egg",
+    "fish",
+    "soya",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Plaque de cuisson",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bcd683721c9a32b076b",
+      "name": "Pain burger aux graines",
+      "type": "seeded-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb19c6d10cd16eab626",
+      "name": "Sauce ravigote",
+      "type": "ravigote-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a0ef8aeab504c4de2b52347",
+      "name": "Galette de poisson",
+      "type": "fish-burger-breaded",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de grille-pain, préchauffez le four à 140°C (120°C chaleur tournante). \nCoupez l’oignon en très fines demi-lunes et placez-les dans un bol. \nAjoutez-y une pincée de sel et 1 cs de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nMélangez bien et laissez mariner."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le pain aux graines en deux et étalez un peu de beurre sur les faces tranchées. Enfournez les pains burger 8-10 min sur une plaque de cuisson (voir L'ASTUCE).\nDans une poêle, faites chauffer un généreux filet d'huile de tournesol à feu moyen-vif. Lorsque l'huile est chaude, faites dorer le poisson pané  2-3 min de chaque côté, ou jusqu'à ce qu'il devienne croustillant.\n\nL'ASTUCE DU CHEF : Vous pouvez également toaster le pain au grille-pain et étaler le beurre après l'avoir toasté."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez les concombres en fines demi-lunes. \nPlacez-les dans un bol et arrosez-les d'un filet d’huile d’olive. Salez, poivrez, puis mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Tartinez l'intérieur du pain burger de sauce ravigote. Disposez le poisson pané sur la moitié inférieure du pain, suivi de quelques rondelles de concombre.\nAjoutez quelques pickles d'oignon par-dessus (dosez avec parcimonie), quelques feuilles de salade, puis la moitié supérieure du pain.\nServez les burgers au poisson dans les assiettes.\nAccompagnez-les du reste de concombre et du reste de salade avec un filet d'huile d'olive et de vinaigre de vin."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-12-01T10:45:43+00:00",
+  "archivedAt": "2026-12-06T18:15:21.820Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18143548a82de3e1b3d47?country=FR&locale=fr-FR"
+}

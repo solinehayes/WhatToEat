@@ -1,0 +1,179 @@
+{
+  "id": "6aa18138548a82de3e1b3c9e",
+  "uuid": "606c1be9-078a-4075-bac4-f94acfe11b2b",
+  "uniqueRecipeCode": "RFR60439-4",
+  "name": "Filet mignon de porc & mousseline de panais",
+  "headline": "avec une sauce cranberries-orange",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-de-porc-and-mousseline-de-panais-6aa18138548a82de3e1b3c9e",
+  "slug": "filet-mignon-de-porc-and-mousseline-de-panais",
+  "imagePath": "/image/HF_Y26_R236_W51_FR_RFR60439-4_main_high-0ed8351a.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "season-winter",
+    "season-autumn",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole avec couvercle",
+    "Éplucheur",
+    "Passoire",
+    "Râpe",
+    "Mixeur plongeant",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6ac399449df5191f31629ee6",
+      "name": "Romarin séché",
+      "type": "dried-rosemary",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "687849b4c30d33981f9a7259",
+      "name": "Cranberries séchées",
+      "type": "dried-cranberries",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). Portez une casserole d'eau salée à ébullition pour la carotte et le panais.\nLavez et coupez les grosses grenailles en 2 ou 4. Disposez-les sur une plaque recouverte de papier sulfurisé et ajoutez du sel, du poivre, un filet d’huile d’olive et une pincée de romarin. Enfournez-les 30-35 min, ou jusqu'à ce que les grenailles soient fondantes et dorées."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez le panais et la carotte et coupez-les en rondelles.\nPlongez-les dans l'eau bouillante. Faites-les cuire 12-15 min, ou jusqu'à ce qu'ils soient très tendres. \nÉgouttez-les bien pour retirer le plus de liquide possible.\nPendant ce temps, préparez le bouillon avec de l'eau chaude.\nHachez les cranberries avec un couteau et incorporez-les au bouillon."
+    },
+    {
+      "index": 3,
+      "text": "Ciselez l'échalote finement. \nLavez bien l'orange et prélevez-en le zeste avec une râpe fine. Pressez le jus de ¼ d’orange par personne. \nVersez le panais et la carotte dans un récipient à bords hauts. Mixez avec un mixeur plongeant jusqu'à obtenir une texture lisse.\nAjoutez 20 g de beurre par personne, puis continuez à mixer jusqu'à une texture très lisse. Rectifiez l'assaisonnement si nécessaire et réservez à couvert."
+    },
+    {
+      "index": 4,
+      "text": "Salez et poivrez les filets mignons.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites colorer le filet mignon 1-2 min sur chaque face (vous finirez la cuisson au four). Conservez la poêle pour l'étape suivante. \nPlacez les filets mignons dans du papier d’aluminium. Lorsqu'il reste 8-10 min de cuisson aux grenailles, placez les filets sur la plaque, puis renfournez le tout jusqu'à ce que les filets soient cuits à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Dans la poêle des filets mignons à feu moyen-vif, ajoutez l'échalote avec une pincée de romarin ainsi que le zeste et le jus d'orange, puis le bouillon avec les cranberries. Faites cuire 5-6 min, ou jusqu'à ce que le liquide commence à réduire. \nIncorporez 1 cs de beurre par personne et mélangez vigoureusement à feu doux jusqu'à ce que la sauce soit nappante."
+    },
+    {
+      "index": 6,
+      "text": "Concassez les amandes avec un couteau. Coupez les filets mignons en tranches. Couvrez le fond d'une assiette avec la mousseline de panais et de carotte.\nPlacez les filets mignons par-dessus, puis parsemez-les d'amandes concassées. Ajoutez les grenailles rôties sur le côté. Versez la sauce dans un petit bol et servez-la à part."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T13:09:30+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T13:57:17+00:00",
+  "archivedAt": "2026-12-06T18:15:18.069Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18138548a82de3e1b3c9e?country=FR&locale=fr-FR"
+}

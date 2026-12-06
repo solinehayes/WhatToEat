@@ -1,0 +1,177 @@
+{
+  "id": "6aa1816138e0591044bd0837",
+  "uuid": "7e5d4a54-8dad-436a-aace-00aa62160e5c",
+  "uniqueRecipeCode": "RFR59047-3",
+  "name": "Keftas de bœuf façon turkish eggs & pain pita",
+  "headline": "avec une huile pimentée & des carottes rôties",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/keftas-de-boeuf-facon-turkish-eggs-and-pain-pita-6aa1816138e0591044bd0837",
+  "slug": "keftas-de-boeuf-facon-turkish-eggs-and-pain-pita",
+  "imagePath": "/image/HF_Y26_R226_W51_FR_RFR59047-3_main_high-f7f8bd2b.jpg",
+  "cuisines": [
+    "Turkish"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "egg-free",
+    "season-winter",
+    "season-spring",
+    "season-autumn",
+    "classic-plates",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "soya",
+    "traces-of-gluten",
+    "traces-of-spelt",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Casserole",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6afad0387c4aac4b89af7ca1",
+      "name": "Pain pita",
+      "type": "pita-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a54de84b47c93963c052371",
+      "name": "Huile pimentée croustillante",
+      "type": "crispy-chilli-oil",
+      "amount": 0.75,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nCiselez l'ail et ⅓ de l'oignon. Coupez le reste en fines demi-lunes. Épluchez les carottes et coupez-les en quatre longs bâtonnets. \nDans un grand bol, mélangez un filet d'huile d'olive avec 1 cc de miel par personne, du poivre et du sel, ajoutez les carottes et mélangez."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les carottes et l'oignon en demi-lunes sur une plaque recouverte de papier sulfurisé, puis faites-les rôtir au four 25-30 min.\nRetournez-les à mi-cuisson et ajoutez de l’huile d’olive si nécessaire. Les carottes sont cuites lorsque les extrémités commencent à foncer et que l’intérieur est tendre. Vérifiez la cuisson avec la pointe d'un couteau."
+    },
+    {
+      "index": 3,
+      "text": "Effeuillez et ciselez les herbes.\nDans un saladier, mélangez le bœuf avec la moitié des herbes, l'oignon ciselé, l'ail, ⅓ sachet de cumin par personne, du sel et du poivre. Versez un petit filet de lait.\nAvec vos mains, formez 3 petites boulettes allongées et légèrement aplaties par personne. Tassez-les bien pour qu'elles se tiennent à la cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une grande quantité d'eau dans une casserole jusqu'à arriver à faible ébullition.\nAjoutez-y délicatement les œufs (comptez-en 1 par personne) avec une cuillère et faites-les cuire 7-8 min. Passez-les sous l'eau froide. Une fois refroidis, écalez-les.\nEnfournez les pitas 4-6 min sur une plaque de cuisson ou toastez-les au grille-pain."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une poêle à feu moyen-vif.\nFaites-y revenir les keftas 4-5 min de chaque côté, ou jusqu'à ce qu'elles soient cuites à cœur (conservez le jus de cuisson)."
+    },
+    {
+      "index": 6,
+      "text": "Étalez le labneh dans des assiettes creuses. Coupez les œufs en deux, puis déposez-les délicatement par-dessus. Arrosez légèrement d'huile pimentée (ça pique ! Dosez-la selon votre goût) et le reste des herbes. \nPrésentez les légumes rôtis et les keftas à côté des œufs sur l'assiette. Coupez 1 pain pita par personne en quatre, puis servez-le en accompagnement pour tremper."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T13:15:38+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T13:55:48+00:00",
+  "archivedAt": "2026-12-06T18:15:28.143Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816138e0591044bd0837?country=FR&locale=fr-FR"
+}

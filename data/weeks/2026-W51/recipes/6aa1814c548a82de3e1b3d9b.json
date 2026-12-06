@@ -1,0 +1,155 @@
+{
+  "id": "6aa1814c548a82de3e1b3d9b",
+  "uuid": "77fca84b-5c75-4548-8bdd-45834707088c",
+  "uniqueRecipeCode": "RFR58300-6",
+  "name": "California Kale-Slaw à la dinde & avocat",
+  "headline": "avec des croûtons & une sauce miel-moutarde",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/california-kale-slaw-a-la-dinde-and-avocat-6aa1814c548a82de3e1b3d9b",
+  "slug": "california-kale-slaw-a-la-dinde-and-avocat",
+  "imagePath": "/image/HF_Y26_R246_W49_FR_RFR58300-5_main_high-90e55e71.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "healthy",
+    "quick",
+    "extra-vegetables",
+    "one-pot",
+    "season-autumn",
+    "season-winter",
+    "season-summer",
+    "season-spring",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "mustard",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6992da74947f254b5171af86",
+      "name": "Chou kale",
+      "type": "black-kale",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1f09da26cf0c2c8ac6efc",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69a9b494540e60f740c8c1a7",
+      "name": "Sauce miel-moutarde",
+      "type": "honey-and-mustard-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nFaites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen et faites-y toaster les graines de courge, jusqu'à ce qu'elles commencent à sauter. Salez.\nPendant ce temps, coupez le pain en dés de 1-2 cm.\nSortez les graines de courge de la poêle, puis faites-y cuire les croûtons avec un filet d'huile d'olive 3-4 min, ou jusqu'à ce qu'ils soient dorés. Sortez les croûtons pour les laisser refroidir, en gardant la poêle pour l'étape 3."
+    },
+    {
+      "index": 2,
+      "text": "Retirez la tige centrale du chou kale, puis coupez les feuilles en gros morceaux.\nAjoutez-les dans un saladier avec un généreux filet d'huile d'olive et une pincée de sel et de poivre.\nMélangez le chou kale entre vos mains en le pressant plusieurs fois afin de bien répartir l'huile.\n\nLE SAVIEZ-VOUS ? « Masser » le chou kale le rend plus tendre et plus savoureux cru."
+    },
+    {
+      "index": 3,
+      "text": "Reportez la poêle à feu moyen-vif avec un filet d'huile d'olive, puis faites-y dorer la dinde 1-2 min de chaque côté, ou jusqu’à ce qu'elle soit cuite à cœur. Salez et poivrez.\nCiselez finement l'échalote.\nCoupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en tranches.\nCoupez la salade en fines lanières.\nCoupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines lanières."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez l'échalote (vous la mangerez crue, dosez selon votre goût), la pomme et la salade au saladier avec 1 cc de vinaigre de vin rouge (ou de vinaigre de cidre) par personne, puis mélangez.\nServez la salade dans des assiettes ou des bols.\nCoupez la dinde en lanières et répartissez-la, ainsi que les tranches d'avocat, par-dessus.\nNappez de sauce au miel-moutarde et parsemez de graines de courge et de croûtons de pain."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T11:43:57+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:40+00:00",
+  "archivedAt": "2026-12-06T18:15:21.823Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814c548a82de3e1b3d9b?country=FR&locale=fr-FR"
+}

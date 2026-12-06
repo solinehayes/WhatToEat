@@ -1,0 +1,190 @@
+{
+  "id": "6aa1812600c1712eb5d573c0",
+  "uuid": "029bb3d4-3aa8-4912-9e59-6c73b1f14943",
+  "uniqueRecipeCode": "RFR16390-11",
+  "name": "Wraps de courge & pois chiches à la mexicaine",
+  "headline": "garnis de feta AOP, menthe & tzatziki",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/wraps-de-courge-and-pois-chiches-a-la-mexicaine-6aa1812600c1712eb5d573c0",
+  "slug": "wraps-de-courge-and-pois-chiches-a-la-mexicaine",
+  "imagePath": "/image/HF_Y25_R213_W42_FR_RFR16390-3_Main_3_high-fb9cfe6c.jpg",
+  "cuisines": [
+    "Middle Eastern"
+  ],
+  "tags": [
+    "veggie",
+    "healthy",
+    "extra-vegetables",
+    "worldwide",
+    "spicy",
+    "build-your-own-feast",
+    "season-autumn",
+    "season-winter",
+    "handhelds",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-oats",
+    "traces-of-gluten",
+    "traces-of-mustard",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-spelt",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Passoire",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Râpe",
+    "Petit bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aabc8d248dfe781c7871560",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba79c6d10cd16eab61a",
+      "name": "Feta AOP",
+      "type": "feta-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6b06e5a135865438be384d6d",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 4,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉgouttez les pois chiches, puis séchez-les avec de l'essuie-tout.\nÉpluchez le potimarron et évidez-le, puis coupez-le en dés de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les dés de potimarron avec un petit filet d'huile d'olive. Saupoudrez ½ sachet d'épices mexicaines (ça pique ! Dosez-les selon votre goût) par personne. Salez, poivrez et mélangez.\nEnfournez 25-30 min dans la partie supérieure du four. Contrôlez la cuisson du potimarron avec la pointe d'un couteau : elle doit y rentrer facilement.\nAprès 15 min de cuisson, ajoutez les pois chiches, poursuivez la cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Coupez ¼ d'oignon par personne en très fines demi-lunes et placez-les dans un bol. \nAjoutez une pincée de sel et, par personne : 2 cc de vinaigre de vin rouge (ou vinaigre de cidre) et 1 cc de sucre.\nMélangez bien et laissez mariner jusqu'au service. Remuez de temps à autre."
+    },
+    {
+      "index": 4,
+      "text": "Effeuillez et ciselez finement la menthe et le persil. Ciselez l'ail.\nÉpluchez, puis coupez le concombre en deux et coupez une moitié en petits dés.\nÉpépinez la deuxième moitié, puis râpez-la et pressez-la avec un essuie-tout ou une passoire pour retirer l'eau du concombre.\nDans un petit bol, mélangez le yaourt avec la moitié des herbes, le concombre râpé, une pincée d'ail (selon votre goût), un peu de vinaigre balsamique blanc (ou de riz), du sel et du poivre."
+    },
+    {
+      "index": 5,
+      "text": "Émiettez la feta dans un petit bol. \nEnveloppez les tortillas dans du papier d'aluminium et enfournez-les 1-2 min pour les réchauffer."
+    },
+    {
+      "index": 6,
+      "text": "Disposez la feta, les dés de concombre, les pickles d'oignon, le reste d'herbes fraîches et le tzatziki dans des petits bols. Garnissez les tortillas avec ces préparations selon votre goût.\nServez les tortillas avec le restant de crudités sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-25T13:42:34+00:00",
+  "archivedAt": "2026-12-06T18:15:08.575Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812600c1712eb5d573c0?country=FR&locale=fr-FR"
+}

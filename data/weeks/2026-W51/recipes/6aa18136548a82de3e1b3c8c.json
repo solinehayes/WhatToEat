@@ -1,0 +1,197 @@
+{
+  "id": "6aa18136548a82de3e1b3c8c",
+  "uuid": "fd190df0-4adf-433f-8a5a-eb2ef1196018",
+  "uniqueRecipeCode": "QFR51140-11",
+  "name": "Bowl du Soleil : bœuf grillé, semoule & aïoli",
+  "headline": "avec une sauce miel-gingembre & des amandes",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-du-soleil-boeuf-grille-semoule-and-aioli-6aa18136548a82de3e1b3c8c",
+  "slug": "bowl-du-soleil-boeuf-grille-semoule-and-aioli",
+  "imagePath": "/image/HF_Y26_R220_W05_FR_QFR51140-2_edit_almonds_Main_4_high-746ace16.jpg",
+  "cuisines": [
+    "Africaine"
+  ],
+  "tags": [
+    "worldwide",
+    "quick",
+    "high-protein",
+    "healthy",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "mustard",
+    "milk",
+    "egg",
+    "nuts",
+    "almonds",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-wheat",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-oats",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Poêle avec couvercle",
+    "Casserole avec couvercle",
+    "Bol",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b0da1947779861eb",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073d32683721c9a32b0824",
+      "name": "Semoule",
+      "type": "couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ab525b08a36ef62cf58a8b8",
+      "name": "Sauce miel-gingembre",
+      "type": "honey-and-ginger-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51235a0a0603e5708dcc8",
+      "name": "Cube de bouillon de bœuf",
+      "type": "cube-de-bouillon-de-boeuf-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'oignon et l'ail. Épluchez et coupez les carottes en bâtonnets de 5-6 cm de long et 1 cm de large.\nDans une poêle, faites fondre une noix de beurre à feu moyen-vif. Saupoudrez-y 1 cc d'épices africaines par personne et remuez 1 min. Ajoutez les carottes, l'oignon et laissez cuire 3-4 min en mélangeant régulièrement.\nIncorporez l'ail et couvrez d'eau à hauteur. Prolongez la cuisson de 13-15 min à couvert, ou jusqu'à ce que les carottes soient fondantes. Réservez hors de la poêle, à couvert. Conservez la poêle des carottes avec leur jus de cuisson pour l'étape 4."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, préparez le bouillon avec, par personne : ¼ cube de bouillon et 150 ml d'eau chaude.\nFaites fondre une noix de beurre avec ½ cc d'épices africaines par personne dans une casserole à feu moyen-vif.\nLorsque le beurre commence à mousser, incorporez-y la semoule et le bouillon. Mélangez bien.\nCouvrez et laissez reposer un peu hors de feu, jusqu'à ce qu'il gonfle et que toute l'eau ait été absorbée."
+    },
+    {
+      "index": 3,
+      "text": "Recoupez les émincés de bœuf en plus petits morceaux.\nCoupez le concombre en fines demi-lunes, puis mélangez-le avec le vinaigre balsamique blanc (ou de riz) ainsi que ½ cc de sucre par personne dans un bol. Salez et poivrez. Laissez-le mariner en remuant de temps en temps.\nDans un petit bol, versez la sauce miel-gingembre, le yaourt et l'aïoli. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Dans la poêle des carottes, ajoutez la viande et faites revenir dans le jus restant, 2-3 min (voir L'ASTUCE).\nServez la semoule dans des assiettes creuses. Déposez-y le bœuf, la carotte glacée et le concombre.\nArrosez de la sauce miel-gingembre et garnissez d'amandes.\n\nL'ASTUCE DU CHEF : Si les émincés accrochent à la poêle, ajoutez un filet d'huile d'olive."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:41+00:00",
+  "archivedAt": "2026-12-06T18:15:16.725Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18136548a82de3e1b3c8c?country=FR&locale=fr-FR"
+}

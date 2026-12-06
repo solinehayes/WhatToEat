@@ -1,0 +1,201 @@
+{
+  "id": "6aa1812d38e0591044bd0610",
+  "uuid": "5a47f3f3-2533-4d6b-a871-b779d65d3dca",
+  "uniqueRecipeCode": "RFR16561-41",
+  "name": "Crevettes croustillantes comme en Louisiane",
+  "headline": "avec des frites au paprika fumé & du coleslaw",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/crevettes-croustillantes-comme-en-louisiane-6aa1812d38e0591044bd0610",
+  "slug": "crevettes-croustillantes-comme-en-louisiane",
+  "imagePath": "/image/HF_Y26_R228_W09_FR_RFR16561-34_Main_high-c2222c45.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "worldwide",
+    "air-fryer",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "classic-plates",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "mustard",
+    "gluten",
+    "wheat",
+    "crustaceans",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Bol",
+    "Râpe",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0d8447ab566d48263c21a",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65e9e249166e3c9a4e6f4640",
+      "name": "Mélange de carotte et choux",
+      "type": "mix-of-carrots-and-cabbage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "67acb6ea188b832ab6841b4e",
+      "name": "Assaisonnement ail et herbes",
+      "type": "garlic-and-herb-seasoning",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre et coupez-les en frites de 1 cm environ. Épongez-les avec de l'essuie-tout. Répartissez-les sur une plaque recouverte de papier sulfurisé, arrosez-les avec un filet d'huile d'olive, 1 cc de paprika fumé par personne, du sel et du poivre et mélangez.\nEnfournez 30-35 min, ou jusqu'à ce qu'elles soient tendres et dorées. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Pendant que les frites cuisent, lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers. \nCiselez la ciboulette. \nDans un bol, mélangez le yaourt, l'aïoli, quelques gouttes de jus de citron et une pointe de couteau de zestes (selon votre goût) ainsi que la ciboulette. Assaisonnez en sel et en poivre."
+    },
+    {
+      "index": 3,
+      "text": "Mélangez le mélange de chou et de carotte avec ⅔ de la sauce yaourt-aïoli, la moutarde et le vinaigre balsamique blanc (ou de riz) dans un saladier.\nSalez et poivrez, puis mélangez de nouveau jusqu’à obtenir un mélange homogène. Goûtez et rectifiez l’assaisonnement en sel et en poivre si besoin."
+    },
+    {
+      "index": 4,
+      "text": "Dans une assiette creuse, mélangez la farine avec du sel. \nDans une deuxième assiette, battez l'œuf. \nDans une troisième, mélangez la chapelure panko avec une bonne pincée de sel et de poivre et, par personne : 1 cc de paprika fumé et ⅓ sachet d'assaisonnement ail et herbes.\nÉpongez les crevettes avec de l'essuie-tout. Trempez successivement chaque crevette dans la farine, puis dans l'œuf, et enfin dans la chapelure."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer 1-2 mm d’huile de tournesol dans une poêle à feu moyen-vif. Couvrez une assiette d’essuie-tout pour y déposer les crevettes après cuisson. \nLorsque l’huile est chaude, faites revenir les crevettes 2-3 min de chaque côté, ou jusqu’à ce qu’elles soient bien dorées. Réservez-les sur l’essuie-tout, salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez les crevettes croustillantes dans les assiettes avec le coleslaw et les frites.\nServez le reste de sauce yaourt-aïoli sur le côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:07+00:00",
+  "archivedAt": "2026-12-06T18:15:11.428Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812d38e0591044bd0610?country=FR&locale=fr-FR"
+}

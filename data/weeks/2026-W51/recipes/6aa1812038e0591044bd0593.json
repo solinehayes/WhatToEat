@@ -1,0 +1,162 @@
+{
+  "id": "6aa1812038e0591044bd0593",
+  "uuid": "94136810-9ad8-427d-a85b-be9fad7738bf",
+  "uniqueRecipeCode": "QFR57719-3",
+  "name": "Piadine au jambon blanc, mozza & champignons",
+  "headline": "avec de l'huile saveur truffe & de l'origan",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/piadine-au-jambon-blanc-mozza-and-champignons-6aa1812038e0591044bd0593",
+  "slug": "piadine-au-jambon-blanc-mozza-and-champignons",
+  "imagePath": "/image/HF_Y26_R204_W51_FR_QFR57719-3_main_high-fc5159da.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "super-quick",
+    "family-friendly",
+    "season-summer",
+    "season-spring",
+    "season-winter",
+    "season-autumn",
+    "handhelds",
+    "mediterranean"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Râpe",
+    "Poêle",
+    "Saladier",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35b9d07cd5d38d79d1",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6b06e779cb4785e1d4df6cce",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches.\nCoupez l'oignon en fines demi-lunes. \nFaites chauffer un filet d’huile d’olive dans une poêle et faites-y cuire les champignons et l’oignon 4-6 min.\nRâpez un peu d'ail par-dessus. Remuez régulièrement."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez la pomme en quartiers et ôtez-en le trognon. Coupez les quartiers en tranches.\nPréparez une vinaigrette dans un saladier en mélangeant un filet d'huile d'olive, du vinaigre balsamique et ⅓ sachet d'origan séché par personne. Salez et poivrez.\nAjoutez les tranches de pomme et laissez mariner jusqu'au service."
+    },
+    {
+      "index": 3,
+      "text": "Une fois les champignons cuits, garnissez les tortillas : répartissez un peu de champignons et de jambon blanc. Garnissez avec la mozzarella râpée et arrosez d'huile saveur truffe.\nPliez les tortillas en 2 et pressez-les légèrement avec la paume de votre main pour étaler la farce (comptez-en 2 par personne).\nFaites griller les piadines 2-3 min de chaque côté dans une sauteuse avec un mince filet d'huile d'olive, à feu moyen. \n\nL'ASTUCE DU CHEF : Utilisez deux sauteuses si vous êtes nombreux."
+    },
+    {
+      "index": 4,
+      "text": "Servez les piadine dans les assiettes et coupez-les en parts si vous le souhaitez.\nJuste avant de servir, mélangez la salade avec la pomme dans le saladier. Servez-la avec les piadines."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-25T16:20:11+00:00",
+  "hellofreshUpdatedAt": "2026-11-30T14:06:04+00:00",
+  "archivedAt": "2026-12-06T18:15:08.556Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812038e0591044bd0593?country=FR&locale=fr-FR"
+}

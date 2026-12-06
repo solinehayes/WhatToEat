@@ -1,0 +1,176 @@
+{
+  "id": "6aa1813700c1712eb5d57449",
+  "uuid": "21b3d126-e1f3-40d4-a869-06a67b34a48b",
+  "uniqueRecipeCode": "QFR30962-3",
+  "name": "Soupe Tom Kha : lieu & lait de coco à la thaï",
+  "headline": "avec du basilic thaï & des nouilles de riz",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-tom-kha-lieu-and-lait-de-coco-a-la-thai-6aa1813700c1712eb5d57449",
+  "slug": "soupe-tom-kha-lieu-and-lait-de-coco-a-la-thai",
+  "imagePath": "/image/HF_Y26_R246_W51_FR_QFR30962-3_main_high-9defcf5b.jpg",
+  "cuisines": [
+    "Thaï"
+  ],
+  "tags": [
+    "worldwide",
+    "pescatarian",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "fish",
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Petit bol",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a204aa1b0ca0134734ae571",
+      "name": "Sauce umami à l'huître",
+      "type": "umami-sauce-2",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "64073bacdf6297bb5beef105",
+      "name": "Sauce poisson",
+      "type": "fish-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf71b0da194777986281",
+      "name": "Coriandre et basilic thaï",
+      "type": "fresh-coriander-and-thai-basil",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'oignon. Épluchez la carotte, puis taillez-la en rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nCoupez le lieu en dés de 2 cm. Lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez le lieu dans un petit bol avec ½ cc de sauce umami par personne et une pincée de zeste de citron (selon votre goût).\nMélangez et laissez mariner au réfrigérateur."
+    },
+    {
+      "index": 3,
+      "text": "Portez une petite casserole d'eau à ébullition pour les nouilles de riz.\nEn parallèle, faites chauffer un filet d'huile de tournesol dans une grande casserole à feu moyen-vif. Ajoutez-y l'oignon et faites-le revenir 2-3 min. Versez le reste de sauce umami et faites-la revenir quelques secondes.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez le lait de coco, 150 ml d'eau chaude par personne (réduisez à 100 ml par personne si vous êtes plus de 3), le sucre et la carotte.\nPortez à ébullition et laissez mijoter 8-10 min à feu moyen.\nEn attendant, faites cuire les nouilles 4-8 min dans la petite casserole d'eau bouillante, ou jusqu'à ce qu'elles soient presque cuites ou al dente.\nÉgouttez-les et rincez-les à l'eau froide pour éviter qu'elles ne collent entre elles. Égouttez-les à nouveau."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez les dés de lieu et la sauce poisson dans la soupe.\nProlongez la cuisson de 2-3 min à feu moyen.\nPendant ce temps, effeuillez et ciselez la moitié des herbes fraîches. Saupoudrez la moitié ciselée dans la soupe."
+    },
+    {
+      "index": 6,
+      "text": "Servez les nouilles dans de grands bols ou des assiettes creuses. Repartissez la soupe par-dessus. Saupoudrez du reste d'herbes fraîches et de cacahuètes. Pressez le jus de ¼ citron par personne sur chaque assiette.\nRectifiez l'assaisonnement en sel, poivre et citron selon votre goût et dégustez sans attendre, sinon les nouilles risquent d'absorber une grande partie du bouillon."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T11:34:32+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T13:47:46+00:00",
+  "archivedAt": "2026-12-06T18:15:16.716Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813700c1712eb5d57449?country=FR&locale=fr-FR"
+}

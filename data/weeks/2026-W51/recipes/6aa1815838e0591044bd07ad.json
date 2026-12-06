@@ -1,0 +1,162 @@
+{
+  "id": "6aa1815838e0591044bd07ad",
+  "uuid": "4e2628b7-42f6-446e-b89d-f26003006b72",
+  "uniqueRecipeCode": "QFR29804642-42",
+  "name": "La Bella : parmesan AOP, poulet grillé & origan",
+  "headline": "avec des croûtons à l'ail & une sauce yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène.",
+  "url": "https://www.hellofresh.fr/recipes/la-bella-parmesan-aop-poulet-grille-and-origan-6aa1815838e0591044bd07ad",
+  "slug": "la-bella-parmesan-aop-poulet-grille-and-origan",
+  "imagePath": "/image/HF_Y26_R223_W51_FR_QFR29804642-42_main_high-19c4b8cf.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "carb-smart",
+    "egg-free",
+    "quick",
+    "season-spring",
+    "season-winter",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-gluten",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Poêle",
+    "Fouet",
+    "Saladier",
+    "Éplucheur"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 1,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'ail en deux et frottez la gousse sur 1 tranche de pain par personne. Coupez-le en croûtons et écrasez l’ail restant avec la lame d'un couteau.\nRecoupez le poulet en plus petits dés de taille égale.\nFaites chauffer un filet d’huile d’olive dans une grande poêle à feu moyen-vif et faites-y dorer le poulet 5-6 min avec ¼ sachet d'origan séché par personne, ou jusqu’à ce qu'il ne soit plus rosé à cœur. Salez et poivrez.\nRéservez-le hors de la poêle."
+    },
+    {
+      "index": 2,
+      "text": "Remettez la poêle à feu moyen avec les croûtons, l’ail écrasé et un généreux filet d’huile d’olive. Faites cuire les croûtons 7-8 min en remuant régulièrement, ou jusqu’à ce qu'ils soient dorés et croustillants. Arrosez d'un trait d’huile d'olive si besoin. Retirez l'ail en fin de cuisson.\nSalez et poivrez, puis réservez les croûtons hors de la poêle.\nPendant ce temps, rincez bien les radis et retirez-en les fanes, puis coupez-les en quatre."
+    },
+    {
+      "index": 3,
+      "text": "Dans un saladier, mélangez au fouet la moutarde avec le jaune d’œuf (vous n’utiliserez pas le blanc) et 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nSalez et poivrez, puis incorporez progressivement 2 cs d’huile d’olive par personne sans cesser de battre.\nUne fois que vous avez un mélange homogène, incorporez le yaourt et battez jusqu’à obtenir une sauce crémeuse.\nPar-dessus, râpez la moitié du parmesan (gardez le reste pour l’étape suivante)."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez la salade au saladier et mélangez bien pour qu’elle s’imbibe de sauce.\nServez-la dans des assiettes creuses. Incorporez le poulet, le radis et les croûtons à l'ail.\nAvec un éplucheur, faites des copeaux avec le reste de parmesan par-dessus ou coupez-le en très fines tranches.\nGoûtez et rectifiez l’assaisonnement en sel et poivre si besoin."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:24+00:00",
+  "hellofreshUpdatedAt": "2026-11-12T12:41:03+00:00",
+  "archivedAt": "2026-12-06T18:15:24.169Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815838e0591044bd07ad?country=FR&locale=fr-FR"
+}

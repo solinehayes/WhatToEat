@@ -1,0 +1,157 @@
+{
+  "id": "6aa1814100c1712eb5d574b3",
+  "uuid": "05f6e8f0-1ad4-43a6-8efd-bad2a5c162a5",
+  "uniqueRecipeCode": "PFR59205-8",
+  "name": "Cabillaud & sa sauce beurre blanc au cerfeuil",
+  "headline": "avec une déclinaison de panais",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-and-sa-sauce-beurre-blanc-au-cerfeuil-6aa1814100c1712eb5d574b3",
+  "slug": "cabillaud-and-sa-sauce-beurre-blanc-au-cerfeuil",
+  "imagePath": "/image/HF_Y26_R292_W44_FR_PFR59205-5_main_edit_high-74c60dac.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "pescatarian",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole",
+    "Passoire",
+    "Mixeur plongeant",
+    "Poêle",
+    "Fouet"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab9",
+      "name": "Cerfeuil",
+      "type": "chervil",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51222bc1d64f7b96e2706",
+      "name": "Lait",
+      "type": "lait-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 4,
+      "unit": "cs"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). \nÉpluchez les panais et coupez-les en dés de 2 cm.\nDisposez la moitié des morceaux sur une plaque recouverte de papier sulfurisé, arrosez-les avec un filet d’huile d’olive et ¼ sachet de thym séché par personne, salez et poivrez.\nEnfournez-les 25-30 min en remuant à mi-cuisson, jusqu'à ce qu'ils soient fondants. Vérifiez la cuisson avec la pointe d'un couteau."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau salée à ébullition.\nAjoutez le reste des panais et laissez cuire 15-20 min, ou jusqu’à ce que le panais soit fondant. Égouttez-le une fois cuit en veillant à garder ½ louche d'eau de cuisson par personne.\nDans un récipient à bords hauts, mixez le panais au mixeur plongeant avec le lait, l'eau de cuisson réservée, ½ cs de beurre par personne, du sel et du poivre.\nGardez la casserole pour l'étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Épongez le cabillaud, puis salez et poivrez-le généreusement.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif et faites-y cuire le cabillaud 1-2 min de chaque côté, ou jusqu'à ce qu'il soit opaque et cuit à cœur.\nRéservez le poisson dans une assiette recouverte d'aluminium et gardez la poêle pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Dans la poêle du poisson, faites chauffer une noix de beurre à feu moyen, ajoutez les petits pois et ½ cc de sucre par personne.\nSalez et poivrez.\nFaites-les revenir 4-5 min, ou jusqu'à ce qu'ils soient bien enrobés de beurre.\nPendant ce temps, ciselez finement l'échalote.\nEffeuillez et ciselez le cerfeuil."
+    },
+    {
+      "index": 5,
+      "text": "Faites fondre une noix de beurre à feu doux dans la casserole du panais, puis faites-y revenir l'échalote 3-4 min, ou jusqu'à ce qu'elle soit translucide. Salez et poivrez.\nDéglacez avec 2 cs par personne de vinaigre balsamique blanc (ou de vin blanc) et laissez réduire 2-3 min, ou jusqu'à ce que la majeure partie du vinaigre se soit évaporée.\nCoupez 25 g de beurre froid par personne en petits dés et ajoutez-le à l'échalote petit à petit en fouettant. Une fois la sauce épaissie, saupoudrez-la de cerfeuil."
+    },
+    {
+      "index": 6,
+      "text": "Si besoin, 5 min avant la fin de la cuisson des dés de panais, ajoutez le poisson sur la plaque pour le réchauffer. \nDans des assiettes, disposez la mousseline de panais au fond et les dés rôtis au-dessus. Placez le poisson sur le côté avec les petits pois tout autour et arrosez de beurre blanc."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:42+00:00",
+  "archivedAt": "2026-12-06T18:15:19.600Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814100c1712eb5d574b3?country=FR&locale=fr-FR"
+}

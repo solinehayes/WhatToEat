@@ -1,0 +1,155 @@
+{
+  "id": "6aa18130548a82de3e1b3c3f",
+  "uuid": "3048cd53-f92c-4eb9-85c3-0cf5d8b04b0b",
+  "uniqueRecipeCode": "RFR41332-10",
+  "name": "Cuisse de poulet laquée & pak choï",
+  "headline": "avec une sauce umami & des graines de sésame",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/cuisse-de-poulet-laquee-and-pak-choi-6aa18130548a82de3e1b3c3f",
+  "slug": "cuisse-de-poulet-laquee-and-pak-choi",
+  "imagePath": "/image/HF_Y26_R244_W09_FR_RFR41332-7_Main_high-79e55819.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "worldwide",
+    "spicy",
+    "season-summer",
+    "season-winter",
+    "season-autumn",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6a204aa1b0ca0134734ae571",
+      "name": "Sauce umami à l'huître",
+      "type": "umami-sauce-2",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0c2e96bf941b1f30c0472",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51213a0a0603e5708dcbb",
+      "name": "Miel",
+      "type": "miel-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nFaites chauffer un petit filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y dorer les cuisses 4-5 min, côté peau vers le bas, ou jusqu'à ce qu'elles soient bien colorées.\nDisposez le poulet sur une plaque recouverte de papier sulfurisé. Salez et poivrez. Enfournez-le 30-35 min au milieu du four, ou jusqu’à ce qu’il soit cuit à cœur. Conservez la poêle avec les sucs de poulet pour l'étape 4."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, portez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et mélangez-le avec l'huile de sésame. Réservez à couvert. \nRâpez le gingembre avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCiselez le vert et le blanc de l'oignon nouveau séparément.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Dans un bol, mélangez la sauce umami, le gingembre râpé et ½ cs du miel par personne.\nÔtez le pied dur du pak choï, puis coupez-le en fines lanières."
+    },
+    {
+      "index": 4,
+      "text": "Une fois le poulet cuit, badigeonnez-le avec la moitié de la sauce umami.\nEnfournez-le de nouveau 4-5 min au milieu du four (attention à ce que ça ne brûle pas !)."
+    },
+    {
+      "index": 5,
+      "text": "En attendant, faites chauffer la poêle de l'étape 1 à feu moyen-vif. Ajoutez-y le pak choï et le blanc de l'oignon nouveau. Faites-les cuire 3-4 min. Le pak choï doit être légèrement doré.\nVersez un filet d'eau et le reste de la sauce umami. Prolongez la cuisson de 1-2 min, ou jusqu'à ce que la sauce enrobe bien les légumes.\n\nL'ASTUCE DU CHEF : La sauce umami étant déjà assez salée, ajustez l'assaisonnement en sel et en poivre selon votre goût."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des assiettes creuses.\nDisposez le pak choi d'un côté et les cuisses de poulet de l'autre.\nParsemez du vert de l'oignon nouveau et de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T13:17:47+00:00",
+  "archivedAt": "2026-12-06T18:15:14.178Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18130548a82de3e1b3c3f?country=FR&locale=fr-FR"
+}

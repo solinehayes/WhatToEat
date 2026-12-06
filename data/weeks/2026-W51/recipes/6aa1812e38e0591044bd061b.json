@@ -1,0 +1,174 @@
+{
+  "id": "6aa1812e38e0591044bd061b",
+  "uuid": "5d5c8c92-f4ef-437f-837d-3f23cfe2fdbc",
+  "uniqueRecipeCode": "RFR17305-71",
+  "name": "Lieu & sauce curry-citron façon bistro",
+  "headline": "avec une purée de patate douce",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-and-sauce-curry-citron-facon-bistro-6aa1812e38e0591044bd061b",
+  "slug": "lieu-and-sauce-curry-citron-facon-bistro",
+  "imagePath": "/image/HF_Y25_R205_W38_FR_RFR17305-42_Main_high-9b51f7a3.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "bistrot",
+    "family-friendly",
+    "spicy",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "milk",
+    "fish"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Éplucheur",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez 100 g de pommes de terre par personne et la patate douce. Coupez-les en dés de 1-2 cm.\nPlacez-les dans une casserole, puis émiettez le cube de bouillon (comptez-en ¼ par personne) et versez de l'eau à hauteur.\nPortez à ébullition et faites cuire 15-17 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement. Réservez ¼ louche d’eau de cuisson, puis égouttez-les et réservez-les à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nEffeuillez et ciselez le persil. Ciselez l'ail."
+    },
+    {
+      "index": 3,
+      "text": "Dans une petite casserole, faites chauffer une noix de beurre à feu moyen-vif. Ajoutez l'ail et ⅓ sachet de curry par personne (ça pique ! Dosez-le selon votre goût). Faites revenir quelques secondes (voir L'ASTUCE).\nVersez la crème et portez à ébullition, puis baissez le feu sur moyen-doux. Saupoudrez une pincée de zestes de citron (selon votre goût) et laissez infuser 3-5 min hors du feu et à couvert.\n\nL'ASTUCE DU CHEF : Ne poussez pas trop la cuisson des épices pour limiter leur amertume."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Épongez le lieu avec de l'essuie-tout.\nDisposez la farine dans une assiette avec du sel et du poivre. \nRecouvrez le lieu de farine des 2 côtés, puis tapotez-le pour en ôter l'excédent.\nLorsque l'huile est bien chaude, faites cuire le lieu 2-3 min de chaque côté, ou jusqu'à ce qu'il soit bien coloré et que sa chair soit cuite à cœur. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Versez un petit filet d'eau à la sauce curry-citron si elle est trop épaisse et maintenez-la au chaud à feu doux.\nÉcrasez les pommes de terre et la patate douce avec un presse-purée.\nAjoutez ½ cs de beurre par personne ainsi que l'eau de cuisson réservée ou un filet de lait pour l’onctuosité. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Pressez quelques gouttes de jus de citron dans la casserole de la sauce, et incorporez la moitié du persil. Salez, poivrez et mélangez.\nServez la purée dans les assiettes et disposez le lieu et la sauce par-dessus. Parsemez du reste de persil. Servez avec les quartiers de citron restants et savourez ce plat comme au bistro !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:46:44+00:00",
+  "archivedAt": "2026-12-06T18:15:12.558Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812e38e0591044bd061b?country=FR&locale=fr-FR"
+}

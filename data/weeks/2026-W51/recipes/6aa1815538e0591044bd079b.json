@@ -1,0 +1,150 @@
+{
+  "id": "6aa1815538e0591044bd079b",
+  "uuid": "25800805-6d7b-4c9a-9a7a-492f26b15f78",
+  "uniqueRecipeCode": "RFR60711-5",
+  "name": "Tout au four : poulet sauce curry-cacahuète",
+  "headline": "avec du lait de coco & du brocoli",
+  "description": "10 min de préparation, et hop, au four ! Découpez, assemblez et assaisonnez les ingrédients, puis laissez le four faire le reste. Une façon pratique de cuisiner, avec un minimum de préparation et un maximum de simplicité.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-poulet-sauce-curry-cacahuete-6aa1815538e0591044bd079b",
+  "slug": "tout-au-four-poulet-sauce-curry-cacahuete",
+  "imagePath": "/image/HF_Y26_R231_W50_FR_RFR60711-4_main_high-c55012d8.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "quick-prep",
+    "worldwide",
+    "easy-cleanup",
+    "spicy",
+    "sheet-pan",
+    "season-winter",
+    "season-summer",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "peanuts",
+    "celery",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a044d0dbecd17e2458838d2",
+      "name": "Pâte de curry Madras",
+      "type": "madras-curry-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez les pommes de terre et coupez-les en dés de 2 cm.\nCoupez l'oignon en 8 quartiers, le brocoli en fleurettes et les tiges en morceaux.\nPlacez l'oignon, les pommes de terre, l'ail non pelé et les brocolis dans un plat à four (prenez un plat assez large ; les légumes ne doivent pas se chevaucher)."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez par-dessus les cuisses de poulet, côté peau vers le haut. Arrosez le tout d'un filet d'huile de tournesol.\nEnfournez le plat dans le haut du four 15-20 min, ou jusqu'à obtenir une légère coloration.\nPendant ce temps, secouez le paquet de lait de coco afin que les éventuels grumeaux disparaissent.\nMélangez dans un bol le lait de coco, le beurre de cacahuète et la pâte de curry madras jusqu'à ce que le mélange soit homogène."
+    },
+    {
+      "index": 3,
+      "text": "Au bout de 15-20 min, sortez le plat du four. \nÉcrasez la gousse d'ail pour en extraire la pulpe, puis mélangez-la aux autres ingrédients.\nVersez le mélange au lait de coco dans le plat, puis mélangez bien. \nRenfournez le plat 15-20 min, ou jusqu'à ce que le poulet soit cuit à cœur et la sauce crémeuse (si la sauce a trop épaissi, ajoutez un filet d'eau et mélangez).\nVous pouvez le passer 2-4 min sur le mode grill pour que le poulet soit bien doré."
+    },
+    {
+      "index": 4,
+      "text": "Concassez les cacahuètes.\nServez les légumes en sauce dans des assiettes creuses. \nDisposez la cuisse de poulet par-dessus. \nParsemez de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-12T01:08:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:08+00:00",
+  "archivedAt": "2026-12-06T18:15:23.017Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815538e0591044bd079b?country=FR&locale=fr-FR"
+}

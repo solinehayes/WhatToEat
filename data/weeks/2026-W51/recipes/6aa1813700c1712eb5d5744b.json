@@ -1,0 +1,172 @@
+{
+  "id": "6aa1813700c1712eb5d5744b",
+  "uuid": "68dd8a15-bad7-42ad-91fd-0298bfc7134b",
+  "uniqueRecipeCode": "RFR29803873-21",
+  "name": "Velouté de panais, coco & noisettes grillées",
+  "headline": "avec des toasts de fromage frais aux herbes",
+  "description": "Ingrédient à la une dans votre Box ! Vous dégusterez des petits pains de Maison Salesse, boulangers depuis plusieurs générations. Fabriqués avec des matières premières de qualité, Maison Salesse garantit des petits pains savoureux et 100% origine France. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-panais-coco-and-noisettes-grillees-6aa1813700c1712eb5d5744b",
+  "slug": "veloute-de-panais-coco-and-noisettes-grillees",
+  "imagePath": "/image/HF_Y24_R206_W51_FR_RFR29803873-6_Main_high-39a389cf.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "nuts",
+    "hazelnuts",
+    "milk",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-sulphites",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Plaque de cuisson",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nCiselez finement l’oignon.\nÉpluchez les pommes de terre, la carotte et le panais, puis coupez-les en petits dés de taille égale (plus ils sont petits, plus ils cuiront vite).\nÉpluchez et écrasez la gousse d’ail avec la paume de votre main ou le dos d'une casserole."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une casserole à feu moyen-vif et faites-y revenir l'oignon 2-3 min.\nAjoutez le panais, la carotte, les pommes de terre et la gousse d’ail.\nCouvrez d’eau à hauteur et émiettez le cube de bouillon au-dessus.\nFaites cuire 18-20 min à couvert, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les petits pains en deux dans l’épaisseur et disposez-les sur une plaque de cuisson.\nEnfournez-les 5-6 min, ou jusqu’à ce qu’ils soient dorés et croustillants.\nConcassez grossièrement les noisettes."
+    },
+    {
+      "index": 4,
+      "text": "Tartinez généreusement les pains de fromage frais aux herbes.\nVersez un filet d’huile d’olive par-dessus, puis saupoudrez de la moitié des noisettes concassées. Salez et poivrez légèrement."
+    },
+    {
+      "index": 5,
+      "text": "Mixez le panais, la carotte et les pommes de terre avec un mixeur plongeant.\nSecouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent, puis ajoutez-en progressivement environ 50 ml par personne jusqu'à obtenir une soupe veloutée, légèrement épaisse et onctueuse.\nSalez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Versez la soupe dans de grands bols ou des assiettes creuses. \nSaupoudrez du reste de noisettes et de quelques pincées de thym séché. \nDisposez les tartines dans une petite assiette à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:07+00:00",
+  "archivedAt": "2026-12-06T18:15:16.711Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813700c1712eb5d5744b?country=FR&locale=fr-FR"
+}

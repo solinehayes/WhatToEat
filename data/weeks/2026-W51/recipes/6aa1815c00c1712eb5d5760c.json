@@ -1,0 +1,172 @@
+{
+  "id": "6aa1815c00c1712eb5d5760c",
+  "uuid": "310b4085-eda4-4950-8b28-a9fa0bf390cd",
+  "uniqueRecipeCode": "QFR61101-5",
+  "name": "Semiya Upma : vermicelles & poulet à l'indienne",
+  "headline": "garni de petits pois, carotte & curry madras",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/semiya-upma-vermicelles-and-poulet-a-lindienne-6aa1815c00c1712eb5d5760c",
+  "slug": "semiya-upma-vermicelles-and-poulet-a-lindienne",
+  "imagePath": "/image/HF_Y26_R247_W51_FR_QFR61101-5_main_swap_vermicelli_edit_high-24b4a60e.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "worldwide",
+    "quick",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "celery",
+    "peanuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Wok ou sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "69babfb1e0e4e3eb769f9011",
+      "name": "Vermicelles",
+      "type": "vermicelli",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a044d0dbecd17e2458838d2",
+      "name": "Pâte de curry Madras",
+      "type": "madras-curry-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nFaites-y cuire les vermicelles 6-8 min. Égouttez-les et réservez-les.\nCiselez finement l'oignon et l'ail.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nÉpluchez la carotte et coupez-la en fines demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Recoupez le poulet en plus petits dés si nécessaire.\nFaites chauffer une sauteuse ou wok avec un filet d'huile de tournesol à feu moyen-vif. Faites revenir l'oignon, la carotte et le poulet 7-9 min.\nAjoutez l'ail, le gingembre, la pâte de curry madras et ½ cc de vinaigre de riz (ou balsamique blanc) par personne et faites revenir 1 min.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nVersez ⅔ du lait de coco. Salez et poivrez, portez à ébullition et faites mijoter 5-8 min à feu moyen, ou jusqu’à ce que la sauce réduise et que le poulet soit cuit à cœur. Remuez souvent.\nPendant ce temps, concassez les cacahuètes\nAjoutez les petits pois et les vermicelles, puis mélangez jusqu'à ce que la sauce les enrobe bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez les vermicelles à l'indienne dans les assiettes creuses.\nGarnissez de cacahuètes et arrosez avec le reste du lait de coco."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T11:42:44+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T12:50:48+00:00",
+  "archivedAt": "2026-12-06T18:15:25.744Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815c00c1712eb5d5760c?country=FR&locale=fr-FR"
+}

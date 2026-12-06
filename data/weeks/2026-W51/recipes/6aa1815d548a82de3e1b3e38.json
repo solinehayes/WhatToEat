@@ -1,0 +1,137 @@
+{
+  "id": "6aa1815d548a82de3e1b3e38",
+  "uuid": "0c30255e-4fa8-4328-a679-7777effbffe2",
+  "uniqueRecipeCode": "RFR60820-10",
+  "name": "Canard à l’orange de Cyril Lignac",
+  "headline": "avec une purée de patate douce au curcuma",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/canard-a-lorange-de-cyril-lignac-6aa1815d548a82de3e1b3e38",
+  "slug": "canard-a-lorange-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-7417_Q4_26_HF_DECEMBER_Drop_Chef_partnershipxCyril-Lignac_Menu_Overlay_Print_03-47e16138.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "classic",
+    "family-friendly",
+    "spicy",
+    "season-winter"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Passoire",
+    "Casserole",
+    "Éplucheur",
+    "Mixeur ou blender",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf83b9d07cd5d38d7aee",
+      "name": "Filet de canard",
+      "type": "duck-breast",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nLavez bien l’orange et prélevez-en le zeste avec une râpe fine. Réservez-le dans un bol.\nCoupez l’orange en deux, puis pressez l’une des moitiés au-dessus du bol contenant le zeste.\nPelez l’autre moitié à vif, coupez-la en petits dés et réservez-la dans un second bol.\nRâpez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et coupez les carottes en rondelles de 1 cm. Épluchez et coupez la patate douce en tranches de 1 cm.\nPréparez le bouillon avec de l'eau chaude. \nVersez de l’eau froide dans une casserole. Ajoutez-y du gros sel, les carottes et la patate douce.\nPortez à ébullition, puis laissez cuire 20 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement. Réservez un peu d'eau de cuisson, puis égouttez les légumes."
+    },
+    {
+      "index": 3,
+      "text": "Placez les légumes dans un récipient à bord haut.\nAjoutez-y le beurre et ½ sachet de curcuma par personne, puis mixez avec un mixeur plongeant jusqu’à obtenir une purée lisse. Si nécessaire, versez un peu d'eau de cuisson. Goûtez et salez si besoin.\nRéservez la purée dans la casserole."
+    },
+    {
+      "index": 4,
+      "text": "Avec un couteau, quadrillez la peau des filets de canard en prenant soin de ne pas entailler la chair. Salez et poivrez.\nFaites chauffer une poêle à sec à feu moyen. Une fois chaude, faites-y cuire le canard 6 min côté peau, puis 5-6 min sur chaque face. Vérifiez la cuisson à cœur (selon votre goût). Le canard sera bien cuit.\nRéservez le canard hors de la poêle et gardez-la pour l'étape suivante."
+    },
+    {
+      "index": 5,
+      "text": "Retirez l’excédent de graisse de la poêle en conservant les sucs de cuisson. Versez le jus d’orange réservé, ainsi qu'une pointe d'ail et de purée de gingembre (ça pique ! Dosez-la selon votre goût) dans la poêle. Laissez réduire un peu, puis versez le bouillon et ajoutez une noisette de beurre. Portez à ébullition et laissez mijoter 4 min. Réservez la sauce hors du feu. Ajoutez les dés d'orange.\nAvant de servir, réchauffez la purée de légumes dans la casserole à feu doux 2-3 min."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les filets de canard en fines tranches.\nVersez la purée dans les assiettes.\nDéposez la viande par-dessus et nappez-la de sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:42+00:00",
+  "hellofreshUpdatedAt": "2026-11-24T10:35:41+00:00",
+  "archivedAt": "2026-12-06T18:15:27.066Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815d548a82de3e1b3e38?country=FR&locale=fr-FR"
+}

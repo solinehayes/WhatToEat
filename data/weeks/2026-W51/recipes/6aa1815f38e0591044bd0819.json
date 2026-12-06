@@ -1,0 +1,145 @@
+{
+  "id": "6aa1815f38e0591044bd0819",
+  "uuid": "d6d2c330-dabe-48bc-a549-62a2e85cb4e7",
+  "uniqueRecipeCode": "QFR21297-61",
+  "name": "Linguine & sauce onctueuse aux champignons",
+  "headline": "avec du fromage frais saveur truffe",
+  "description": "Ingrédient à la une dans votre Box ! Le fromage à tartiner à la truffe est composé de lait et de crème d'origine France. Il est proposé par Fromage Gourmet, entreprise familiale présente sur les marchés du Rhône et de la Loire depuis plus de 40 ans. Le fromage utilisé dans cette recette contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-and-sauce-onctueuse-aux-champignons-6aa1815f38e0591044bd0819",
+  "slug": "linguine-and-sauce-onctueuse-aux-champignons",
+  "imagePath": "/image/HF_Y26_R254_W51_FR_QFR21297-61_main_add_bowl-rocket_edit_high-e9ee7ee9.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "veggie",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66ea1a1c3c5fed5af3e8dd4c",
+      "name": "Fromage à tartiner à la truffe",
+      "type": "truffle-cream-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches.\nCiselez l'ail et l'échalote."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noix de beurre dans une grande sauteuse à feu vif. Faites-y dorer l'échalote et l’ail 2 min.\nAjoutez les champignons, salez et faites sauter le tout 6-8 min, ou jusqu’à ce qu'ils aient relâché toute leur eau et soient dorés.\nDéglacez les champignons en versant 1 cc de vinaigre balsamique blanc (ou de riz) par personne par-dessus. Poivrez généreusement."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole. \nRéservez ¼ louche d'eau de cuisson par personne, puis égouttez-les\n\nLE SAVIEZ-VOUS ? L'eau de cuisson des pâtes permettra d'apporter du liant à votre sauce grâce à l'amidon qu'elle contient."
+    },
+    {
+      "index": 4,
+      "text": "À feu doux, ajoutez les pâtes à la sauteuse ainsi que l'eau de cuisson des pâtes, la quantité indiquée de cube de bouillon, une noix de beurre et le fromage râpé. Remuez bien et laissez chauffer 2-3 min, ou jusqu'à obtenir une consistance crémeuse.\nCoupez le feu et incorporez le fromage frais à la truffe. Mélangez.\nRépartissez la salade dans les assiettes et disposez les pâtes par-dessus. \n\nL'ASTUCE DU CHEF : Servez la salade à part dans un petit bol si vous ne l'aimez pas chaude."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:43+00:00",
+  "hellofreshUpdatedAt": "2026-11-12T12:41:07+00:00",
+  "archivedAt": "2026-12-06T18:15:27.083Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815f38e0591044bd0819?country=FR&locale=fr-FR"
+}

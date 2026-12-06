@@ -1,0 +1,170 @@
+{
+  "id": "6aa18132548a82de3e1b3c51",
+  "uuid": "17e4e6cd-be05-48c6-9065-32fd4791e850",
+  "uniqueRecipeCode": "PFR52450-7",
+  "name": "Ragu bianco de confit de canard & lardons",
+  "headline": "avec des tortelloni ricotta-épinards",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/ragu-bianco-de-confit-de-canard-and-lardons-6aa18132548a82de3e1b3c51",
+  "slug": "ragu-bianco-de-confit-de-canard-and-lardons",
+  "imagePath": "/image/HF_Y26_R293_W07_FR_PFR52450-2_Main_high-2552ed4d.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "premium",
+    "lto",
+    "spicy",
+    "premium-ingredient",
+    "ineligible-for-recommendation",
+    "season-winter",
+    "season-spring",
+    "pasta-noodles",
+    "mediterranean"
+  ],
+  "allergens": [
+    "celery",
+    "milk",
+    "wheat",
+    "gluten",
+    "egg",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Petit bol",
+    "Éplucheur",
+    "Sauteuse",
+    "Casserole",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 40,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0ae52444e7a7ab4bd6526",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6862a8192704234ed77833af",
+      "name": "Tortelloni ricotta-épinards",
+      "type": "tortelloni-with-ricotta-and-spinach",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante). Mettez le canard dans un plat à four rectangulaire moyen (environ 18x22 cm pour 2 personnes).\nDans un petit bol, conservez 1 cs de gras de canard par personne : vous allez l'utiliser pour cuire les légumes.\nEnfournez le confit de canard environ 15 min, ou jusqu'à ce qu'il soit cuit et doré."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l’ail et l’oignon.\nCoupez le céleri branche en très petits dés.\nÉpluchez et coupez la carotte en fines demi-lunes."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer 1 cs de gras de canard par personne dans une sauteuse à feu moyen. Faites-y revenir les lardons 3-4 min, ou jusqu'à ce qu'ils soient dorés.\nAjoutez l’oignon, l'ail, le céleri, la carotte, et, par personne : ¼ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) et prolongez la cuisson de 8-10 min, ou jusqu’à ce que les légumes soient fondants.\n\nL'ASTUCE DU CHEF : Ajoutez un filet d'eau si les légumes accrochent."
+    },
+    {
+      "index": 4,
+      "text": "Déglacez avec ½ cs de vinaigre de vin rouge (ou vinaigre de cidre) par personne.\nAjoutez la crème et laissez réduire 1-2 min à feu doux, ou jusqu’à ce que la sauce soit nappante. \nRéalisez des copeaux de parmesan avec un éplucheur.\nEffeuillez et ciselez le persil.\nPortez une casserole d’eau salée à ébullition pour les pâtes."
+    },
+    {
+      "index": 5,
+      "text": "Une fois le canard cuit, effilochez-le avec deux fourchettes. \nAjoutez l'effiloché de canard à la sauteuse et mélangez. \nFaites cuire les tortelloni 2 min dans la casserole, ou jusqu'à ce qu'ils remontent à la surface. Égouttez-les et ajoutez-les à la sauteuse. Mélangez pour les enrober de sauce."
+    },
+    {
+      "index": 6,
+      "text": "Servez les tortelloni au ragù dans des assiettes creuses.\nSaupoudrez de copeaux de parmesan et de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:41+00:00",
+  "archivedAt": "2026-12-06T18:15:15.605Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18132548a82de3e1b3c51?country=FR&locale=fr-FR"
+}

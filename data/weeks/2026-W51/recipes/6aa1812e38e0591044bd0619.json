@@ -1,0 +1,155 @@
+{
+  "id": "6aa1812e38e0591044bd0619",
+  "uuid": "fc7c2c02-3f16-47a2-9f52-0f317938a4d6",
+  "uniqueRecipeCode": "QFR59624-3",
+  "name": "Curry madras express au paneer",
+  "headline": "avec du riz précuit & du concombre",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/curry-madras-express-au-paneer-6aa1812e38e0591044bd0619",
+  "slug": "curry-madras-express-au-paneer",
+  "imagePath": "/image/HF_Y26_R214_W51_FR_QFR59624-3_main_add_lime-zest_edit_high-a757f49f.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "super-quick",
+    "worldwide",
+    "veggie",
+    "spicy",
+    "season-autumn",
+    "season-winter",
+    "season-spring",
+    "season-summer",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "milk",
+    "celery"
+  ],
+  "utensils": [
+    "Bol",
+    "Râpe",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c16df6297bb5beef17a",
+      "name": "Panir",
+      "type": "paneer",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a044d0dbecd17e2458838d2",
+      "name": "Pâte de curry Madras",
+      "type": "madras-curry-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "68373107f7d5496ac4a65d01",
+      "name": "Riz précuit",
+      "type": "white-rice-precooked",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez le paneer en dés de 1 cm.\nPrélevez le zeste du citron avec une râpe fine, puis coupez-le en quartiers.\nCiselez l'ail et l'oignon.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCoupez le concombre en petits dés, puis mélangez-le avec le vinaigre balsamique blanc (ou de riz) ainsi que ½ cc de sucre par personne dans un bol. Laissez-le mariner en remuant de temps en temps."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif avec un filet d'huile de tournesol. Faites revenir le paneer et l'oignon 5-8 min, ou jusqu'à ce que le paneer soit doré. Remuez de temps en temps. \nAjoutez l'ail, la pâte de curry Madras (ça pique ! Dosez-la selon votre goût), le gingembre et du poivre, puis poursuivez la cuisson 1 min.\nAjoutez le lait de coco, quelques gouttes de jus de citron et laissez cuire 2-3 min, ou jusqu'à ce que la sauce épaississe légèrement. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Déchirez légèrement le sachet de riz précuit. Faites-le chauffer au micro-ondes 2 min (voir L'ASTUCE), puis retirez-le : attention, c'est chaud !\n\nMélangez une pincée de zeste de citron au riz.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, versez le contenu du sachet dans une casserole avec 1 cs d'eau par personne. Faites chauffer 2-3 min à feu moyen en mélangeant régulièrement."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans les assiettes creuses. Versez le curry madras par-dessus.\nArrosez avec quelques gouttes de jus de citron.\nPlacez le concombre à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T09:41:01+00:00",
+  "hellofreshUpdatedAt": "2026-12-04T17:35:13+00:00",
+  "archivedAt": "2026-12-06T18:15:12.567Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812e38e0591044bd0619?country=FR&locale=fr-FR"
+}

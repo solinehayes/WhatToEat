@@ -1,0 +1,160 @@
+{
+  "id": "6aa1812500c1712eb5d573b9",
+  "uuid": "0ce619da-22d8-4e8b-839e-7b4583bcbcf8",
+  "uniqueRecipeCode": "QFR60147-8",
+  "name": "Bowl de crevettes teriyaki, crudités & edamame",
+  "headline": "avec de l'huile de sésame & des cacahuètes",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-crevettes-teriyaki-crudites-and-edamame-6aa1812500c1712eb5d573b9",
+  "slug": "bowl-de-crevettes-teriyaki-crudites-and-edamame",
+  "imagePath": "/image/HF_Y26_R221_W44_FR_QFR60147-6_main_high-6ff1569b.jpg",
+  "cuisines": [
+    "Southeast Asian"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "crustaceans",
+    "peanuts",
+    "soya",
+    "sesame",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Éplucheur",
+    "Saladier",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69738789bcdfd65d69c2bfb7",
+      "name": "Edamame",
+      "type": "frozen-edamame-beans",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69fa1173cad850dbd5c505ae",
+      "name": "Sauce teriyaki",
+      "type": "teriyaki-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121abc1d64f7b96e2703",
+      "name": "Vinaigre de vin blanc",
+      "type": "vinaigre-de-vin-blanc-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\n Portez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez le concombre en fines demi-lunes. \nÉpluchez et râpez la carotte avec une râpe à gros grains. \nDans un saladier, mélangez l'huile de sésame avec un généreux filet de vinaigre de vin blanc (ou de riz) avec une pincée de sel et une pincée de sucre. \nAjoutez la carotte, le concombre et les edamames au saladier. Mélangez bien et laissez mariner jusqu'au service."
+    },
+    {
+      "index": 3,
+      "text": "Épongez les crevettes avec un essuie-tout. \nFaites chauffer un filet d'huile de tournesol dans une sauteuse à feu moyen-vif. \nAjoutez les crevettes et faites-les cuire 2-3 min, ou jusqu'à ce qu'elles soient opaques et rosées au cœur. Salez et poivrez.\nDéglacez en versant la sauce teriyaki et un mince filet d'eau. Faites sauter 1-2 min pour enrober le tout de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des bols ou des assiettes creuses. \nPrésentez la salade edamame-concombre d'un côté et les crevettes en sauce de l'autre. \nParsemez le tout de cacahuètes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:44+00:00",
+  "hellofreshUpdatedAt": "2026-11-16T14:17:38+00:00",
+  "archivedAt": "2026-12-06T18:15:08.596Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812500c1712eb5d573b9?country=FR&locale=fr-FR"
+}

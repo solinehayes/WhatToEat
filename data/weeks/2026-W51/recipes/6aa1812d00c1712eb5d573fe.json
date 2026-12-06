@@ -1,0 +1,179 @@
+{
+  "id": "6aa1812d00c1712eb5d573fe",
+  "uuid": "88e292f0-eaa1-46f9-97a6-320a1fb1f39f",
+  "uniqueRecipeCode": "RFR53730-4",
+  "name": "Velouté de chou-fleur, chorizo grillé & persil",
+  "headline": "avec des croûtons à l'ail & des amandes",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-de-chou-fleur-chorizo-grille-and-persil-6aa1812d00c1712eb5d573fe",
+  "slug": "veloute-de-chou-fleur-chorizo-grille-and-persil",
+  "imagePath": "/image/HF_Y26_R238_W19_FR_RFR53730-2_Main_high-ec77b152.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "healthy",
+    "calorie-smart",
+    "extra-vegetables",
+    "season-winter",
+    "season-autumn",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Poêle",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf89af4af6d531d50bfb",
+      "name": "Chou-fleur",
+      "type": "cauliflower",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad0d846b95f8ecc36b3cd71",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l’ail.\nCoupez l’oignon en fines demi-lunes.\nCoupez les bouquets du chou-fleur en fleurettes et les tiges en morceaux."
+    },
+    {
+      "index": 2,
+      "text": "Faites griller le chorizo dans une grande casserole ou une marmite à sec 3-5 min, ou jusqu'à ce qu'il soit doré.\nRéservez hors de la casserole et conservez celle-ci pour l'étape suivante. \nRemettez la casserole sur le feu et faites-y fondre une noix de beurre."
+    },
+    {
+      "index": 3,
+      "text": "Dans la casserole, faites revenir l'oignon, le chou-fleur et par personne : ⅓ sachet de paprika fumé et ⅓ sachet de thym séché 3-4 min. \nDéglacez avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne. \nCouvrez les légumes d'eau à hauteur et émiettez-y ¼ cube de bouillon par personne.\nAjoutez la moitié de l'ail, puis portez à ébullition. Baissez le feu sur moyen, couvrez et laissez mijoter 15-20 min, ou jusqu'à ce qu'ils soient fondants."
+    },
+    {
+      "index": 4,
+      "text": "Coupez 1 tranche de pain de campagne par personne en dés. \nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nFaites-y dorer les dés de pain 7-8 min. \nAjoutez les amandes entières, le reste d'ail et faites dorer 1-2 min de plus."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les légumes cuits, ajoutez un filet de lait dans la casserole et mixez avec un mixeur plongeant jusqu'à obtenir une consistance onctueuse. Versez un peu d'eau si vous préférez une consistance un peu plus liquide.\nAjustez l'assaisonnement en sel et en poivre.\nEffeuillez et ciselez le persil.\n\nL'ASTUCE DU CHEF : Il est important de goûter vos préparations afin d’ajuster l’assaisonnement."
+    },
+    {
+      "index": 6,
+      "text": "Servez le velouté dans des assiettes creuses ou des bols.\nSaupoudrez d'un peu de paprika fumé (s'il vous en reste).\nDisposez le chorizo, les croûtons et les amandes grillées sur le velouté. \nSaupoudrez de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-11-30T14:05:20+00:00",
+  "archivedAt": "2026-12-06T18:15:11.431Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1812d00c1712eb5d573fe?country=FR&locale=fr-FR"
+}

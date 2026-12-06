@@ -1,0 +1,174 @@
+{
+  "id": "6aa18156548a82de3e1b3df6",
+  "uuid": "de2e3b73-da6c-4840-8409-beaa8fa98e85",
+  "uniqueRecipeCode": "PFR29804357-23",
+  "name": "Paupiette de veau, sauce aux lardons & romarin",
+  "headline": "avec du riz & du broccolini au beurre aillé",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/paupiette-de-veau-sauce-aux-lardons-and-romarin-6aa18156548a82de3e1b3df6",
+  "slug": "paupiette-de-veau-sauce-aux-lardons-and-romarin",
+  "imagePath": "/image/HF_Y26_R293_W43_FR_PFR29804357-20_main_high-a6838c2d.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "double-protein",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-winter",
+    "season-spring",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-soya",
+    "traces-of-sulphites",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Passoire",
+    "Casserole avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073cb8683721c9a32b07fc",
+      "name": "Paupiette de veau",
+      "type": "veal-paupiette",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf37af4af6d531d50ac6",
+      "name": "Riz",
+      "type": "long-grain-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf54b0da194777986216",
+      "name": "Romarin",
+      "type": "rosemary",
+      "amount": 0.4,
+      "unit": null
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDans une grande poêle, faites chauffer un filet d'huile d'olive à feu moyen-vif. Faites-y dorer les paupiettes 1 min sur chacune de leurs faces (soit 6-7 min au total).\nBaissez le feu sur moyen-doux, ajoutez-y les lardons et couvrez. Laissez-les cuire doucement 10-15 min.\nRéservez les paupiettes et les lardons dans une assiette recouverte de papier d'aluminium. Conservez la poêle (avec les sucs de cuisson) pour l'étape 5."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre.\nÉgouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, nettoyez les portobellos avec un essuie-tout humide, puis coupez-les en petits dés.\nCiselez l’échalote, l’ail et le persil séparément."
+    },
+    {
+      "index": 4,
+      "text": "Portez une deuxième casserole d’eau salée à ébullition. Ajoutez-y le broccolini et faites-le cuire 5-7 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement.\nÉgouttez-le et remettez-le dans la casserole avec une noix de beurre, l’ail et le persil (réservez une pincée pour le dressage si vous le souhaitez). Salez et poivrez, puis laissez reposer à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle utilisée pour la viande à feu moyen-vif. Ajoutez-y l’échalote et les portobellos. Laissez-les cuire 3-4 min à feu moyen-vif.\nDéglacez avec le vinaigre de vin rouge (ou vinaigre de cidre) et faites cuire 1 min. Poivrez.\nVersez la crème et le romarin (selon le goût), remuez bien et laissez réduire 1-2 min, ou jusqu'à ce que la sauce soit nappante.\nAjoutez les paupiettes et les lardons avec leur jus dans la sauce pour les réchauffer avant de servir. Couvrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans les assiettes.\nAccompagnez-le des paupiettes en sauce et de broccolini à côté.\nSaupoudrez de persil s’il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:24+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T13:58:59+00:00",
+  "archivedAt": "2026-12-06T18:15:24.171Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18156548a82de3e1b3df6?country=FR&locale=fr-FR"
+}

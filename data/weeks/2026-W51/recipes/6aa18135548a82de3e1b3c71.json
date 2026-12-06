@@ -1,0 +1,173 @@
+{
+  "id": "6aa18135548a82de3e1b3c71",
+  "uuid": "fb5c64bd-ee27-4123-8975-a764ac318d3e",
+  "uniqueRecipeCode": "RFR58152-4",
+  "name": "Dinde grillée & compotée de chou rouge-pomme",
+  "headline": "avec des pommes de terre au thym",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-grillee-and-compotee-de-chou-rouge-pomme-6aa18135548a82de3e1b3c71",
+  "slug": "dinde-grillee-and-compotee-de-chou-rouge-pomme",
+  "imagePath": "/image/HF_Y26_R219_W51_FR_RFR58152-4_main_peeled-apple_edit_high-14b8e4cb.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "classic",
+    "high-protein",
+    "extra-vegetables",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69c17d13814691069108b584",
+      "name": "Chou rouge",
+      "type": "red-cabbage",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "id": "6ad1ee92a26cf0c2c8ac6a1d",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez ou lavez bien les pommes de terre, puis coupez-les en dés de 2 cm.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile d'olive, ½ cc de thym séché par personne, du sel et du poivre.\nEnfournez-les 30-40 min, ou jusqu’à ce qu'elles soient dorées et fondantes à cœur."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le chou rouge en fines tranches.\nÉpluchez et coupez la pomme en quartiers, ôtez-en le trognon, puis coupez les quartiers en petits dés.\nCiselez finement l'échalote et l'ail."
+    },
+    {
+      "index": 3,
+      "text": "Préparez le bouillon avec de l'eau chaude.\nFaites chauffer une noix de beurre dans une casserole à feu moyen-vif.\nFaites-y revenir le chou rouge, la moitié de l'échalote et la pomme 5-7 min. Salez et poivrez.\nAjoutez l'ail et déglacez avec ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Poursuivez la cuisson 1 min.\nVersez le bouillon et laissez cuire à feu moyen et à couvert 10-12 min, ou jusqu'à ce que le chou soit fondant."
+    },
+    {
+      "index": 4,
+      "text": "Saupoudrez les deux côtés de la dinde avec 1 cc de thym séché par personne, du sel et du poivre.\nFaites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive et faites-y dorer la viande 4-6 min de chaque côté, ou jusqu’à ce qu'elle soit cuite à cœur. Adaptez le temps de cuisson selon l’épaisseur des filets.\nRéservez-la hors de la poêle, à couvert. Gardez-la pour la prochaine étape."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez le reste d'échalote dans la poêle à feu moyen et faites revenir 2-3 min.\nVersez la crème et ½ cc de moutarde par personne. Laissez réduire 1-2 min, ou jusqu'à ce que la sauce épaississe. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez la dinde avec sa sauce dans les assiettes.\nMettez les pommes de terre d'un côté et la compotée de chou rouge de l'autre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-28T15:03:53+00:00",
+  "hellofreshUpdatedAt": "2026-11-26T03:47:07+00:00",
+  "archivedAt": "2026-12-06T18:15:15.593Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18135548a82de3e1b3c71?country=FR&locale=fr-FR"
+}
