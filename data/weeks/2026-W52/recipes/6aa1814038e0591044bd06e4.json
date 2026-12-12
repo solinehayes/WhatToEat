@@ -1,0 +1,186 @@
+{
+  "id": "6aa1814038e0591044bd06e4",
+  "uuid": "9a5a4901-f997-49a3-a9da-f6b4831d3f0a",
+  "uniqueRecipeCode": "PFR60233-5",
+  "name": "Ballotine de poulet au lard & pleurotes",
+  "headline": "avec une purée & une sauce crème-échalote",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/ballotine-de-poulet-au-lard-and-pleurotes-6aa1814038e0591044bd06e4",
+  "slug": "ballotine-de-poulet-au-lard-and-pleurotes",
+  "imagePath": "/image/HF_Y26_R291_W52_FR_PFR60233-5_main_high-48bb4d93.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "christmas",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "walnuts",
+    "nuts",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Plat à four",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Spatule"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "6405bfedb9d07cd5d38d7c53",
+      "name": "Pleurotes",
+      "type": "oyster-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 210°C (190°C chaleur tournante).\nRéservez 2-3 pleurotes entières par personne et hachez le reste finement avec un couteau.\nDétachez une gousse de la tête d’ail et ciselez-la. Ciselez l'oignon. Hachez les noix finement.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y cuire l'oignon et les pleurotes 2-3 min, ou jusqu'à ce qu'ils soient dorés."
+    },
+    {
+      "index": 2,
+      "text": "Ajoutez l'ail et les noix et poursuivez la cuisson 1-2 min. Mélangez la farce avec ½ cc de moutarde par personne, du sel et du poivre.\nOuvrez les filets de poulet en deux dans l’épaisseur sans les séparer totalement. Couvrez-les d’un film étirable et affinez-les en les « frappant » avec un rouleau ou une casserole jusqu’à 5 mm d’épaisseur environ."
+    },
+    {
+      "index": 3,
+      "text": "Placez les tranches de poitrine sur une assiette en les faisant se chevaucher. Ajoutez le poulet par-dessus.\nDéposez de la farce aux champignons sur chaque poulet, et roulez-le pour former un boudin bien serré. Enveloppez-le de poitrine et scellez le tout avec un cure-dent si vous en avez.\nNettoyez la poêle des pleurotes, arrosez d'un filet d'huile d'olive et faites-la chauffer à feu moyen-vif. Saisissez les ballotines sur toutes les faces 2-3 min, ou jusqu'à ce que la poitrine soit dorée.\nEnfournez les ballotines dans un plat à four 13-18 min, ou jusqu'à ce que le poulet soit cuit à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Épluchez les pommes de terre et coupez-les en dés de 2 cm. Mettez-les dans une casserole et recouvrez-les d'eau salée.\nPortez la casserole à ébullition et laissez cuire 12-15 min, ou jusqu'à ce que les pommes de terre soient fondantes. Une fois cuites, égouttez-les en gardant un peu d'eau de cuisson. Réduisez-les en purée avec un presse-purée.\nAjoutez une noix de beurre par personne et un filet d'eau de cuisson. Râpez un peu de noix de muscade par-dessus, salez et poivrez. Réservez à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, ciselez l'échalote. Faites chauffer la poêle à feu moyen-doux avec ½ cc de beurre par personne. Ajoutez l'échalote et les pleurotes réservées, salez, puis laissez cuire 2-3 min, ou jusqu'à ce qu'elles soient dorées.\nDéglacez avec 1 cc de vinaigre de cidre par personne et grattez le fond de la poêle avec une spatule pour décoller les sucs. \nVersez la crème et un filet d'eau puis laissez réduire 3-4 min, ou jusqu'à ce que la sauce épaississe légèrement."
+    },
+    {
+      "index": 6,
+      "text": "Une fois les ballotines de poulet cuites, enlevez les cure-dents et coupez chacune en trois.\nDans des assiettes plates, servez la purée de pommes de terre et les morceaux de ballotine aux pleurotes par-dessus.\nArrosez de sauce à la crème et aux pleurotes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-12-10T09:09:44+00:00",
+  "archivedAt": "2026-12-12T21:49:22.958Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814038e0591044bd06e4?country=FR&locale=fr-FR"
+}

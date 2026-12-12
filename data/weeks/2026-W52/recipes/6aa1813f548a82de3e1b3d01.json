@@ -1,0 +1,177 @@
+{
+  "id": "6aa1813f548a82de3e1b3d01",
+  "uuid": "0193ee3d-0176-48e2-b906-b00f90506bc1",
+  "uniqueRecipeCode": "RFR17309-23",
+  "name": "Croque parisien : jambon, béchamel & poireau",
+  "headline": "avec des frites croustillantes",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d'origine France.*\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/croque-parisien-jambon-bechamel-and-poireau-6aa1813f548a82de3e1b3d01",
+  "slug": "croque-parisien-jambon-bechamel-and-poireau",
+  "imagePath": "/image/HF_Y26_R246_W52_FR_RFR17309-23_main_high-89d5bc01.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "classic",
+    "family-friendly",
+    "bistrot",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "handhelds",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Poêle avec couvercle",
+    "Fouet",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez ou épluchez les pommes de terre et coupez-les en frites de 1 cm. Placez-les sur une plaque recouverte de papier sulfurisé. Essuyez-les avec de l’essuie-tout pour qu'elles soient croustillantes. Versez un filet d'huile d'olive, salez et poivrez.\nMélangez les frites, étalez-les bien et enfournez-les 25-30 min, ou jusqu’à ce qu’elles soient dorées et croustillantes. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Détachez une gousse de la tête d’ail et ciselez-la. \nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir le poireau et l'ail 5-6 min. Salez et poivrez, puis râpez un peu de noix de muscade par-dessus."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez dans la poêle des poireaux, 10 g de beurre par personne à feu moyen.\nIncorporez 10 g de farine par personne, puis faites cuire le tout 2-3 min en remuant.\nRéduisez le feu et versez ⅓ du lait. Remuez constamment avec un fouet. Lorsque le lait est entièrement absorbé, répétez l’opération avec le reste du lait. Augmentez le feu et laissez cuire doucement 3-4 min afin que la sauce épaississe. Saupoudrez ¾ du fromage râpé et mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les tranches de jambon en deux dans la longueur.\nPlacez les morceaux de jambon sur la moitié des tranches de pain.\nÉtalez un peu de sauce aux poireaux sur les tranches de pain restantes.\nAssemblez chaque tranche de pain au jambon avec chaque tranche de pain au poireau pour former 1 croque par personne. Placez-les sur une plaque recouverte de papier sulfurisé."
+    },
+    {
+      "index": 5,
+      "text": "Saupoudrez les croques du reste de fromage. \nEnfournez-les 8-10 min dans la partie haute du four, ou jusqu’à ce que le fromage soit fondu.\nCoupez la salade en fines lanières. Dans un saladier, faites une vinaigrette en mélangeant un peu de vinaigre balsamique avec un filet d’huile d'olive. Salez et poivrez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez la salade au saladier avec la vinaigrette. Mélangez bien.\nCoupez les croques en 2 dans la diagonale. \nServez-en 2 moitiés par personne avec la salade et les frites dans les assiettes, et savourez !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-12-10T08:46:01+00:00",
+  "archivedAt": "2026-12-12T21:49:22.953Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813f548a82de3e1b3d01?country=FR&locale=fr-FR"
+}

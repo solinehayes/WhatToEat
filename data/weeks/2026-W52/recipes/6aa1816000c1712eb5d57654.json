@@ -1,0 +1,172 @@
+{
+  "id": "6aa1816000c1712eb5d57654",
+  "uuid": "241ccd52-cdd1-48d0-a1fb-c28481491558",
+  "uniqueRecipeCode": "RFR60974-3",
+  "name": "Saucisse de Toulouse & poêlée poireau-broccolini",
+  "headline": "avec une sauce crème-moutarde & une purée",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/saucisse-de-toulouse-and-poelee-poireau-broccolini-6aa1816000c1712eb5d57654",
+  "slug": "saucisse-de-toulouse-and-poelee-poireau-broccolini",
+  "imagePath": "/image/HF_Y26_R206_W52_FR_RFR60974-3_main_sausage_edit_high-b70a4bbf.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "classic",
+    "family",
+    "family-friendly",
+    "bistrot",
+    "season-winter",
+    "season-spring",
+    "season-autumn",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Éplucheur",
+    "Poêle avec couvercle",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nÉpluchez, puis coupez les pommes de terre en dés de 2 cm. Faites-les cuire dans la casserole 12-15 min. \nRéservez un peu d’eau de cuisson (environ ¼ louche pour 2 personnes), puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l’échalote.\nCoupez le broccolini en 3 morceaux.\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir les saucisses sur toutes les faces 3-5 min.\nAjoutez le broccolini, les poireaux, l'échalote et un filet d'eau, puis couvrez et poursuivez la cuisson 8-10 min à feu doux. Retournez les saucisses régulièrement, ou jusqu'à ce qu'elles soient dorées à l’extérieur et qu'elles ne soient plus rosées à cœur."
+    },
+    {
+      "index": 4,
+      "text": "Lorsque les saucisses sont cuites et que les légumes sont fondants, déglacez en versant la crème et, par personne : ½ cs de vinaigre balsamique blanc (ou de riz), une pointe de moutarde, ¼ sachet de thym séché et ¼ cube de bouillon émietté. Poivrez généreusement. \nFaites-la réduire 1-2 min, ou jusqu'à ce qu'elle épaississe.\n\nL'ASTUCE DU CHEF : Si votre sauce est trop épaisse, n'hésitez pas à ajouter un filet d'eau."
+    },
+    {
+      "index": 5,
+      "text": "Écrasez les pommes de terre avec un presse-purée.\nAjoutez ½ cs de beurre par personne ainsi qu'un filet de lait et un peu d’eau de cuisson pour l'onctuosité.\nSalez, poivrez et mélangez jusqu’à ce que la purée ait une bonne consistance."
+    },
+    {
+      "index": 6,
+      "text": "Servez la purée dans les assiettes. Formez un puits dans la purée et versez-y la sauce à la moutarde avec la saucisse et les légumes. \nAjustez l'assaisonnement en sel et en poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:43+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T08:59:39+00:00",
+  "archivedAt": "2026-12-12T21:49:34.970Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816000c1712eb5d57654?country=FR&locale=fr-FR"
+}

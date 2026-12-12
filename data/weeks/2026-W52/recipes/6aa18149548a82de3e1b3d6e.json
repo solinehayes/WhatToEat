@@ -1,0 +1,195 @@
+{
+  "id": "6aa18149548a82de3e1b3d6e",
+  "uuid": "22a88732-ff7d-45d7-b440-5dd173fcd22b",
+  "uniqueRecipeCode": "RFR60335-3",
+  "name": "Gratin de chou-fleur crémeux au bleu",
+  "headline": "avec du thym & des noix concassées",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/gratin-de-chou-fleur-cremeux-au-bleu-6aa18149548a82de3e1b3d6e",
+  "slug": "gratin-de-chou-fleur-cremeux-au-bleu",
+  "imagePath": "/image/HF_Y26_R214_W52_FR_RFR60335-3_main_high-4708cb44.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "winter",
+    "season-autumn",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Passoire",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf89af4af6d531d50bfb",
+      "name": "Chou-fleur",
+      "type": "cauliflower",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be5df6297bb5beef151",
+      "name": "Fromage bleu",
+      "type": "blue-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121ea0a0603e5708dcbf",
+      "name": "Farine",
+      "type": "farine-g",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (220°C chaleur tournante). \nPortez une casserole d'eau salée à ébullition. \nDétachez une gousse de la tête d’ail, râpez-la. Ciselez l'échalote. \nCoupez les bouquets du chou-fleur en fleurettes et les tiges en dés.\nÉpluchez ou lavez bien les pommes de terre et coupez-les en dés de 1-2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Plongez le chou-fleur et les pommes de terre dans l'eau bouillante 10-12 min (ils ne doivent pas encore être totalement cuits à ce stade). Égouttez-les. \nCoupez le bleu en petits dés. \nDans une casserole, faites chauffer 30 g de beurre par personne à feu moyen, puis ajoutez 30 g de farine par personne. Faites cuire 2-3 min en remuant."
+    },
+    {
+      "index": 3,
+      "text": "Réduisez le feu et versez ⅓ du lait. Remuez constamment au fouet. Lorsqu'il est entièrement absorbé, répétez l’opération avec le reste du lait.\nAjoutez les ¾ du fromage bleu et l'ail, augmentez le feu et laissez frémir 3-4 min, ou jusqu'à ce que la sauce épaississe et soit lisse. \nAssaisonnez avec, par personne : ⅓ sachet de thym séché et ¼ cube de bouillon. Râpez un peu de noix de muscade, selon le goût, par-dessus.\nSalez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Versez une petite couche de béchamel dans un plat à four. \nAjoutez les pommes de terre et le chou-fleur par-dessus. \nRecouvrez avec le reste de la béchamel. \nRépartissez le reste du fromage bleu par-dessus. \nEnfournez le tout 12-15 min, ou jusqu’à ce que le fromage soit gratiné et les légumes cuits (vérifiez avec la pointe d'un couteau)."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, coupez la salade en lanières. \nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade, l'échalote (vous la dégusterez crue, dosez selon le goût) et mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le gratin de chou-fleurs en parts. Servez-les dans les assiettes. Parsemez de noix. \nServez avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-05T11:45:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:47:03+00:00",
+  "archivedAt": "2026-12-12T21:49:26.070Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18149548a82de3e1b3d6e?country=FR&locale=fr-FR"
+}

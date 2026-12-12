@@ -1,0 +1,150 @@
+{
+  "id": "6aa1815238e0591044bd0764",
+  "uuid": "7dcf6f64-ff25-4753-99b5-562448f36943",
+  "uniqueRecipeCode": "QFR60638-3",
+  "name": "Tout au four : poulet façon tikka masala",
+  "headline": "avec un pain naan à l'huile de coriandre",
+  "description": "10 min de préparation, et hop, au four ! Découpez, assemblez et assaisonnez les ingrédients, puis laissez le four faire le reste. Une façon pratique de cuisiner, avec un minimum de préparation et un maximum de simplicité.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-poulet-facon-tikka-masala-6aa1815238e0591044bd0764",
+  "slug": "tout-au-four-poulet-facon-tikka-masala",
+  "imagePath": "/image/HF_Y26_R228_W52_FR_QFR60638-3_main_high-a0067209.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "sheet-pan",
+    "quick-prep",
+    "spicy",
+    "worldwide",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Saladier",
+    "Passoire",
+    "Plat à four",
+    "Bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6807424136fada069711bb72",
+      "name": "Pâte épicée tikka masala",
+      "type": "tikka-masala-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfc0b0da194777986389",
+      "name": "Coriandre moulue",
+      "type": "ground-coriander",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDétachez une gousse de la tête d’ail et ciselez-la. Ciselez finement l'oignon.\nÉpluchez la carotte et coupez-la en fines demi-lunes. \nDans un saladier, mélangez les cuisses de poulet avec la pâte tikka masala (ça pique ! Dosez-la selon votre goût) et l'ail. Enrobez bien afin de recouvrir le poulet de sauce. Salez et poivrez. \nÉgouttez les pois chiches."
+    },
+    {
+      "index": 2,
+      "text": "Dans un grand plat à four, mélangez les pois chiches, l'oignon et la carotte avec ⅓ sachet de coriandre moulue par personne et un généreux filet d'huile d'olive. Salez et poivrez. \nAjoutez les cuisses de poulet et leur marinade par-dessus. \nEnfournez le tout 30-35 min, ou jusqu'à ce que le poulet soit cuit à cœur et les carottes tendres (vérifiez la cuisson avec la pointe d'un couteau)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, hachez la coriandre.\nDans un petit bol, mélangez la coriandre avec un généreux filet d’huile d’olive. Salez et poivrez.\nLorsqu'il reste 5 min de cuisson au poulet, humidifiez les naans avec quelques gouttes d'eau avant de les enduire d’huile de coriandre.\nEnfournez-les 2-3 min pour les réchauffer."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pois chiches, la carotte et le poulet dans des assiettes creuses.\nDéglacez le plat au four chaud avec un mince filet d'eau. Grattez bien pour récupérer la sauce et les sucs de cuisson, puis nappez-en le tout.\nGarnissez avec le yaourt.\nServez avec un pain naan par personne."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-07T08:25:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T13:09:38+00:00",
+  "archivedAt": "2026-12-12T21:49:28.913Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815238e0591044bd0764?country=FR&locale=fr-FR"
+}

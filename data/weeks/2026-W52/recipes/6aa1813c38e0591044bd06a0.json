@@ -1,0 +1,184 @@
+{
+  "id": "6aa1813c38e0591044bd06a0",
+  "uuid": "82c6292c-47d6-4bc7-99d6-aec9ad4e67b4",
+  "uniqueRecipeCode": "RFR20161815-34",
+  "name": "Spicy Poké Bowl : quinoa, crevettes & avocat",
+  "headline": "avec une mayo sriracha & du citron",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-poke-bowl-quinoa-crevettes-and-avocat-6aa1813c38e0591044bd06a0",
+  "slug": "spicy-poke-bowl-quinoa-crevettes-and-avocat",
+  "imagePath": "/image/HF_Y25_R217_W48_FR_RFR20161815-25_Main_quinoa-lighter_edit_add-cucumber-cut-into-half-moons_edit_high-01f8fa21.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "calorie-smart",
+    "healthy",
+    "spicy",
+    "pescatarian",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "crustaceans",
+    "soya",
+    "wheat",
+    "gluten",
+    "egg",
+    "mustard"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Éplucheur",
+    "Poêle",
+    "Essuie-tout",
+    "Petit bol"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfedb0da19477798641d",
+      "name": "Quinoa",
+      "type": "quinoa",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 0.66,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPesez environ 60 g de quinoa par personne, puis lavez-le à l’eau froide jusqu’à ce qu'elle soit claire.\nPortez à ébullition 100 ml d’eau salée par personne dans une casserole. Ajoutez-y le quinoa, baissez le feu sur moyen-vif et faites-le cuire 5 min à couvert.\nRemuez et baissez le feu sur moyen-doux, puis faites cuire 8-10 min de plus.\nLaissez le quinoa refroidir sans couvercle en le remuant de temps à autre à la fourchette. Salez, poivrez et versez un filet d'huile d'olive."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et taillez la carotte en rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nDétachez une gousse de la tête d’ail et ciselez-la. \nCoupez le concombre en demi-lunes. \nCoupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en fines tranches.\nEffeuillez et ciselez finement la coriandre. Coupez le citron en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Épongez les crevettes avec de l'essuie-tout.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir les crevettes avec la moitié de l'ail. Salez et poivrez. \nDéglacez avec ½ cs de vinaigre balsamique blanc (ou de riz) par personne et grattez bien les sucs de cuisson."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, mélangez la sauce soja et le miel dans un petit bol pour faire une vinaigrette.\nPressez quelques gouttes de jus de citron par-dessus (selon votre goût) et mélangez bien. \nDans un autre petit bol, mélangez la sriracha (ça pique ! Dosez-la selon votre goût) avec la mayonnaise."
+    },
+    {
+      "index": 5,
+      "text": "Mélangez le quinoa avec le reste d'ail (selon le goût), la moitié de la coriandre et ½ cs de vinaigre balsamique blanc (ou de riz) par personne. \nSalez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Placez le quinoa dans des bols et disposez par-dessus : les tranches d’avocat, le concombre, les rubans de carotte et les crevettes.\nNappez avec la vinaigrette au soja et de mayo-sriracha. Saupoudrez de coriandre ciselée."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:36:17+00:00",
+  "archivedAt": "2026-12-12T21:49:19.572Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813c38e0591044bd06a0?country=FR&locale=fr-FR"
+}

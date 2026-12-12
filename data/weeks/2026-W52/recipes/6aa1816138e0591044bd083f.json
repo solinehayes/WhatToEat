@@ -1,0 +1,155 @@
+{
+  "id": "6aa1816138e0591044bd083f",
+  "uuid": "97d65379-302a-44ab-a78b-6ce548d215b3",
+  "uniqueRecipeCode": "RFR47823-4",
+  "name": "Porc sauce crème-pécan & poire glacée au thym",
+  "headline": "avec du panais & une purée",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/porc-sauce-creme-pecan-and-poire-glacee-au-thym-6aa1816138e0591044bd083f",
+  "slug": "porc-sauce-creme-pecan-and-poire-glacee-au-thym",
+  "imagePath": "/image/HF_Y26_R254_W52_FR_RFR47823-4_main_high_high-d281e18f.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "nuts",
+    "pecan_nuts",
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle avec couvercle",
+    "Presse-purée",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c00ab9d07cd5d38d7cb7",
+      "name": "Poire",
+      "type": "pear",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff5b9d07cd5d38d7c76",
+      "name": "Thym",
+      "type": "thyme",
+      "amount": 1,
+      "unit": "brin(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68b56f8464e0f866f5dab86a",
+      "name": "Noix de pécan concassées",
+      "type": "pecan-nut-halves",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. \nÉpluchez les pommes de terre et coupez-les en dés d'environ 1 cm. \nFaites cuire les dés de pommes de terre à couvert 12-15 min dans la casserole."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, lavez bien le panais. Coupez-les en 2 dans l'épaisseur, voire en 4 pour les plus gros.\nCoupez les poires en 2, retirez-en le trognon, puis coupez-les en huit dans la longueur.\nCoupez l'oignon en fines demi-lunes."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre avec un filet d'huile d'olive dans une poêle à feu moyen-vif, et faites-y dorer la poire et le panais de tous les côtés 4-5 min. \nBaissez le feu sur doux, versez un mince filet d'eau (1-2 cs par personne), couvrez et laissez mijoter 16-20 min, ou jusqu’à ce qu'ils soient dorés et fondants. Vérifiez la cuisson avec la pointe d'un couteau, prolongez un peu si nécessaire.\nDéglacez la poêle avec ½ cc de vinaigre balsamique noir par personne et une pincée de thym séché."
+    },
+    {
+      "index": 4,
+      "text": "Lorsque les pommes de terre sont cuites, égouttez-les. \nRéduisez-les en purée avec un presse-purée. Incorporez par personne une noix de beurre et ⅓ de crème pour l’onctuosité. Assaisonnez avec du sel et du poivre (selon votre goût). Mélangez bien, puis couvrez.\nSalez et poivrez le porc."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un généreux filet d’huile d’olive dans une autre poêle à feu moyen. Faites-y dorer le porc des deux côtés 2-4 min en l'arrosant d'huile, ou jusqu'à ce qu'il ne soit plus rosé à cœur. Réservez-le hors de la poêle dans une assiette recouverte d'aluminium.\nRefaites chauffer la poêle avec les sucs de cuisson à feu moyen et faites-y cuire l'oignon et les noix de pécan 5-6 min. Déglacez avec ½ cc de vinaigre balsamique noir par personne, une pincée de thym séché et le reste de la crème."
+    },
+    {
+      "index": 6,
+      "text": "Remuez le contenu de la poêle et laissez réduire 2 min, ou jusqu'à ce que la sauce épaississe.\nServez la purée dans les assiettes. Présentez le porc à côté et nappez-le de sauce. \nServez avec le panais glacé et les poires."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-18T13:34:44+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T11:18:51+00:00",
+  "archivedAt": "2026-12-12T21:49:34.982Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816138e0591044bd083f?country=FR&locale=fr-FR"
+}

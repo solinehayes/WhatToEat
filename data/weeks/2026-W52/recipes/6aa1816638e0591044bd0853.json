@@ -1,0 +1,145 @@
+{
+  "id": "6aa1816638e0591044bd0853",
+  "uuid": "3f0a2acf-a5ea-426f-b4e2-ad0981e06c00",
+  "uniqueRecipeCode": "QFR20161847-71",
+  "name": "Poulet à la crème de poireau & muscade",
+  "headline": "avec du gouda, du riz & du persil",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-a-la-creme-de-poireau-and-muscade-6aa1816638e0591044bd0853",
+  "slug": "poulet-a-la-creme-de-poireau-and-muscade",
+  "imagePath": "/image/HF_Y24_R201_W25_FR_QFR20161847-24_Mainhigh-58da7471.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle",
+    "Râpe"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour le riz.\nCiselez finement l'oignon. Coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nFaites cuire le riz 12-14 min dans la casserole, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poulet en dés de 2 cm (voir L'ASTUCE).\nFaites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif. Faites-y dorer le poulet 3-4 min sur tous les côtés : il ne doit pas encore être totalement cuit. Salez et poivrez. Réservez-le hors de la sauteuse et conservez celle-ci pour l'étape suivante.\n\nL'ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la sauteuse à feu moyen-vif et faites-y fondre une noix de beurre. Ajoutez-y l'oignon et le poireau, salez et poivrez. Baissez le feu à moyen, couvrez et faites cuire 8-10 min de plus, ou jusqu'à ce qu'il soit fondant.\nPendant ce temps, détachez une gousse de la tête d’ail et ciselez-la.  \nCiselez le persil."
+    },
+    {
+      "index": 4,
+      "text": "Une fois l'oignon et le poireau cuits et fondants, retirez le couvercle. Incorporez le poulet, l’ail, la crème et la moitié du gouda. Râpez un peu de muscade par-dessus (selon votre goût). Mélangez et laissez réduire 5 min à feu doux, ou jusqu'à ce que le poulet soit cuit à cœur.\nServez le riz dans les assiettes et versez le poulet et sa crème au poireau par-dessus. Saupoudrez de persil et du reste de gouda râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:44+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:36:40+00:00",
+  "archivedAt": "2026-12-12T21:49:36.226Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816638e0591044bd0853?country=FR&locale=fr-FR"
+}

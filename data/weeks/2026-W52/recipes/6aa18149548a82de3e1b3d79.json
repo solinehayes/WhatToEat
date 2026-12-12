@@ -1,0 +1,170 @@
+{
+  "id": "6aa18149548a82de3e1b3d79",
+  "uuid": "634d1f1e-eeca-4ce7-9567-e7cc6d83f529",
+  "uniqueRecipeCode": "PFR20161774-12",
+  "name": "Confit de canard & pommes sarladaises en fête",
+  "headline": "avec une sauce aux champignons",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/confit-de-canard-and-pommes-sarladaises-en-fete-6aa18149548a82de3e1b3d79",
+  "slug": "confit-de-canard-and-pommes-sarladaises-en-fete",
+  "imagePath": "/image/HF_Y25_R292_W48_FR_PFR20161774-6_Main_edit_high-d9c11adb.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "premium-ingredient",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Plat à four",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle avec couvercle",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez les pommes de terre en fines rondelles de 2 mm d’épaisseur. Détachez une gousse de la tête d’ail et ciselez-la.\nDans une casserole, faites fondre 2 cs de graisse du confit de canard par personne. Ajoutez les pommes de terre, salez, poivrez. Faites revenir 5-7 min à feu moyen-vif. \nCouvrez et faites mijoter 10-12 min à feu doux. Incorporez l’ail en fin de cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Placez le confit de canard dans un plat à four. Enfournez-le 20-30 min, ou jusqu'à ce que la peau du canard soit dorée et croustillante. Surveillez la cuisson.\n8 min avant la fin de la cuisson, ajoutez les pommes de terre sur une plaque recouverte de papier sulfurisé. \n\nL'ASTUCE DU CHEF : La cuisson du canard varie selon la puissance de votre four : ajustez en conséquence ainsi que selon votre goût."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, coupez l’oignon en fines demi-lunes. Réservez-en environ 1 cs pour l'étape suivante.\nFaites fondre une noix de beurre dans une poêle et faites-y revenir l’oignon 3-5 min à feu moyen-vif. Salez et poivrez.\nÀ feu doux, ajoutez la cassonade, couvrez et laissez confire 4-6 min en remuant de temps à autre. Maintenez à feu très doux jusqu'au moment de servir."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les champignons en petits dés.\nEffeuillez et ciselez le persil.\nFaites fondre une noix de beurre dans une poêle à feu moyen-vif. Lorsqu’il commence à mousser, faites-y revenir le reste de l'oignon et les champignons 5-7 min.\nDéglacez avec, par personne : ½ cs de vinaigre balsamique noir et 2 cs d’eau. Mélangez 1 min.\nVersez la crème et la moitié du persil. Salez et poivrez. Faites chauffer 2 min à feu moyen."
+    },
+    {
+      "index": 5,
+      "text": "Faites une vinaigrette en mélangeant la moutarde avec un filet d'huile d'olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez la salade, le reste de persil et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Étalez le confit d’oignons dans les assiettes et placez le confit de canard par-dessus. \nServez les pommes de terre sarladaises et la salade à côté.\nArrosez les pommes de terre et le confit avec la sauce au champignons."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:22+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T09:14:45+00:00",
+  "archivedAt": "2026-12-12T21:49:26.046Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18149548a82de3e1b3d79?country=FR&locale=fr-FR"
+}

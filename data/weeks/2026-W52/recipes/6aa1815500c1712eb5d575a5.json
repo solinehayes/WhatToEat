@@ -1,0 +1,157 @@
+{
+  "id": "6aa1815500c1712eb5d575a5",
+  "uuid": "81610348-2201-4c06-a035-4e1f7a073eb4",
+  "uniqueRecipeCode": "RNL2105-38",
+  "name": "Burger de bœuf, chutney d'oignon & gouda",
+  "headline": "avec des frites au four & du paprika fumé",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/burger-de-boeuf-chutney-doignon-and-gouda-6aa1815500c1712eb5d575a5",
+  "slug": "burger-de-boeuf-chutney-doignon-and-gouda",
+  "imagePath": "/image/HF_Y25_R240_W37_FR_RNL2105-21_Main_high-8efb6108.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "quick-prep",
+    "air-fryer",
+    "season-autumn",
+    "season-winter",
+    "season-spring",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "wheat",
+    "gluten",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Essuie-tout",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6ad0d846b95f8ecc36b3cd6d",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986164",
+      "name": "Chutney piquant aux oignons",
+      "type": "spicy-onion-chutney",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez les pommes de terre et coupez-les en frites de 1 cm d’épaisseur. Épongez-les avec de l’essuie-tout. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d’huile d’olive, du sel et du poivre (voir L'ASTUCE).\nEnfournez-les 25-35 min. Remuez à mi-cuisson. \n\nMAKE IT AIRFRYER : Placez-y les frites avec un filet d'huile d'olive, du sel et du poivre. Faites cuire 18-22 min à 180°C en secouant le panier toutes les 5 à 6 min pour une cuisson uniforme."
+    },
+    {
+      "index": 2,
+      "text": "Coupez l'oignon en demi-lunes. Détachez une gousse de la tête d’ail et émincez-la.\nDans un bol, mélangez avec vos mains le bœuf avec ¼ sachet de paprika fumé par personne, l'ail, du sel et du poivre. Pressez-le et façonnez-le en steaks (un par personne) de 2 cm d'épaisseur.\nFaites fondre le beurre dans une poêle à feu moyen-vif. Faites-y cuire les oignons ainsi que les steaks 2-4 min de chaque côté, ou jusqu'à ce que la viande soit cuite à cœur (voir L'ASTUCE).\nRépartissez le gouda sur les steaks, versez 1 cs d'eau dans la poêle, couvrez et laissez le fromage fondre 1 min.\n\nL'ASTUCE DU CHEF : Adaptez la cuisson à votre goût : réduisez ou prolongez le temps de cuisson pour une viande saignante ou bien cuite."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste environ 5 min de cuisson aux frites, enfournez les pains burger à côté.\nÀ la fin de la cuisson, coupez les pains burger en deux.\nÉtalez un peu de moutarde sur la base, puis du chutney d'oignons (ça pique ! Dosez-le selon votre goût).\nDéposez la viande sur la partie basse du pain, ajoutez l'oignon poêlé et refermez le burger."
+    },
+    {
+      "index": 4,
+      "text": "Servez les burgers dans les assiettes.\nAccompagnez-les des frites."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:23+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T11:15:25+00:00",
+  "archivedAt": "2026-12-12T21:49:32.292Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815500c1712eb5d575a5?country=FR&locale=fr-FR"
+}

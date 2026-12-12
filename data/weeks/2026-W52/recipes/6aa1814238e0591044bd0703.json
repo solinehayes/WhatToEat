@@ -1,0 +1,194 @@
+{
+  "id": "6aa1814238e0591044bd0703",
+  "uuid": "f6507b81-baa7-4f96-a88b-37181a1f0e17",
+  "uniqueRecipeCode": "RFR16411-23",
+  "name": "Curry laksa de nouilles & coco",
+  "headline": "avec un œuf mollet & de la coriandre",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/curry-laksa-de-nouilles-and-coco-6aa1814238e0591044bd0703",
+  "slug": "curry-laksa-de-nouilles-and-coco",
+  "imagePath": "/image/HF_Y25_R206_W11_FR_RFR16411-17_edit_lime_Main_-4high-c1417c7f.jpg",
+  "cuisines": [
+    "Indonesian"
+  ],
+  "tags": [
+    "egg-free",
+    "one-pot",
+    "spicy",
+    "veggie",
+    "worldwide",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "peanuts",
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Râpe",
+    "Éplucheur"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf71b0da194777986282",
+      "name": "Chou chinois",
+      "type": "chinese-cabbage",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.25,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 0.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez de l'eau à ébullition dans une grande casserole (elle vous servira tout au long de la recette pour cuire les différents éléments).\nUne fois l'eau bouillante, ajoutez-y les œufs et faites-les cuire 6 min. Égouttez-les et rincez-les à l'eau froide."
+    },
+    {
+      "index": 2,
+      "text": "Pendant que les œufs cuisent, épluchez la carotte, puis coupez-la en très fines demi-lunes. \nCoupez ¼ (ou environ 100 g) de chou chinois par personne ainsi que les portobellos en fines lanières.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nCiselez la coriandre."
+    },
+    {
+      "index": 3,
+      "text": "Préparez 250 ml d'eau très chaude par personne (réduisez à 200 ml par personne si vous êtes plus de 3 à table).\nRécupérez la casserole des œufs et faites-y chauffer un filet d'huile de tournesol à feu moyen-vif.\nAjoutez ½ sachet de curry rouge par personne (ça pique ! Dosez-le selon votre goût) et le blanc de l'oignon nouveau dans la casserole. Faites-les cuire un peu en remuant."
+    },
+    {
+      "index": 4,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nVersez le lait de coco, l'eau chaude, la quantité indiquée de bouillon, le beurre de cacahuète et une pincée de sucre.\nPortez à ébullition, puis ajoutez la carotte, le chou chinois, les portobellos et laissez cuire 3-4 min à feu moyen.\nÉcalez délicatement les œufs en attendant.\n\nL'ASTUCE DU CHEF : Écalez les œufs dans un bol d'eau. Cela permet de décoller la membrane et rend la tâche plus facile."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez la quantité indiquée de nouilles dans la casserole, remuez bien pour qu'elles se détachent, et faites-les cuire 4-6 min, ou jusqu'à ce qu'elles soient tendres et que la sauce soit légèrement crémeuse (voir L'ASTUCE).\nIncorporez un filet de jus de citron et, par personne : 1 pincée de zestes et 1 cs de sauce soja. \n\nL'ASTUCE DU CHEF : Versez un filet d'eau si les nouilles absorbent trop la sauce."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez la laksa dans des grands bols ou des assiettes creuses.  \nCoupez les œufs mollets en deux et servez-en un par assiette avec le reste des quartiers de citron.\nSaupoudrez de coriandre et de vert d'oignon nouveau. Rectifiez l'assaisonnement selon votre goût."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T09:04:16+00:00",
+  "archivedAt": "2026-12-12T21:49:24.505Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814238e0591044bd0703?country=FR&locale=fr-FR"
+}

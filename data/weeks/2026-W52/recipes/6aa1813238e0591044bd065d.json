@@ -1,0 +1,127 @@
+{
+  "id": "6aa1813238e0591044bd065d",
+  "uuid": "ca797118-9a21-4561-b25d-ea05d4387c69",
+  "uniqueRecipeCode": "RFR60775-4",
+  "name": "Entrée de Noël : rosace de courge & prosciutto",
+  "headline": "avec de la burrata & des noisettes grillées",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/entree-de-noel-rosace-de-courge-and-prosciutto-6aa1813238e0591044bd065d",
+  "slug": "entree-de-noel-rosace-de-courge-and-prosciutto",
+  "imagePath": "/image/HF_Y26_R237_W52_FR_RFR60775-4__high-d4e2f853.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "lto",
+    "christmas",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nCoupez le butternut en deux dans l'épaisseur, épluchez-le, puis évidez-le. Coupez-le en fines rondelles de 5 mm de large.\nSur une plaque recouverte de papier sulfurisé, mélangez les légumes avec un filet d’huile d’olive, du sel et du poivre. \nEnfournez-les 25-30 min, ou jusqu’à ce qu'ils soient fondants et bien grillés."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, concassez les noisettes. \nFaites chauffer une petite poêle à feu vif et faites-y griller les noisettes à sec 2-5 min, ou jusqu'à ce qu'elles soient dorées et parfumées. Réservez-les hors de la poêle, conservez celle-ci."
+    },
+    {
+      "index": 3,
+      "text": "Déchirez le prosciutto en morceaux et ajoutez-les dans la poêle. Faites-les dorer 3-4 min, ou jusqu'à ce qu'ils soient croustillants. Réservez-les hors de la poêle. \nCiselez la ciboulette.\nCoupez la burrata en deux."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez les tranches de butternut dans les assiettes. \nPlacez ½ burrata par personne par-dessus. \nArrosez avec l'huile saveur truffe et un filet de vinaigre balsamique noir. \nGarnissez avec les chips de prosciutto, la ciboulette et les noisettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:54:45+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T05:38:40+00:00",
+  "archivedAt": "2026-12-12T21:49:19.933Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813238e0591044bd065d?country=FR&locale=fr-FR"
+}

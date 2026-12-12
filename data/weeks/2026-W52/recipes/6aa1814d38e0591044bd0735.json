@@ -1,0 +1,179 @@
+{
+  "id": "6aa1814d38e0591044bd0735",
+  "uuid": "5248539c-caa6-4bd1-a649-a4b7f0a7e21c",
+  "uniqueRecipeCode": "RFR34658-3",
+  "name": "Lieu snacké & crème de poireau à la moutarde",
+  "headline": "avec une purée au céleri & des noisettes",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-snacke-and-creme-de-poireau-a-la-moutarde-6aa1814d38e0591044bd0735",
+  "slug": "lieu-snacke-and-creme-de-poireau-a-la-moutarde",
+  "imagePath": "/image/HF_Y26_R250_W52_FR_RFR34658-3_main_saithe-rectangular_edit_high-f6289f61.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "calorie-smart",
+    "carb-smart",
+    "healthy",
+    "high-protein",
+    "pescatarian",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "celery",
+    "nuts",
+    "hazelnuts",
+    "fish",
+    "milk",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle",
+    "Presse-purée",
+    "Passoire",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6571fb0a5f16c7f6c6784fe3",
+      "name": "Dés de céleri-rave",
+      "type": "diced-celeriac",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDétachez une gousse de la tête d’ail et ciselez-la. \nCiselez finement l'oignon. \nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nÉpluchez les pommes de terre et coupez-les en dés de 2 cm. Plus les dés seront petits, plus ils cuiront vite."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une noisette de beurre à feu moyen dans une casserole. Placez-y le céleri et laissez-le cuire 2-3 min.\nAjoutez les pommes de terre, couvrez d'eau à hauteur, salez généreusement. Portez à ébullition, puis couvrez, baissez le feu sur moyen et laissez cuire 15-20 min, ou jusqu'à ce que les pommes de terre et le céleri soient fondants (vérifiez la cuisson avec la pointe d'un couteau)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif.\nFaites-y cuire le poireau et l’oignon 6-8 min en remuant de temps en temps. Salez.\nConcassez grossièrement les noisettes.\nDéglacez la sauteuse en y versant ½ cc de vinaigre balsamique blanc (ou de riz) par personne. Ajoutez la moitié de l'ail et 2 cs d’eau par personne. Baissez le feu, couvrez et faites cuire à feu doux à l’étuvée 5-7 min."
+    },
+    {
+      "index": 4,
+      "text": "Lorsque les pommes de terre et le céleri s'écrasent facilement, égouttez-les.\nAjoutez un filet de lait, puis écrasez-les avec un presse-purée. Salez, mélangez, puis réservez à couvert.\n\nL'ASTUCE DU CHEF : Pour une purée plus lisse, vous pouvez la mixer au mixeur plongeant."
+    },
+    {
+      "index": 5,
+      "text": "Épongez les filets de lieu avec de l'essuie-tout.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif.\nFaites-y colorer le poisson 1-2 min de chaque côté avec le reste de l'ail, ou jusqu'à ce qu'il soit cuit à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Dans la sauteuse des légumes, toujours à feu doux, versez la crème, la moutarde et un petit filet d'eau, mélangez et laissez cuire 1-2 min, ou jusqu'à obtenir une sauce épaisse.\nServez la purée dans les assiettes. Ajoutez la fondue de poireau par-dessus, puis le poisson. Parsemez de noisettes grillées.\nEffectuez quelques tours de moulin à poivre par-dessus les assiettes (selon votre goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-07T13:46:54+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T11:14:36+00:00",
+  "archivedAt": "2026-12-12T21:49:27.456Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814d38e0591044bd0735?country=FR&locale=fr-FR"
+}

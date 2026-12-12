@@ -1,0 +1,147 @@
+{
+  "id": "6aa1816d38e0591044bd08b9",
+  "uuid": "4ace7f8c-67e4-49c3-bf15-fd6a9bf7e599",
+  "uniqueRecipeCode": "RFR17172-16",
+  "name": "Saltimbocca de A à Z à la dinde & prosciutto",
+  "headline": "avec du grana padano AOP & de la sauge",
+  "description": "Chaque semaine, découvrez une nouvelle technique de chef à travers votre recette ! Simple, pédagogique et accessible, elle vous permettra d’apprendre un geste culinaire tout en cuisinant. N’oubliez pas de conserver votre carte technique pour enrichir votre collection semaine après semaine.",
+  "url": "https://www.hellofresh.fr/recipes/saltimbocca-de-a-a-z-a-la-dinde-and-prosciutto-6aa1816d38e0591044bd08b9",
+  "slug": "saltimbocca-de-a-a-z-a-la-dinde-and-prosciutto",
+  "imagePath": "/image/HF_Y26_R245_W52_FR_RFR17172-16_main_high-cb37e2ee.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "christmas",
+    "family-friendly",
+    "season-winter",
+    "classic-plates",
+    "mediterranean"
+  ],
+  "allergens": [
+    "milk",
+    "egg"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Grand bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Passoire",
+    "Presse-purée"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfdbb0da1947779863df",
+      "name": "Sauge",
+      "type": "sage",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPortez une grande casserole d'eau salée à ébullition.\nÉpluchez et coupez les pommes de terre en dés de 2 cm. Faites-les cuire dans la casserole 15-20 min, ou jusqu'à ce que la pointe d'un couteau y rentre facilement."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez les carottes et coupez-les en 4 longs bâtonnets (ou 6 si elles sont grosses).\nDans un grand bol, mélangez un filet d'huile d'olive avec 1 cc de miel par personne, du poivre et du sel. \nAjoutez les carottes au bol et mélangez bien pour que la marinade enrobe les carottes."
+    },
+    {
+      "index": 3,
+      "text": "Disposez les carottes sur une plaque recouverte de papier sulfurisé, puis faites-les rôtir au four 25-30 min.\nRetournez-les à mi-cuisson et arrosez d’huile d’olive si nécessaire. Les carottes sont cuites lorsque les extrémités commencent à foncer et que l’intérieur est tendre."
+    },
+    {
+      "index": 4,
+      "text": "Recouvrez les escalopes de dinde d'un film étirable et aplatissez-les légèrement pour les affiner en les « frappant » avec le dos d'une poêle ou un rouleau à pâtisserie. Salez et poivrez-les.\nEnroulez le prosciutto autour des escalopes de dinde.\nEffeuillez et ciselez grossièrement la sauge."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer une noix de beurre par personne dans une grande sauteuse, à feu moyen. \nFaites-y dorer la sauge (la sauge a un goût puissant ! Dosez-la selon votre goût, surtout si vous mangez avec des enfants) et la dinde 5-6 min de chaque côté, ou jusqu'à ce qu'elle soit bien dorée et soit cuite à cœur. Arrosez continuellement la dinde de beurre à la sauge.\nUne fois les pommes de terre cuites, égouttez-les et remettez-les dans la casserole hors du feu. Ajoutez un filet de lait pour l'onctuosité, puis écrasez-les au presse-purée jusqu'à obtenir une consistance lisse. Salez et poivrez généreusement."
+    },
+    {
+      "index": 6,
+      "text": "Servez les saltimbocca de dinde dans les assiettes. Récupérez la sauge et dressez-la sur les filets. \nServez avec les carottes rôties et la purée. Saupoudrez-la de grana padano."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:56:02+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T14:21:40+00:00",
+  "archivedAt": "2026-12-12T21:49:42.464Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816d38e0591044bd08b9?country=FR&locale=fr-FR"
+}

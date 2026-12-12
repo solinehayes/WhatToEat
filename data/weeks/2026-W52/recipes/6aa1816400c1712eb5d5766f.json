@@ -1,0 +1,167 @@
+{
+  "id": "6aa1816400c1712eb5d5766f",
+  "uuid": "0cf17b65-a909-4642-a1a4-fa65bc9feea6",
+  "uniqueRecipeCode": "RFR61737-3",
+  "name": "One Pot : lieu citronné façon Eksili Balik",
+  "headline": "avec du butternut & des olives",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/one-pot-lieu-citronne-facon-eksili-balik-6aa1816400c1712eb5d5766f",
+  "slug": "one-pot-lieu-citronne-facon-eksili-balik",
+  "imagePath": "/image/HF_Y26_R219_W52_FR_RFR61737-3_main_high-0c83b0d1.jpg",
+  "cuisines": [
+    "Turkish"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "one-pot",
+    "worldwide",
+    "healthy",
+    "under-650-calories",
+    "spicy",
+    "pescatarian",
+    "calorie-smart",
+    "season-autumn",
+    "season-winter",
+    "mediterranean",
+    "pork-free",
+    "curries",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "fish",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Râpe",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréparez le bouillon avec de l’eau chaude. \nCoupez les oignons en demi-lunes. \nÉpluchez et coupez les pommes de terre en tranches de 3 mm. \nÉpluchez le butternut et évidez-le, puis coupez-le en tranches de 3 mm.\nDétachez une gousse de la tête d’ail et ciselez-la. Ciselez le persil. Hachez les olives."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nDans une grande sauteuse (les bords doivent être suffisamment hauts pour y déposer plusieurs couches d’ingrédients), recouvrez le fond d’oignons, puis de tranches de pommes de terre et de butternut. Saupoudrez de ½ sachet d’épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût)."
+    },
+    {
+      "index": 3,
+      "text": "Répartissez les olives et l’ail par-dessus. Ajoutez le poisson et saupoudrez-le de la moitié du persil. \nVersez un généreux filet d’huile d’olive sur l’ensemble, le bouillon et quelques noisettes de beurre. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer la sauteuse à feu moyen et laissez cuire le tout 25-30 min à couvert. \nBaissez la température si le fond accroche et contrôlez la cuisson des pommes de terre et des autres ingrédients avec la pointe d’un couteau. \n\nL'ASTUCE DU CHEF : Prolongez la cuisson si les légumes ne sont pas encore fondants et, selon votre préférence de cuisson, retirez le poisson à mi-cuisson (conservez-le à couvert)."
+    },
+    {
+      "index": 5,
+      "text": "Terminez la cuisson 5 min à découvert pour que le bouillon s’évapore. \nAjoutez une pincée de zestes de citron et pressez quelques gouttes de citron par-dessus (selon votre goût) pour retrouver le goût légèrement aigre traditionnel dans ce plat."
+    },
+    {
+      "index": 6,
+      "text": "Servez les parts d’Eksili Balık dans des assiettes creuses. \nParsemez du persil restant."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:43+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:55:56+00:00",
+  "archivedAt": "2026-12-12T21:49:36.227Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816400c1712eb5d5766f?country=FR&locale=fr-FR"
+}

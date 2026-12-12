@@ -1,0 +1,163 @@
+{
+  "id": "6aa18156548a82de3e1b3dff",
+  "uuid": "9b40bb4c-0b3d-4fdf-932c-5f549278ec10",
+  "uniqueRecipeCode": "QFR20161780-70",
+  "name": "Nouilles sautées, dinde & cumin à la chinoise",
+  "headline": "avec une sauce soja-sésame & du gingembre",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-sautees-dinde-and-cumin-a-la-chinoise-6aa18156548a82de3e1b3dff",
+  "slug": "nouilles-sautees-dinde-and-cumin-a-la-chinoise",
+  "imagePath": "/image/HF_Y25_R224_W44_FR_QFR20161780-52_Main_high-2c21c530.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Wok ou sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau à ébullition pour les nouilles.\nDétachez une gousse de la tête d’ail et ciselez-la.\nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCoupez l'oignon en fines demi-lunes.\nCiselez le blanc et le vert de l'oignon nouveau séparément.\nÉpluchez et râpez la carotte. Coupez la dinde en dés de 2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile de tournesol à feu moyen-vif dans un wok ou une grande sauteuse. Faites-y sauter l'ail, le gingembre, l'oignon, la partie blanche de l'oignon nouveau, la dinde ainsi que ½ cc de cumin par personne 3-4 min, ou jusqu'à ce que la dinde soit légèrement colorée et cuite à cœur.\nAjoutez la carotte râpée et faites de nouveau revenir 1-2 min."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les nouilles à la casserole d’eau bouillante, faites-les cuire 2 min, puis égouttez-les. Passez les nouilles sous l’eau froide afin d’éviter qu’elles ne collent entre elles. \nRemettez les nouilles dans la sauteuse ainsi que la sauce asiatique sucrée, un filet d’eau, l’huile de sésame et, par personne : ½ cc de cumin et 10 ml de sauce soja.\nFaites sauter 2 min à feu vif et mélangez bien, ou jusqu'à ce que les nouilles soient chaudes et enrobées de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Servez les nouilles dans des assiettes creuses ou des bols.\nAjustez l'assaisonnement en sel et en poivre.\nSoupoudrez la partie verte de l'oignon nouveau.\n\nL'ASTUCE DU CHEF : Veillez à ne pas trop saler votre plat, la sauce soja l'étant déjà."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:24+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:58:13+00:00",
+  "archivedAt": "2026-12-12T21:49:32.280Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18156548a82de3e1b3dff?country=FR&locale=fr-FR"
+}

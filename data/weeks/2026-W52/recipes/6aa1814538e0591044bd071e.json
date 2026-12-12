@@ -1,0 +1,169 @@
+{
+  "id": "6aa1814538e0591044bd071e",
+  "uuid": "497b11b7-c936-425d-a007-32eddf362012",
+  "uniqueRecipeCode": "QFR21901-50",
+  "name": "Pavé de bœuf en croûte de sésame & riz",
+  "headline": "avec une sauce mayo-soja & du concombre",
+  "description": "Découvrez le plaisir de la viande de bœuf de race d’origine France, soigneusement sélectionnée pour vous dans vos recettes. Savourez son goût unique et délicat, pour un maximum de plaisir à table.",
+  "url": "https://www.hellofresh.fr/recipes/pave-de-boeuf-en-croute-de-sesame-and-riz-6aa1814538e0591044bd071e",
+  "slug": "pave-de-boeuf-en-croute-de-sesame-and-riz",
+  "imagePath": "/image/HF_Y25_R233_W31_FR_QFR21901_35_edit_Main_high-40beee97.jpg",
+  "cuisines": [
+    "Asiatique"
+  ],
+  "tags": [
+    "ineligible-for-recommendation",
+    "quick",
+    "worldwide",
+    "spicy",
+    "season-autumn",
+    "season-summer",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "sesame",
+    "egg",
+    "mustard",
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Grand bol",
+    "Râpe",
+    "Casserole avec couvercle",
+    "Bol",
+    "Poêle",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ac50e75b89f8537d5abd72f",
+      "name": "Pavé de bœuf de race",
+      "type": "premium-fillet-of-beef-loin",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez la viande du réfrigérateur.\nPortez une casserole d'eau à ébullition pour le riz.\nCoupez le concombre en fines demi-lunes. Râpez le gingembre (ça pique ! Dosez-le selon votre goût). Dans un grand bol, mélangez l'huile de sésame et, par personne : 1 cs de vinaigre de riz (ou de vinaigre balsamique blanc), ½ cc sucre, du sel et du poivre. Ajoutez le concombre et une pointe de gingembre mélangez et réservez au frais jusqu'au service."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nPendant ce temps, dans un bol, mélangez la mayonnaise et la sauce soja, ou jusqu'à former une sauce homogène.\nDétachez une gousse de la tête d’ail et ciselez-la."
+    },
+    {
+      "index": 3,
+      "text": "Épongez le bœuf avec de l’essuie-tout, puis badigeonnez-le d’un petit filet d'huile de tournesol.\nPlacez les graines de sésame dans une assiette avec l'ail et du poivre. Mélangez. Tamponnez le bœuf dans le mélange jusqu’à ce qu’il en soit recouvert d'un côté.\nFaites chauffer un petit filet d'huile de tournesol dans une poêle à feu moyen-vif. Lorsqu'elle commence à être chaude, déposez-y délicatement la viande et faites-la dorer 2-4 min (selon l'épaisseur des morceaux) de chaque côté. Réservez-la hors de la poêle dans une assiette recouverte d'aluminium pour terminer sa cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Égouttez le concombre en conservant sa marinade pour le riz.\nMélangez le riz à la marinade du concombre ainsi que le reste de gingembre. Poivrez-le.\nCoupez la viande en tranches dans le sens inverse des fibres.\nServez le riz dans les assiettes (voir L'ASTUCE). Disposez le bœuf au sésame, le concombre et la mayo à l'asiatique à côté.\n\nL'ASTUCE DU CHEF : Vous pouvez utiliser un bol pour présenter le riz élégamment : garnissez-le et retournez-le sur les assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:21+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T13:59:59+00:00",
+  "archivedAt": "2026-12-12T21:49:24.590Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1814538e0591044bd071e?country=FR&locale=fr-FR"
+}

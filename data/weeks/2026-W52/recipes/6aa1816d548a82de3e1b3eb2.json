@@ -1,0 +1,146 @@
+{
+  "id": "6aa1816d548a82de3e1b3eb2",
+  "uuid": "b859e309-1d0d-44cc-88a5-48fdf9563192",
+  "uniqueRecipeCode": "RFR38644-12",
+  "name": "Ravioli tout jolis & sauce forestière",
+  "headline": "avec de l'huile saveur truffe & du pecorino",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/ravioli-tout-jolis-and-sauce-forestiere-6aa1816d548a82de3e1b3eb2",
+  "slug": "ravioli-tout-jolis-and-sauce-forestiere",
+  "imagePath": "/image/HF_Y25_R233_W52_FR_RFR38644-6_Main_high_high-c7ba96d7.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "super-quick",
+    "veggie",
+    "family-friendly",
+    "season-winter",
+    "season-autumn",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "cashew_nuts",
+    "sulphites",
+    "nuts",
+    "gluten",
+    "egg",
+    "wheat",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693c131b353e00bd89ba0246",
+      "name": "Champignons de Paris émincés",
+      "type": "white-mushrooms-sliced",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6940298b12b86c96aa8ebdf0",
+      "name": "Pesto de champignons",
+      "type": "mushroom-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6862a58ab3c183c7dd032d2e",
+      "name": "Tortelloni aux champignons",
+      "type": "tortelloni-funghi",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "697a0eb79629deb2e47d5a24",
+      "name": "Pecorino AOP râpé",
+      "type": "pecorino-romano-dop-grated",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nDétachez une gousse de la tête d’ail et ciselez-la.\nCiselez finement l'oignon.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau à ébullition.\nFaites fondre une généreuse noix de beurre dans une sauteuse à feu moyen-vif. Faites-y revenir l'oignon et l’ail 2-3 min, puis ajoutez les champignons et poursuivez la cuisson 6-7 min, ou jusqu'à ce qu'ils soient bien fondants.\nDéglacez avec ½ cc de vinaigre de cidre (ou vinaigre de vin rouge) par personne. Salez et poivrez, et ajoutez le pesto de champignons. Mélangez et laissez mijoter l'ensemble 1-2 min."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les ravioli 3-4 min dans l'eau bouillante. Réserver ¼ louche d'eau de cuisson par personne, puis égouttez les raviolis.\nAjoutez les ravioli dans la sauce aux champignons, l'eau de cuisson réservée et la moitié du persil. Mélangez pour enrober le tout.\nRectifiez l'assaisonnement si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Servez les ravioli dans des assiettes creuses. \nAjoutez l'huile saveur truffe sur le dessus, le restant de persil, et parsemez de pecorino râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:56:01+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:43:09+00:00",
+  "archivedAt": "2026-12-12T21:49:42.466Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816d548a82de3e1b3eb2?country=FR&locale=fr-FR"
+}

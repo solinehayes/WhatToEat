@@ -1,0 +1,162 @@
+{
+  "id": "6aa18167548a82de3e1b3ea0",
+  "uuid": "3d885279-579c-4c64-bbb4-b5665d72a6f4",
+  "uniqueRecipeCode": "RFR16570-31",
+  "name": "Poulet & légumes sautés à la sauce umami",
+  "headline": "avec du brocoli, des portobellos & du sésame",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-and-legumes-sautes-a-la-sauce-umami-6aa18167548a82de3e1b3ea0",
+  "slug": "poulet-and-legumes-sautes-a-la-sauce-umami",
+  "imagePath": "/image/HF_Y26_R218_W05_FR_RFR16570-16_edit_broccoli_Main_8_high-7364603f.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "egg-free",
+    "healthy",
+    "carb-smart",
+    "calorie-smart",
+    "high-protein",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "wheat",
+    "gluten"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Passoire",
+    "Wok ou sauteuse"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf34b0da1947779861aa",
+      "name": "Portobello",
+      "type": "portobello-mushroom",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a204aa1b0ca0134734ae571",
+      "name": "Sauce umami à l'huître",
+      "type": "umami-sauce-2",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nDétachez une gousse de la tête d’ail et râpez-la.\nRâpez le gingembre (ça pique ! Dosez-le selon votre goût).\nNettoyez les portobellos avec un essuie-tout humide, puis coupez-les en tranches fines."
+    },
+    {
+      "index": 2,
+      "text": "Coupez les bouquets de brocoli en fleurettes de 2 cm et les tiges en morceaux.\nÉpluchez la quantité indiquée de carotte et l'oignon et coupez-les séparément en fines demi-lunes.\nCoupez le poulet en petits dés.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire le brocoli dans la casserole d'eau bouillante 3-5 min, ou jusqu'à ce qu'il soit al dente.\nÉgouttez-le.\n\nL'ASTUCE DU CHEF : Si vous aimez votre brocoli un peu fondant, vous pouvez prolonger légèrement le temps de cuisson."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer un généreux filet d'huile de tournesol dans un wok ou une sauteuse à feu vif.\nUne fois l'huile bien chaude, ajoutez-y l'oignon et la carotte. Faites-les sauter 2-3 min. \nAjoutez les dés de poulet et faites-les dorer 2-3 min. \nIncorporez les portobellos et prolongez la cuisson de 2-3 min."
+    },
+    {
+      "index": 5,
+      "text": "Ajoutez le gingembre, l'ail, l'huile de sésame, la sauce umami et le brocoli dans le wok et faites sauter à nouveau 1-2 min, ou jusqu'à ce que le poulet soit cuit à cœur. \nRéservez le contenu hors du wok. \nFaites chauffer un filet d'huile de tournesol dans le wok à feu vif. Faites-y cuire 1 œuf au plat par personne 2-3 min, ou jusqu'à ce que le blanc soit opaque."
+    },
+    {
+      "index": 6,
+      "text": "Répartissez le wok de légumes au poulet dans les assiettes.\nAjoutez 1 œuf dans chacune des assiettes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:44+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T11:10:50+00:00",
+  "archivedAt": "2026-12-12T21:49:39.421Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18167548a82de3e1b3ea0?country=FR&locale=fr-FR"
+}

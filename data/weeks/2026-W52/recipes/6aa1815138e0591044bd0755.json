@@ -1,0 +1,169 @@
+{
+  "id": "6aa1815138e0591044bd0755",
+  "uuid": "88f3c3c2-6c08-4b49-a865-78ee1bfdfc82",
+  "uniqueRecipeCode": "RFR59951-3",
+  "name": "Pois mange-tout teriyaki & tofu pimenté",
+  "headline": "avec du riz au gingembre & du sésame",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/pois-mange-tout-teriyaki-and-tofu-pimente-6aa1815138e0591044bd0755",
+  "slug": "pois-mange-tout-teriyaki-and-tofu-pimente",
+  "imagePath": "/image/HF_Y26_R242_W52_FR_RFR59951-3_main_spring-onion_edit_high-304f1974.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "spicy",
+    "worldwide",
+    "veggie",
+    "season-summer",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Essuie-tout",
+    "Poêle",
+    "Wok ou sauteuse",
+    "Râpe"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfdaaf4af6d531d50d07",
+      "name": "Riz au jasmin",
+      "type": "jasmine-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf8bb0da1947779862d7",
+      "name": "Pois mange-tout",
+      "type": "mangetout",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "69fa1173cad850dbd5c505ae",
+      "name": "Sauce teriyaki",
+      "type": "teriyaki-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a54de84b47c93963c052371",
+      "name": "Huile pimentée croustillante",
+      "type": "crispy-chilli-oil",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le riz à l'eau froide 2 à 3 fois, ou jusqu'à ce que l'eau soit claire. Égouttez-le bien.\nDans une casserole, ajoutez le riz, 150 ml d'eau par personne et une pincée de sel. Portez à ébullition à feu moyen. Remuez une fois, couvrez et faites cuire à feu doux 12-15 min, sans soulever le couvercle.\nRetirez du feu et laissez reposer à couvert 10 min."
+    },
+    {
+      "index": 2,
+      "text": "Égouttez le tofu, disposez-le entre quelques feuilles d'essuie-tout et  pressez-le avec vos mains pour lui retirer une partie de son eau. \nCoupez le tofu en dés de 1 cm, puis ajoutez-le dans un bol avec 1 cc de farine par personne (voir L'ASTUCE).\nMélangez bien pour qu'il soit uniformément recouvert et tapotez-le pour retirer l'excédent de farine.\n\nL'ASTUCE DU CHEF : Vous avez de la fécule de maïs sous la main ? Remplacez la farine par celle-ci pour un tofu encore plus croustillant !"
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un généreux filet d'huile de tournesol dans une poêle à feu moyen-vif.\nAjoutez le tofu et faites-le dorer sur toutes les faces 8-10 min, ou jusqu'à ce qu'il soit bien coloré.\nDéposez-le sur un essuie-tout afin de retirer l’excédent d’huile.\nCoupez les extrémités de chaque gousse de pois mange-tout, puis retirez délicatement les fils sur les côtés."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les oignons nouveaux en bâtonnets de 4-5 cm. Détachez une gousse de la tête d’ail et ciselez-la.\nFaites chauffer un filet d'huile de tournesol dans un wok ou une sauteuse à feu vif. Faites-y sauter les oignons nouveaux et les pois mange-tout 3-4 min, ou jusqu'à ce qu'ils soient dorés.\nAjoutez l'ail et la sauce teriyaki, puis faites cuire le tout 1 min, en remuant constamment pour enrober les légumes de la sauce.\nCoupez le feu, salez légèrement et poivrez généreusement."
+    },
+    {
+      "index": 5,
+      "text": "Râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nAjoutez-le au riz avec l'huile de sésame, puis mélangez.\nDans un bol, ajoutez le tofu et ⅓ sachet par personne d'huile pimentée (ça pique ! Dosez-la selon votre goût), puis mélangez pour bien enrober le tofu."
+    },
+    {
+      "index": 6,
+      "text": "Déposez le riz dans des bols ou des assiettes creuses.\nRépartissez par-dessus les légumes en sauce teriyaki, puis le tofu pimenté.\nParsemez des graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-04T01:39:56+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T11:03:46+00:00",
+  "archivedAt": "2026-12-12T21:49:28.911Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815138e0591044bd0755?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,176 @@
+{
+  "id": "6aa18144548a82de3e1b3d4e",
+  "uuid": "b8e610a1-a81c-4a61-a505-f83ae06a3d12",
+  "uniqueRecipeCode": "RFR43992-11",
+  "name": "Choux de Bruxelles & couscous perlé aux épices",
+  "headline": "avec une sauce labneh-feta & des pécans",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/choux-de-bruxelles-and-couscous-perle-aux-epices-6aa18144548a82de3e1b3d4e",
+  "slug": "choux-de-bruxelles-and-couscous-perle-aux-epices",
+  "imagePath": "/image/HF_Y25_R212_W43_FR_RFR43992-2_Main_high-7c44e1de.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "healthy",
+    "extra-vegetables",
+    "veggie",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "dinner-bowls",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "egg",
+    "nuts",
+    "pecan_nuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Petit bol"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa80ad30e8238019825f850",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba79c6d10cd16eab61a",
+      "name": "Feta AOP",
+      "type": "feta-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "68b56f8464e0f866f5dab86a",
+      "name": "Noix de pécan concassées",
+      "type": "pecan-nut-halves",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec 175 ml d'eau chaude et ¼ cube de bouillon par personne.\nDétachez une gousse de la tête d’ail et ciselez-la. Ciselez finement l'oignon.\nEffeuillez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre dans une casserole à feu moyen-vif et ajoutez-y les choux de Bruxelles. \nAjoutez la moitié de l'oignon, 1 cc d'épices du Moyen-Orient par personne (ça pique ! Dosez-les selon votre goût) et faites colorer 4-5 min."
+    },
+    {
+      "index": 3,
+      "text": "Mouillez les choux de Bruxelles à mi-hauteur. \nLaissez mijoter à feu moyen 6-8 min à couvert, ou jusqu'à ce qu'ils soient tendres à l'intérieur.\nÉgouttez si besoin et réservez hors de la casserole pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, faites chauffer un petit filet d’huile d’olive à feu moyen-vif dans la casserole des choux de Bruxelles. Ajoutez le couscous perlé, l’ail, le reste de l'oignon et 1 cc d'épices du Moyen-Orient par personne, puis remuez 1 min.\nVersez le bouillon et laissez cuire le couscous perlé 12 min à feu doux à couvert (voir L'ASTUCE). Retirez le couvercle et égrainez le couscous perlé avec une fourchette et rectifiez l'assaisonnement.\n\nL'ASTUCE DU CHEF : Ajoutez un petit filet d'eau et prolongez la cuisson de 1-2 min si le couscous perlé n'est pas encore cuit au bout de 12 min."
+    },
+    {
+      "index": 5,
+      "text": "Lavez bien, puis prélevez le zeste du citron avec une râpe fine. Coupez-le en quartiers.\nÉmiettez la feta.\nDans un petit bol, mélangez la moitié de la feta avec le labneh, du sel, du poivre, une pincée de zestes de citron, 1 cs d'eau et quelques gouttes de jus de citron (selon votre goût)."
+    },
+    {
+      "index": 6,
+      "text": "Servez le couscous perlé dans des assiettes creuses et les légumes rôtis par-dessus.\nVersez la sauce labneh-feta sur le plat.\nAjoutez par-dessus le persil, le reste de feta et les noix de pécan."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:04+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T13:45:17+00:00",
+  "archivedAt": "2026-12-12T21:49:24.520Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa18144548a82de3e1b3d4e?country=FR&locale=fr-FR"
+}

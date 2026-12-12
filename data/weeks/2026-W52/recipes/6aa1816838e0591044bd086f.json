@@ -1,0 +1,194 @@
+{
+  "id": "6aa1816838e0591044bd086f",
+  "uuid": "d6beccaf-5f6f-489c-be1c-bc70b8e43d90",
+  "uniqueRecipeCode": "RFR17872-12",
+  "name": "Tacos au tofu laqué & spicy mayo-sriracha",
+  "headline": "avec du concombre & des cacahuètes",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/tacos-au-tofu-laque-and-spicy-mayo-sriracha-6aa1816838e0591044bd086f",
+  "slug": "tacos-au-tofu-laque-and-spicy-mayo-sriracha",
+  "imagePath": "/image/HF_Y26_R211_W37_FR_RFR17872-8main_high-e1d55c38.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "veggie",
+    "worldwide",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "soya",
+    "peanuts",
+    "egg",
+    "mustard",
+    "wheat",
+    "gluten",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens",
+    "traces-of-gluten",
+    "traces-of-mustard",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-spelt",
+    "traces-of-oats"
+  ],
+  "utensils": [
+    "Essuie-tout",
+    "Grand bol",
+    "Poêle",
+    "Saladier",
+    "Papier aluminium",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "65fe20ed7b309a7a47f587b0",
+      "name": "Tofu",
+      "type": "tofu",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6b06e512cb4785e1d4df6a8f",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab607",
+      "name": "Sauce asiatique sucrée",
+      "type": "sweet-asian-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de micro-ondes, préchauffez le four à 180°C (160°C chaleur tournante).\nÉgouttez le tofu, enveloppez-le dans de l'essuie-tout. Placez un poids par-dessus (par exemple, une grosse casserole) pour extraire son eau quelques min."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le concombre en fines demi-lunes.\nDans un grand bol, mélangez la moitié de sriracha (ça pique ! Dosez-la selon votre goût) avec, par personne : 1 cc de vinaigre balsamique blanc (ou de riz) et ½ cc de sucre. Salez et poivrez.\nAjoutez-y le concombre et mélangez. Laissez mariner jusqu'au service en remuant de temps à autre.\nDétachez une gousse de la tête d’ail et ciselez-la.\nConcassez grossièrement les cacahuètes."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le tofu en dés de 1 cm.\nDisposez la farine dans un saladier, et ajoutez le tofu. Mélangez bien pour qu'il en soit uniformément recouvert et tapotez-le pour en retirer l'excédent.\nFaites chauffer un généreux filet d'huile de tournesol dans une poêle à feu moyen-vif.\nFaites-y revenir le tofu 5-7 min, ou jusqu'à ce qu'il soit bien doré.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit bol, mélangez la mayonnaise avec le reste de sriracha.\nCoupez la salade en lanières.\nSortez les tortillas de leur sachet et enveloppez-les dans du papier d’aluminium. Enfournez-les 3-5 min.\n\nL'ASTUCE DU CHEF : Si vous avez un micro-ondes, percez le sachet en plastique des tortillas et faites-les chauffer 35-40 secondes."
+    },
+    {
+      "index": 5,
+      "text": "Lorsque le tofu est bien doré, coupez le feu et déglacez en versant la sauce asiatique, un mince filet d'eau et l'ail par-dessus.\nFaites revenir 1 min pour laquer le tofu et servez aussitôt."
+    },
+    {
+      "index": 6,
+      "text": "Servez les tortillas à table ainsi que tous les éléments pour garnir vos tacos : la mayonnaise à la sriracha, la salade de concombre, la salade, le tofu et les cacahuètes.\nAjoutez le reste de la salade avec le concombre et servez à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:44+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:43:56+00:00",
+  "archivedAt": "2026-12-12T21:49:39.374Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816838e0591044bd086f?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "6aa1816638e0591044bd085a",
+  "uuid": "20680722-60cd-42fa-baac-28fa854b8d96",
+  "uniqueRecipeCode": "QFR59632-3",
+  "name": "Philly cheesesteak : bœuf & cheddar",
+  "headline": "avec une salade de concombre & de pomme",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/philly-cheesesteak-boeuf-and-cheddar-6aa1816638e0591044bd085a",
+  "slug": "philly-cheesesteak-boeuf-and-cheddar",
+  "imagePath": "/image/HF_Y26_R223_W52_FR_QFR59632-3_main_quick_edit_high-d570e685.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "super-quick",
+    "season-winter",
+    "season-summer",
+    "season-spring",
+    "season-autumn",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "egg",
+    "barley",
+    "soya",
+    "gluten",
+    "mustard",
+    "milk",
+    "wheat",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-soya",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Poêle",
+    "Bol",
+    "Saladier"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bdc683721c9a32b0779",
+      "name": "Émincés de bœuf",
+      "type": "beef-strips",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6911bdf17071e7616aa80819",
+      "name": "Sauce Worcestershire",
+      "type": "worcester-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "690e0ccc79e2c370e49286b0",
+      "name": "Pain à hot-dog",
+      "type": "brioche-hot-dog-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1f0267ab566d48263e2c8",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51218bc1d64f7b96e2702",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon en fines demi-lunes.\nFaites chauffer une poêle à feu vif avec un filet d'huile de tournesol. \nAjoutez le bœuf et les oignons. Salez, poivrez et faites revenir, en remuant régulièrement 1-2 min, ou jusqu'à ce que l'ensemble soit bien coloré.\nSaupoudrez ½ sachet d'épices BBQ par personne, la sauce Worcestershire et poursuivez la cuisson 1 min."
+    },
+    {
+      "index": 2,
+      "text": "Retirez du feu et ajoutez le fromage. Mélangez bien jusqu’à ce qu'il soit fondu. Réservez dans un bol et recouvrez de papier d'aluminium. Rincez la poêle et conservez-la pour la suite.\nEntaillez les pains dans la longueur et ouvrez-les. \nDans la poêle, faites fondre une noix de beurre à feu moyen-vif. Ajoutez les pains, mie contre la poêle, et faites-les dorer 2-3 min. \nUne fois bien dorés, garnissez-les du mélange bœuf-oignons."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en fines demi-lunes.\nCoupez la pomme en quartiers et ôtez le trognon. Coupez les quartiers en tranches.\nAjoutez-les dans un saladier avec un filet d’huile d’olive, du vinaigre balsamique, du sel et du poivre. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Servez les sandwichs dans les assiettes. \nServez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-02T14:09:38+00:00",
+  "hellofreshUpdatedAt": "2026-11-18T13:01:37+00:00",
+  "archivedAt": "2026-12-12T21:49:37.808Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1816638e0591044bd085a?country=FR&locale=fr-FR"
+}

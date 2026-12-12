@@ -1,0 +1,173 @@
+{
+  "id": "6aa1813f38e0591044bd06c0",
+  "uuid": "d9505397-a179-486e-a89e-301ba4f7463b",
+  "uniqueRecipeCode": "QFR29804496-32",
+  "name": "Dahl aux crevettes & lentilles corail",
+  "headline": "avec du lait de coco & des cajous",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/dahl-aux-crevettes-and-lentilles-corail-6aa1813f38e0591044bd06c0",
+  "slug": "dahl-aux-crevettes-and-lentilles-corail",
+  "imagePath": "/image/HF_Y26_R230_W06_FR_QFR29804496-25_Main_high-8fafb7a8.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pan-asian-plates",
+    "pork-free",
+    "curries"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "crustaceans",
+    "cashew_nuts",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-hazelnuts",
+    "traces-of-almonds",
+    "traces-of-pecan_nuts",
+    "traces-of-walnuts",
+    "traces-of-pistachio",
+    "traces-of-macadamia",
+    "traces-of-brazil_nuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Sauteuse",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "66f413e6409e10e806945b82",
+      "name": "Lentilles corail",
+      "type": "red-lentils",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6ad7820db5fa4987304b95c2",
+      "name": "Noix de cajou concassées",
+      "type": "cashew-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCoupez finement l'oignon en fines demi-lunes.\nDétachez une gousse de la tête d’ail et râpez-la. \nRâpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût)."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir l'oignon, l'ail et gingembre 3-4 min.\nAjoutez les lentilles et, par personne : 1 cc de curry (ça pique ! Dosez-le selon votre goût) et ¼ sachet de concentré de tomates.\nMélangez, puis versez le bouillon, couvrez et laissez mijoter 18-20 min de plus, ou jusqu'à ce que le bouillon ait été absorbé et que les lentilles soient cuites."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste 5 min de cuisson aux lentilles, épongez les crevettes avec de l'essuie-tout. Saupoudrez-les de ½ cs de farine par personne, du sel et du poivre, puis mélangez bien pour qu'elles en soient enrobées. \nFaites chauffer un filet d’huile d’olive dans une poêle à feu vif. Faites-y revenir les crevettes avec ½ cc de curry par personne 3-4 min, ou jusqu'à ce qu'elles soient légèrement dorées."
+    },
+    {
+      "index": 4,
+      "text": "Après avoir lavé les épinards, ajoutez-les ainsi que le lait de coco dans le mijoté de lentilles. Remuez 2-3 min, ou jusqu'à ce que les épinards flétrissent légèrement et que le dahl épaississe un peu. Poivrez et mélangez.\nServez les lentilles dans des assiettes creuses.\nDisposez les crevettes par-dessus. Saupoudrez de noix de cajou."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:03+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T08:57:04+00:00",
+  "archivedAt": "2026-12-12T21:49:21.425Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1813f38e0591044bd06c0?country=FR&locale=fr-FR"
+}

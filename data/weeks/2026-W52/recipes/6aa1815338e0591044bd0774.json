@@ -1,0 +1,207 @@
+{
+  "id": "6aa1815338e0591044bd0774",
+  "uuid": "dd6ceb37-3bfe-4bc5-96a6-3b68b7fdf55b",
+  "uniqueRecipeCode": "PFR28499-24",
+  "name": "Bavette sauce cerfeuil du grand soir",
+  "headline": "avec un gratin de champis saveur truffe",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/bavette-sauce-cerfeuil-du-grand-soir-6aa1815338e0591044bd0774",
+  "slug": "bavette-sauce-cerfeuil-du-grand-soir",
+  "imagePath": "/image/HF_Y25_R292_W45_FR_PFR28499-20_Main_christmas_bg_edit_high-857dd928.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "season-winter",
+    "season-spring",
+    "season-autumn",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free"
+  ],
+  "allergens": [
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Poêle",
+    "Casserole avec couvercle",
+    "Plat à four",
+    "Saladier"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "644c60f3e915ac78ee7c6776",
+      "name": "Bavette de bœuf",
+      "type": "flank-steak",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab9",
+      "name": "Cerfeuil",
+      "type": "chervil",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3bb0da1947779861c5",
+      "name": "Huile d'olive saveur truffe",
+      "type": "truffle-oil",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 125,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (ou 190°C chaleur tournante). Sortez la viande du réfrigérateur.\nÉpluchez et coupez les pommes de terre en rondelles de 2 mm. Coupez les champignons en lanières de 5 mm.\nDétachez une gousse de la tête d’ail et ciselez-la. Ciselez l'échalote. Effeuillez le cerfeuil. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les."
+    },
+    {
+      "index": 2,
+      "text": "Dans une grande casserole, versez la moitié de la crème et le lait. Ajoutez l’ail et ¼ sachet de thym séché par personne. Incorporez les pommes de terre et portez le tout à ébullition. Salez et poivrez. Couvrez et faites cuire 12-15 min à feu moyen-doux.\nFaites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Faites-y dorer les champignons 5-7 min, salez et poivrez. Réservez la poêle pour l'étape 4.\n\nL'ASTUCE DU CHEF : L’amidon des pommes de terre permettra d’obtenir une consistance onctueuse. Ne les lavez pas une fois coupées."
+    },
+    {
+      "index": 3,
+      "text": "Beurrez un plat à four. Contrôlez la cuisson des pommes de terre avec la pointe d’un couteau. Lorsqu’elles sont presque cuites, versez la moitié dans le plat à four.\nAjoutez les champignons par-dessus, puis disposez le reste de pommes de terre. Couvrez d’aluminium et enfournez le gratin environ 20 min. Lorsqu'il lui reste 10 min de cuisson, retirez l’aluminium pour le laisser gratiner.\nPréparez le bouillon avec de l’eau chaude.\n\nL'ASTUCE DU CHEF : L'aluminium permettra de cuire les pommes de terre sans brûler le dessus."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile d’olive dans la poêle des champignons à feu moyen-vif. Épongez la viande avec de l’essuie-tout, puis salez-la.\nLorsque l’huile est bien chaude, déposez les bavettes de bœuf dans la poêle et faites-les dorer 2-3 min de chaque côté. Réservez dans une assiette recouverte d’aluminium jusqu’au service.\n\nL'ASTUCE DU CHEF : Pour une cuisson à point, faites cuire la viande 1 min de plus de chaque côté."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle à feu moyen, ajoutez l'échalote et déglacez avec ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne pour détacher les sucs de cuisson.\nAjoutez le cerfeuil, le bouillon et le reste de la crème, puis 1 cc de grains de poivre concassés (ou 5-6 tours de moulin par personne). Ajustez la quantité de poivre selon votre goût. Laissez réduire 3-5 min à feu moyen-doux, ou jusqu'à ce que la sauce ait épaissi et soit nappante."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la salade en quartiers. Faites une vinaigrette en mélangeant de l’huile d’olive, du vinaigre de vin, du sel et du poivre dans un saladier. Ajoutez la salade et les noix. Remuez.\nVersez l'huile saveur truffe sur le gratin. Coupez la viande en tranches et servez-la avec le gratin, la salade et la sauce au poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-09-09T15:55:23+00:00",
+  "hellofreshUpdatedAt": "2026-12-10T09:30:19+00:00",
+  "archivedAt": "2026-12-12T21:49:30.645Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6aa1815338e0591044bd0774?country=FR&locale=fr-FR"
+}
