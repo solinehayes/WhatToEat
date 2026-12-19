@@ -1,0 +1,136 @@
+{
+  "id": "6ac75904656d0794cabe031d",
+  "uuid": "d6672393-03a7-4cfc-81aa-ed26638dd9ad",
+  "uniqueRecipeCode": "RFR33947-19",
+  "name": "Lieu aux épices à l'africaine & légumes rôtis",
+  "headline": "avec une sauce zhoug au piment & coriandre",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-aux-epices-a-lafricaine-and-legumes-rotis-6ac75904656d0794cabe031d",
+  "slug": "lieu-aux-epices-a-lafricaine-and-legumes-rotis",
+  "imagePath": "/image/HF_Y25_R231_W33_FR_RFR33947-7_edit_fish_MAIN_high-03eedfc3.jpg",
+  "cuisines": [
+    "Yemeni"
+  ],
+  "tags": [
+    "spicy",
+    "pescatarian",
+    "worldwide",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "fish"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b0da1947779861eb",
+      "name": "Épices africaines",
+      "type": "african-spice-mix",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66b104086e2625457a71bf5b",
+      "name": "Sauce zhoug piment-coriandre",
+      "type": "zhoug-style-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez bien ou épluchez les pommes de terre et les carottes, et coupez-les en dés de 1½ cm. Coupez les oignons en dés de 2 cm. Ciselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les dés de légumes avec l'ail, un filet d’huile d'olive, du sel, du poivre et 1 cc d'épices africaines par personne.\nEnfournez-les 25-30 min dans la partie haute du four, ou jusqu'à ce que les pommes de terre et les carottes soient dorées et tendres.\nDans un bol, mélangez la mayonnaise et la sauce zhoug (ça pique ! Dosez-la selon votre goût), du sel et du poivre."
+    },
+    {
+      "index": 3,
+      "text": "Lorsqu'il reste 10 min de cuisson aux légumes, épongez le lieu avec de l'essuie-tout, puis assaisonnez-le de ½ cc d'épices africaines par personne, de sel et de poivre.\nFaites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nFaites cuire le poisson 2-3 min de chaque côté, ou jusqu'à ce qu'il soit bien coloré et que sa chair soit cuite à cœur. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Contrôlez la cuisson du poisson et prolongez-la de quelques minutes si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Servez le lieu dans les assiettes avec les légumes rôtis.\nServez avec la sauce zhoug à côté.\n\nLE SAVIEZ-VOUS ? La sauce zhoug est une sauce verte épicée originaire du Moyen-Orient, particulièrement prisée au Yémen. Elle est composée de coriandre, persil, piment vert, ail, huile et épices (comme le cumin et la cardamome), offrant un goût frais, piquant et parfumé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:36+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:38+00:00",
+  "archivedAt": "2026-12-19T11:41:13.617Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75904656d0794cabe031d?country=FR&locale=fr-FR"
+}

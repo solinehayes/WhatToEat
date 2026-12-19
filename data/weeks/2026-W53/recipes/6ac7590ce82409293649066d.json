@@ -1,0 +1,156 @@
+{
+  "id": "6ac7590ce82409293649066d",
+  "uuid": "ae6fb29a-bc83-4173-b664-3a5f15610ecf",
+  "uniqueRecipeCode": "RFR29804083-12",
+  "name": "Tout au four : saucisse de Toulouse & sarasson",
+  "headline": "avec des carottes violettes & de l'origan",
+  "description": "10 min de préparation, et hop, au four ! Découpez, assemblez et assaisonnez les ingrédients, puis laissez le four faire le reste. Une façon pratique de cuisiner, avec un minimum de préparation et un maximum de simplicité.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-saucisse-de-toulouse-and-sarasson-6ac7590ce82409293649066d",
+  "slug": "tout-au-four-saucisse-de-toulouse-and-sarasson",
+  "imagePath": "/image/HF_Y25_R204_W46_FR_RFR29804083-9_edit_cheese_Main_swap_purple-carrot_edit_high-29b96863.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "quick-prep",
+    "family-friendly",
+    "sheet-pan",
+    "easy-cleanup",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 10,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff4b9d07cd5d38d7c6c",
+      "name": "Carotte violette",
+      "type": "carrot-purple",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "675727af8e49d3d7ba0b3392",
+      "name": "Sarasson aux herbes",
+      "type": "herbed-cottage-cheese",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nCoupez l'oignon en 8.\nÉpluchez et coupez la carotte en fines demi-lunes de 5 mm d'épaisseur.\nLavez bien ou épluchez les pommes de terre et coupez-les en dés de 1 cm.\nÉpluchez le panais et coupez-le en quatre dans l'épaisseur. Retirez-en le cœur dur avec un couteau, puis coupez-le en dés de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Répartissez la carotte, les pommes de terre, le panais, l'oignon et les gousses d'ail (non pelées) sur une plaque recouverte de papier sulfurisé.\nAjoutez, par personne : 1 cc d'origan séché et ½ cc de miel. Arrosez d’un filet d'huile d’olive, salez et poivrez. Mélangez.\nPlacez les saucisses de Toulouse à côté. Piquez-les avec une fourchette si vous le préférez.\n\nL'ASTUCE DU CHEF : Piquer les saucisses permet aux légumes de cuire dans son jus."
+    },
+    {
+      "index": 3,
+      "text": "Enfournez les saucisses et les légumes 25-40 min dans la partie haute du four, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes et que les saucisses soient cuites.\nRetournez les saucisses à mi-cuisson et mélangez les légumes."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, coupez le citron en quartiers.\nPlacez le sarasson dans un bol avec ½ cc d'origan séché par personne.\nPressez quelques gouttes de citron par-dessus (selon votre goût). Salez, poivrez et mélangez."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les saucisses et les légumes cuits, sortez la plaque du four et écrasez bien les gousses d'ail afin d'en faire sortir la chair, puis enlevez sa peau.\nMélangez-le aux autres ingrédients."
+    },
+    {
+      "index": 6,
+      "text": "Servez les saucisses de Toulouse et les légumes rôtis dans les assiettes.\nPressez quelques gouttes de jus de citron par-dessus si vous le souhaitez.\nPrésentez la sauce au sarasson et les quartiers de citron restants à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:37+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:38+00:00",
+  "archivedAt": "2026-12-19T11:41:17.633Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7590ce82409293649066d?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "6ac758fce824092936490612",
+  "uuid": "1568602c-ce30-4efa-b9ff-e4668cb6388c",
+  "uniqueRecipeCode": "QFR16681768-88",
+  "name": "Conchiglie forestières & parmesan AOP",
+  "headline": "avec de la ciboulette & du persil",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/conchiglie-forestieres-and-parmesan-aop-6ac758fce824092936490612",
+  "slug": "conchiglie-forestieres-and-parmesan-aop",
+  "imagePath": "/image/HF_Y24_R201_W26_FR_QFR16681768-27_Main_salad_edit_chives_edit_high-560f8022.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "veggie",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Râpe",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfa4b0da19477798632c",
+      "name": "Persil plat et ciboulette",
+      "type": "flat-leaf-parsley-and-fresh-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6aa0f5d3ab95f37e5f0beebd",
+      "name": "Conchiglie",
+      "type": "conchiglie",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les conchiglie.\nCiselez finement l’oignon et l’ail.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en fines tranches.\nEffeuillez et ciselez séparément les herbes."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les conchiglie 10-12 min dans l'eau bouillante.\nRéservez 2 cs d'eau de cuisson par personne, puis égouttez-les et réservez-les.\nPendant ce temps, râpez le parmesan."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d’olive dans une grande sauteuse à feu vif. Faites-y dorer l’oignon et l’ail 2 min.\nAjoutez les champignons. Faites sauter le tout 6-8 min, ou jusqu’à ce que les champignons aient relâché toute leur eau et soient dorés. Poivrez.\nVersez la crème, et, par personne : ¼ cube de bouillon de légumes et ¼ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût). Mélangez bien.\n\nL'ASTUCE DU CHEF : Si le mélange devient trop sec, ajoutez un trait d'eau de cuisson des pâtes."
+    },
+    {
+      "index": 4,
+      "text": "À feu doux, ajoutez les conchiglie à la sauteuse avec l'eau de cuisson des pâtes et la moitié du parmesan râpé. Remuez énergiquement pour lier la sauce et laissez chauffer 2-5 min, ou jusqu'à obtenir une consistance crémeuse. Coupez le feu et ajoutez le persil.\nServez la salade en cercle dans les assiettes (voir L'ASTUCE) et disposez les pâtes au centre. Garnissez de ciboulette et du parmesan. Goûtez et rectifiez l’assaisonnement si besoin.\n\nL'ASTUCE DU CHEF : Servez la salade à part dans un petit bol si vous ne l'aimez pas chaude."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:19+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T13:56:45+00:00",
+  "archivedAt": "2026-12-19T11:41:10.620Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758fce824092936490612?country=FR&locale=fr-FR"
+}

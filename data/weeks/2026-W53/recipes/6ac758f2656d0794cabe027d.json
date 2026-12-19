@@ -1,0 +1,158 @@
+{
+  "id": "6ac758f2656d0794cabe027d",
+  "uuid": "d3e4bc67-2cc3-4150-8e75-7fdb6d28cad3",
+  "uniqueRecipeCode": "RFR19834-32",
+  "name": "Rigatoni terre-mer : crevettes & prosciutto",
+  "headline": "avec une sauce paprika-ciboulette",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/rigatoni-terre-mer-crevettes-and-prosciutto-6ac758f2656d0794cabe027d",
+  "slug": "rigatoni-terre-mer-crevettes-and-prosciutto",
+  "imagePath": "/image/HF_Y25_R201_W05_FR_RFR19834-12_Main_low-72c1c6d3.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "easy-cleanup",
+    "quick",
+    "family-friendly",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "world-flavors",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "crustaceans",
+    "milk",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "680d758e988c8394285be5c3",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6aea04b69a932c101d28ccdf",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande casserole d'eau salée à ébullition pour les pâtes.\nFaites-y cuire les rigatoni 11-13 min. \nConservez ¼ louche d'eau de cuisson par personne. \nÉgouttez et réservez les pâtes en dehors de la casserole."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail et coupez l'oignon en fines demi-lunes.\nCoupez le prosciutto en grosses lanières. \nCiselez la ciboulette."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive et une noix de beurre dans la casserole des pâtes.  \nAjoutez les crevettes, le prosciutto, l'ail, l'oignon et ½ sachet de paprika fumé par personne. Faites revenir 6-7 min, ou jusqu'à ce que les crevettes soient colorées et que l'oignon soit fondant. \nVersez la crème, l'eau de cuisson des pâtes, la moutarde, la ciboulette et les pâtes.\nRemuez activement 1-2 min, ou jusqu'à ce que la sauce soit nappante."
+    },
+    {
+      "index": 4,
+      "text": "Placez la salade dans des assiettes creuses (voir L'ASTUCE).\nAssaisonnez-la avec ½ cs d’huile d'olive par personne.\nServez les rigatoni au-dessus.\nGoûtez et ajustez l’assaisonnement en sel et en poivre si besoin.\n\nL'ASTUCE DU CHEF : Si vous n'aimez pas la salade tiède, servez-la à côté dans un bol."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:19+00:00",
+  "hellofreshUpdatedAt": "2026-12-03T09:21:50+00:00",
+  "archivedAt": "2026-12-19T11:41:06.290Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758f2656d0794cabe027d?country=FR&locale=fr-FR"
+}

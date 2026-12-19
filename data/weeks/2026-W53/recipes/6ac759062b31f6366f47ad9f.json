@@ -1,0 +1,183 @@
+{
+  "id": "6ac759062b31f6366f47ad9f",
+  "uuid": "0973f3fb-d9d2-45bf-a52d-1759598aba89",
+  "uniqueRecipeCode": "QFR61266-3",
+  "name": "Porc & sauce auvergnate à la fourme d'Ambert",
+  "headline": "avec une salade d’endive & une purée",
+  "description": "La fourme d’Ambert possède le label AOP, garantissant une production réalisée dans son territoire d’origine et selon un savoir-faire traditionnel. Fabriqué depuis le Moyen Âge, la fourme d’Ambert a conquis les cœurs depuis des années. Par ses arômes légers et fruités, ce fromage est décrit comme le plus doux des fromages bleus.",
+  "url": "https://www.hellofresh.fr/recipes/porc-and-sauce-auvergnate-a-la-fourme-dambert-6ac759062b31f6366f47ad9f",
+  "slug": "porc-and-sauce-auvergnate-a-la-fourme-dambert",
+  "imagePath": "/image/HF_Y26_R223_W53_FR_QFR61266-3_main_high-7bca1b09.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "certified-regional-product",
+    "quick",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "classic-plates",
+    "regional-specialty",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "milk",
+    "walnuts",
+    "nuts",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-macadamia",
+    "traces-of-almonds",
+    "traces-of-walnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-sesame",
+    "traces-of-pistachio",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Poêle",
+    "Papier aluminium",
+    "Presse-purée",
+    "Saladier",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "697397062460c72e4c6d7854",
+      "name": "Fourme d'Ambert AOP",
+      "type": "fourme-dambert",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf49b0da1947779861ee",
+      "name": "Endive",
+      "type": "chicory",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pommes de terre.\nÉpluchez les pommes de terre, coupez-les en dés de 2-3 cm, puis faites-les cuire 15-17 min dans l'eau bouillante. Contrôlez la cuisson avec la pointe d'un couteau.\nCiselez l'ail et l'échalote."
+    },
+    {
+      "index": 2,
+      "text": "Assaisonnez le porc d'une pincée de sel, de poivre et de thym séché (dosez selon le goût) sur tous les côtés.\nFaites chauffer un filet d’huile d’olive et une noix de beurre dans une poêle à feu moyen-vif et ajoutez-y le porc et l'échalote.\nFaites-y dorer le porc des deux côtés 3-4 min, ou jusqu'à ce qu'il soit cuit à cœur. Remuez régulièrement l'échalote.\nRéservez le porc dans une assiette recouverte d’aluminium."
+    },
+    {
+      "index": 3,
+      "text": "Remettez la poêle avec l'échalote sur feu doux, ajoutez la fourme d'Ambert et la crème, puis remuez 1-2 min pour obtenir une sauce lisse.\nÉgouttez les pommes de terre en conservant l'eau de cuisson. Réduisez-les en purée avec un presse-purée.\nAjoutez une noix de beurre par personne et un filet d'eau de cuisson pour l’onctuosité. Ajoutez une pointe d’ail (selon votre goût), du sel et du poivre, puis mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Coupez l'endive en deux dans l'épaisseur, ôtez la partie dure, puis coupez les feuilles en fines demi-lunes.\nFaites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre avec, par personne: ½ cc de moutarde, ½ cc de miel, du sel et du poivre. Ajoutez l'endive et mélangez.\nServez la purée, le porc et l'endive dans des assiettes.\nArrosez la viande de sauce bleue.\nSaupoudrez l'endive de noix concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-14T07:56:28+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:37+00:00",
+  "archivedAt": "2026-12-19T11:41:14.878Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac759062b31f6366f47ad9f?country=FR&locale=fr-FR"
+}

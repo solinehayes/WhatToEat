@@ -1,0 +1,160 @@
+{
+  "id": "6ac758fee824092936490620",
+  "uuid": "f9fb356d-817e-4d6d-8e2a-becd1b100375",
+  "uniqueRecipeCode": "QFR53251-7",
+  "name": "Spicy chipotle pasta, épinards & bœuf haché",
+  "headline": "avec du paprika fumé & du cheddar",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-chipotle-pasta-epinards-and-boeuf-hache-6ac758fee824092936490620",
+  "slug": "spicy-chipotle-pasta-epinards-and-boeuf-hache",
+  "imagePath": "/image/HF_Y26_R244_W16_FR_QFR53251-3_Main_high-d4966a43.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Spatule",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "680d758e988c8394285be5c3",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "66b212bfa1293bffe8e015e9",
+      "name": "Sauce chipotle au piment",
+      "type": "chipotle-paste",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad0d8427ab566d48263c20f",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nPortez une casserole d'eau salée à ébullition.\nFaites cuire les rigatoni dans la casserole 11-13 min. Égouttez-les et réservez-les.\nCiselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif avec un filet d'huile d'olive. Faites sauter l'oignon 4-5 min. Salez et poivrez.\nAjoutez l'ail, le bœuf haché et, par personne : ¼ de sauce chipotle (ça pique ! Dosez-la selon votre goût), ⅓ sachet de paprika fumé et ½ cc de sucre.\nFaites revenir 4-5 min, ou jusqu'à ce que la viande soit colorée. Émiettez le bœuf haché avec le dos d'une spatule."
+    },
+    {
+      "index": 3,
+      "text": "Versez la crème et le bouillon dans la sauteuse. Laissez mijoter 1-2 min, ou jusqu'à ce que la sauce soit légèrement réduite.\nAprès avoir lavé les épinards, déchirez-les grossièrement avec vos mains directement dans la sauce.\nProlongez la cuisson de 1-2 min, ou jusqu’à ce que les épinards flétrissent."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les pâtes et la moitié du fromage dans la sauteuse. Mélangez bien pour les enrober de sauce.\nServez les pâtes à la sauce chipotle dans les assiettes creuses. \nSaupoudrez le reste de fromage."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:36+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:37+00:00",
+  "archivedAt": "2026-12-19T11:41:11.028Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758fee824092936490620?country=FR&locale=fr-FR"
+}

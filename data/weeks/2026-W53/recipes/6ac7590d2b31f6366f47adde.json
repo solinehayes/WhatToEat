@@ -1,0 +1,185 @@
+{
+  "id": "6ac7590d2b31f6366f47adde",
+  "uuid": "ca6367bd-199d-4fc3-9871-7eac40c0bc2b",
+  "uniqueRecipeCode": "BFR29803862-5",
+  "name": "Bavette & son beurre maître d'hôtel pour Noël",
+  "headline": "avec des choux de Bruxelles rôtis",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/bavette-and-son-beurre-maitre-dhotel-pour-noel-6ac7590d2b31f6366f47adde",
+  "slug": "bavette-and-son-beurre-maitre-dhotel-pour-noel",
+  "imagePath": "/image/HF_Y26_R233_W53_FR_BFR29803862-5_main_edit_high-ecbe9c63.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "traces-of-mustard",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Presse-purée",
+    "Passoire",
+    "Bol",
+    "Sauteuse",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd5",
+      "name": "Choux de Bruxelles",
+      "type": "brussels-sprout",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "644c60f3e915ac78ee7c6776",
+      "name": "Bavette de bœuf",
+      "type": "flank-steak",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121aa0a0603e5708dcbe",
+      "name": "Beurre",
+      "type": "beurre-g",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (ou 200°C chaleur tournante). \nSortez votre beurre du réfrigérateur pour qu'il ramolisse. \nCoupez l’oignon en fines demi-lunes et les choux de Bruxelles en deux. Ciselez l'ail. \nDans un plat à four, mélangez l’oignon et les choux de Bruxelles avec la moitié de l’ail et un filet d’huile d’olive. Salez et poivrez. \nEnfournez-les 25-30 min, ou jusqu’à ce que les légumes soient dorés et fondants."
+    },
+    {
+      "index": 2,
+      "text": "Épluchez et coupez les pommes de terre en dés de 2 cm.\nPlacez-les dans une casserole et couvrez-les à hauteur d’eau froide.\nPortez à ébullition et faites-les cuire 12-15 min, ou jusqu’à ce que la pointe d’un couteau y rentre facilement. \nÉgouttez-les, puis remettez-les dans la casserole avec un filet de lait. Râpez un peu de noix de muscade par-dessus. \nSalez, poivrez et écrasez le tout grossièrement à la fourchette ou au presse-purée."
+    },
+    {
+      "index": 3,
+      "text": "Ciselez l'échalote. \nEffeuillez et ciselez finement le persil.\nDans un bol, mélangez le beurre, l'ail, l'échalote, le persil, du sel et du poivre. \nPlacez le bol au réfrigérateur jusqu'au service."
+    },
+    {
+      "index": 4,
+      "text": "Salez et poivrez la viande.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu vif.\nFaites-y dorer la bavette 1-2 min sur une face, puis retournez-la et laissez-la cuire 1-2 min. La viande sera saignante ; pour une cuisson à point, cuisez la bavette 1 min de plus de chaque côté.\nRéservez la viande hors de la sauteuse dans une assiette recouverte d'aluminium pour la garder au chaud."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, dans un saladier, mélangez la moutarde avec un filet de vinaigre balsamique et d’huile d’olive. \nJuste avant de servir, ajoutez la salade. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la bavette en tranches. Servez la viande dans les assiettes avec les choux de Bruxelles rôtis, l’écrasé de pommes de terre et la salade.\nAvec une cuillère, formez de petites quenelles de beurre maître d'hôtel et déposez-les sur la viande."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:37+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T13:44:53+00:00",
+  "archivedAt": "2026-12-19T11:41:17.620Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7590d2b31f6366f47adde?country=FR&locale=fr-FR"
+}

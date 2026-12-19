@@ -1,0 +1,176 @@
+{
+  "id": "6ac759092b31f6366f47adb2",
+  "uuid": "ac9f7e69-c215-4ef8-a22a-45f718a5ed78",
+  "uniqueRecipeCode": "RFR61137-4",
+  "name": "Courrier des hiboux : feuilleté jambon-mozza",
+  "headline": "garni de crème de basilic",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/courrier-des-hiboux-feuillete-jambon-mozza-6ac759092b31f6366f47adb2",
+  "slug": "courrier-des-hiboux-feuillete-jambon-mozza",
+  "imagePath": "/image/HF_Y26_R256_W53_FR_RFR61137-3_main_edit_high-e7b59c6b.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "mediterranean",
+    "pizza-flatbread"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.5,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bc8683721c9a32b0762",
+      "name": "Pâte à tarte",
+      "type": "shortcrust-pastry",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante). Conservez la pâte à tarte au réfrigérateur jusqu'à son utilisation.\nCiselez l’ail. \nDans un bol, mélangez l’ail, la crème de basilic et, par personne : ¼ paquet de chair de tomate, ¼ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) et ½ cc de cassonade.\nSalez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Coupez chaque tranche de jambon en deux.\nDéroulez la pâte sur une plaque de cuisson. Coupez une large bande rectangulaire au centre de la pâte. Recoupez cette bande en deux pour obtenir 2 rectangles. \nSur chaque moitié de rectangle, répartissez le fromage râpé, ½ tranche de jambon, un peu de sauce tomate et un peu de mozzarella râpée en laissant un rebord de 5 mm. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Veillez à ne pas trop garnir les chaussons pour les refermer facilement."
+    },
+    {
+      "index": 3,
+      "text": "Repliez la pâte pour former un chausson rectangulaire. Scellez les bords avec une fourchette pour contenir la garniture.\nAvec les chutes de pâte, taillez deux triangles et deux petits ronds d'environ 1 cm de diamètre."
+    },
+    {
+      "index": 4,
+      "text": "Placez un triangle sur chaque chausson afin de lui donner l’apparence d’une lettre d’acceptation de Poudlard. Utilisez les petits ronds pour créer le sceau de cire de la lettre.\nBadigeonnez les enveloppes d’huile d’olive.\nEnfournez-les 12-15 min, ou jusqu’à ce qu’elles soient dorées."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, faites une vinaigrette en mélangeant la moutarde avec un filet d’huile d’olive et de vinaigre balsamique dans un saladier. Salez et poivrez.\nÉpluchez et râpez la carotte avec une râpe à gros grains.\nJuste avant de servir, ajoutez la salade et la carotte râpée au saladier, puis mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez une enveloppe par personne dans les assiettes.\nPrésentez la salade à côté des feuilletés."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:37+00:00",
+  "hellofreshUpdatedAt": "2026-12-08T19:48:48+00:00",
+  "archivedAt": "2026-12-19T11:41:16.446Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac759092b31f6366f47adb2?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "6ac7591ce8240929364906f3",
+  "uuid": "f091179d-7b88-479a-8b35-395075517125",
+  "uniqueRecipeCode": "PFR60235-10",
+  "name": "Burger sur son 31 : saumon & sauce aigrelette",
+  "headline": "avec des smoky potatoes",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/burger-sur-son-31-saumon-and-sauce-aigrelette-6ac7591ce8240929364906f3",
+  "slug": "burger-sur-son-31-saumon-and-sauce-aigrelette",
+  "imagePath": "/image/HF_Y26_R291_W53_FR_PFR60235-10_main_high-af320734.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "christmas",
+    "season-autumn",
+    "season-winter",
+    "handhelds",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "milk",
+    "wheat",
+    "gluten",
+    "fish",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-walnuts",
+    "traces-of-soya",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Essuie-tout",
+    "Râpe",
+    "Petit bol",
+    "Saladier",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0d8467ab566d48263c224",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6764b44b9905c923d7fd4422",
+      "name": "Pain burger",
+      "type": "brioche-buns-no-palm-oil",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez, puis coupez les pommes de terre en potatoes de 1 cm. Tamponnez-les avec de l’essuie-tout pour qu'elles soient croustillantes après cuisson. Sur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d’huile d’olive, ½ sachet de paprika fumé par personne, une gousse d'ail, du sel et du poivre.\nEnfournez-les 20-25 min, ou jusqu’à ce qu'elles soient dorées et fondantes."
+    },
+    {
+      "index": 2,
+      "text": "Effeuillez l’aneth et ciselez-le avec la ciboulette.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nDans un petit bol, mélangez la mayonnaise avec une pointe de moutarde, du miel, le zeste de citron, quelques gouttes de jus de citron et la moitié des herbes ciselées (gardez le reste pour la salade).\nRéservez la sauce au frais."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en demi-lunes. \nDans un saladier, préparez une vinaigrette en mélangeant le vinaigre balsamique blanc (ou de vin blanc), un filet d’huile d’olive, le reste des herbes et ½ cc de moutarde par personne. Salez et poivrez.\nAjoutez le concombre et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Ouvrez les pains burger et beurrez-les à l'intérieur. \nEnfournez-les 3-4 min à côté des potatoes, ou jusqu'à ce qu'ils soient dorés."
+    },
+    {
+      "index": 5,
+      "text": "Placez une poêle sur le feu et faites-y chauffer un filet d’huile d'olive à feu moyen-vif. Faites cuire le saumon 2-3 min côté peau, puis 1-2 min côté chair.\nUne fois cuit, retirez délicatement la peau du saumon.\nÉcrasez la gousse d'ail pour en extraire la pulpe, puis mélangez-la aux pommes de terre."
+    },
+    {
+      "index": 6,
+      "text": "Étalez la sauce sur la base des pains burger.\nAjoutez quelques tranches de concombre ainsi que le saumon. \nFermez le burger et servez-le dans les assiettes avec la salade de concombre, les potatoes et la sauce aigrelette s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-14T08:39:40+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T14:24:57+00:00",
+  "archivedAt": "2026-12-19T11:41:20.874Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7591ce8240929364906f3?country=FR&locale=fr-FR"
+}

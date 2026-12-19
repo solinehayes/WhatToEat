@@ -1,0 +1,170 @@
+{
+  "id": "6ac75906e824092936490647",
+  "uuid": "e9bb8b8b-871a-4852-8bf4-26e89be27e8e",
+  "uniqueRecipeCode": "RFR52089-3",
+  "name": "Poulet à la crème de chèvre & linguine",
+  "headline": "avec du thym & du persil",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-a-la-creme-de-chevre-and-linguine-6ac75906e824092936490647",
+  "slug": "poulet-a-la-creme-de-chevre-and-linguine",
+  "imagePath": "/image/HF_Y26_R247_W53_FR_RFR52089-3_main_edited_high-695bd09c.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "bistrot",
+    "season-winter",
+    "season-autumn",
+    "pasta-noodles",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Sauteuse avec couvercle",
+    "Passoire",
+    "Poêle",
+    "Fouet"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfa4b0da19477798632c",
+      "name": "Persil plat et ciboulette",
+      "type": "flat-leaf-parsley-and-fresh-chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 160,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour les pâtes.\nCiselez finement l’ail, l’oignon et les herbes séparément. \nÉpluchez et coupez la carotte en dés de 5 mm (plus ils seront petits, plus ils cuiront vite).\nPréparez 80 ml de bouillon par personne avec de l'eau chaude."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d’huile d’olive à feu moyen-vif dans une sauteuse. Faites-y revenir l’oignon, la carotte et l’ail 3-5 min. \nDéglacez avec la moitié du bouillon par personne (voir L'ASTUCE). Poivrez.\nCouvrez et faites mijoter à feu moyen 6-9 min, ou jusqu'à ce que la carotte soit légèrement fondante. Remuez régulièrement.\n\nL'ASTUCE DU CHEF : Attention, vous n’utilisez pas tout le bouillon pour la carotte. Veillez à en conserver pour l’étape 5."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les linguine 8-10 min dans la casserole d'eau bouillante.\nÉgouttez-les.\nAjoutez-les à la sauteuse des légumes, remuez 1 min et réservez à couvert jusqu'à l'étape 6.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. \nFaites-y dorer le poulet 4-6 min d’un côté, puis retournez-le et couvrez.\nFaites cuire 4-6 min de plus, ou jusqu’à ce que le poulet soit cuit à cœur. \n\nL'ASTUCE DU CHEF : Adaptez le temps de cuisson selon l’épaisseur des filets."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle de la viande à feu moyen avec le jus de cuisson. \nDéglacez avec ½ cs de vinaigre balsamique blanc (ou de riz) par personne, le bouillon restant, la crème et ⅓ sachet de thym séché par personne. \nÉmiettez le chèvre frais par-dessus. \nPortez à ébullition, puis faites réduire la sauce environ 2-4 min. Mélangez activement au fouet. \nSalez, poivrez et ajoutez les ⅔ des herbes fraîches."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le poulet en tranches. \nServez les linguine en sauce dans les assiettes creuses.\nPrésentez le poulet par-dessus. Nappez-le de sauce au chèvre. \nSaupoudrez le reste des herbes fraîches."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-12T13:35:52+00:00",
+  "hellofreshUpdatedAt": "2026-12-07T09:52:26+00:00",
+  "archivedAt": "2026-12-19T11:41:14.884Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75906e824092936490647?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,199 @@
+{
+  "id": "6ac75904656d0794cabe0319",
+  "uuid": "50e647a7-8fd3-4af2-96d2-4a158420733f",
+  "uniqueRecipeCode": "RFR59419-9",
+  "name": "Sarrasin sauté lardons, pak choï & sauce soja",
+  "headline": "avec des petits pois & des cacahuètes",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/sarrasin-saute-lardons-pak-choi-and-sauce-soja-6ac75904656d0794cabe0319",
+  "slug": "sarrasin-saute-lardons-pak-choi-and-sauce-soja",
+  "imagePath": "/image/HF_Y26_R242_W53_FR_RFR59419-9_main_high-9490db02.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "worldwide",
+    "egg-free",
+    "spicy",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "world-flavors",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "soya",
+    "wheat",
+    "gluten",
+    "sesame",
+    "peanuts",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Éplucheur",
+    "Petit bol",
+    "Wok ou sauteuse",
+    "Spatule",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "698f4d78212f41a9d469ecc8",
+      "name": "Sarrasin",
+      "type": "buckwheat",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad0c34e6bf941b1f30c0595",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6a204aa1b0ca0134734ae571",
+      "name": "Sauce umami à l'huître",
+      "type": "umami-sauce-2",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "682c94f57fe6dd267e29ceea",
+      "name": "Sauce soja réduite en sel",
+      "type": "low-salt-soy-sauce",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez à ébullition 150 ml d'eau par personne dans une casserole. \nAjoutez le sarrasin, couvrez et laissez cuire à feu doux 13-15 min, ou jusqu'à ce que le sarrasin soit tendre."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez la carotte et coupez-la en très fines demi-lunes.\nCoupez l'oignon en fines demi-lunes.\nÔtez le pied dur du pak choï, puis coupez-le en fines lanières.\nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût) avec une râpe fine. \nDans un petit bol, mélangez la sauce umami, la sauce soja, du poivre et, par personne : ½ cc de vinaigre de cidre (ou vinaigre de vin rouge) et ½ cc de sucre. \nConcassez les cacahuètes."
+    },
+    {
+      "index": 3,
+      "text": "Dans une sauteuse ou un wok, faites chauffer un filet d'huile de tournesol à feu moyen-vif. \nFaites sauter les lardons 1-2 min, ou jusqu’à ce qu’ils soient dorés mais pas complètement cuits. \nAjoutez la carotte et l'oignon et poursuivez la cuisson 2-3 min. \nIncorporez l'ail, le gingembre et le pak choï et faites-les sauter 2-3 min de plus, ou jusqu'à ce qu'ils soient légèrement grillés."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez le sarrasin (en séparant éventuellement les grains avec une spatule), les petits pois et faites sauter le tout 2-3 min en mélangeant en continu. \nVersez la sauce et mélangez bien pour que la sauce enrobe tous les éléments. Sortez du feu. Goûtez et rectifiez l'assaisonnement en sel et poivre, si nécessaire."
+    },
+    {
+      "index": 5,
+      "text": "Dans une autre poêle, faites chauffer un filet d'huile de tournesol à feu moyen-vif et cassez les œufs au-dessus en veillant à ne pas avoir de coquille dans la poêle.\nSalez, poivrez et faites cuire les œufs au plat 1-2 min."
+    },
+    {
+      "index": 6,
+      "text": "Servez le sarrasin sauté dans des assiettes creuses. \nServez les œufs au plat par-dessus.\nParsemez de cacahuètes concassées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-12T13:09:23+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T08:44:42+00:00",
+  "archivedAt": "2026-12-19T11:41:13.634Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75904656d0794cabe0319?country=FR&locale=fr-FR"
+}

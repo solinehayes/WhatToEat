@@ -1,0 +1,169 @@
+{
+  "id": "6ac758ede8240929364905c6",
+  "uuid": "7a8a903a-7773-4081-bf50-806779d6650e",
+  "uniqueRecipeCode": "RFR60571-3",
+  "name": "Tout au four : poulet au cumin & patate douce",
+  "headline": "avec des raisins secs & une sauce yaourt",
+  "description": "10 min de préparation, et hop, au four ! Découpez, assemblez et assaisonnez les ingrédients, puis laissez le four faire le reste. Une façon pratique de cuisiner, avec un minimum de préparation et un maximum de simplicité.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-poulet-au-cumin-and-patate-douce-6ac758ede8240929364905c6",
+  "slug": "tout-au-four-poulet-au-cumin-and-patate-douce",
+  "imagePath": "/image/HF_Y26_R246_W53_FR_RFR60571-3_main_edit_high-2f7f2c0e.jpg",
+  "cuisines": [
+    "North African"
+  ],
+  "tags": [
+    "quick-prep",
+    "worldwide",
+    "easy-cleanup",
+    "sheet-pan",
+    "family-friendly",
+    "season-winter",
+    "season-autumn",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-walnuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-macadamia",
+    "traces-of-peanuts",
+    "traces-of-soya",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-pistachio",
+    "traces-of-almonds",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Bol",
+    "Râpe"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff4af4af6d531d50d5b",
+      "name": "Cuisse de poulet",
+      "type": "chicken-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6ad88c10b5fa4987304bd50a",
+      "name": "Raisins secs Sultanines",
+      "type": "sultana-raisins",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez votre four à 220°C (200°C chaleur tournante).\nÉpluchez la patate douce et coupez-la en dés de 2 cm.\nÉpluchez les carottes et coupez-les en demi-lunes de 5 mm.\nCoupez l'oignon en demi-lunes."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, déposez les cuisses de poulet et les légumes. \nArrosez le tout d'un bon filet d'huile d'olive, de sel et de poivre et, par personne : ½ sachet de cumin et ½ cc de miel.\nMélangez bien pour que tout soit bien enrobé de marinade. Ajoutez la gousse d'ail non pelée au milieu des légumes.\nEnfournez le tout 35-40 min, ou jusqu'à ce que le poulet soit cuit à cœur et les légumes fondants."
+    },
+    {
+      "index": 3,
+      "text": "Effeuillez et ciselez la menthe.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nDans un petit bol, ajoutez le yaourt, la moitié de la menthe, les zestes et le jus de ¼ citron par personne, du sel et du poivre.\n5 min avant la fin de cuisson des légumes et du poulet, ajoutez les raisins secs.\nUne fois le tout cuit, écrasez la gousse d'ail afin d'en faire sortir la pulpe et mélangez-la aux légumes."
+    },
+    {
+      "index": 4,
+      "text": "Dans des assiettes, servez les cuisses de poulet au cumin accompagnées de légumes rôtis.\nVersez la sauce au yaourt par-dessus selon votre goût et saupoudrez de la menthe restante."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-12T13:20:58+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T11:10:00+00:00",
+  "archivedAt": "2026-12-19T11:41:05.724Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758ede8240929364905c6?country=FR&locale=fr-FR"
+}

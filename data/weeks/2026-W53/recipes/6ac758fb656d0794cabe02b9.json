@@ -1,0 +1,168 @@
+{
+  "id": "6ac758fb656d0794cabe02b9",
+  "uuid": "2081b02d-5e58-45b1-a563-e4742093642c",
+  "uniqueRecipeCode": "RFR20161758-23",
+  "name": "Velouté chou-fleur & parmesan AOP",
+  "headline": "avec des croûtons & de la ciboulette",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène. Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-chou-fleur-and-parmesan-aop-6ac758fb656d0794cabe02b9",
+  "slug": "veloute-chou-fleur-and-parmesan-aop",
+  "imagePath": "/image/HF_Y25_R222_W10_FR_RFR20161758-20_Main_high-4a7c9b6f.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Râpe",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf89af4af6d531d50bfb",
+      "name": "Chou-fleur",
+      "type": "cauliflower",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51232a0a0603e5708dcc7",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez l’ail. Coupez l’oignon en fines demi-lunes.\nÉpluchez 50 g de pommes de terre par personne et coupez-les en dés de taille égale.\nCoupez les bouquets de chou-fleur en fleurettes et les tiges en morceaux. Réservez une petite quantité de fleurettes pour l’étape 3.\nRéalisez des copeaux de parmesan avec un éplucheur ou un couteau."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre dans une grande casserole ou une marmite.\nFaites-y revenir l'oignon, la moitié du chou-fleur (fleurettes et tiges) et les pommes de terre 3-4 min.\nCouvrez les légumes d'eau à hauteur (voir L'ASTUCE) et émiettez-y le cube de bouillon.\nAjoutez l'ail. Salez, puis portez à ébullition. Baissez le feu sur moyen, couvrez et laissez mijoter 15-20 min.\n\nL'ASTUCE DU CHEF : Si vous avez du lait, remplacez l’eau par celui-ci : votre velouté sera ainsi complètement blanc."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre dans une poêle à feu moyen-doux.\nLorsqu'il mousse, ajoutez les fleurettes de chou-fleur mises de côté et faites-les cuire 8-9 min, ou jusqu'à ce qu'elles soient uniformément dorées. Remuez régulièrement, puis réservez-les dans une assiette."
+    },
+    {
+      "index": 4,
+      "text": "Coupez 1 tranche de pain par personne en dés. \nRemettez la poêle à chauffer avec un filet d'huile d'olive, et faites dorer les dés de pain 7-8 min. \nPendant ce temps, ciselez la ciboulette."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les légumes cuits, ajoutez la crème dans la casserole, râpez un peu de noix de muscade par-dessus (selon votre goût) et mixez avec un mixeur plongeant jusqu'à obtenir une consistance onctueuse. \nAjustez l'assaisonnement en sel et en poivre.\n\nL'ASTUCE DU CHEF : Versez un peu d'eau si vous préférez une consistance un peu plus liquide."
+    },
+    {
+      "index": 6,
+      "text": "Servez le velouté dans des assiettes creuses ou des bols.\nDisposez-y les fleurettes de chou-fleur poêlées et les croûtons.\nSaupoudrez de copeaux de parmesan, ainsi que de la ciboulette ciselée."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:19+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T13:15:33+00:00",
+  "archivedAt": "2026-12-19T11:41:10.617Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758fb656d0794cabe02b9?country=FR&locale=fr-FR"
+}

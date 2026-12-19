@@ -1,0 +1,168 @@
+{
+  "id": "6ac75904656d0794cabe0317",
+  "uuid": "d1d12cd0-aaed-4d0e-8cb6-ee1481c7095a",
+  "uniqueRecipeCode": "PFR59712-9",
+  "name": "Couscous perlé au prosciutto crudo & burrata",
+  "headline": "avec des champignons & une crème de noisettes",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/couscous-perle-au-prosciutto-crudo-and-burrata-6ac75904656d0794cabe0317",
+  "slug": "couscous-perle-au-prosciutto-crudo-and-burrata",
+  "imagePath": "/image/HF_Y26_R293_W53_FR_PFR59712-9_main_high-867b489e.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "season-autumn",
+    "season-winter",
+    "pasta-noodles",
+    "world-flavors",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "nuts",
+    "hazelnuts",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Poêle",
+    "Passoire",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "687ae48ec30d33981f9af933",
+      "name": "Couscous perlé",
+      "type": "pearl-couscous",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "68f891952ec5cbd71097fca2",
+      "name": "Prosciutto crudo",
+      "type": "prosciutto-crudo",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCiselez l'ail et l'échalote.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une sauteuse à feu moyen-vif. Faites-y revenir l'échalote, l'ail et le couscous perlé 1 min en remuant. Baissez le feu à moyen-doux, versez ⅓ du bouillon et laissez le couscous perlé s’en imbiber lentement.\nRemuez de temps en temps. Dès qu'il ne reste plus de bouillon, versez-en à nouveau ⅓, puis répétez l’opération avec la fin du bouillon.\nAu total, comptez environ 22-25 min de cuisson. Versez éventuellement de l’eau pour faire cuire davantage les grains de couscous perlé."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre dans une petite poêle à feu moyen-vif et faites-y griller les champignons 4-6 min, ou jusqu'elles soient bien dorées.\nRéservez-les hors de la poêle."
+    },
+    {
+      "index": 4,
+      "text": "Placez les noisettes dans un récipient à bords hauts avec un généreux filet d'huile d'olive, du sel et du poivre. Versez 1 cs d'eau par personne. \nRéduisez le tout en crème, ou jusqu'à obtenir une texture lisse comme un praliné. \nÉgouttez la burrata, puis coupez-la en deux.\nDéchirez le prosciutto avec vos mains."
+    },
+    {
+      "index": 5,
+      "text": "Incorporez la crème de basilic et la moitié des champignons au couscous perlé.\nMélangez 1-2 min à feu doux, ou jusqu'à ce que la sauce épaississe et enrobe les grains de couscous perlé. Goûtez et rectifiez l’assaisonnement en sel et poivre si besoin."
+    },
+    {
+      "index": 6,
+      "text": "Servez la salade dans des assiettes creuses. Répartissez le risotto de couscous perlé par-dessus. \nServez une demi-burrata par personne, le reste des champignons et le prosciutto par-dessus. \nNappez le tout de crème de noisette. Vous pouvez verser un filet d’huile d’olive pour la touche finale."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-14T08:49:25+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T14:34:55+00:00",
+  "archivedAt": "2026-12-19T11:41:13.602Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75904656d0794cabe0317?country=FR&locale=fr-FR"
+}

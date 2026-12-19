@@ -1,0 +1,168 @@
+{
+  "id": "6ac758f82b31f6366f47ad32",
+  "uuid": "b29e7785-831b-4ea3-b2ba-3faa963bdad4",
+  "uniqueRecipeCode": "RFR42040-4",
+  "name": "Risotto al ragù de bœuf & sofrito",
+  "headline": "garni de fromage râpé & épices à l'italienne",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/risotto-al-ragu-de-boeuf-and-sofrito-6ac758f82b31f6366f47ad32",
+  "slug": "risotto-al-ragu-de-boeuf-and-sofrito",
+  "imagePath": "/image/HF_Y26_R207_W02_FR_RFR42040-2_Main_high-0535ab54.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "spicy",
+    "season-autumn",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "celery",
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Bol",
+    "Spatule",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ae0af3d447dd9a85ddaea5a",
+      "name": "Céleri-branche",
+      "type": "celery-stick",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51235a0a0603e5708dcc8",
+      "name": "Cube de bouillon de bœuf",
+      "type": "cube-de-bouillon-de-boeuf-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec, par personne : ¼ cube de bouillon émietté et 300 ml d'eau chaude.\nCiselez finement l'ail et l'oignon.\nÉpluchez la carotte. Coupez-la, ainsi que le céleri, en très petits dés de 5 mm.\n\nL'ASTUCE DU CHEF : Retirez les feuilles au préalable et gardez-les pour une soupe ! De plus, si vous avez un hachoir, utilisez-le pour les légumes : vous gagnerez du temps !"
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un petit filet d'huile d'olive dans une casserole à feu moyen-vif.\nAjoutez la viande hachée et faites-la dorer 3-4 min en l'émiettant avec une spatule. Réservez-la dans un bol.\nRemettez la casserole à feu moyen, faites-y revenir l'oignon, la carotte, le céleri et l'ail à couvert 6-7 min pour qu'ils commencent à cuire.\nIncorporez-y le riz et mélangez 1 min."
+    },
+    {
+      "index": 3,
+      "text": "Versez ⅓ du bouillon dans la casserole. Laissez les grains de riz s’en imbiber lentement. Remuez souvent.\nDès que les grains de riz ont absorbé le bouillon, ajoutez-en à nouveau ⅓, puis répétez l’opération avec le reste ainsi que la chair de tomates et ⅓ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût)."
+    },
+    {
+      "index": 4,
+      "text": "Le risotto est cuit dès que les grains de riz sont moelleux à l’extérieur et légèrement croquants à cœur.\nAu total, comptez environ 20-25 min de cuisson.\n\nL'ASTUCE DU CHEF : Versez éventuellement de l’eau pour faire cuire les grains davantage."
+    },
+    {
+      "index": 5,
+      "text": "Dans la casserole, ajoutez et mélangez délicatement le fromage râpé et la viande hachée.\nAjustez l'assaisonnement."
+    },
+    {
+      "index": 6,
+      "text": "Assaisonnez la salade d'un filet d'huile d'olive et de vinaigre balsamique. Salez et poivrez.\nServez le risotto dans les assiettes, répartissez la salade par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:19+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:36+00:00",
+  "archivedAt": "2026-12-19T11:41:10.263Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758f82b31f6366f47ad32?country=FR&locale=fr-FR"
+}

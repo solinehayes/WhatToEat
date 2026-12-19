@@ -1,0 +1,178 @@
+{
+  "id": "6ad8862d13fac478e91b5c82",
+  "uuid": "762c3903-a568-4dc5-b0ce-7b2282516b02",
+  "uniqueRecipeCode": "BFR15700-27",
+  "name": "Filet mignon à la parmesane & gratin dauphinois",
+  "headline": "avec du brocoli & une sauce crèmeuse",
+  "description": "Ingrédient à la une dans votre Box ! Surnommé le Roi des fromages, le Parmigiano Reggiano possède le label AOP qui garantit une production authentique dans les provinces de Parme, Reggio Emilia et Modène.",
+  "url": "https://www.hellofresh.fr/recipes/filet-mignon-a-la-parmesane-and-gratin-dauphinois-6ad8862d13fac478e91b5c82",
+  "slug": "filet-mignon-a-la-parmesane-and-gratin-dauphinois",
+  "imagePath": "/image/HF_Y25_R293_W42_FR_BFR15700-17_Main_high-d83e42cf.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-celery",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plat à four",
+    "Casserole avec couvercle",
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Papier aluminium",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be4",
+      "name": "Brocoli",
+      "type": "broccoli",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6514c2c1aab557d393d8cbee",
+      "name": "Filet mignon de porc",
+      "type": "pork-tenderloin",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSortez la viande du réfrigérateur.\nÉpluchez et coupez les pommes de terre en rondelles de 2 mm. Ciselez l’ail.\n\nL'ASTUCE DU CHEF : Ne lavez pas les pommes de terre après les avoir coupées car l’amidon qu’elles contiennent permettra d’obtenir une consistance onctueuse."
+    },
+    {
+      "index": 2,
+      "text": "Dans une grande casserole ou une marmite, versez 75 ml de crème et le lait.\nAjoutez ¼ sachet de thym séché par personne, la moitié de l'ail et les pommes de terre, puis portez à ébullition. Salez et poivrez. Couvrez et faites cuire 12-15 min à feu moyen-doux.\nEn attendant, préchauffez le four à 210°C (190°C chaleur tournante). Beurrez un plat à four et répartissez le reste de l'ail au fond du plat."
+    },
+    {
+      "index": 3,
+      "text": "Portez une casserole d'eau salée à ébullition.\nPendant ce temps, coupez les bouquets de brocoli en fleurettes et les tiges en morceaux.\nFaites cuire le brocoli 6-8 min dans l’eau bouillante. Égouttez-le et rincez-le à l'eau froide. Salez et poivrez, puis réservez.\nRâpez le parmesan."
+    },
+    {
+      "index": 4,
+      "text": "Contrôlez la cuisson des pommes de terre avec la pointe d’un couteau. Lorsqu’elles sont presque cuites, versez-les dans le plat avec la crème et le lait (rincez et réservez la casserole pour l'étape suivante).\nParsemez de la moitié du parmesan, puis couvrez le plat d’une feuille d’aluminium et enfournez environ 25 min.\n\nL'ASTUCE DU CHEF : L'aluminium permet de cuire les pommes de terre sans brûler le dessus. Pensez à le retirer à l'étape 6 pour avoir un beau gratin doré."
+    },
+    {
+      "index": 5,
+      "text": "Faites fondre une noix de beurre à feu moyen-vif dans la casserole des pommes de terre. Lorsqu'il mousse, faites-y dorer le filet mignon 2-3 min sur tous les côtés. Couvrez et faites cuire 3-5 min à feu moyen (il ne doit pas être totalement cuit à ce stade).\nÔtez la viande de la casserole, versez ½ cs de vinaigre de vin rouge par personne, le reste de crème et une pointe de moutarde. Laissez réduire 1-2 min à feu moyen pour que la sauce épaississe et réservez à couvert.\nMélangez la chapelure dans une assiette avec le reste de parmesan, du sel et du poivre."
+    },
+    {
+      "index": 6,
+      "text": "Badigeonnez le filet mignon de moutarde, puis roulez-le dans la chapelure. Placez-le avec le brocoli sur une plaque recouverte de papier sulfurisé avec de l'huile d’olive.\nLorsqu’il reste 10-15 min de cuisson au gratin, enfournez-les dans la partie haute du four. Ôtez l'aluminium du plat à gratin.\nCoupez la viande en tranches. Servez-la avec la sauce, le brocoli et le gratin."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-21T09:30:56+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:40+00:00",
+  "archivedAt": "2026-12-19T11:41:20.870Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ad8862d13fac478e91b5c82?country=FR&locale=fr-FR"
+}

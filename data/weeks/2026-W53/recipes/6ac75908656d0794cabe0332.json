@@ -1,0 +1,149 @@
+{
+  "id": "6ac75908656d0794cabe0332",
+  "uuid": "1606073b-9b0e-4799-b2fc-ac3d526fb69d",
+  "uniqueRecipeCode": "QFR61292-3",
+  "name": "Tout au four : gnocchi au porc & fenouil",
+  "headline": "avec des épices à l'italienne & du fromage",
+  "description": "10 min de préparation, et hop, au four ! Découpez, assemblez et assaisonnez les ingrédients, puis laissez le four faire le reste. Une façon pratique de cuisiner, avec un minimum de préparation et un maximum de simplicité.",
+  "url": "https://www.hellofresh.fr/recipes/tout-au-four-gnocchi-au-porc-and-fenouil-6ac75908656d0794cabe0332",
+  "slug": "tout-au-four-gnocchi-au-porc-and-fenouil",
+  "imagePath": "/image/HF_Y26_R221_W53_FR_QFR61292-3_main__edit__high-cef61a73.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "prepped-in-10",
+    "spicy",
+    "easy-cleanup",
+    "sheet-pan",
+    "season-winter",
+    "season-autumn",
+    "classic-plates",
+    "mediterranean",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Bol",
+    "Papier aluminium"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51222bc1d64f7b96e2706",
+      "name": "Lait",
+      "type": "lait-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (180°C chaleur tournante). \nCoupez le fenouil en quartiers. Retirez-en la partie dure et coupez les quartiers en très fines tranches. Réservez éventuellement les fanes pour décorer le plat final.\nMettez le fenouil dans un grand plat à four. Versez un filet d'huile d'olive, du sel et du poivre. Mélangez bien.\nEnfournez-le 10 min."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail. \nDans un bol, mélangez la crème avec l'ail, le fromage, un filet d'huile d'olive et, par personne : 1 cs de lait, ½ cc de miel, ⅓ sachet de concentré de tomates et ⅓ d'épices à l'italienne (ça pique ! Dosez-les selon votre goût). Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Au bout de 10 min de cuisson du fenouil, placez dans le plat à four les gnocchi, la sauce et la chair à saucisse émiettée en petits morceaux. Mélangez bien.\nCouvrez avec du papier d'aluminium, puis enfournez 30-35 min.\n5 min avant la fin de la cuisson, retirez le papier aluminium et laissez cuire jusqu'à ce que le fenouil soit fondant et les gnocchis soient grillés."
+    },
+    {
+      "index": 4,
+      "text": "Servez les gnocchi gratinés dans les assiettes.\nGarnissez avec les fanes de fenouil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-16T18:58:58+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T18:50:38+00:00",
+  "archivedAt": "2026-12-19T11:41:16.418Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75908656d0794cabe0332?country=FR&locale=fr-FR"
+}

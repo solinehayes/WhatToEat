@@ -1,0 +1,200 @@
+{
+  "id": "6ac75901e824092936490630",
+  "uuid": "01aba6c3-4943-4776-9300-ab215d511aa2",
+  "uniqueRecipeCode": "RFR61267-4",
+  "name": "Burger parfaitement normal de lieu pané",
+  "headline": "avec des potatoes au paprika & des crudités",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/burger-parfaitement-normal-de-lieu-pane-6ac75901e824092936490630",
+  "slug": "burger-parfaitement-normal-de-lieu-pane",
+  "imagePath": "/image/HF_Y26_R248_W53_FR_RFR61267-3_main_high-1800425b.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "egg-free",
+    "family-friendly",
+    "classic",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "season-winter",
+    "handhelds",
+    "world-flavors",
+    "pork-free"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "egg",
+    "mustard",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Râpe",
+    "Saladier",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6b255221eb6a493ad95d0530",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "64073bcd683721c9a32b076b",
+      "name": "Pain burger aux graines",
+      "type": "seeded-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez et coupez les pommes de terre en potatoes de 1 cm. Tamponnez-les avec de l’essuie-tout.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d’huile d’olive, ½ cc sachet de paprika fumé par personne, du sel et du poivre. Enfournez-les 25-30 min, ou jusqu’à ce qu'elles soient dorées et cuites à cœur."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'échalote. Épluchez et râpez la carotte avec une râpe à gros grains. Coupez la salade en fines lanières.\nDans un saladier, mélangez un filet d’huile d’olive et de vinaigre avec ½ cc de moutarde par personne. Salez et poivrez. Juste avant de servir, ajoutez la carotte et la salade au saladier. \n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 3,
+      "text": "Placez la farine dans une assiette creuse, battez l'œuf dans une autre et ajoutez la chapelure dans une troisième.\nSalez et poivrez le lieu des deux côtés. \nPassez les filets de lieu dans la farine, puis dans l'œuf et, enfin, dans la chapelure jusqu’à ce qu’ils en soient entièrement recouverts."
+    },
+    {
+      "index": 4,
+      "text": "Préparez une assiette recouverte d’essuie-tout pour y déposer le poisson après cuisson.\nFaites chauffer environ 2 mm d’huile de tournesol dans une poêle à feu moyen-vif.\nLorsque l’huile est bien chaude, faites cuire le lieu pané 4-5 min de chaque côté.\nIl est cuit lorsque la croûte est bien dorée et que sa chair est cuite à cœur."
+    },
+    {
+      "index": 5,
+      "text": "Ouvrez les pains burger en deux. Beurrez-les, puis enfournez-les 3-4 min à côté des pommes de terre. Utilisez une autre plaque si vous êtes nombreux. \nDans un petit bol, mélangez la mayonnaise avec le reste du paprika fumé et une pincée d'échalote crue (selon le goût).\nTartinez un peu de mayonnaise au paprika sur les bases des burgers. Placez par-dessus le lieu pané, un peu de salade et un peu de carottes."
+    },
+    {
+      "index": 6,
+      "text": "Refermez les burgers.\nServez-les dans les assiettes avec le reste de salade et les potatoes. \n\nL'ASTUCE DU CHEF : Pour manger votre burger comme dans un chip shop anglais, ajoutez quelques potatoes à l'intérieur."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:36+00:00",
+  "hellofreshUpdatedAt": "2026-12-18T15:33:19+00:00",
+  "archivedAt": "2026-12-19T11:41:12.169Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75901e824092936490630?country=FR&locale=fr-FR"
+}

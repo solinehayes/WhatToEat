@@ -1,0 +1,172 @@
+{
+  "id": "6ac758fe656d0794cabe02c1",
+  "uuid": "a4976f1c-540e-45ba-b81c-8049ba2c220f",
+  "uniqueRecipeCode": "RFR61269-3",
+  "name": "Gratin d’orzo & épinards à la grecque",
+  "headline": "avec de la feta AOP & des olives Kalamata",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/gratin-dorzo-and-epinards-a-la-grecque-6ac758fe656d0794cabe02c1",
+  "slug": "gratin-dorzo-and-epinards-a-la-grecque",
+  "imagePath": "/image/HF_Y26_R212_W53_FR_RFR61269-3_main_high-d5987f29.jpg",
+  "cuisines": [
+    "Grecque"
+  ],
+  "tags": [
+    "veggie",
+    "sheet-pan",
+    "easy-cleanup",
+    "family-friendly",
+    "quick-prep",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "season-summer",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "almonds",
+    "peanuts",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sesame",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Passoire"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 10,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6879957ec30d33981f9ac4ed",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9db0da194777986312",
+      "name": "Tomates cerises en boîte",
+      "type": "cherry-tomatoes-in-can",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405bf82b0da1947779862b3",
+      "name": "Olives Kalamata",
+      "type": "kalamata-olives",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba79c6d10cd16eab61a",
+      "name": "Feta AOP",
+      "type": "feta-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nPréparez le bouillon avec de l'eau chaude.\nCiselez l'ail. Coupez l'oignon en fines demi-lunes.\nÉgouttez et rincez les olives. \nAjoutez l'orzo, l'ail, l'oignon et l'origan séché dans un grand plat à four, arrosez d'un filet d'huile d'olive, salez et poivrez, puis mélangez."
+    },
+    {
+      "index": 2,
+      "text": "Après avoir lavé les épinards, déchirez-les grossièrement avec vos mains par-dessus le plat à four.\nVersez les tomates cerises en conserve, le bouillon et les olives, puis remuez bien le tout. \nDéposez le bloc de feta au milieu du plat à four, par-dessus le reste, puis arrosez-le avec 1 cc de miel par personne.\nCouvrez le plat avec une feuille de papier d'aluminium, puis enfournez 30-35 min, ou jusqu'à ce que l'orzo soit cuit."
+    },
+    {
+      "index": 3,
+      "text": "Vérifiez la cuisson de l'orzo une fois le temps écoulé. Si l'orzo est cuit mais qu'il reste encore beaucoup de liquide, enlevez l'aluminium, puis remettez au four pour encore 5-10 min pour laisser s'évaporer le liquide en trop. \nSi l'orzo n'est pas encore cuit mais qu'il ne reste plus de liquide, versez un filet d'eau, recouvrez avec l'aluminium et remettez-le au four 5-10 min de plus, ou jusqu'à ce que l'orzo soit tendre."
+    },
+    {
+      "index": 4,
+      "text": "Concassez les amandes (voir L'ASTUCE).\nEffeuillez et ciselez la menthe.\nSortez le plat du four, puis mélangez pour répartir la feta fondue parmi les autres ingrédients.\nServez l'orzo à la grecque dans des assiettes. \nParsemez d'amandes et de menthe. \n\nL'ASTUCE DU CHEF : Frappez directement le sachet avec une spatule pour concasser les amandes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-19T09:35:02+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T15:33:16+00:00",
+  "archivedAt": "2026-12-19T11:41:10.643Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758fe656d0794cabe02c1?country=FR&locale=fr-FR"
+}

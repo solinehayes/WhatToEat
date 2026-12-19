@@ -1,0 +1,195 @@
+{
+  "id": "6b005e937902664062908109",
+  "uuid": "8a0b7db3-a904-4e39-8423-81346f977835",
+  "uniqueRecipeCode": "RFR45704-6",
+  "name": "Lieu grillé, amandes & butternut",
+  "headline": "avec une salsa coriandre-persil",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-grille-amandes-and-butternut-6b005e937902664062908109",
+  "slug": "lieu-grille-amandes-and-butternut",
+  "imagePath": "/image/HF_Y25_R217_W45_FR_RFR45704-2_Main_high-200eea67.jpg",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "tags": [
+    "pescatarian",
+    "healthy",
+    "extra-vegetables",
+    "season-autumn",
+    "season-winter",
+    "spicy",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "nuts",
+    "almonds",
+    "peanuts",
+    "fish",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-rye",
+    "traces-of-barley",
+    "traces-of-gluten",
+    "traces-of-oats",
+    "traces-of-kamut",
+    "traces-of-khorasan",
+    "traces-of-sesame",
+    "traces-of-nuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole avec couvercle",
+    "Râpe",
+    "Mixeur plongeant",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073ba9683721c9a32b0738",
+      "name": "Courge butternut",
+      "type": "butternut-squash",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "68c89c8804558429ef02854a",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "683ff9c96329c8e5b722b798",
+      "name": "Amandes grillées non salées",
+      "type": "roasted-unsalted-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 4,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51223bc1d64f7b96e2708",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nPréparez le bouillon avec de l'eau chaude.\nCoupez le butternut en deux dans l'épaisseur, épluchez-le, puis évidez-le. Coupez-le en fines lanières de 1 cm de large.\nSur une plaque recouverte de papier sulfurisé, mélangez le butternut avec un filet d’huile d’olive et ½ cc de piri-piri (ça pique ! Dosez-le selon votre goût) par personne. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez-le 18-22 min, ou jusqu’à ce qu'il soit fondant et grillé. \nPendant ce temps, ciselez l'ail.\nCoupez la moitié de l'oignon en fines demi-lunes et ciselez le reste.\nPlacez les demi-lunes dans un bol. Ajoutez une pincée de sel et, par personne : 1 cs de vinaigre de vin rouge (ou vinaigre de cidre) et ½ cc de sucre. \nMélangez bien et laissez mariner. Remuez de temps à autre."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un mince filet d'huile d'olive dans une casserole à feu moyen. \nMélangez-y l'ail, le reste de l'oignon et ½ cc de piri-piri par personne. Faites-les revenir 4-6 min, ou jusqu'à ce que l'oignon soit translucide.\nAjoutez le boulgour et mélangez 1-2 min.\nVersez le bouillon et laissez mijoter à feu doux à couvert 10-15 min.\nLe boulgour doit être cuit et le bouillon complètement absorbé. Incorporez de l'eau en cours de cuisson si nécessaire."
+    },
+    {
+      "index": 4,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nConcassez les amandes. Effeuillez et ciselez finement le persil et la coriandre.\nDans un bol, ajoutez les herbes, les amandes et, par personne : 2 cs d'huile d'olive, une pincée de zeste et le jus de ¼ citron (selon votre goût). Mélangez, puis salez et poivrez.\n\nL'ASTUCE DU CHEF : Si vous ne faites pas attention aux calories, ajoutez plus d'huile d'olive dans la salsa."
+    },
+    {
+      "index": 5,
+      "text": "Épongez le lieu avec de l'essuie-tout. \nFaites chauffer un mince filet d'huile d'olive dans une poêle à feu moyen-vif. \nLorsque l'huile est bien chaude, faites cuire le lieu 2-3 min de chaque côté, ou jusqu'à ce qu'il soit bien coloré et que sa chair soit cuite à cœur. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Égrenez le boulgour, puis servez-le dans des assiettes creuses.\nDisposez les tranches de butternut d'un côté et le lieu de l'autre.\nArrosez le plat avec la salsa verde et les pickles."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-11-20T14:52:28+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T15:09:04+00:00",
+  "archivedAt": "2026-12-19T11:41:20.872Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6b005e937902664062908109?country=FR&locale=fr-FR"
+}

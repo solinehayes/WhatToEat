@@ -1,0 +1,123 @@
+{
+  "id": "6ac758f4e8240929364905e5",
+  "uuid": "2ff468e5-d2d2-4a36-924b-2cdb3d794f78",
+  "uniqueRecipeCode": "RFR62702-3",
+  "name": "Entrée de Noël : verrines saumon fumé & avocat",
+  "headline": "avec du concombre et des herbes fraîches",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/entree-de-noel-verrines-saumon-fume-and-avocat-6ac758f4e8240929364905e5",
+  "slug": "entree-de-noel-verrines-saumon-fume-and-avocat",
+  "imagePath": "/image/HF_Y26_R236_W53_FR_RFR62702-3_main_high-10f29409.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "traces-of-sulphites",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Mixeur plongeant",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nEffeuillez et ciselez les herbes.\nCoupez le concombre en petits dés de 5 mm.\nCoupez les tranches de saumon fumé en carrés de 1 cm et le citron en quartiers.\nCoupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère."
+    },
+    {
+      "index": 2,
+      "text": "Placez la chair d'avocat dans un récipient à bords hauts.\nAjoutez le yaourt, un filet d'huile d'olive, quelques gouttes de jus de citron (selon votre goût), du sel et du poivre.\nMixez avec un mixeur plongeant jusqu'à obtenir une texture lisse."
+    },
+    {
+      "index": 3,
+      "text": "Disposez les dés de concombre dans un petit bol. Ajoutez-y les herbes fraîches (gardez-en cependant quelques pincées pour le dressage).\nVersez un filet d'huile d'olive, salez, poivrez et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Dans des verrines transparentes, disposez harmonieusement un peu de concombre aux herbes dans le fond.\nAjoutez une couche de fromage frais aux herbes par-dessus (utilisez une cuillère pour l'étaler), puis la crème d'avocat et enfin les carrés de saumon.\nSaupoudrez d'une pincée d'herbes fraîches et de quelques gouttes de jus de citron (selon le goût).\nRéservez au réfrigérateur jusqu'au service."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:19+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T06:54:07+00:00",
+  "archivedAt": "2026-12-19T11:41:06.863Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758f4e8240929364905e5?country=FR&locale=fr-FR"
+}

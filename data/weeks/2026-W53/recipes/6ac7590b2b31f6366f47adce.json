@@ -1,0 +1,157 @@
+{
+  "id": "6ac7590b2b31f6366f47adce",
+  "uuid": "df26e003-085d-464e-97d3-f77f42cb688a",
+  "uniqueRecipeCode": "QFR20341-6",
+  "name": "L'Agrume : quinoa, crevettes & orange",
+  "headline": "avec de l'avocat & une mayonnaise au curry",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lagrume-quinoa-crevettes-and-orange-6ac7590b2b31f6366f47adce",
+  "slug": "lagrume-quinoa-crevettes-and-orange",
+  "imagePath": "/image/HF_Y26_R222_W41_FR_QFR20341-4_main_high-e601294f.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "season-spring",
+    "season-autumn",
+    "season-winter",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "crustaceans",
+    "mustard",
+    "celery",
+    "egg"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Saladier",
+    "Poêle",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfedb0da19477798641d",
+      "name": "Quinoa",
+      "type": "quinoa",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35b0da1947779861ae",
+      "name": "Orange",
+      "type": "orange",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nRincez le quinoa à l’eau froide jusqu’à ce que l’eau soit claire.Portez à ébullition 125 ml d’eau salée par personne.\nAjoutez-y le quinoa, baissez le feu à moyen-vif et couvrez. Laissez-le cuire 5 min. Remuez-le et baissez le feu à moyen-doux. Faites cuire 8 min de plus, ou jusqu’à ce qu’il ait absorbé toute l’eau. Égouttez le quinoa si besoin, puis laissez-le tiédir."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez l'ail. \nCoupez l’avocat en deux, retirez-en le noyau et prélevez sa chair avec une cuillère, puis coupez-la en dés.\nCoupez la peau de l'orange pour l'éplucher à vif et prélevez les segments.\nPressez ce qu'il reste de l'orange (le cœur) au-dessus d'un saladier pour en récupérer le jus. Réservez-le.\nÉpluchez et râpez la carotte avec une râpe à gros grains."
+    },
+    {
+      "index": 3,
+      "text": "Faites fondre une noix de beurre dans une poêle à feu moyen-vif. Lorsqu’il mousse, faites-y revenir les crevettes et l’ail 3-5 min.\nAjoutez ½ cc de curry par personne. Salez et poivrez. Faites revenir 1-2 min de plus.\nPendant ce temps, ciselez très finement le blanc et le vert de l'oignon nouveau séparément. \nDans un petit bol, mélangez la mayonnaise avec ½ cc de curry par personne. Réservez."
+    },
+    {
+      "index": 4,
+      "text": "Dans le saladier avec le jus d'orange, faites une vinaigrette en ajoutant un généreux filet d'huile d'olive et de vinaigre balsamique noir, ainsi qu'une pincée de sel et de poivre. Mélangez.\nAjoutez le quinoa, le blanc de l'oignon nouveau et mélangez bien.\nServez le tout dans des bols. \nPrésentez l'avocat, la carotte, l'orange et les crevettes par-dessus. \nGarnissez de vert de l'oignon nouveau. \nArrosez le tout de mayonnaise au curry."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:37+00:00",
+  "hellofreshUpdatedAt": "2026-12-11T08:34:44+00:00",
+  "archivedAt": "2026-12-19T11:41:16.423Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7590b2b31f6366f47adce?country=FR&locale=fr-FR"
+}

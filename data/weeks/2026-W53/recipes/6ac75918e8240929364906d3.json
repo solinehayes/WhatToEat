@@ -1,0 +1,175 @@
+{
+  "id": "6ac75918e8240929364906d3",
+  "uuid": "db48e258-e83d-4dc2-b017-6b0aaf7adc54",
+  "uniqueRecipeCode": "QFR20344-20",
+  "name": "Soupe de nouilles & porc façon Pho",
+  "headline": "avec du pak choï & des champignons",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/soupe-de-nouilles-and-porc-facon-pho-6ac75918e8240929364906d3",
+  "slug": "soupe-de-nouilles-and-porc-facon-pho",
+  "imagePath": "/image/HF_Y26_R226_W06_FR_QFR20344-14_edit_bacon_Main_high-a9d2d638.jpg",
+  "cuisines": [
+    "Vietnamese"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "worldwide",
+    "egg-free",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "source-of-fibre",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Wok avec couvercle",
+    "Casserole avec couvercle",
+    "Râpe",
+    "Essuie-tout",
+    "Passoire",
+    "Écumoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0c550a36577c915d174fc",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "699491b38daf59f464c1daaf",
+      "name": "Pâte Pho vietnamienne",
+      "type": "vietnamese-pho-paste",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition (avec un couvercle, c'est plus rapide) pour les nouilles, puis les œufs.\nFaites chauffer un filet d'huile de tournesol dans un wok ou une grande sauteuse à feu moyen.\nCoupez les tranches de poitrine fumée en morceaux, puis faites-les dorer 3-5 min."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez séparément le blanc et le vert des oignons nouveaux.\nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût).\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches. Coupez le pak choï en 6 quartiers.\nAugmentez le feu à moyen-vif et ajoutez-les (sauf le vert des oignons nouveaux) dans le wok avec la viande. Faites revenir le tout 3-4 min."
+    },
+    {
+      "index": 3,
+      "text": "Déglacez les légumes avec le vinaigre balsamique blanc (ou de riz), puis ajoutez la pâte Pho vietnamienne et 250 ml d'eau par personne.\nPortez à ébullition, puis faites mijoter à feu doux 7-10 min, ou jusqu'à ce que les légumes soient tendres.\nPendant ce temps, faites cuire 50 g de nouilles par personne dans l'eau bouillante 2-4 min, puis égouttez-les avec une écumoire (conservez l'eau bouillante pour les œufs).\nPlongez les œufs dans l'eau et faites-les cuire 6 min, puis égouttez-les."
+    },
+    {
+      "index": 4,
+      "text": "Écalez les œufs (plongez-les dans de l'eau froide, ce sera plus facile à écaler) et coupez-les en deux. \nServez les nouilles dans des grands bols. Versez le bouillon et les légumes par-dessus, puis placez-y un œuf par personne.\nSaupoudrez de cacahuètes et de vert de l'oignon nouveau. Dégustez aussitôt !"
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:54+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T20:29:31+00:00",
+  "archivedAt": "2026-12-19T11:41:19.598Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75918e8240929364906d3?country=FR&locale=fr-FR"
+}

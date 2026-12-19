@@ -1,0 +1,129 @@
+{
+  "id": "6ac75903e824092936490636",
+  "uuid": "9d232433-06c0-4f4d-bdf5-b8ebe72fe8ce",
+  "uniqueRecipeCode": "QFR19822-31",
+  "name": "Gratin express de gnocchi, champis & épinards",
+  "headline": "garni de crème de basilic & gouda",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/gratin-express-de-gnocchi-champis-and-epinards-6ac75903e824092936490636",
+  "slug": "gratin-express-de-gnocchi-champis-and-epinards",
+  "imagePath": "/image/HF_Y26_R211_W53_FR_QFR19822-31_main_edited_high-3750bffe.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "super-quick",
+    "veggie",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle avec couvercle",
+    "Bol",
+    "Plat à four"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nCiselez l'ail (ou râpez-le finement).\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen. Ajoutez-y les gnocchi, 2 cs d'eau par personne ainsi que du sel et du poivre. Couvrez et faites-les revenir 2-3 min. Ôtez le couvercle et faites cuire 1-2 min de plus sans couvercle. Remuez souvent. Réservez-les hors de la poêle.\nFaites chauffer un filet d’huile d’olive dans la poêle à feu vif.\nFaites-y cuire les champignons 4-6 min en remuant régulièrement, ou jusqu'à ce que l'eau des champignons se soit évaporée et qu'ils commencent à colorer."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, dans un bol, ajoutez la crème, la crème de basilic et la moitié du fromage râpé.\nSalez légèrement, poivrez généreusement et mélangez.\nAprès avoir lavé les épinards, déchirez-les grossièrement à la main au-dessus de la poêle, ajoutez l’ail et remuez 1 min pour que les épinards flétrissent. Incorporez les gnocchi et mélangez pour que l'ensemble soit homogène."
+    },
+    {
+      "index": 4,
+      "text": "Dans un petit plat à four (ou de taille moyenne si vous êtes plus de 2), mélangez la sauce avec les gnocchi et les légumes. Parsemez du reste de gouda râpé (voir L'ASTUCE).\nEnfournez 4-5 min dans la partie haute du four, ou jusqu'à ce que le fromage soit bien fondu et gratiné. Servez les gnocchi gratinés dans les assiettes.\n\nL'ASTUCE DU CHEF : Envie de préparer ce plat à l'avance ? Couvrez le plat avec du film alimentaire, conservez-le au frigo ou au congélateur et enfournez-le uniquement au moment de le déguster pour une fraîcheur optimale."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:36+00:00",
+  "hellofreshUpdatedAt": "2026-12-07T09:25:30+00:00",
+  "archivedAt": "2026-12-19T11:41:12.188Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75903e824092936490636?country=FR&locale=fr-FR"
+}

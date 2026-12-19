@@ -1,0 +1,183 @@
+{
+  "id": "6ac759042b31f6366f47ad97",
+  "uuid": "75ac37b1-56ad-41fb-89a4-bfb56acfd30c",
+  "uniqueRecipeCode": "RFR61135-4",
+  "name": "La très respectable saucisse-purée des moldus",
+  "headline": "garnie de sauce Worcestershire & petits pois",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/la-tres-respectable-saucisse-puree-des-moldus-6ac759042b31f6366f47ad97",
+  "slug": "la-tres-respectable-saucisse-puree-des-moldus",
+  "imagePath": "/image/HF_Y26_R253_W53_FR_RFR61135-3_main_remove_one-sausage_edit_high-5bee788b.jpg",
+  "cuisines": [
+    "British"
+  ],
+  "tags": [
+    "family-friendly",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "classic-euro-dishes"
+  ],
+  "allergens": [
+    "barley",
+    "soya",
+    "gluten",
+    "mustard",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Râpe",
+    "Presse-purée",
+    "Spatule",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405c01fb0da1947779864ce",
+      "name": "Saucisse de Toulouse",
+      "type": "toulouse-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6911bdf17071e7616aa80819",
+      "name": "Sauce Worcestershire",
+      "type": "worcester-sauce",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez les pommes de terre et coupez-les en dés de taille égale. \nPlacez-les dans une casserole avec une pincée de sel et versez de l'eau à hauteur. Portez à ébullition, puis faites cuire 15-20 min. Contrôlez la cuisson avec la pointe d'un couteau.\nRéservez un peu d’eau de cuisson, puis égouttez-les et réservez-les."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir les saucisses sur toutes les faces 2-3 min, puis couvrez. Poursuivez la cuisson 8-10 min à feu moyen en les retournant régulièrement.\nRéservez-les dans une assiette recouverte d’aluminium. Gardez la poêle avec les sucs pour l'étape 4.\n\nL'ASTUCE DU CHEF : Si vous aimez la viande bien marquée, prolongez la cuisson de quelques minutes."
+    },
+    {
+      "index": 3,
+      "text": "Ciselez l'oignon en fines demi-lunes. Ciselez l’ail.\nRéduisez les pommes de terre en purée avec un presse-purée. \nAjoutez une noix de beurre par personne et un filet de lait ou d'eau de cuisson pour l’onctuosité. Assaisonnez avec du sel et du poivre. Râpez un peu de noix de muscade par-dessus (selon le goût). Mélangez bien, puis couvrez."
+    },
+    {
+      "index": 4,
+      "text": "Dans la poêle des saucisses, ajoutez une noix de beurre à feu moyen-vif et faites-y revenir les petits pois 2-3 min.\nSalez, poivrez et réservez hors de la poêle, à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle à feu moyen-vif et ajoutez-y l'oignon. Faites-le revenir 4-5 min, puis déglacez avec ¼ sachet de sauce Worcestershire par personne. Grattez bien la poêle avec une spatule pour décoller les sucs.\nIncorporez la moutarde, la crème et un filet d'eau.\nLaissez réduire 4-5 min à feu moyen-doux en remuant régulièrement, ou jusqu’à obtenir une sauce onctueuse. Poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Dans un saladier, mélangez un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Juste avant de servir, ajoutez la salade et mélangez.\nServez la purée dans les assiettes. Présentez la saucisse à côté et arrosez l'ensemble de sauce à l'oignon. Servez avec la salade et les petits pois."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:36+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T14:17:20+00:00",
+  "archivedAt": "2026-12-19T11:41:13.636Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac759042b31f6366f47ad97?country=FR&locale=fr-FR"
+}

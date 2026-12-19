@@ -1,0 +1,178 @@
+{
+  "id": "6ac758f3656d0794cabe0284",
+  "uuid": "80d7457b-da32-4547-8405-21d4e7f6a7a4",
+  "uniqueRecipeCode": "RFR48772-3",
+  "name": "French Tacos : poulet BBQ & sauce fromagère",
+  "headline": "avec des frites croustillantes & du ketchup",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/french-tacos-poulet-bbq-and-sauce-fromagere-6ac758f3656d0794cabe0284",
+  "slug": "french-tacos-poulet-bbq-and-sauce-fromagere",
+  "imagePath": "/image/HF_Y26_R206_W53_FR_RFR48772-3_main_high-14b036d8.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "season-autumn",
+    "season-winter",
+    "season-spring",
+    "handhelds",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-milk",
+    "maycontaintracesofallergens",
+    "traces-of-mustard",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-spelt",
+    "traces-of-oats",
+    "traces-of-gluten"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Sauteuse",
+    "Saladier"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6b06e649d0ecf97ca867e23f",
+      "name": "Tortillas",
+      "type": "flour-tortillas",
+      "amount": 4,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nLavez ou épluchez les pommes de terre, puis coupez-les en frites de 1 cm. Tamponnez-les avec de l’essuie-tout pour qu'elles soient croustillantes.\nSur une plaque recouverte de papier sulfurisé, mélangez-les avec un filet d'huile et ½ cc d'épices BBQ par personne. Salez et poivrez. Enfournez-les 30-40 min."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le poulet en 3 aiguillettes par personne. Coupez l'oignon en fines demi-lunes. Ciselez l'ail.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Lorsque l'huile est chaude, ajoutez-y l'oignon, l'ail, le poulet et ½ cc d'épices BBQ par personne, salez et poivrez. Faites cuire 8-10 min, ou jusqu'à ce qu'il soit doré à l'extérieur et cuit à cœur.\n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez la crème, le fromage et ½ cc de moutarde par personne.\nLaissez réduire 1-2 min, ou jusqu'à ce que la sauce soit légèrement épaisse et le fromage fondu."
+    },
+    {
+      "index": 4,
+      "text": "Assemblez les French tacos : étalez un peu de poulet en sauce sur les tortillas (comptez 2 tortillas par personne, voir L'ASTUCE). Rabattez leurs extrémités vers le centre et roulez-les sur elles-mêmes en serrant légèrement.\nDisposez-les (fermeture vers le bas) à côté des frites (ou sur une autre plaque de cuisson). Arrosez d'un filet d'huile d'olive, puis enfournez-les 4-5 min dans la partie haute du four, ou jusqu'à ce qu'ils soient bien dorés.\n\nL'ASTUCE DU CHEF : Vous pouvez y ajouter quelques frites si vous le souhaitez."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, coupez la salade en lanières.\nFaites une vinaigrette en mélangeant un filet d’huile d’olive et de vinaigre balsamique, du sel et du poivre, dans un saladier.\nJuste avant de servir, ajoutez la salade, puis mélangez.\n\nL’ASTUCE DU CHEF : Les premières feuilles de votre salade peuvent être déshydratées ; retirez-les avant de les consommer."
+    },
+    {
+      "index": 6,
+      "text": "Servez les French tacos et la salade dans les assiettes.\nDisposez les frites à côté avec le ketchup."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-19T09:10:14+00:00",
+  "hellofreshUpdatedAt": "2026-12-16T13:01:12+00:00",
+  "archivedAt": "2026-12-19T11:41:06.873Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758f3656d0794cabe0284?country=FR&locale=fr-FR"
+}

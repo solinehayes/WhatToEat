@@ -1,0 +1,162 @@
+{
+  "id": "6ac75916e8240929364906ac",
+  "uuid": "a1c551af-0bd1-45f4-a750-920f8dd41ea5",
+  "uniqueRecipeCode": "QFR53215-9",
+  "name": "Boulettes de bœuf façon keema matar indien",
+  "headline": "avec des petits pois & du garam masala",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/boulettes-de-boeuf-facon-keema-matar-indien-6ac75916e8240929364906ac",
+  "slug": "boulettes-de-boeuf-facon-keema-matar-indien",
+  "imagePath": "/image/HF_Y26_R220_W14_FR_QFR53215-2_Main_high-ffe2b401.jpg",
+  "cuisines": [
+    "Indienne"
+  ],
+  "tags": [
+    "worldwide",
+    "healthy",
+    "extra-vegetables",
+    "spicy",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "pan-asian-plates",
+    "pork-free",
+    "curries",
+    "nutri-score-b"
+  ],
+  "allergens": [],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Grand bol",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bff9b0da19477798644a",
+      "name": "Garam masala",
+      "type": "garam-masala",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf68af4af6d531d50b96",
+      "name": "Petits pois en conserve",
+      "type": "canned-peas",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nPendant ce temps, râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCiselez finement l'ail et l'oignon.\nEffeuillez et ciselez la coriandre."
+    },
+    {
+      "index": 2,
+      "text": "Dans un grand bol, mélangez le bœuf haché, la moitié de l'ail et du gingembre, ⅓ de la coriandre, un filet de lait, du sel et du poivre.\nFaçonnez la viande en petites boulettes de taille égale en les pressant bien avec vos mains pour qu'elles se tiennent (comptez environ 4-5 boulettes par personne)."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un mince filet d’huile de tournesol dans une sauteuse à feu moyen-vif. Faites-y cuire les boulettes 4-5 min à couvert, sans les toucher, avant de les retourner.\nRetournez-les et prolongez la cuisson de 3-5 min, ou jusqu'à ce que les boulettes soient bien colorées et qu'elles soient cuites à cœur. Réservez hors de la sauteuse et conservez celle-ci pour l'étape suivante."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un nouveau filet d'huile de tournesol dans la sauteuse des boulettes. Faites-y revenir l'oignon 3-5 min. \nAjoutez la chair de tomate, le reste de l'ail et du gingembre et, par personne : ½ cc de sucre et ½ sachet d'épices garam masala (ça pique ! Dosez-les selon votre goût). Laissez mijoter 3-4 min à feu moyen-doux, ou jusqu'à ce que la sauce réduise légèrement."
+    },
+    {
+      "index": 5,
+      "text": "Pendant ce temps, égouttez les petits pois. \nAjoutez les petits pois et les boulettes à la sauteuse. Remuez 1-2 min, ou jusqu'à ce que la sauce épaississe légèrement."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez le riz avec le reste de la coriandre et servez-le dans des bols. Posez une assiette à l'envers sur chaque bol, saisissez fermement l'assiette et le bol en les retournant délicatement. Soulevez doucement le bol. \nServez les boulettes en sauce à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:54+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T15:20:01+00:00",
+  "archivedAt": "2026-12-19T11:41:19.256Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75916e8240929364906ac?country=FR&locale=fr-FR"
+}

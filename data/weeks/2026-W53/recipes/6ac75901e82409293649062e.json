@@ -1,0 +1,156 @@
+{
+  "id": "6ac75901e82409293649062e",
+  "uuid": "4f09db68-c8b2-484d-a171-8f4a2b12e5a2",
+  "uniqueRecipeCode": "QFR60992-3",
+  "name": "Spicy Bowl : poulet Tex-Mex, chipotle & cheddar",
+  "headline": "garni de riz, avocat & pickles d'oignon",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/spicy-bowl-poulet-tex-mex-chipotle-and-cheddar-6ac75901e82409293649062e",
+  "slug": "spicy-bowl-poulet-tex-mex-chipotle-and-cheddar",
+  "imagePath": "/image/HF_Y26_R228_W53_FR_QFR60992-3_main_swap_avocado-dices_edit_high-492534cb.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "quick",
+    "spicy",
+    "season-summer",
+    "season-spring",
+    "season-autumn",
+    "season-winter",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Bol",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6b2551c5eb6a493ad95d0527",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "66b212bfa1293bffe8e015e9",
+      "name": "Sauce chipotle au piment",
+      "type": "chipotle-paste",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b88",
+      "name": "Ketchup",
+      "type": "ketchup",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition pour le riz.\nCoupez le citron en 4 quartiers.\nCoupez l'oignon en très fines demi-lunes et mettez-les dans un bol.\nAjoutez une pincée de sel et de sucre, puis le jus de ¼ citron par personne. Mélangez bien et laissez reposer. Remuez de temps à autre."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz 12-14 min dans l'eau bouillante, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nÉgouttez le maïs. Faites chauffer un filet d'huile d'olive dans une poêle à feu vif. Faites-y revenir le maïs avec ¼ sachet de paprika fumé par personne 4-5 min, ou jusqu’à ce qu'il soit doré. Salez et poivrez, puis transférez dans une assiette."
+    },
+    {
+      "index": 3,
+      "text": "Assaisonnez le poulet d’un filet d’huile d'olive, ¼ sachet de paprika fumé par personne, de sel et de poivre.\nReportez la poêle à feu moyen-vif et faites-y dorer le poulet 4-5 min sur un côté. \nRetournez le poulet, parsemez de fromage et couvrez. Faites cuire encore 4-5 min, ou jusqu’à ce que le poulet soit cuit à cœur et le fromage fondu.\nPlacez le poulet sur une assiette, puis versez la sauce chipotle (ça pique ! Dosez-la selon votre goût), le ketchup et un filet d'eau dans la poêle. Mélangez et faites chauffer 1-2 min à feu doux."
+    },
+    {
+      "index": 4,
+      "text": "Coupez l'avocat en deux, retirez-en le noyau et coupez sa chair en dés, puis retirez-les avec une cuillère.\nRépartissez le riz dans des bols.\nMettez le poulet, le maïs, les pickles d'oignon et l'avocat par-dessus, puis arrosez de sauce chipotle.\nAssaisonnez le plat avec le jus des quartiers de citron restants (selon le goût)."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-15T13:43:03+00:00",
+  "hellofreshUpdatedAt": "2026-12-18T15:32:05+00:00",
+  "archivedAt": "2026-12-19T11:41:12.146Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75901e82409293649062e?country=FR&locale=fr-FR"
+}

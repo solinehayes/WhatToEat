@@ -1,0 +1,139 @@
+{
+  "id": "6ac758ec656d0794cabe0257",
+  "uuid": "d822539c-0ded-48ad-87ca-3834ecdfd95a",
+  "uniqueRecipeCode": "QFR59957-3",
+  "name": "Riz sauté à la Calabraise & nduja épicée",
+  "headline": "avec des petits pois & du mascarpone",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/riz-saute-a-la-calabraise-and-nduja-epicee-6ac758ec656d0794cabe0257",
+  "slug": "riz-saute-a-la-calabraise-and-nduja-epicee",
+  "imagePath": "/image/HF_Y26_R231_W53_FR_QFR59957-3_main_high-1cbc3bef.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "season-summer",
+    "mediterranean",
+    "pasta-noodles",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Sauteuse",
+    "Râpe"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6968ac2e850f974aa212f368",
+      "name": "Nduja",
+      "type": "nduja",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "6ad0d83da26cf0c2c8ac496f",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9db0da194777986312",
+      "name": "Tomates cerises en boîte",
+      "type": "cherry-tomatoes-in-can",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "68373107f7d5496ac4a65d01",
+      "name": "Riz précuit",
+      "type": "white-rice-precooked",
+      "amount": 375,
+      "unit": "g"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'oignon.\nFaites chauffer une sauteuse à feu moyen-vif avec un filet d'huile d'olive.\nFaites revenir le nduja (ça pique ! Dosez-le selon votre goût), l'oignon et ⅓ sachet de paprika fumé par personne 2-3 min, ou jusqu'à ce qu'ils soient colorés."
+    },
+    {
+      "index": 2,
+      "text": "Râpez l'ail au-dessus de la sauteuse, puis ajoutez les tomates cerises en conserve, un filet d'eau, ½ cc de sucre par personne, et laissez mijoter à feu moyen 5-7 min, ou jusqu'à ce que la sauce réduise légèrement.\nSalez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, déchirez légèrement le sachet de riz. Faites-le chauffer au micro-ondes 2 min (voir L'ASTUCE), puis retirez-le : attention, c'est chaud !\nAjoutez le riz et les petits pois à la sauce. Mélangez bien.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, versez le contenu du sachet dans une casserole avec 1 cs d'eau par personne. Faites chauffer 2-3 min à feu moyen en mélangeant régulièrement."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz à la calabraise dans les assiettes creuses.\nGarnissez avec quelques cuillères de mascarpone. Assaisonnez-le de sel et de poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-14T08:12:25+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T20:29:32+00:00",
+  "archivedAt": "2026-12-19T11:41:05.773Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758ec656d0794cabe0257?country=FR&locale=fr-FR"
+}

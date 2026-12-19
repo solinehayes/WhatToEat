@@ -1,0 +1,145 @@
+{
+  "id": "6ac75906e824092936490645",
+  "uuid": "69511cb5-0eb9-4e9c-a302-250bb8739c8e",
+  "uniqueRecipeCode": "QFR29804216-5",
+  "name": "Gnocchi au poulet & pesto rosso",
+  "headline": "avec du fromage râpé & de l'origan",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/gnocchi-au-poulet-and-pesto-rosso-6ac75906e824092936490645",
+  "slug": "gnocchi-au-poulet-and-pesto-rosso",
+  "imagePath": "/image/HF_Y26_R254_W53_FR_QFR29804216-5_main_high-377bc1d6.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick-pasta",
+    "quick",
+    "season-summer",
+    "season-autumn",
+    "season-winter",
+    "season-spring",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "sulphites",
+    "milk",
+    "traces-of-egg",
+    "maycontaintracesofallergens",
+    "traces-of-milk",
+    "traces-of-gluten",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "694ab8ba39d4849fb457bb3f",
+      "name": "Gnocchi",
+      "type": "gnocchi-pre-cooked",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "646419706ced9aa0d6353bfa",
+      "name": "Blanc de poulet",
+      "type": "chicken-breast-diced",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bfdcaf4af6d531d50d0e",
+      "name": "Chair de tomates",
+      "type": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073e52df6297bb5beef277",
+      "name": "Pesto rosso",
+      "type": "red-pesto",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nVersez un filet d'huile d'olive dans une poêle à feu moyen. Ajoutez-y les gnocchi, 2 cs d'eau par personne ainsi que du sel et du poivre. Couvrez et faites-les revenir 2-3 min. \nÔtez le couvercle et faites cuire 1-2 min de plus sans couvercle. Remuez souvent. Réservez-les hors de la poêle. Gardez-la pour la prochaine étape."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez finement l'ail et l'oignon.\nRecoupez les dés de poulet en plus petits dés.\nRemettez la poêle à feu moyen-vif et faites-y chauffer un filet d'huile d'olive. \nFaites-y revenir le poulet et l'oignon 4-5 min ou jusqu'à ce qu'ils soient bien dorés."
+    },
+    {
+      "index": 3,
+      "text": "Versez la chair de tomate, le pesto rosso, l'ail et, par personne : ⅓ sachet d'origan séché et ½ cc de sucre. Faites-les cuire 4-5 min, ou jusqu'à ce que la sauce épaississe légèrement et le poulet soit cuit à cœur.\nAjoutez la moitié du fromage et les gnocchi. Mélangez bien pour les enrober de sauce."
+    },
+    {
+      "index": 4,
+      "text": "Servez les gnocchi dans les assiettes creuses.\nSaupoudrez du reste de fromage."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-16T19:16:36+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T20:29:34+00:00",
+  "archivedAt": "2026-12-19T11:41:14.873Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75906e824092936490645?country=FR&locale=fr-FR"
+}

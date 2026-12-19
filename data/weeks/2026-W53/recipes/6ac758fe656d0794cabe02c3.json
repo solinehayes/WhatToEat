@@ -1,0 +1,171 @@
+{
+  "id": "6ac758fe656d0794cabe02c3",
+  "uuid": "e542fb3b-da31-417f-b973-401c90245a4d",
+  "uniqueRecipeCode": "QFR60074-3",
+  "name": "Musabaha de pois chiches & bœuf à la libanaise",
+  "headline": "avec des carottes violettes & des pignons",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/musabaha-de-pois-chiches-and-boeuf-a-la-libanaise-6ac758fe656d0794cabe02c3",
+  "slug": "musabaha-de-pois-chiches-and-boeuf-a-la-libanaise",
+  "imagePath": "/image/HF_Y26_R245_W53_FR_QFR60074-3_main_edit__high-7788f35b.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "spicy",
+    "season-winter",
+    "season-autumn",
+    "season-spring",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "sesame"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff4b9d07cd5d38d7c6c",
+      "name": "Carotte violette",
+      "type": "carrot-purple",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073c1d9c6d10cd16eab699",
+      "name": "Sauce tahini",
+      "type": "tahini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nÉpluchez les carottes et coupez-les en demi-lunes de 5 mm.\nCoupez l'oignon en demi-lunes de 1 cm.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen.\nFaites-y cuire les carottes et l'oignon avec une pincée de sel 5-6 min avec couvercle, ou jusqu'à ce qu'elles soient dorées. Remuez de temps en temps.\nCiselez l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Enlevez le couvercle de la sauteuse, puis ajoutez la moitié de l'ail, le haché de bœuf et les épices du Moyen-Orient, puis poursuivez la cuisson 4-5 min en remuant, ou jusqu'à ce que la viande soit dorée et cuite à cœur. \nÀ la fin, incorporez le miel et une noix de beurre, puis faites cuire 2-3 min supplémentaires, en remuant constamment, ou jusqu'à ce que la viande caramélise. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Lavez bien le citron, prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers.\nÉgouttez les pois chiches et rincez-les à l'eau.\nFaites chauffer un filet d'huile d'olive dans une casserole à feu moyen-vif.\nFaites-y revenir les pois chiches et le reste de l'ail, 2-3 min, avec du sel et du poivre, puis coupez le feu.\nAjoutez le tahini et, par personne : 75 ml d'eau, ½ cs d'huile d'olive, une pincée de zeste et le jus de ¼ citron, puis mixez au mixeur plongeant jusqu'à l'obtention d'une texture lisse."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez un filet d'eau supplémentaire à la casserole, si la musabaha est devenue trop épaisse au moment de servir.\nEffeuillez et ciselez finement le persil.\nRépartissez les pois chiches mixés dans des assiettes.\nServez le bœuf et les carottes caramélisées au centre.\nSaupoudrez le plat de pignons de pin, de persil, de zeste et de quartiers de citron, s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-14T08:34:28+00:00",
+  "hellofreshUpdatedAt": "2026-11-27T20:29:33+00:00",
+  "archivedAt": "2026-12-19T11:41:10.645Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac758fe656d0794cabe02c3?country=FR&locale=fr-FR"
+}

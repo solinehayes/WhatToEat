@@ -1,0 +1,179 @@
+{
+  "id": "6ac7590e656d0794cabe034f",
+  "uuid": "f0ec3468-6483-45e2-963b-c7609f7c8bc1",
+  "uniqueRecipeCode": "PFR20161775-16",
+  "name": "Cabillaud & tuiles de parmesan pour le réveillon",
+  "headline": "avec une sauce paprika & des frites de panais",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-and-tuiles-de-parmesan-pour-le-reveillon-6ac7590e656d0794cabe034f",
+  "slug": "cabillaud-and-tuiles-de-parmesan-pour-le-reveillon",
+  "imagePath": "/image/HF_Y25_R291_W49_FR_PFR20161775-12_Main_R_edit_edit_high-37acba24.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "christmas",
+    "premium-ingredient",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "milk",
+    "fish"
+  ],
+  "utensils": [
+    "Râpe",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Mixeur plongeant",
+    "Poêle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 35,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6b25526581acf1aa2a652368",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51216bc1d64f7b96e2701",
+      "name": "Lait",
+      "type": "lait-filet",
+      "amount": 1,
+      "unit": "filet(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123581b4b295e66f0261",
+      "name": "Farine",
+      "type": "farine-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). \nPréparez le bouillon avec de l'eau chaude. \nCiselez finement l’ail et l’échalote. Épluchez et coupez la patate douce en dés de 2 cm. Épluchez et coupez le panais en bâtonnets de 1 cm de largeur. \nRâpez le parmesan."
+    },
+    {
+      "index": 2,
+      "text": "Déposez le panais sur une plaque recouverte de papier sulfurisé. Arrosez-le d'un filet d'huile d'olive, de sel et de poivre.\nEnfournez 20-25 min, ou jusqu'à ce que le panais soit doré et fondant."
+    },
+    {
+      "index": 3,
+      "text": "Dans une casserole, faites revenir un filet d’huile d’olive, la patate douce et l'ail 1 min à feu moyen-vif.\nVersez le bouillon et couvrez. Faites cuire 15-20 min à feu moyen, ou jusqu'à ce que la patate douce soit fondante. Réservez 1 cs d'eau de cuisson par personne. Égouttez.\nMixez au mixeur plongeant. Ajoutez l’eau de cuisson et un filet de lait.  Salez, poivrez et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Formez 2-3 ronds de parmesan râpé par personne sur une plaque recouverte de papier sulfurisé. Enfournez-les 5-7 min en surveillant la cuisson. \nSortez les tuiles du four dès qu'elles sont un peu dorées. Placez-les immédiatement sur un rouleau à pâtisserie ou une bouteille (toujours sur leur papier sulfurisé) pour obtenir une forme courbée. Laissez refroidir complètement.\n\nL'ASTUCE DU CHEF : Dégustez les tuiles supplémentaires à l’apéro !"
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y revenir l'échalote 2-3 min. Déglacez avec le vinaigre balsamique blanc (ou du vin blanc si vous en avez), la crème et remuez 1-2 min. \nHors du feu, ajoutez ¼ sachet de paprika fumé par personne et une noix de beurre. Fouettez jusqu'à incorporation du beurre. Réservez hors de la poêle.\nTamponnez le cabillaud avec de l’essuie-tout. Salez et poivrez-le, puis saupoudrez-le de 1 cs de farine afin de l’enrober."
+    },
+    {
+      "index": 6,
+      "text": "Faites fondre un petit filet d'huile d'olive dans la poêle de l'étape précédente à feu moyen-vif. Faites-y dorer le poisson 1-2 min de chaque côté, ou jusqu'à ce qu'il soit cuit à cœur. \nRetirez-le de la poêle et servez-le dans les assiettes. Nappez-le de beurre au paprika.\nServez le panais et la purée de patates douces à côté. Posez les tuiles de parmesan sur la purée."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:37+00:00",
+  "hellofreshUpdatedAt": "2026-12-18T15:34:32+00:00",
+  "archivedAt": "2026-12-19T11:41:18.045Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7590e656d0794cabe034f?country=FR&locale=fr-FR"
+}

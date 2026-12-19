@@ -1,0 +1,186 @@
+{
+  "id": "6ac7590d2b31f6366f47ade2",
+  "uuid": "1cdcc4e3-413f-491d-ac25-90523a98e524",
+  "uniqueRecipeCode": "RFR17593-21",
+  "name": "Dinde de Noël, gravy aux cranberries & amandes",
+  "headline": "avec des légumes au romarin",
+  "description": "Ho ho ho, les fêtes de fin d’année approchent à grands pas ! Pour les célébrer en beauté, quoi de mieux que de bons petits plats pour faire briller vos tablées ? Pendant cette période, découvrez chaque semaine des recettes salées et sucrées, pour des repas placés sous le signe de la gourmandise et de la convivialité. Prêts à enchanter vos convives ?",
+  "url": "https://www.hellofresh.fr/recipes/dinde-de-noel-gravy-aux-cranberries-and-amandes-6ac7590d2b31f6366f47ade2",
+  "slug": "dinde-de-noel-gravy-aux-cranberries-and-amandes",
+  "imagePath": "/image/HF_Y26_R238_W53_FR_RFR17593-21_main_edit__high-cc3ee912.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "christmas",
+    "family-friendly",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "nuts",
+    "almonds",
+    "traces-of-sesame",
+    "traces-of-cashew_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-walnuts",
+    "traces-of-almonds",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-peanuts",
+    "traces-of-pistachio",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites",
+    "traces-of-celery"
+  ],
+  "utensils": [
+    "Petit bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Spatule",
+    "Passoire",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "687849b4c30d33981f9a7259",
+      "name": "Cranberries séchées",
+      "type": "dried-cranberries",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf54b0da194777986216",
+      "name": "Romarin",
+      "type": "rosemary",
+      "amount": 0.5,
+      "unit": null
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64d2428ab199bd79fa716c69",
+      "name": "Broccolini",
+      "type": "broccolini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120dbc1d64f7b96e26fe",
+      "name": "Bouillon de volaille",
+      "type": "bouillon-de-volaille-ml",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nPréparez le bouillon avec de l'eau chaude. \nCoupez les grenailles en deux, voire en quatre pour les plus grosses.\nVersez de l'eau chaude dans un petit bol et laissez-y tremper les cranberries jusqu'à utilisation. Ceci permettra de les réhydrater."
+    },
+    {
+      "index": 2,
+      "text": "Effeuillez le romarin et ciselez-le très finement. \nPlacez les grenailles sur une plaque recouverte de papier sulfurisé. Arrosez-les d’un filet d'huile d’olive et parsemez-les de romarin (selon le goût).\nSalez, poivrez et mélangez bien. Enfournez-les 25-30 min. Remuez à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une noix de beurre dans une poêle à feu moyen-vif.\nAjoutez-y la dinde et faites-la cuire 4-5 min de chaque côté, ou jusqu'à ce qu'elle ne soit plus rosée et bien cuite à cœur.\nSalez et poivrez, puis réservez-la à couvert (conservez la poêle pour l'étape suivante).\nEn attendant, ciselez les échalotes très finement et l'ail séparément."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer une noix de beurre à feu moyen-vif dans la poêle de la dinde. Faites-y revenir la moitié de l'échalote et les cranberries (égouttées) 3-4 min. \nDéglacez avec ½ cs de vinaigre balsamique blanc (ou de riz) par personne et grattez bien les sucs de cuisson avec une spatule. \nAjoutez ½ cc de farine par personne et mélangez 30 secondes. Versez le bouillon. Salez et poivrez. Laissez réduire 4-5 min à feu moyen-doux en remuant régulièrement, ou jusqu’à obtenir une sauce onctueuse."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive. \nFaites revenir le reste de l'échalote, l'ail et le broccolini 1-2 min. Arrosez avec 125 ml d'eau par personne. Baissez le feu sur doux et laissez le broccolini étuver à couvert 10-12 min. Égouttez-le si besoin."
+    },
+    {
+      "index": 6,
+      "text": "Servez la viande dans les assiettes avec le broccolini et les grenailles rôties au romarin. \nParsemez d'amandes effilées. \nVersez le jus de cranberries dans un petit bol et présentez-le à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:49:37+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T05:50:58+00:00",
+  "archivedAt": "2026-12-19T11:41:18.058Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7590d2b31f6366f47ade2?country=FR&locale=fr-FR"
+}
