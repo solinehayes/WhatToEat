@@ -1,0 +1,165 @@
+{
+  "id": "6ac74f8b2b31f6366f47a741",
+  "uuid": "0905030e-6960-40bf-97c0-a04555b3533a",
+  "uniqueRecipeCode": "QFR20161871-81",
+  "name": "Pizza naan Regina : jambon & champignons",
+  "headline": "avec de l'origan & une salade",
+  "description": "Découvrez le plaisir de notre jambon de porc sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/pizza-naan-regina-jambon-and-champignons-6ac74f8b2b31f6366f47a741",
+  "slug": "pizza-naan-regina-jambon-and-champignons",
+  "imagePath": "/image/HF_Y26_R235_W11_FR_QFR20161871-70_Main_F2_high-7f63818a.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "family-friendly",
+    "quick",
+    "build-your-own-feast",
+    "child-friendly",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "world-flavors",
+    "pizza-flatbread",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Essuie-tout",
+    "Poêle",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "6863a3e7b3c183c7dd034819",
+      "name": "Jambon blanc sans nitrite",
+      "type": "nitrite-free-sliced-white-ham",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "66284c862d8d8c1270527c11",
+      "name": "Mozzarella râpée",
+      "type": "mozzarella-shredded",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette.\nPréchauffez le four à 230°C (210°C chaleur tournante).\nCiselez l’échalote et l’ail. Nettoyez les champignons avec un essuie-tout humide et coupez-les en fines tranches.\nFormez un rouleau avec les tranches de jambon, puis coupez-le en lanières."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un mince filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir l’échalote et l’ail 3-4 min.\nAjoutez la quantité indiquée de chair de tomates et, par personne : une pincée d'origan séché, ½ cc de sucre et 1 cs d’eau. Salez et poivrez. Faites cuire 2-3 min supplémentaires."
+    },
+    {
+      "index": 3,
+      "text": "Placez les naans sur une plaque recouverte de papier sulfurisé. Humidifiez-les légèrement avec un peu d'eau afin d’éviter que les pizzas ne se dessèchent au four.\nÉtalez la sauce sur les naans en laissant un bord de 5 mm. Répartissez la moitié de champignons, puis le jambon par-dessus. Saupoudrez de mozzarella râpée et d'une pincée d’origan séché par personne.\nEnfournez le tout 6-10 min, ou jusqu’à ce que le fromage soit fondu et gratiné."
+    },
+    {
+      "index": 4,
+      "text": "Pendant que la pizza cuit, faites une vinaigrette en mélangeant un peu de moutarde avec un filet d'huile d’olive et du vinaigre balsamique dans un saladier. Salez et poivrez.\nJuste avant de servir, ajoutez-y la salade et le reste de champignons. Mélangez bien.\nCoupez chaque pizza en parts et servez-les dans les assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-02T12:50:41+00:00",
+  "archivedAt": "2026-12-26T12:39:49.634Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f8b2b31f6366f47a741?country=FR&locale=fr-FR"
+}

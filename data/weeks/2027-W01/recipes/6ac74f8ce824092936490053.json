@@ -1,0 +1,159 @@
+{
+  "id": "6ac74f8ce824092936490053",
+  "uuid": "ffe7e69f-7bcf-43fc-a997-0dec1f3c3f7e",
+  "uniqueRecipeCode": "QFR61136-7",
+  "name": "Pâtes des courageux au bœuf & sauce piment",
+  "headline": "avec du cheddar & de la crème",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/pates-des-courageux-au-boeuf-and-sauce-piment-6ac74f8ce824092936490053",
+  "slug": "pates-des-courageux-au-boeuf-and-sauce-piment",
+  "imagePath": "/image/HF_Y27_R204_W07_FR_QFR61136-2_main_high-19a32ea8.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "spicy",
+    "season-spring",
+    "season-autumn",
+    "season-winter",
+    "pasta-noodles",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "maycontaintracesofallergens",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Spatule",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "680d758e988c8394285be5c3",
+      "name": "Rigatoni",
+      "type": "rigatoni",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf9db0da194777986312",
+      "name": "Tomates cerises en boîte",
+      "type": "cherry-tomatoes-in-can",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "66b212bfa1293bffe8e015e9",
+      "name": "Sauce chipotle au piment",
+      "type": "chipotle-paste",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "693fdbad12b86c96aa8eb4a0",
+      "name": "Épices mexicaines",
+      "type": "mexican-spice-mix",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nPortez une casserole d'eau salée à ébullition. Faites-y cuire les rigatoni 11-13 min. Égouttez-les et réservez-les.\nCiselez l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer une sauteuse à feu moyen-vif avec un filet d'huile d'olive. Faites revenir l'oignon 2-3 min. Salez et poivrez.\nAjoutez l'ail et le bœuf haché. Émiettez-le avec le dos d'une spatule.\nFaites revenir le tout 4-5 min, ou jusqu'à ce que la viande soit colorée et les oignons dorés."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez, par personne : ½ de tomates cerises en boîte, ¼ de sauce chipotle (ça pique ! Dosez-la selon votre goût), ¼ de sachet d'épices mexicaines (ça pique! Dosez-les selon votre goût) et ½ cc de sucre.\nVersez la crème et le bouillon dans la sauteuse. Laissez mijoter 3-4 min, ou jusqu'à ce que la sauce soit légèrement réduite."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les rigatoni et la moitié du fromage dans la sauteuse. Mélangez bien.\nServez les pâtes à la sauce chipotle dans des assiettes creuses. \nSaupoudrez du reste de fromage."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-23T14:50:29+00:00",
+  "archivedAt": "2026-12-26T12:39:49.044Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f8ce824092936490053?country=FR&locale=fr-FR"
+}

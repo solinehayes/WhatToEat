@@ -1,0 +1,144 @@
+{
+  "id": "6ac74fa5e8240929364900fc",
+  "uuid": "6acdae92-996c-4b4d-b9ba-c3f28fb1ab61",
+  "uniqueRecipeCode": "RNL0773-62",
+  "name": "Risotto hivernal au porc haché & fenouil",
+  "headline": "avec du mascarpone & du fromage râpé",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/risotto-hivernal-au-porc-hache-and-fenouil-6ac74fa5e8240929364900fc",
+  "slug": "risotto-hivernal-au-porc-hache-and-fenouil",
+  "imagePath": "/image/HF_Y25_R236_W40_FR_RNL0773-52_Mainhigh-a4a49703.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "season-autumn",
+    "season-summer",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "nutri-score-d"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Spatule",
+    "Sauteuse",
+    "Bol"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 40,
+  "difficulty": 3,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6a3a911e4e4b173945bd693d",
+      "name": "Farce au porc",
+      "type": "pork-stuffing",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfd2af4af6d531d50cf8",
+      "name": "Fenouil moulu",
+      "type": "ground-fennel-seeds",
+      "amount": 0.33,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe9b9d07cd5d38d7c48",
+      "name": "Riz pour risotto",
+      "type": "risotto-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l’oignon en fines demi-lunes. Ciselez l'ail.\nPesez votre fenouil : il vous faudra environ 100 g par personne pour réaliser cette recette. Coupez-le en quarts, ôtez le cœur dur central et taillez le reste en très fines lanières de 5 mm. Réservez éventuellement les fanes (partie verte) pour décorer le plat final."
+    },
+    {
+      "index": 2,
+      "text": "Portez 350 ml d'eau à ébullition par personne dans une casserole.\nÉmiettez ½ cube de bouillon par personne au-dessus.\n\nL'ASTUCE DU CHEF : Si vous surveillez votre consommation de sel, utilisez ¼ du cube de bouillon par personne."
+    },
+    {
+      "index": 3,
+      "text": "Dans une sauteuse, faites chauffer un petit filet d’huile d’olive à feu moyen-vif. Faites-y revenir l’oignon, l’ail, la majeure partie du fenouil, la farce au porc et une pincée de fenouil moulu par personne (voir L'ASTUCE).\nÉmiettez la viande en petits morceaux avec une spatule. Saisissez-la à feu vif et faites cuire le tout 3-5 min à feu moyen. La viande finira de cuire avec le riz.\n\nL'ASTUCE DU CHEF : Pour un goût de fenouil moins prononcé, vous pouvez réduire la quantité de fenouil moulu utilisée ou ne pas en mettre."
+    },
+    {
+      "index": 4,
+      "text": "Pendant ce temps, mélangez le reste de fenouil avec un filet d’huile d’olive dans un bol, salez et poivrez.\nAjoutez le riz pour risotto à la sauteuse et faites-le cuire 2 min à feu doux en remuant régulièrement. Versez ⅓ du bouillon et laissez les grains de riz s’en imbiber lentement. Remuez souvent.\n\nL'ASTUCE DU CHEF : Pour préparer un risotto classique, on utilise du vin blanc. Si vous en avez, arrosez le risotto d'un filet de vin."
+    },
+    {
+      "index": 5,
+      "text": "Dès que les grains de riz ont absorbé le bouillon, ajoutez-en à nouveau ⅓, puis répétez l’opération avec le reste.\nFaites cuire le risotto 18-25 min à feu doux en remuant régulièrement. Versez éventuellement de l’eau ou du bouillon pour faire cuire les grains de riz davantage.\n\nL'ASTUCE DU CHEF : Le risotto est cuit dès que les grains sont moelleux à l’extérieur, mais encore légèrement croquants à l’intérieur."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez le mascarpone et ⅔ du fromage râpé au risotto, puis salez et poivrez (le plat étant déjà salé avec la chair à saucisse et le bouillon, n'ajoutez pas trop de sel.).\nServez le risotto dans des assiettes et parsemez du reste de fromage. Accompagnez de la salade de fenouil et décorez avec les fanes."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:05+00:00",
+  "hellofreshUpdatedAt": "2026-12-23T13:52:25+00:00",
+  "archivedAt": "2026-12-26T12:40:03.531Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fa5e8240929364900fc?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "6ac74fa42b31f6366f47a7eb",
+  "uuid": "dbd7fb42-6be4-417d-96fa-746ee9310474",
+  "uniqueRecipeCode": "RFR61338-6",
+  "name": "Velouté au panais & carottes de Cyril Lignac",
+  "headline": "avec des naans au fromage & du curry rouge",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. ». Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-au-panais-and-carottes-de-cyril-lignac-6ac74fa42b31f6366f47a7eb",
+  "slug": "veloute-au-panais-and-carottes-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-8183_HF-Recipecard-Image-Overlay-Chef-Partnership-xCL-8256x5504px_V3_2-1e2b93ec.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "veggie",
+    "spicy",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "sesame",
+    "milk",
+    "gluten",
+    "wheat",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole avec couvercle",
+    "Poêle",
+    "Plaque de cuisson",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe8af4af6d531d50d34",
+      "name": "Panais",
+      "type": "parsnip",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7aaf4af6d531d50bd6",
+      "name": "Curry rouge",
+      "type": "red-curry-spices",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073be69c6d10cd16eab660",
+      "name": "Pain naan",
+      "type": "naan-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51229bc1d64f7b96e270b",
+      "name": "Lait",
+      "type": "lait-ml",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉpluchez la moitié des carottes et tous les panais, puis coupez-les en demi-lunes de taille égale (plus ils sont petits, plus ils cuisent vite).\nÉpluchez et écrasez la gousse d’ail avec la paume de votre main ou le dos d'une casserole."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une casserole à feu moyen-vif et ajoutez les panais, la carotte et la gousse d’ail.\nVersez le lait, couvrez d’eau à hauteur et émiettez le cube de bouillon par-dessus.\nFaites cuire 18-20 min à couvert, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes."
+    },
+    {
+      "index": 3,
+      "text": "Épluchez et taillez le reste des carottes en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nRecoupez les rubans dans la longueur pour en faire une fine julienne.\nFaites chauffer une généreuse noisette de beurre dans une poêle à feu moyen-vif et ajoutez la julienne de carotte avec ½ sachet de curry rouge (ça pique ! Dosez-le selon votre goût) par personne et les graines de sésame. Faites revenir le tout 2-3 min."
+    },
+    {
+      "index": 4,
+      "text": "Humidifiez légèrement les naans avec un peu d'eau et étalez le fromage frais aux herbes par-dessus.\nEnfournez-les 3-4 min, ou jusqu’à ce qu’ils soient légèrement dorés."
+    },
+    {
+      "index": 5,
+      "text": "Mixez les panais et la carotte avec un mixeur plongeant.\nAjoutez progressivement la crème jusqu'à obtenir une soupe veloutée, légèrement épaisse et onctueuse.\nSalez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Versez la soupe dans de grands bols ou des assiettes creuses. \nAjoutez par-dessus la julienne de carotte, puis servez sur le côté les naans."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:47+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T08:35:17+00:00",
+  "archivedAt": "2026-12-26T12:40:01.352Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fa42b31f6366f47a7eb?country=FR&locale=fr-FR"
+}

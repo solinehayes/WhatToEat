@@ -1,0 +1,163 @@
+{
+  "id": "6ac74f9b2b31f6366f47a7a5",
+  "uuid": "9bb43c99-4c5e-4b37-b978-acea9349c2eb",
+  "uniqueRecipeCode": "RFR29803771-43",
+  "name": "Bœuf & sauce au poivre façon bouillon",
+  "headline": "avec des potatoes & une fondue de poireaux",
+  "description": "Découvrez le plaisir de la viande de bœuf de race d’origine France, soigneusement sélectionnée pour vous dans vos recettes. Savourez son goût unique et délicat, pour un maximum de plaisir à table.",
+  "url": "https://www.hellofresh.fr/recipes/boeuf-and-sauce-au-poivre-facon-bouillon-6ac74f9b2b31f6366f47a7a5",
+  "slug": "boeuf-and-sauce-au-poivre-facon-bouillon",
+  "imagePath": "/image/HF_Y25_R233_W41_FR_RFR29803771-31_Main_-1high-3022574f.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "bistrot",
+    "family-friendly",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "milk",
+    "traces-of-gluten",
+    "traces-of-milk",
+    "traces-of-mustard",
+    "traces-of-egg",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Poêle avec couvercle",
+    "Poêle",
+    "Papier aluminium",
+    "Essuie-tout"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ac50ca59df5191f316306fd",
+      "name": "Pavé de bœuf de race",
+      "type": "premium-fillet-of-beef-loin",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644d3c0d25660579f3ed47",
+      "name": "Crème épaisse",
+      "type": "creme-fraiche-light",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121981b4b295e66f0252",
+      "name": "Bouillon de bœuf",
+      "type": "bouillon-de-boeuf-ml",
+      "amount": 125,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1.5,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante). \nLavez bien ou épluchez les pommes de terre, puis coupez-les en potatoes de 1 cm de large. Placez-les sur une plaque recouverte de papier sulfurisé.\nArrosez-les d'un filet d’huile d'olive, salez et saupoudrez-les de ¼ sachet de thym séché par personne. Mélangez bien.\nEnfournez-les 25-35 min dans la partie haute du four, ou jusqu’à ce qu’elles soient dorées et croustillantes. Remuez à mi-cuisson."
+    },
+    {
+      "index": 2,
+      "text": "Sortez les pavés de bœuf du réfrigérateur.\nPréparez le bouillon avec de l’eau chaude.\nCoupez le poireau en deux dans la longueur, lavez-le bien, puis coupez-le en fines demi-lunes.\nCoupez l'oignon en fines demi-lunes."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une noisette de beurre dans une poêle à feu moyen-vif. Faites-y revenir le poireau et l'oignon 1-2 min.\nCouvrez, baissez le feu et faites-les cuire 8-10 min de plus, ou jusqu’à ce qu'ils soient fondants. Remuez de temps à autre. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d’eau ou de beurre si vous trouvez que le mélange s'assèche trop."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d’huile d’olive dans une grande poêle à feu moyen-vif. Épongez la viande avec de l’essuie-tout, puis salez-la.\nLorsque l’huile est bien chaude, déposez délicatement les pavés dans la poêle et faites-les dorer 2-3 min de chaque côté. La viande sera saignante. Pour une cuisson à point, cuisez-la 1 min de plus de chaque côté.\nRéservez-les dans une assiette recouverte d’aluminium jusqu’au service."
+    },
+    {
+      "index": 5,
+      "text": "Remettez la poêle de la viande à feu moyen et déglacez-la en versant ½ cc de vinaigre balsamique blanc (ou de riz) par personne pour détacher les sucs de cuisson.\nAjoutez le bouillon, la crème, la moutarde (selon votre goût) ainsi que 1 cs de grains de poivre concassés (ou 5-6 tours de moulin par personne). Laissez réduire 3-5 min à feu moyen-doux, ou jusqu'à ce que la sauce ait épaissi et soit nappante."
+    },
+    {
+      "index": 6,
+      "text": "Coupez la viande en tranches dans le sens inverse des fibres afin de conserver sa tendreté.\nServez la fondue de poireaux et les potatoes dans les assiettes. Disposez les tranches de viande à côté et nappez-les de sauce au poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:47+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:45:39+00:00",
+  "archivedAt": "2026-12-26T12:39:57.363Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f9b2b31f6366f47a7a5?country=FR&locale=fr-FR"
+}

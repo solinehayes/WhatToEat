@@ -1,0 +1,166 @@
+{
+  "id": "6ac74f852b31f6366f47a71d",
+  "uuid": "5ffeb914-6ed1-47d1-92fd-8b5700430621",
+  "uniqueRecipeCode": "RFR29399-7",
+  "name": "Assiette du Levant : falafels & labneh",
+  "headline": "avec du houmous & de la menthe",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/assiette-du-levant-falafels-and-labneh-6ac74f852b31f6366f47a71d",
+  "slug": "assiette-du-levant-falafels-and-labneh",
+  "imagePath": "/image/HF_Y24_R220_W46_FR_RFR29399-1_Main_Rhigh-5dd42073.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "veggie",
+    "air-fryer",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "egg",
+    "milk",
+    "sesame"
+  ],
+  "utensils": [
+    "Plat à four",
+    "Éplucheur",
+    "Petit bol",
+    "Passoire",
+    "Mixeur plongeant",
+    "Poêle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073c1d9c6d10cd16eab699",
+      "name": "Sauce tahini",
+      "type": "tahini",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6acf5ecacefed4e870e89383",
+      "name": "Falafels",
+      "type": "falafel",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C (200°C chaleur tournante).\nÉpluchez et coupez les carottes en 6 longs bâtonnets. Coupez les oignons en 4.\nDisposez les légumes dans un grand plat à four."
+    },
+    {
+      "index": 2,
+      "text": "Arrosez d’un généreux filet d’huile d’olive et, par personne : ½ cc de miel et ¼ sachet d'épices du Moyen-Orient (ça pique ! Dosez-les selon votre goût). Salez, poivrez et mélangez.\nEnfournez-les 20-25 min, ou jusqu’à ce que les légumes soient fondants et dorés."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, effeuillez et ciselez les herbes séparément. \nDans un petit bol, mélangez le labneh, la menthe, un filet d'huile d'olive, du poivre et du sel. Réservez jusqu'au service.\nÉgouttez les pois chiches. Coupez le citron en quartiers. Ciselez l'ail."
+    },
+    {
+      "index": 4,
+      "text": "Placez les pois chiches et la sauce tahini dans un récipient à bords hauts (ou la cuve d'un mixeur si vous en avez un).\nVersez un généreux filet d'huile d'olive par-dessus, une pincée d'ail (si vous l'aimez cru) et, par personne : ½ cc d'épices du Moyen-Orient, le jus de ¼ citron, et 20 ml d'eau froide. Salez et poivrez.\nMixez le tout avec un mixeur plongeant jusqu'à obtenir une texture lisse et onctueuse. Ajoutez un filet d'eau supplémentaire si le houmous est trop épais."
+    },
+    {
+      "index": 5,
+      "text": "5 min avant la fin de la cuisson des légumes, faites chauffer un filet d'huile d'olive à feu moyen-vif dans une poêle (voir L'ASTUCE).\nFaites-y revenir les falafels 5-6 min de tous les côtés.\n\nMAKE IT AIRFRYER : Placez les falafels dans le panier de cuisson avec un filet d’huile d’olive. Faites cuire 5-6 min à 180°C, en les retournant à mi-cuisson, jusqu’à ce qu’ils soient bien dorés et croustillants."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les falafels en deux (attention à ne pas vous brûler !).\nÉtalez joliment le houmous au centre des assiettes.\nAjoutez les carottes et les oignons rôtis par-dessus. Répartissez les moitiés de falafels. \nVerser la sauce blanche sur le tout, pressez du jus de citron selon votre goût et parsemez de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:54:45+00:00",
+  "archivedAt": "2026-12-26T12:39:45.428Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f852b31f6366f47a71d?country=FR&locale=fr-FR"
+}

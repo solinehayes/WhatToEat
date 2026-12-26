@@ -1,0 +1,169 @@
+{
+  "id": "6ac74f9b656d0794cabdfcce",
+  "uuid": "29afaac9-7cc3-431c-a8a3-c8bcdb857b81",
+  "uniqueRecipeCode": "RFR18186-12",
+  "name": "Bowl patate douce & pois chiches rôtis",
+  "headline": "avec du houmous aux épices & une pita",
+  "description": "Nous faisons tout notre possible pour vous proposer des légumes de saison issus de fournisseurs sélectionnés avec soin.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-patate-douce-and-pois-chiches-rotis-6ac74f9b656d0794cabdfcce",
+  "slug": "bowl-patate-douce-and-pois-chiches-rotis",
+  "imagePath": "/image/HF_Y24_R210_W26_FR_RFR18186-2_Main_high-a22ac0b4.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "veggie",
+    "air-fryer",
+    "season-autumn",
+    "season-winter",
+    "dinner-bowls",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "milk",
+    "sesame",
+    "mustard",
+    "traces-of-spelt",
+    "traces-of-gluten",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6940375d1101204cae752ed7",
+      "name": "Patate douce",
+      "type": "sweet-potato",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfcdb9d07cd5d38d7be7",
+      "name": "Pois chiches",
+      "type": "chickpeas",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c017b0da1947779864a9",
+      "name": "Épices du Moyen-Orient",
+      "type": "middle-eastern-spice-blend",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6afad02752c1d26f868ad179",
+      "name": "Pain pita",
+      "type": "pita-bread",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 0.5,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bad683721c9a32b0742",
+      "name": "Labneh",
+      "type": "labne",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69f9baedb066be2fe1b53723",
+      "name": "Houmous",
+      "type": "hummus",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nÉpluchez et coupez la patate douce en petits dés d'environ 1 cm (plus ils sont petits, plus ils cuiront rapidement).\nÉgouttez les pois chiches et épongez-les avec de l’essuie-tout.\nCoupez l'oignon en 8 quartiers. Ciselez très finement l'ail."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les dés de patate douce et les quartiers d'oignon sur la moitié d'une plaque recouverte de papier sulfurisé. \nAjoutez les ¾ de l'ail (gardez-en une pincée pour le houmous si vous l'aimez cru) et par personne : ½ cs d'huile d'olive et ½ cc d'épices du Moyen-Orient (ça pique ! Dosez-les selon le goût). Salez et poivrez. Mélangez bien."
+    },
+    {
+      "index": 3,
+      "text": "Enfournez les légumes 20 min. Remuez à mi-cuisson. \nRépartissez ensuite les pois chiches sur l'autre moitié de la plaque. Arrosez d'un filet d'huile d'olive et de ½ cc d'épices du Moyen-Orient par personne. Faites rôtir 10-15 min.\n\nMAKE IT AIRFRYER : Placez la patate douce, l'oignon, un filet d’huile d’olive, les épices, du sel et du poivre dans le panier de cuisson 15-20 min à 180°C, en secouant le panier toutes les 5-6 min. Ajoutez les pois chiches et faites cuire 10 min."
+    },
+    {
+      "index": 4,
+      "text": "Enfournez 1 pita par personne 4-6 min, ou toastez-les au grille-pain.\nCoupez-les en 4.\n\nL'ASTUCE DU CHEF : Utilisez une deuxième plaque de cuisson si vous êtes nombreux."
+    },
+    {
+      "index": 5,
+      "text": "Coupez les radis (environ ¼ botte par personne) en rondelles ou en quarts si vous êtes nombreux.\nDans un saladier, faites une vinaigrette en mélangeant un filet d'huile d'olive et de vinaigre balsamique. Poivrez et salez. \nJuste avant de servir, ajoutez la salade et les radis et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Mélangez le houmous avec la pincée d'ail restante, une pincée d'épices du Moyen-Orient, un filet d'huile d'olive, du sel et du poivre.\nRépartissez le houmous sur la moitié des assiettes creuses. Disposez la salade à côté. \nRépartissez les légumes rôtis sur le houmous. Ajoutez les morceaux de pita à côté et arrosez le tout de labneh. Salez et poivrez."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:47+00:00",
+  "hellofreshUpdatedAt": "2026-12-02T12:50:43+00:00",
+  "archivedAt": "2026-12-26T12:39:57.373Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f9b656d0794cabdfcce?country=FR&locale=fr-FR"
+}

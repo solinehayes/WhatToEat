@@ -1,0 +1,143 @@
+{
+  "id": "6ac74fc02b31f6366f47a886",
+  "uuid": "6868ce4a-d628-4069-9cdc-19ec7c0a4039",
+  "uniqueRecipeCode": "QFR58748-9",
+  "name": "Salade de thon, pommes de terre & edamame",
+  "headline": "avec des radis & de l'huile pimentée",
+  "description": "Découvrez des recettes qui ont tout bon avec notre sélection de plats à moins de 650 calories par portion ! Sans compromis, préparez des plats gourmands qui vont vous simplifier la vie.",
+  "url": "https://www.hellofresh.fr/recipes/salade-de-thon-pommes-de-terre-and-edamame-6ac74fc02b31f6366f47a886",
+  "slug": "salade-de-thon-pommes-de-terre-and-edamame",
+  "imagePath": "/image/HF_Y27_R257_W01_FR_QFR58748-9_main_high-1dd20dd0.jpg",
+  "cuisines": [
+    "Skandinavisk"
+  ],
+  "tags": [
+    "quick",
+    "pescatarian",
+    "healthy",
+    "spicy",
+    "calorie-smart",
+    "season-spring",
+    "season-summer",
+    "dinner-bowls",
+    "classic-euro-dishes",
+    "pork-free",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "fish",
+    "soya",
+    "egg",
+    "mustard"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 1,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "69738789bcdfd65d69c2bfb7",
+      "name": "Edamame",
+      "type": "frozen-edamame-beans",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6a54de84b47c93963c052371",
+      "name": "Huile pimentée croustillante",
+      "type": "crispy-chilli-oil",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nLavez les pommes de terre et coupez-les en dés de 2 cm. \nAjoutez-les dans une casserole, versez de l’eau à hauteur, salez, puis portez à ébullition.\nFaites-les cuire à couvert 11-13 min.\n\nL'ASTUCE DU CHEF : Pour contrôler la cuisson des pommes de terre, utilisez la pointe d'un couteau. Si elle s'enfonce sans forcer, elles sont cuites."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, lavez les radis et équeutez-les, puis coupez-les en rondelles (voir L'ASTUCE).\nÉgouttez le thon. Émiettez-le avec une fourchette. \nCiselez le blanc et le vert de l'oignon nouveau séparément. \nCoupez le citron en quartiers.\n\nL'ASTUCE DU CHEF : Si vous êtes plus de deux à table, coupez les radis en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Faites une vinaigrette en mélangeant la mayonnaise avec, par personne : le jus de ¼ citron et ½ cc d'huile d'olive. Salez et poivrez.\nLorsque les pommes de terre sont cuites, rincez-les à l'eau froide et égouttez-les. Elles peuvent rester tièdes.\nJuste avant de servir, incorporez les pommes de terre, les edamames, les radis, le blanc de l'oignon nouveau et le thon au saladier avec la vinaigrette. Mélangez délicatement pour enrober le tout."
+    },
+    {
+      "index": 4,
+      "text": "Présentez la salade en nid dans des assiettes creuses. Présentez la salade de pommes de terre par-dessus.\nArrosez légèrement le tout d'huile pimentée (ça pique ! Dosez-la selon votre goût) et garnissez avec le vert de l'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:06+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:08:01+00:00",
+  "archivedAt": "2026-12-26T12:40:12.878Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fc02b31f6366f47a886?country=FR&locale=fr-FR"
+}

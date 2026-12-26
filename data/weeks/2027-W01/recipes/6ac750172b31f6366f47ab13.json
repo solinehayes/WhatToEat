@@ -1,0 +1,195 @@
+{
+  "id": "6ac750172b31f6366f47ab13",
+  "uuid": "29f42771-4a45-48fb-90e9-c378bbf395c9",
+  "uniqueRecipeCode": "PFR20161854-11",
+  "name": "Linguine au confit de canard & lardons",
+  "headline": "garnies de persil, fromage & sauce tomate",
+  "description": "Découvrez le plaisir de nos lardons fumés sans nitrite et d’origine France.*\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-au-confit-de-canard-and-lardons-6ac750172b31f6366f47ab13",
+  "slug": "linguine-au-confit-de-canard-and-lardons",
+  "imagePath": "/image/HF_Y26_R294_W28_FR_PFR20161854-5_main_high-79229605.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "mediterranean",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-mustard",
+    "maycontaintracesofallergens",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-soya"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Casserole",
+    "Plat à four",
+    "Sauteuse avec couvercle",
+    "Passoire"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 45,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69836ba560fdaa1d85545217",
+      "name": "Lardons fumés sans nitrite",
+      "type": "bacon-lardons-smoked-nitrite-free",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf8baf4af6d531d50c00",
+      "name": "Confit de canard",
+      "type": "confit-duck-leg",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf23b0da19477798616a",
+      "name": "Feuille de laurier",
+      "type": "bay-leaves",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122dbc1d64f7b96e270c",
+      "name": "Cassonade",
+      "type": "cassonade-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante). \nPréparez le bouillon avec de l’eau chaude. \nCiselez finement l'ail et l’oignon.\nÉpluchez et coupez la carotte en petits dés."
+    },
+    {
+      "index": 2,
+      "text": "Dans une grande sauteuse, faites revenir les lardons et le confit de canard (avec la moitié de sa graisse) à feu vif 3-5 min, ou jusqu’à ce qu’ils dorent. Réservez hors de la sauteuse. \nPlacez le confit de canard dans un plat à four. Enfournez-le 10-15 min, ou jusqu’à ce que la peau soit dorée et le confit cuit. \nRemettez la sauteuse et les sucs de cuisson sur le feu. Faites-y revenir l'oignon 1-2 min à feu moyen-vif.\nPortez une grande casserole d’eau salée à ébullition."
+    },
+    {
+      "index": 3,
+      "text": "Ajoutez les dés de carotte à la sauteuse. Faites revenir 1-2 min.\nVersez le concentré de tomates, 1 cc d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût), l’ail et faites revenir 1 min en remuant régulièrement.\nDéglacez avec le vinaigre balsamique noir et le bouillon. Grattez bien les sucs de cuisson.\n\nL’ASTUCE DU CHEF: Si vous avez du vin rouge, utilisez-en à la place du vinaigre."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez la passata de tomates, la cassonade et le laurier à la sauteuse. Salez, poivrez et laissez mijoter à couvert à feu moyen 15-20 min en remuant régulièrement. Versez un peu d'eau ou de bouillon si la sauce réduit trop.\nPendant ce temps, faites cuire les linguine 10-12 min dans la casserole. Egouttez-les, ajoutez un filet d'huile d'olive pour qu'elles ne collent pas et réservez.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 5,
+      "text": "Une fois le confit de canard cuit, effilochez-le à la fourchette.\nAjoutez le confit effiloché et les lardons à la sauteuse. Laissez mijoter 3-5 min.\nIncorporez les pâtes et la moitié du persil ciselé à la sauteuse. Mélangez bien. Faites réchauffer le tout 1-2 min."
+    },
+    {
+      "index": 6,
+      "text": "Servez les linguine et leur bolognaise au confit de canard dans les assiettes. \nSaupoudrez de fromage râpé ainsi que du reste de persil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:11:39+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:14:31+00:00",
+  "archivedAt": "2026-12-26T12:40:14.544Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac750172b31f6366f47ab13?country=FR&locale=fr-FR"
+}

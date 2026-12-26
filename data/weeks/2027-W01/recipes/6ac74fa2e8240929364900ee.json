@@ -1,0 +1,162 @@
+{
+  "id": "6ac74fa2e8240929364900ee",
+  "uuid": "44fd9088-9dc3-42e9-adda-dce85c52b3d4",
+  "uniqueRecipeCode": "QFR61141-7",
+  "name": "Linguine des rusés & sauce menthe piquante",
+  "headline": "garnies de fromage frais & noisettes",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-des-ruses-and-sauce-menthe-piquante-6ac74fa2e8240929364900ee",
+  "slug": "linguine-des-ruses-and-sauce-menthe-piquante",
+  "imagePath": "/image/HF_Y27_R203_W07_FR_QFR61141-2_main_high-18dd9f3e.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "spicy",
+    "veggie",
+    "quick",
+    "season-autumn",
+    "season-winter",
+    "season-summer",
+    "season-spring",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "nuts",
+    "hazelnuts",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame"
+  ],
+  "utensils": [
+    "Casserole",
+    "Sauteuse",
+    "Grand bol",
+    "Râpe",
+    "Passoire",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "69774d432460c72e4c6da185",
+      "name": "Petits pois",
+      "type": "frozen-peas",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une grande quantité d'eau salée à ébullition dans une casserole pour les pâtes.\nCiselez l'oignon. Pelez l'ail, puis coupez-le en deux.\nFaites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen et faites-y colorer l'oignon et l'ail 4-5 min, ou jusqu'à ce qu'ils soient dorés et tendres."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire les linguine 10-12 min dans la casserole.\nPendant ce temps, lavez bien le citron. Effeuillez la menthe.\nDans un récipient à bords hauts, placez la menthe, la crème, la moitié du fromage à la grecque, la moitié des petits pois et, par personne : ½ cc de piri-piri (ça pique ! Dosez-le selon votre goût) et 1 cs d'huile d'olive.\nRâpez par-dessus une pincée de zestes, ajoutez quelques gouttes de jus de citron, 2 cs d'eau de cuisson des pâtes par personne, du sel et du poivre."
+    },
+    {
+      "index": 3,
+      "text": "Mixez avec un mixeur plongeant jusqu’à obtenir une sauce lisse.\nUne fois cuites, réservez une louche d'eau de cuisson des pâtes, puis égouttez-les et incorporez-les à la sauteuse.\nAjoutez la sauce et le reste des petits pois, puis mélangez pour bien enrober les pâtes. Versez un filet d'eau de cuisson, si nécessaire, puis ajustez l'assaisonnement."
+    },
+    {
+      "index": 4,
+      "text": "Hachez grossièrement les noisettes (voir L'ASTUCE) et émiettez le reste du fromage à la grecque.\nServez les pâtes dans des assiettes.\nParsemez de noisettes, de fromage à la grecque et d'une pincée de piri-piri (si vous aimez le piquant), puis versez un filet d'huile d'olive.\n\nL'ASTUCE DU CHEF : Vous n'êtes pas à court de temps ? Faites toaster les noisettes dans une poêle avec de l'huile ou du beurre, jusqu'à ce qu'elles soient dorées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-12T14:48:34+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:11:52+00:00",
+  "archivedAt": "2026-12-26T12:40:01.391Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fa2e8240929364900ee?country=FR&locale=fr-FR"
+}

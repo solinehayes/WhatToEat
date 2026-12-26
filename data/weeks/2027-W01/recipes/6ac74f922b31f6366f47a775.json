@@ -1,0 +1,151 @@
+{
+  "id": "6ac74f922b31f6366f47a775",
+  "uuid": "fa5afb22-7a02-41ba-801f-96969ac7155f",
+  "uniqueRecipeCode": "RFR49395-11",
+  "name": "Linguine aux tomates séchées & burrata",
+  "headline": "garnies d'épinards & pignons de pin",
+  "description": "Ingrédient à la une dans votre Box ! Cuisinez avec les tomates séchées, produit d’origine 100% italienne. Les tomates sont sélectionnées manuellement et séchées sous le soleil des Pouilles tout en préservant leur couleur vibrante et leur goût intense.",
+  "url": "https://www.hellofresh.fr/recipes/linguine-aux-tomates-sechees-and-burrata-6ac74f922b31f6366f47a775",
+  "slug": "linguine-aux-tomates-sechees-and-burrata",
+  "imagePath": "/image/HF_Y26_R211_W09_FR_RFR49395-5_Main_edit_high-8fb3b01b.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "veggie",
+    "quick",
+    "season-winter",
+    "season-autumn",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-lupin",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Sauteuse"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb0df6297bb5beef107",
+      "name": "Linguine",
+      "type": "linguine",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bda683721c9a32b0776",
+      "name": "Burrata",
+      "type": "burrata",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf42af4af6d531d50aed",
+      "name": "Tomates semi-séchées",
+      "type": "semi-dried-tomatoes",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez finement l'ail et l'oignon.\nRincez et coupez les tomates séchées en dés de 1 cm."
+    },
+    {
+      "index": 2,
+      "text": "Portez une casserole d'eau salée à ébullition. \nFaites cuire les linguine 8-10 min dans la casserole. Égouttez-les et réservez-les.\nPendant ce temps, faites chauffer une sauteuse à feu vif et faites-y dorer les pignons de pin à sec.\nRéservez-les hors de la sauteuse et gardez-la pour l'étape suivante."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d’huile d’olive à feu moyen-vif dans la sauteuse et faites-y cuire l'oignon 4-5 min, ou jusqu'à ce qu'il soit translucide.\nLavez les épinards, puis déchirez-les par-dessus la sauteuse et incorporez l'ail. Faites revenir 2-3 min, ou jusqu'à ce que les épinards commencent à flétrir. \nSalez, poivrez, déglacez avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne. Versez la crème de basilic et ¼ sachet d'origan séché par personne. Mélangez. \nAjoutez les tomates séchées et prolongez la cuisson de 2-3 min."
+    },
+    {
+      "index": 4,
+      "text": "Mélangez les linguine aux légumes. \nCoupez la burrata en morceaux et ajoutez la moitié à la sauteuse. \nMélangez, et rectifiez l'assaisonnement si nécessaire\nServez les linguine dans des assiettes creuses. \nPlacez le reste de burrata et saupoudrez de pignons de pin. Arrosez d'un généreux filet d'huile d'olive."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:09+00:00",
+  "hellofreshUpdatedAt": "2026-12-21T11:33:46+00:00",
+  "archivedAt": "2026-12-26T12:39:53.935Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f922b31f6366f47a775?country=FR&locale=fr-FR"
+}

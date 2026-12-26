@@ -1,0 +1,167 @@
+{
+  "id": "6ac74f9a656d0794cabdfcae",
+  "uuid": "290716ca-fa44-4f6b-a256-23f5445e293d",
+  "uniqueRecipeCode": "QFR58724-6",
+  "name": "Tacos péruviens express : poulet, avocat & maïs",
+  "headline": "garnis de sauce aji verde & piri-piri picante",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/tacos-peruviens-express-poulet-avocat-and-mais-6ac74f9a656d0794cabdfcae",
+  "slug": "tacos-peruviens-express-poulet-avocat-and-mais",
+  "imagePath": "/image/HF_Y26_R228_W45_FR_QFR58724-3_main_high-6a73138a.jpg",
+  "cuisines": [
+    "Peruansk"
+  ],
+  "tags": [
+    "super-quick",
+    "spicy",
+    "coconut",
+    "build-your-own-plate",
+    "season-spring",
+    "season-summer",
+    "season-autumn",
+    "season-winter",
+    "handhelds",
+    "latin-american-faves",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "milk",
+    "egg",
+    "mustard",
+    "wheat",
+    "gluten",
+    "traces-of-gluten",
+    "traces-of-barley",
+    "traces-of-rye",
+    "traces-of-soya",
+    "traces-of-spelt",
+    "traces-of-mustard",
+    "traces-of-oats",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Passoire",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf28b0da194777986183",
+      "name": "Piri-piri",
+      "type": "piri-piri-spices",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf35af4af6d531d50ab8",
+      "name": "Coriandre",
+      "type": "coriander",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6b045fd7e0d852923dd4ece3",
+      "name": "Mini tortillas",
+      "type": "mini-tortillas",
+      "amount": 8,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon en fines demi-lunes. Ciselez l'ail.\nCoupez le citron en quartiers.\nCoupez les filets de poulet en dés de 2 cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. \nLorsque l'huile est chaude, ajoutez-y le poulet, l'oignon, la moitié d'ail et ¼ sachet de piri-piri par personne (ça pique ! Dosez-le selon votre goût).\nFaites cuire 8-10 min, en remuant régulièrement, ou jusqu'à ce que le poulet soit doré à l'extérieur et cuit à cœur.\nÀ la fin, déglacez avec le jus de ¼ citron par personne, salez et poivrez, puis coupez le feu."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, ajoutez dans un bol à bords hauts, le yaourt, l'aioli, la coriandre, le reste d'ail (vous le mangez cru ! Dosez selon le goût), le jus de ¼ citron par personne, un filet d'huile d'olive, du sel et du poivre.\nMixez au mixeur plongeant jusqu'à obtenir une sauce lisse.\nCoupez l'avocat en deux, retirez-en le noyau, coupez sa chair en dés, puis retirez-la avec une cuillère.\nÉgouttez le maïs.\n\nL'ASTUCE DU CHEF : Si vous le souhaitez, vous pouvez ajouter les tiges en plus des feuilles et les mixer à la sauce. Réservez quelques feuilles pour la décoration."
+    },
+    {
+      "index": 4,
+      "text": "Percez le sachet en plastique des tortillas et faites-les chauffer au micro-ondes 35-40 secondes juste avant de servir (voir L'ASTUCE).\nServez dans différents bols le poulet piri-piri, l'avocat, le maïs, la coriandre restante et la sauce aji verde, pour que chacun puisse garnir son taco à table.\n\nL'ASTUCE DU CHEF : Sans micro-ondes, préchauffez le four à 180°C (160°C chaleur tournante). Sortez les tortillas de leur sachet et enveloppez-les fermement dans du papier d’aluminium. Enfournez-les 3-5 min."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:47+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:10:36+00:00",
+  "archivedAt": "2026-12-26T12:39:55.587Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f9a656d0794cabdfcae?country=FR&locale=fr-FR"
+}

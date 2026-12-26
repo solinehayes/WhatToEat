@@ -1,0 +1,177 @@
+{
+  "id": "6ac74f8f2b31f6366f47a751",
+  "uuid": "6a8801bb-9298-4d6f-a324-6e1863a968c8",
+  "uniqueRecipeCode": "RFR53266-9",
+  "name": "Bowl japonais : porc laqué & concombre frappé",
+  "headline": "avec des épinards au sésame & de la sriracha",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-japonais-porc-laque-and-concombre-frappe-6ac74f8f2b31f6366f47a751",
+  "slug": "bowl-japonais-porc-laque-and-concombre-frappe",
+  "imagePath": "/image/HF_Y26_R237_W15_FR_RFR53266-2_Main_high-ba73904c.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "healthy",
+    "high-protein",
+    "worldwide",
+    "spicy",
+    "season-spring",
+    "season-summer",
+    "dinner-bowls",
+    "pan-asian-plates",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "sesame",
+    "soya",
+    "wheat",
+    "gluten",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Écumoire",
+    "Bol",
+    "Râpe",
+    "Passoire",
+    "Petit bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf3aaf4af6d531d50acf",
+      "name": "Épinards",
+      "type": "spinach",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67ce2e07849ab09a45ce4b3e",
+      "name": "Sauce soja au sésame",
+      "type": "sesame-soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "640afb09cda96bb6528b8fc3",
+      "name": "Tranches de carré de porc",
+      "type": "pork-loin-slices",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 3,
+      "unit": "cc"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nLavez, puis plongez-y les épinards 1 min, puis égouttez-les avec une écumoire en conservant l'eau de cuisson dans la casserole. Rincez-les à l'eau froide et pressez-les pour en extraire l'eau."
+    },
+    {
+      "index": 2,
+      "text": "Faites cuire le riz dans la casserole des épinards 12-14 min, ou jusqu'à ce que le riz soit tendre.\nCoupez les épinards en lanières de 1 cm environ.\nDans un bol, mélangez la moitié de graines de sésame, l'huile de sésame et 1 cc de vinaigre balsamique blanc (ou de riz) par personne. Ajoutez les épinards, salez et poivrez. Mélangez bien et réservez."
+    },
+    {
+      "index": 3,
+      "text": "« Frappez » doucement le concombre avec un rouleau plusieurs fois jusqu'à ce qu'il se fende. Coupez-le en dés d'environ 1 cm.\nAjoutez-le dans un bol avec le reste de graines de sésame, la moitié de sriracha (ça pique ! Dosez-la selon votre goût) et, par personne : ½ cc de sucre, ½ cc de vinaigre de riz (ou balsamique blanc), du sel et du poivre. Mélangez et laissez mariner.\n\nLE SAVIEZ-VOUS : Frapper un concombre permet de libérer son eau et de créer des fissures qui retiennent mieux l'assaisonnement."
+    },
+    {
+      "index": 4,
+      "text": "Râpez le gingembre, avec la peau si vous le souhaitez (ça pique ! Dosez-le selon votre goût).\nCiselez l'ail.\nDans un petit bol, mélangez la sauce soja-sésame avec le reste de sriracha, l'ail et la moitié du gingembre.\nCouper le porc en dés de 2 cm.\nLorsque le riz est cuit, égouttez-le, incorporez le reste de gingembre et réservez-le à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Faites fondre une noisette de beurre dans une poêle à feu moyen-vif.\nFaites-y revenir le porc 2-3 min. Déglacez avec la sauce soja-sésame 2-3 min, ou jusqu'à ce que le porc soit laqué et cuit à cœur."
+    },
+    {
+      "index": 6,
+      "text": "Servez le riz dans des bols ou des assiettes creuses. Disposez les épinards, le concombre frappé et le porc laqué en cercle sur le riz. \nVersez la sauce soja-sésame restante s'il y en a."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:11:45+00:00",
+  "archivedAt": "2026-12-26T12:39:51.645Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f8f2b31f6366f47a751?country=FR&locale=fr-FR"
+}

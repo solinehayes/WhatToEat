@@ -1,0 +1,156 @@
+{
+  "id": "6ac74fb3656d0794cabdfd69",
+  "uuid": "2f8fdc14-be9d-41f2-b369-2641f120a672",
+  "uniqueRecipeCode": "RFR61492-9",
+  "name": "Toasties des érudits au bleu, lard & champis",
+  "headline": "avec des oignons fondants & des potatoes",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/toasties-des-erudits-au-bleu-lard-and-champis-6ac74fb3656d0794cabdfd69",
+  "slug": "toasties-des-erudits-au-bleu-lard-and-champis",
+  "imagePath": "/image/HF_Y27_R202_W01_FR_RFR61492-9_main_edited_high-9b0de5bf.jpg",
+  "cuisines": [
+    "British"
+  ],
+  "tags": [
+    "season-winter",
+    "season-autumn",
+    "handhelds",
+    "classic-euro-dishes"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf26af4af6d531d50a7f",
+      "name": "Poitrine fumée",
+      "type": "bacon",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 4,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "64073ba9683721c9a32b073a",
+      "name": "Bleu d'Auvergne AOP",
+      "type": "bleu-dauvergne-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 230°C (210°C chaleur tournante).\nLavez, puis coupez les pommes de terre en potatoes de 1 cm. Tamponnez-les avec de l’essuie-tout."
+    },
+    {
+      "index": 2,
+      "text": "Sur une plaque recouverte de papier sulfurisé, mélangez les potatoes avec un filet d’huile d’olive. Salez, poivrez et enfournez-les 20-25 min, ou jusqu’à ce qu'elles soient dorées et fondantes à cœur.\nSéparez les tranches de poitrine fumée et disposez-les sur une autre plaque recouverte de papier sulfurisé.\nEnfournez-les 6-8 min, ou jusqu'à ce qu'elles soient bien croustillantes."
+    },
+    {
+      "index": 3,
+      "text": "Ciselez l'ail et l'oignon. Nettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches.\nCoupez le bleu en dés et enlevez la croûte si nécessaire. \nFaites chauffer un filet d'huile d'olive dans une poêle. Faites revenir l'oignon et les champignons 5-7 min, ou jusqu'à ce qu'ils soient fondants. Ajoutez l'ail et faites cuire 1 min. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Disposez les champignons sur une tranche de pain par personne. Ajoutez la poitrine grillée et le bleu par-dessus. Refermez les toasties avec une autre tranche de pain.\nRemettez la poêle des champignons à feu moyen-vif. Placez-y une généreuse noix de beurre et les toasties. Faites-les toaster 3-4 min de chaque côté, ou jusqu'à ce qu'ils soient bien dorés et que le fromage soit fondu."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, mélangez un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre.\nJuste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Coupez les toasties en deux et servez-les dans les assiettes.\nPrésentez les potatoes et la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-20T14:53:10+00:00",
+  "hellofreshUpdatedAt": "2026-12-17T20:42:18+00:00",
+  "archivedAt": "2026-12-26T12:40:07.810Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fb3656d0794cabdfd69?country=FR&locale=fr-FR"
+}

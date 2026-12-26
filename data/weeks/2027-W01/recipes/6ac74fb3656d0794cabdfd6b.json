@@ -1,0 +1,204 @@
+{
+  "id": "6ac74fb3656d0794cabdfd6b",
+  "uuid": "2e6d2469-4526-47ba-be7c-fa3d67077589",
+  "uniqueRecipeCode": "RFR61333-18",
+  "name": "Boulettes de porc & quinoa de Cyril Lignac",
+  "headline": "avec des pickles de carotte & de la sriracha",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/boulettes-de-porc-and-quinoa-de-cyril-lignac-6ac74fb3656d0794cabdfd6b",
+  "slug": "boulettes-de-porc-and-quinoa-de-cyril-lignac",
+  "imagePath": "/image/INTLBRAND-8183_HF-Recipecard-Image-Overlay-Chef-Partnership-xCL-8256x5504px_V3_4-53fc2809.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "egg-free",
+    "spicy",
+    "season-winter",
+    "dinner-bowls",
+    "mediterranean",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "egg",
+    "mustard",
+    "milk",
+    "sesame",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Bol",
+    "Éplucheur",
+    "Poêle avec couvercle"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfedb0da19477798641d",
+      "name": "Quinoa",
+      "type": "quinoa",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "67a35d76f5f1773a0107c73a",
+      "name": "Sauce sriracha",
+      "type": "sriracha",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8683721c9a32b0737",
+      "name": "Graines de sésame",
+      "type": "sesame-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPortez une casserole d'eau à ébullition et émiettez ¼ cube de bouillon par personne au-dessus.\nAjoutez le quinoa, baissez le feu à moyen et faites-le cuire 12-15 min, ou jusqu'à ce qu'il soit cuit.\nÉgouttez et rincez-le à l’eau froide, puis égouttez-le de nouveau.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Assaisonnez le quinoa d'huile d'olive, de quelques gouttes de jus de citron et d'une pincée de zeste. Rectifiez l'assaisonnement si besoin, en sel et en poivre. \nPendant ce temps, épluchez et taillez la carotte en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nPlacez les rubans de carottes dans un bol. Ajoutez une pincée de sel et de sucre, puis 1 cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne. Mélangez bien et laissez reposer. Remuez de temps à autre."
+    },
+    {
+      "index": 3,
+      "text": "Râpez l'ail et le gingembre avec une râpe fine (ça pique ! Dosez-le selon votre goût). \nEffeuillez et ciselez la menthe."
+    },
+    {
+      "index": 4,
+      "text": "Dans un grand bol, mélangez la chair à saucisse, la quantité d'œuf indiquée, l'ail et, par personne : 4 cs de chapelure panko, une pincée de gingembre râpé, du sel et du poivre.\nFaçonnez la viande en petites boulettes de taille égale en les pressant bien avec vos mains pour qu'elles se tiennent (comptez environ 4-5 boulettes par personne)."
+    },
+    {
+      "index": 5,
+      "text": "Faites chauffer un filet d’huile dans une poêle à feu moyen-vif. Faites-y cuire les boulettes 4-5 min à couvert, sans les toucher, avant de les retourner.\nRetournez-les et prolongez la cuisson de 3-5 min, ou jusqu'à ce que les boulettes soient bien colorées et qu'elles soient cuites à cœur.\n\nL'ASTUCE DU CHEF : Si la chair à saucisse accroche à la poêle, ajoutez un filet d'huile d'olive."
+    },
+    {
+      "index": 6,
+      "text": "Dans un bol, mélangez la mayonnaise avec le yaourt et la sriracha (ça pique ! Dosez-la selon votre goût). \nDans des assiettes creuses, dressez le quinoa en base, puis les boulettes de porc, les pickles de carottes égouttés, la sauce sriracha, et parsemez le tout de menthe et de graines de sésame."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-19T08:08:08+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T08:37:24+00:00",
+  "archivedAt": "2026-12-26T12:40:07.793Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fb3656d0794cabdfd6b?country=FR&locale=fr-FR"
+}

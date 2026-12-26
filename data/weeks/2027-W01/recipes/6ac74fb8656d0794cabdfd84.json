@@ -1,0 +1,177 @@
+{
+  "id": "6ac74fb8656d0794cabdfd84",
+  "uuid": "ed9367c5-3670-425d-8910-9076f6ef35c9",
+  "uniqueRecipeCode": "QFR61277-7",
+  "name": "Burger des justes à la dinde sauce mayo-curry",
+  "headline": "avec une salade de maïs & concombre",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/burger-des-justes-a-la-dinde-sauce-mayo-curry-6ac74fb8656d0794cabdfd84",
+  "slug": "burger-des-justes-a-la-dinde-sauce-mayo-curry",
+  "imagePath": "/image/HF_Y27_R201_W01_FR_QFR61277-7_main_edited_high-5828f049.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "season-winter",
+    "season-autumn",
+    "bistrot",
+    "eggs-not-included",
+    "classic",
+    "classic-plates",
+    "regional-specialty",
+    "handhelds",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "egg",
+    "mustard",
+    "celery",
+    "gluten",
+    "wheat",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Poêle",
+    "Saladier",
+    "Petit bol"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bcd683721c9a32b076b",
+      "name": "Pain burger aux graines",
+      "type": "seeded-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5123281b4b295e66f025f",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez l'oignon en rondelles pas trop fines.\nFaites fondre 1 cc de beurre par personne dans une poêle à feu moyen-vif. Faites-y griller l’oignon 3-4 min sur tous les côtés.\nDéglacez avec ½ cs de vinaigre balsamique noir par personne. Faites cuire 1 min.\nSaupoudrez de sucre et laissez confire à couvert et à feu doux 4-6 min en remuant régulièrement."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le pain burger en deux. Faites chauffer une poêle à sec à feu moyen-vif et faites-les toaster 1-2 min par côté.\nPendant ce temps, assaisonnez les escalopes de dinde avec un filet d'huile d'olive, 1 cc de curcuma par personne, du sel et du poivre.\nRéservez les pains burger hors de la poêle. Faites dorer la dinde 4-6 min de chaque côté, ou jusqu’à ce qu'elle soit cuite à cœur. Adaptez le temps de cuisson selon l’épaisseur des escalopes."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le concombre en dés de 1 cm. Égouttez le maïs.\nDans un petit bol, mélangez la mayonnaise avec ½ sachet de curry par personne (ça pique ! Dosez-le selon votre goût).\nDans un saladier, mélangez le concombre, le maïs et la moitié de la mayonnaise au curry avec ½ cc de vinaigre de vin rouge (ou de vinaigre de cidre), du sel et du poivre."
+    },
+    {
+      "index": 4,
+      "text": "Étalez la mayo-curry sur les deux moitiés de pain burger, puis disposez les oignons et la dinde. Terminez avec un peu de salade, puis refermez le burger.\nAjoutez le reste de la salade au saladier, puis mélangez.\nServez les burgers dans les assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T13:52:22+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:15:52+00:00",
+  "archivedAt": "2026-12-26T12:40:11.128Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fb8656d0794cabdfd84?country=FR&locale=fr-FR"
+}

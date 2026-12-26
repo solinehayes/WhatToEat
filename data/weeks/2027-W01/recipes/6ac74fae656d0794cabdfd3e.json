@@ -1,0 +1,156 @@
+{
+  "id": "6ac74fae656d0794cabdfd3e",
+  "uuid": "290f1b1f-9f2d-41ca-becc-775b0c66d072",
+  "uniqueRecipeCode": "QFR20345-37",
+  "name": "Bowl Feel Good : dinde, avocat & concombre",
+  "headline": "avec sa sauce façon Green Goddess",
+  "description": "Ingrédient à la une dans votre Box ! Découvrez le pain de campagne tranché avec sa farine de blé tradition française. Un véritable régal pour les amateurs de pain, ce produit est composé d'ingrédients 100% origine France et ne contient aucun additif.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-feel-good-dinde-avocat-and-concombre-6ac74fae656d0794cabdfd3e",
+  "slug": "bowl-feel-good-dinde-avocat-and-concombre",
+  "imagePath": "/image/HF_Y26_R223_W15_FR_QFR20345-26_Main_high-780df66c.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "super-quick",
+    "coconut",
+    "season-spring",
+    "season-summer",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "egg",
+    "mustard",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-mustard"
+  ],
+  "utensils": [
+    "Poêle",
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Éplucheur",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 15,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "682bcc0c7fe6dd267e29b1cf",
+      "name": "Pain de campagne",
+      "type": "sliced-country-style-bread",
+      "amount": 2,
+      "unit": "tranche(s)"
+    },
+    {
+      "id": "64b4fb6566be97d461e929ab",
+      "name": "Dés de filet de dinde",
+      "type": "diced-turkey-breast",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6ad0d83da26cf0c2c8ac4967",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf51b0da19477798620b",
+      "name": "Aneth et persil plat",
+      "type": "dill-and-fresh-flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64462ddab9e290fea667b0a7",
+      "name": "Aïoli",
+      "type": "aioli",
+      "amount": 2,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette ! \nPréchauffez le four à 210°C sur le mode grill (ou utilisez un grille-pain). Enfournez les tranches de pain 3-4 min.\nRecoupez la dinde en plus petits dés si nécessaire. Faites chauffer un filet d'huile d'olive dans une poêle à feu vif. \nAjoutez-y les dés de dinde et ¼ sachet de paprika fumé par personne. Salez et poivrez. Faites-les dorer 5-6 min, ou jusqu'à ce qu'ils soient cuits à cœur. Déglacez avec ½ cc de vinaigre de vin rouge par personne, puis coupez le feu et laissez la viande refroidir.\n\nL'ASTUCE DU CHEF : Pour une viande chaude, inversez les étapes 1 et 2."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, placez les tranches de pain sur une plaque recouverte de papier sulfurisé. Arrosez-les d'un petit filet d'huile d'olive, salez, poivrez et enfournez 5-6 min, ou jusqu'à ce qu'elles soient dorées.\nCoupez le concombre en fines demi-lunes.\nÉpluchez et râpez la carotte. \nCoupez l'avocat en 8 quartiers (ou en fines tranches si vous préférez) en ôtant le noyau, puis épluchez-les.\nCoupez les tranches de pain en 8 morceaux une fois dorées (attention à ne pas vous brûler)."
+    },
+    {
+      "index": 3,
+      "text": "Effeuillez grossièrement le persil et l'aneth (vous allez les mixer par la suite). Ajoutez l'aneth, le persil, l'aïoli et ½ cc de vinaigre de vin rouge (ou vinaigre de cidre) par personne dans un récipient à bords hauts.\nSalez et poivrez, puis mixez le tout avec un mixeur plongeant et un généreux filet d'huile d'olive jusqu'à obtenir une sauce homogène.\n\nL'ASTUCE DU CHEF : Versez un peu d'eau si la sauce est trop épaisse."
+    },
+    {
+      "index": 4,
+      "text": "Disposez la salade dans les assiettes. Ajoutez les croûtons de pain par-dessus.\nRépartissez le concombre, la carotte, l'avocat et la dinde par-dessus.\nArrosez de sauce Goddess et mélangez bien avant de déguster."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:05+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:10:37+00:00",
+  "archivedAt": "2026-12-26T12:40:05.845Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fae656d0794cabdfd3e?country=FR&locale=fr-FR"
+}

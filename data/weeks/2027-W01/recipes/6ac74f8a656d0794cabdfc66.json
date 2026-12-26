@@ -1,0 +1,161 @@
+{
+  "id": "6ac74f8a656d0794cabdfc66",
+  "uuid": "d53a4997-d3d2-4d5f-89aa-21cfb6c982e5",
+  "uniqueRecipeCode": "RFR62137-7",
+  "name": "Dinde sauce échalote & grenailles façon bistro",
+  "headline": "avec des carottes violettes & une béarnaise",
+  "description": "Notre dinde est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/dinde-sauce-echalote-and-grenailles-facon-bistro-6ac74f8a656d0794cabdfc66",
+  "slug": "dinde-sauce-echalote-and-grenailles-facon-bistro",
+  "imagePath": "/image/HF_Y27_R206_W01_FR_RFR62137-7_main_low-92b1b842.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "bistrot",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Casserole"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf5faf4af6d531d50b75",
+      "name": "Grenailles",
+      "type": "baby-potatoes",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405bff4b9d07cd5d38d7c6c",
+      "name": "Carotte violette",
+      "type": "carrot-purple",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfc5b9d07cd5d38d7bce",
+      "name": "Échalote",
+      "type": "shallot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf5eb0da19477798622e",
+      "name": "Escalope de dinde",
+      "type": "slices-of-turkey-fillet",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "69787d026aaab04ab650e447",
+      "name": "Sauce béarnaise",
+      "type": "bearnaise-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nLavez les grenailles, coupez les grosses en 2 et laissez les autres entières.\nÉpluchez les carottes et coupez-les 8 bâtonnets de 4-5 cm."
+    },
+    {
+      "index": 2,
+      "text": "Disposez les légumes sur une plaque recouverte de papier sulfurisé, arrosez-les avec un filet d’huile d’olive par personne, puis salez et poivrez.\nEnfournez-les 30-35 min, ou jusqu'à ce qu'ils soient dorés et que la pointe d'un couteau y rentre facilement. Remuez à mi-cuisson."
+    },
+    {
+      "index": 3,
+      "text": "Effeuillez et ciselez finement le persil.\nCiselez finement l'échalote et l'ail.\nSalez et poivrez les deux faces de la dinde. Faites chauffer une poêle à feu moyen-vif avec un filet d'huile d'olive et faites-y dorer la dinde 4-6 min de chaque côté, ou jusqu’à ce qu'elle soit cuite à cœur. Adaptez le temps de cuisson selon l’épaisseur des filets. Réservez hors de la poêle. Gardez-la pour la prochaine étape."
+    },
+    {
+      "index": 4,
+      "text": "Remettez la poêle à feu moyen avec une noix de beurre.\nAjoutez l'échalote et l'ail. Faites revenir 4-5 min. Déglacez la poêle avec un filet de vinaigre de balsamique blanc (ou du vin blanc).\nSaupoudrez le persil et, par personne : 50 ml d'eau et ¼ cube de bouillon émietté. Faites réduire 1-2 min, ou jusqu'à ce que la sauce épaississe légèrement. Réservez à couvert."
+    },
+    {
+      "index": 5,
+      "text": "Dans une petite casserole, ajoutez la sauce béarnaise.\nFaites-la réchauffer 30 secondes à feu très doux en remuant régulièrement.\nVersez un filet d'eau si la sauce tranche. \n5 min avant la fin de cuisson des légumes, versez le miel sur les carottes et mélangez bien."
+    },
+    {
+      "index": 6,
+      "text": "Servez la dinde, les carottes et les grenailles dans les assiettes. Nappez la viande de la sauce à l'échalote.\nServez la sauce béarnaise dans un petit pot à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-12T12:51:11+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:38:08+00:00",
+  "archivedAt": "2026-12-26T12:39:47.523Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f8a656d0794cabdfc66?country=FR&locale=fr-FR"
+}

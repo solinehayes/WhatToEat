@@ -1,0 +1,163 @@
+{
+  "id": "6ac74f9ee8240929364900d3",
+  "uuid": "c2ae0399-d1d8-4d2e-b6d0-ff462448395f",
+  "uniqueRecipeCode": "QFR62135-8",
+  "name": "Conchiglie crémeuses au fenouil & mortadelle",
+  "headline": "avec du grana padano AOP & des pignons de pin",
+  "description": "Ingrédient à la une dans votre Box ! Les copeaux de grana padano AOP offrent une qualité exceptionnelle avec leur label AOP. 100% d’origine italienne, ils apportent une touche authentique et savoureuse à ce plat.",
+  "url": "https://www.hellofresh.fr/recipes/conchiglie-cremeuses-au-fenouil-and-mortadelle-6ac74f9ee8240929364900d3",
+  "slug": "conchiglie-cremeuses-au-fenouil-and-mortadelle",
+  "imagePath": "/image/HF_Y27_R221_W01_FR_QFR62135-8_main_high-fc264119.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "quick",
+    "season-autumn",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "traces-of-egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Passoire",
+    "Sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6aa0f5d3ab95f37e5f0beebd",
+      "name": "Conchiglie",
+      "type": "conchiglie",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf45b0da1947779861e1",
+      "name": "Pignons de pin",
+      "type": "pine-nuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6968ac1ed936c3797e0f6827",
+      "name": "Mortadelle",
+      "type": "mortadella",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf3eb9d07cd5d38d79ed",
+      "name": "Crème de basilic",
+      "type": "basil-cream",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694032b71101204cae752e61",
+      "name": "Mascarpone",
+      "type": "mascarpone",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073bc59c6d10cd16eab640",
+      "name": "Copeaux de grana padano AOP",
+      "type": "grana-padano-shavings",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nFaites-y cuire les conchiglie 10-12 min. Réservez ¼ louche d'eau de cuisson par personne, égouttez-les et réservez-les.\nCoupez le fenouil en quartiers. Retirez-en la partie dure et coupez les quartiers en très fines tranches. Réservez éventuellement les fanes pour décorer le plat final."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement l'oignon et l'ail.\nFaites chauffer une sauteuse à feu vif et faites-y dorer les pignons de pin à sec 1-2 min, ou jusqu'à ce qu'ils soient colorés. Réservez-les hors de la sauteuse.\nFaites chauffer la sauteuse à nouveau avec un filet d'huile d'olive et une noix de beurre à feu moyen-vif. Faites revenir l'oignon et le fenouil avec un filet d'eau, à couvert 10-12 min, ou jusqu'à ce qu'ils soient fondants. Déglacez avec le vinaigre balsamique blanc (ou de riz)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, déchirez la mortadelle avec vos mains.\nDans la sauteuse, ajoutez l'ail, la crème de basilic et ½ sachet d'épices à l'italienne (ça pique ! Dosez-les selon votre goût) par personne. Faites revenir 1-2 min de plus.\nIncorporez le mascarpone, la moitié du grana padano et de la mortadelle, les pâtes et l'eau de cuisson réservée. Salez et poivrez.\nMélangez bien jusqu'à ce que la sauce enrobe les pâtes."
+    },
+    {
+      "index": 4,
+      "text": "Servez les pâtes dans les assiettes creuses.\nGarnissez avec les pignons, le reste de mortadelle et de grana padano.\nDécorez le plat avec des fanes de fenouil."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-22T07:43:33+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:08:12+00:00",
+  "archivedAt": "2026-12-26T12:39:59.527Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f9ee8240929364900d3?country=FR&locale=fr-FR"
+}

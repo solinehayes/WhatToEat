@@ -1,0 +1,173 @@
+{
+  "id": "6ac74fb72b31f6366f47a831",
+  "uuid": "b55b60a9-9af0-499c-a00a-f9df02d7b201",
+  "uniqueRecipeCode": "RFR61334-19",
+  "name": "Blanquette de saumon au navet de Cyril Lignac",
+  "headline": "avec une sauce poulette & du curcuma",
+  "description": "Avec 4 recettes exclusives de Cyril Lignac chaque mois au menu HelloFresh, il va y avoir de quoi se prendre pour un chef. Et se faire plaisir à table. Comme il le dit si bien : « Tu vas te régaler en toute simplicité. »",
+  "url": "https://www.hellofresh.fr/recipes/blanquette-de-saumon-au-navet-de-cyril-lignac-6ac74fb72b31f6366f47a831",
+  "slug": "blanquette-de-saumon-au-navet-de-cyril-lignac",
+  "imagePath": "/image/HF_Y27_R240_W01_FR_RFR61334-19_main_overlay_Cyril-Lignac_Menu-Page_high-18d930f4.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "pescatarian",
+    "ineligible-for-recommendation",
+    "eggs-not-included",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "regional-specialty",
+    "pork-free",
+    "curries",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "fish",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Sauteuse avec couvercle",
+    "Casserole",
+    "Fouet"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 20,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "65652def2d94ad532d62148e",
+      "name": "Navet",
+      "type": "turnip",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bd29c6d10cd16eab652",
+      "name": "Filet de saumon",
+      "type": "salmon-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22af4af6d531d50a6e",
+      "name": "Aneth et ciboulette",
+      "type": "fresh-dill-and-chives",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf8bb9d07cd5d38d7b0d",
+      "name": "Curcuma en poudre",
+      "type": "ground-turmeric",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréparez le bouillon avec de l'eau chaude.\nCoupez l'oignon en fines demi-lunes.\nÉpluchez ou lavez bien les pommes de terre et coupez-les en dés de 2 cm.\nÉpluchez et coupez le navet en dés de 2 cm.\nÉpluchez et coupez la carotte en fines demi-lunes de 5 mm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d’olive avec une noisette de beurre dans une sauteuse à feu moyen-vif.\nFaites-y revenir l'oignon 3-4 min en remuant régulièrement, puis ajoutez les légumes pour les faire revenir 3-4 min. \nVersez le bouillon et baissez le feu. Couvrez et laissez mijoter 10-12 min, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans la carotte."
+    },
+    {
+      "index": 3,
+      "text": "En attendant, coupez le citron en quartiers.\nRetirez la peau du saumon avec un couteau pointu (voir L'ASTUCE), puis coupez-le en gros dés de taille égale.\nEffeuillez et ciselez l'aneth et la ciboulette.\n\nL'ASTUCE DU CHEF : Pour ôter la peau du poisson, inclinez légèrement la lame vers celle-ci. Faites-la glisser sur toute la longueur du filet à plat en maintenant fermement la peau avec votre main."
+    },
+    {
+      "index": 4,
+      "text": "Lorsque les légumes sont presque cuits, ajoutez les dés de saumon et faites-les pocher 4-5 min, ou jusqu'à ce qu'ils soient cuits à cœur. Ne remuez pas votre mijoté pendant la cuisson du poisson pour éviter qu'il s'effrite.  \nUne fois cuit, débarrassez le saumon dans une assiette."
+    },
+    {
+      "index": 5,
+      "text": "Récupérez le bouillon de la sauteuse des légumes et faites-le réduire dans une petite casserole 3-4 min à feu moyen-doux. Versez la crème et ⅓ sachet de curcuma par personne et laissez réduire le tout 3-4 min de nouveau.\nHors du feu, incorporez le jaune d'œuf et quelques gouttes de jus de citron. Mélangez avec un fouet, puis ajustez l'assaisonnement en sel et poivre."
+    },
+    {
+      "index": 6,
+      "text": "Ajoutez délicatement la sauce et le saumon dans la sauteuse pour lier le tout, puis servez le mijoté dans des assiettes creuses. \nParsemez le tout d'aneth et de ciboulette."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:05+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T13:31:53+00:00",
+  "archivedAt": "2026-12-26T12:40:09.500Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fb72b31f6366f47a831?country=FR&locale=fr-FR"
+}
