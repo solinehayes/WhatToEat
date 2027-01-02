@@ -1,0 +1,192 @@
+{
+  "id": "6ac74fdde824092936490219",
+  "uuid": "bf491080-ed18-40bc-b266-6dc8826addea",
+  "uniqueRecipeCode": "RFR56613-5",
+  "name": "Poké Bowl : crevettes, grenade & avocat",
+  "headline": "avec des radis & des cacahuètes croquantes",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/poke-bowl-crevettes-grenade-and-avocat-6ac74fdde824092936490219",
+  "slug": "poke-bowl-crevettes-grenade-and-avocat",
+  "imagePath": "/image/HF_Y26_R291_W02_FR_PFR29804569-13_Main_edit_high-af6a80e8.jpg",
+  "cuisines": [
+    "Hawaiian"
+  ],
+  "tags": [
+    "worldwide",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "sesame",
+    "crustaceans",
+    "soya",
+    "gluten",
+    "wheat",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Passoire",
+    "Casserole",
+    "Râpe",
+    "Éplucheur",
+    "Sauteuse",
+    "Bol",
+    "Petit bol"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "64073bbb9c6d10cd16eab635",
+      "name": "Huile de sésame",
+      "type": "sesame-oil",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073cdc9c6d10cd16eab6fa",
+      "name": "Crevettes",
+      "type": "grey-shrimp",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf9fb9d07cd5d38d7b57",
+      "name": "Avocat",
+      "type": "avocado",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfeab0da194777986416",
+      "name": "Radis",
+      "type": "radish",
+      "amount": 0.5,
+      "unit": "botte(s)"
+    },
+    {
+      "id": "6405bf7ab0da19477798629a",
+      "name": "Grenade",
+      "type": "pomegranate",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1.5,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez, puis rincez-le à l'eau froide et égouttez-le de nouveau.\nMélangez-y la moitié de l’huile de sésame, ainsi que ½ cs de vinaigre balsamique blanc (ou de riz) par personne. Salez et poivrez."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez le blanc et le vert de l'oignon nouveau séparément.\nCiselez l’ail.\nÉpluchez et râpez la carotte."
+    },
+    {
+      "index": 3,
+      "text": "Épongez les crevettes avec de l'essuie-tout.\nFaites chauffer un filet d’huile de tournesol dans une sauteuse à feu moyen-vif.\nFaites-y revenir les crevettes et le blanc de l'oignon nouveau 3-4 min.\nAjoutez l'ail et faites revenir 1-2 min de plus, ou jusqu’à ce que les crevettes soient légèrement dorées. Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Coupez l’avocat en deux, retirez le noyau, prélevez la chair avec une cuillère, puis coupez-la en fines tranches. Équeutez et coupez les radis en fines rondelles (comptez-en 3-4 par personne et coupez-les en quarts si vous êtes plus de 2 à table).\nCoupez la grenade en quatre et retirez-en les graines (faites-le au-dessus de l'évier pour ne pas vous tacher). Prélevez une vingtaine de graines par personne. \n\nL'ASTUCE DU CHEF : Dégustez les graines de grenade restantes en salade, en dessert avec du yaourt, ou nature, tout simplement !"
+    },
+    {
+      "index": 5,
+      "text": "Dans un bol, mélangez la carotte râpée avec un filet d’huile de tournesol et de vinaigre balsamique.\nDans un petit bol, mélangez le reste de l’huile de sésame avec la sauce soja et 1 cc de miel par personne."
+    },
+    {
+      "index": 6,
+      "text": "Disposez le riz en base dans des grands bols ou des assiettes creuses. \nRépartissez en cercle par-dessus : les crevettes, les tranches d’avocat, les radis, la carotte râpée, la grenade et les cacahuètes. Saupoudrez du vert d'oignon nouveau.\nNappez de sauce. Dégustez en prélevant un peu de tous les éléments avec la sauce."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:26+00:00",
+  "hellofreshUpdatedAt": "2026-12-31T11:44:04+00:00",
+  "archivedAt": "2027-01-02T13:16:34.647Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fdde824092936490219?country=FR&locale=fr-FR"
+}

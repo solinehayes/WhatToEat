@@ -1,0 +1,188 @@
+{
+  "id": "6ac74fd2656d0794cabdfe6c",
+  "uuid": "e9ec71e7-0652-4863-a157-19a9ec7e9f60",
+  "uniqueRecipeCode": "RFR20080-23",
+  "name": "Velouté au potimarron, persil & granola maison",
+  "headline": "avec des croûtons & du yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-au-potimarron-persil-and-granola-maison-6ac74fd2656d0794cabdfe6c",
+  "slug": "veloute-au-potimarron-persil-and-granola-maison",
+  "imagePath": "/image/HF_Y24_R210_W40_FR_RFR20080-1_Main_high-4c466aa5.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "family-friendly",
+    "veggie",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "walnuts",
+    "nuts",
+    "milk",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-walnuts",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-macadamia",
+    "traces-of-cashew_nuts",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-hazelnuts",
+    "traces-of-pistachio"
+  ],
+  "utensils": [
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Éplucheur",
+    "Râpe",
+    "Saladier",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 55,
+  "totalTimeMin": 30,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf1ab0da194777986149",
+      "name": "Potimarron",
+      "type": "hokkaido-pumpkin",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6919e2041d103273ffd5296c",
+      "name": "Petit pain",
+      "type": "white-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a5f3327788d6aebbf5cea5e",
+      "name": "Noix concassées",
+      "type": "walnuts-pieces",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073babdf6297bb5beef102",
+      "name": "Graines de courge",
+      "type": "pumpkin-seeds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "687849ae5a587f17f45981cc",
+      "name": "Graines de tournesol",
+      "type": "sunflower-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfb6b9d07cd5d38d7ba3",
+      "name": "Noix de muscade",
+      "type": "nutmeg",
+      "amount": 1,
+      "unit": "pincée(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 190°C (170°C chaleur tournante).\nCiselez finement l'ail et l'oignon.\nFaites chauffer un filet d’huile d’olive dans une marmite et faites-y revenir l’oignon et l’ail 5 min à feu moyen, ou jusqu'à ce que l'oignon devienne translucide."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, préparez le bouillon avec de l'eau chaude.\nPelez le potimarron avec un couteau aiguisé ou un éplucheur. Évidez-le, puis coupez-le en dés de 1-2 cm. Ajoutez le potimarron à la marmite et faites dorer le tout 3-5 min en remuant régulièrement.\nVersez le bouillon, portez à ébullition, puis couvrez, baissez le feu et laissez cuire 20 min à feu moyen-doux, ou jusqu'à ce que le potimarron soit fondant.\n\nLE SAVIEZ-VOUS ? La peau du potimarron est comestible : vous n’êtes pas obligé de l’éplucher. Le rendu final sera moins lisse, mais tout aussi bon !"
+    },
+    {
+      "index": 3,
+      "text": "Coupez le pain en petits croûtons de 5 mm environ. Effeuillez et ciselez le persil. \nDans un grand bol ou un saladier, ajoutez les croûtons, toutes les noix et graines, la moitié du persil, ½ cc de miel par personne ainsi qu'un généreux filet d'huile d'olive. Salez et poivrez. Mélangez bien."
+    },
+    {
+      "index": 4,
+      "text": "Disposez la préparation sur une plaque recouverte de papier sulfurisé.\nEnfournez le tout 20 min dans la partie basse du four en remuant de temps à autre, ou jusqu'à ce que le granola et les croûtons soient bien dorés.\n\nL'ASTUCE DU CHEF : Surveillez bien la cuisson, car les noix et graines peuvent colorer très vite !"
+    },
+    {
+      "index": 5,
+      "text": "Contrôlez la cuisson du potimarron avec la pointe d’un couteau. Si elle s’enfonce sans forcer, le potimarron est cuit.\nVersez la moitié du yaourt, râpez un peu de noix de muscade par-dessus (selon votre goût). Rectifiez l'assaisonnement en sel et en poivre.\nRéduisez le tout en velouté onctueux avec un mixeur plongeant."
+    },
+    {
+      "index": 6,
+      "text": "Servez le velouté dans des bols profonds ou des assiettes creuses. Ajoutez le reste de yaourt par-dessus. \nAu moment de déguster, saupoudrez de granola, de croûtons et du persil restant."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:25+00:00",
+  "hellofreshUpdatedAt": "2026-12-31T12:30:11+00:00",
+  "archivedAt": "2027-01-02T13:16:30.095Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fd2656d0794cabdfe6c?country=FR&locale=fr-FR"
+}

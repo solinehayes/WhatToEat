@@ -1,0 +1,177 @@
+{
+  "id": "6ac75016e8240929364903ca",
+  "uuid": "9d6a75fb-0a0c-4f92-b79a-1944c8ec7530",
+  "uniqueRecipeCode": "QFR61270-6",
+  "name": "Bowl d'hiver : orzo, chorizo & betterave",
+  "headline": "avec des amandes effilées & une sauce yaourt",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-dhiver-orzo-chorizo-and-betterave-6ac75016e8240929364903ca",
+  "slug": "bowl-dhiver-orzo-chorizo-and-betterave",
+  "imagePath": "/image/HF_Y27_R218_W02_FR_QFR61270-6_main_edited_high-dffe5ccb.jpg",
+  "cuisines": [
+    "Fusion cuisine"
+  ],
+  "tags": [
+    "quick",
+    "season-winter",
+    "season-autumn",
+    "season-summer",
+    "season-spring",
+    "dinner-bowls",
+    "world-flavors",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "nuts",
+    "almonds",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-peanuts"
+  ],
+  "utensils": [
+    "Casserole",
+    "Râpe",
+    "Passoire",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6879957ec30d33981f9ac4ed",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf85af4af6d531d50bf0",
+      "name": "Betteraves rouges cuites",
+      "type": "cooked-beetroot",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "659ff66d70cc438cf4f7a98c",
+      "name": "Dés de chorizo",
+      "type": "chorizo-diced",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6ad0d8467ab566d48263c222",
+      "name": "Paprika fumé en poudre",
+      "type": "smoked-paprika",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "67d19dba08ede577c31f0e0d",
+      "name": "Fromage à la grecque",
+      "type": "greek-style-cheese",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba7df6297bb5beef0f8",
+      "name": "Amandes effilées",
+      "type": "flaked-almonds",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition pour l'orzo."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, coupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en demi-lunes d'environ 1 cm.\nCoupez les betteraves en dés d'environ 1 cm. \nLavez bien le citron et prélevez-en le zeste avec une râpe fine.\nFaites cuire l'orzo 10-12 min dans l'eau bouillante, puis égouttez-le et laissez-le refroidir."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Ajoutez le poireau, le chorizo, du sel, du poivre, une pincée de zeste de citron et ½ sachet de paprika par personne. Faites revenir 7-8 min, ou jusqu'à ce que le poireau soit fondant.\nDans un saladier, faites une vinaigrette en mélangeant un généreux filet d'huile d'olive avec, par personne : le jus de ¼ citron, ½ cc de miel, ½ cc de moutarde, ½ cc de vinaigre de cidre (ou vinaigre de vin). Salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Incorporez l'orzo, la betterave et la salade dans le saladier, puis mélangez-les avec la vinaigrette. \nServez la salade d'orzo dans des assiettes creuses. Ajoutez par-dessus le poireau et le chorizo. \nVersez le yaourt en filet. \nÉmiettez par-dessus le fromage à la grecque. \nAgrémentez d'amandes effilées."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-15T13:43:03+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:54:02+00:00",
+  "archivedAt": "2027-01-02T13:16:41.752Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75016e8240929364903ca?country=FR&locale=fr-FR"
+}

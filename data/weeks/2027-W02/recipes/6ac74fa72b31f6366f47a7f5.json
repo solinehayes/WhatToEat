@@ -1,0 +1,185 @@
+{
+  "id": "6ac74fa72b31f6366f47a7f5",
+  "uuid": "b4655de0-e1f5-4f10-984f-5ab4f76c0cef",
+  "uniqueRecipeCode": "RFR29804097-19",
+  "name": "La Viking : saumon fumé, fenouil & ricotta",
+  "headline": "avec de la pomme & des croûtons aux noix",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/la-viking-saumon-fume-fenouil-and-ricotta-6ac74fa72b31f6366f47a7f5",
+  "slug": "la-viking-saumon-fume-fenouil-and-ricotta",
+  "imagePath": "/image/HF_Y24_R231_W48_FR_RFR29804097-3_Main_high-99970676.jpg",
+  "cuisines": [
+    "Fusion"
+  ],
+  "tags": [
+    "calorie-smart",
+    "extra-vegetables",
+    "healthy",
+    "pescatarian",
+    "ineligible-for-recommendation",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "dinner-bowls",
+    "world-flavors",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "wheat",
+    "nuts",
+    "gluten",
+    "walnuts",
+    "milk",
+    "fish",
+    "traces-of-milk",
+    "traces-of-hazelnuts",
+    "traces-of-egg",
+    "traces-of-almonds",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "maycontaintracesofallergens",
+    "traces-of-macadamia",
+    "traces-of-pecan_nuts",
+    "traces-of-brazil_nuts",
+    "traces-of-cashew_nuts",
+    "traces-of-pistachio",
+    "traces-of-peanuts",
+    "traces-of-walnuts"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier",
+    "Bol",
+    "Poêle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf84b0da1947779862b9",
+      "name": "Aneth",
+      "type": "dill",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6ad1ef4377fe6809080e38b2",
+      "name": "Pomme",
+      "type": "apple",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe5af4af6d531d50d2c",
+      "name": "Fenouil",
+      "type": "fennel",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69246a9f01ae5540a927fae6",
+      "name": "Petit pain aux noix",
+      "type": "walnut-bread-roll",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bad9c6d10cd16eab61e",
+      "name": "Ricotta",
+      "type": "ricotta-cheese",
+      "amount": 0.5,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "687849ae5a587f17f45981cc",
+      "name": "Graines de tournesol",
+      "type": "sunflower-seeds",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "65de16c6727665892bfcc327",
+      "name": "Saumon fumé à froid",
+      "type": "smoked-salmon",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCiselez très finement l’oignon (voir L'ASTUCE). Effeuillez et ciselez l’aneth. Épluchez et taillez la carotte en rubans avec l’éplucheur. Retirez le trognon de la pomme, puis coupez-la en bâtonnets et le citron en quartiers.\nPréchauffez le four à 180°C (160°C chaleur tournante).\n\nL'ASTUCE DU CHEF : Si vous n'appréciez pas le goût de l'oignon cru, vous pouvez diminuer la quantité utilisée ou ne pas en mettre."
+    },
+    {
+      "index": 2,
+      "text": "Coupez le fenouil en quatre et retirez sa partie centrale ainsi que ses tiges (qui sont les parties les plus dures).\nCoupez-le en très fines lanières (plus elles seront fines, plus il sera agréable de déguster le fenouil cru).\nRéservez éventuellement les fanes pour le service."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les petits pains aux noix en petits dés.\nDisposez-les sur une plaque recouverte de papier sulfurisé.\nAjoutez un petit filet d'huile d'olive, du sel et du poivre, puis enfournez-les 7-10 min, ou jusqu'à ce que les croûtons soient dorés.\n\nL'ASTUCE DU CHEF : Si vous voulez gagner du temps, vous pouvez également toaster le pain avec un grille-pain et le couper en petits cubes par la suite."
+    },
+    {
+      "index": 4,
+      "text": "Dans un saladier, pressez le jus de ¼ citron par personne (selon votre goût), un filet d'huile d'olive et le miel. Salez et poivrez, puis mélangez.\nAjoutez la moitié de l'aneth ainsi que le fenouil, les rubans de carotte, l'oignon (selon votre goût) et la pomme. Mélangez et réservez au frais.\n\nLE SAVIEZ-VOUS ? L'acidité contenue dans le jus de citron permettra à la pomme de ne pas s'oxyder et donc de rester bien blanche."
+    },
+    {
+      "index": 5,
+      "text": "Mélangez la moitié de l'aneth restante dans un bol avec ¼ de ricotta par personne. Ajoutez un petit filet d'huile d'olive par personne, salez, poivrez et mélangez.\nFaites chauffer une petite poêle à feu vif et faites-y griller les graines de tournesol 1-2 min, ou jusqu'à ce qu'elles commencent à sauter. Réservez-les hors de la poêle.\n\nLE SAVIEZ-VOUS ? La torréfaction retire l’humidité d’un aliment et concentre sa saveur."
+    },
+    {
+      "index": 6,
+      "text": "Coupez le saumon fumé en lanières.\nServez la salade dans les assiettes. Ajoutez le saumon par-dessus, puis les croûtons, la ricotta et les graines de tournesol. Ajustez l'assaisonnement en sel et poivre."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:05+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T07:58:59+00:00",
+  "archivedAt": "2027-01-02T13:16:16.822Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fa72b31f6366f47a7f5?country=FR&locale=fr-FR"
+}

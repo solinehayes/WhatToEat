@@ -1,0 +1,162 @@
+{
+  "id": "6ac74fe8e82409293649028d",
+  "uuid": "a4c33aae-fafb-425c-9936-b7b0f6bc3867",
+  "uniqueRecipeCode": "PFR58960-6",
+  "name": "Cabillaud en croûte de parmesan & purée",
+  "headline": "avec du céleri-rave rôti & une sauce citron",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/cabillaud-en-croute-de-parmesan-and-puree-6ac74fe8e82409293649028d",
+  "slug": "cabillaud-en-croute-de-parmesan-and-puree",
+  "imagePath": "/image/HF_Y27_R291_W02_FR_PFR58960-6_main_high-2bfacde6.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "premium-ingredient",
+    "season-autumn",
+    "season-winter",
+    "season-spring",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "gluten",
+    "wheat",
+    "fish",
+    "celery",
+    "traces-of-mustard",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Bol",
+    "Râpe",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Presse-purée",
+    "Passoire"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 40,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bba683721c9a32b074e",
+      "name": "Parmigiano Reggiano AOP",
+      "type": "parmigiano-reggiano",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6a3d3d9c0875049c063d179d",
+      "name": "Origan séché",
+      "type": "dried-oregano",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67a5f65eceafcc38a347a0bd",
+      "name": "Filet de cabillaud sans peau",
+      "type": "salted-cod-skinless",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6571fb0a5f16c7f6c6784fe3",
+      "name": "Dés de céleri-rave",
+      "type": "diced-celeriac",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf3caf4af6d531d50ad3",
+      "name": "Ciboulette",
+      "type": "chives",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 3,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 200°C (180°C chaleur tournante).\nÉpluchez les pommes de terre et coupez-les en gros dés.\nMettez-les dans une casserole avec une pincée de sel et versez de l'eau à hauteur.\nPortez à ébullition et faites cuire 15-17 min. Contrôlez la cuisson avec la pointe d'un couteau."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine.\nRâpez le parmesan et la moitié de l'ail.\nDans un bol, mélangez la chapelure panko avec un filet d'huile d'olive, le parmesan, l'ail, ½ cc d'origan séché par personne et une pincée de zeste de citron. Salez et poivrez. \nDisposez les filets de cabillaud sur une assiette, puis épongez-les avec de l'essuie-tout.\nCouvrez les filets avec le mélange de chapelure, puis pressez fermement pour qu'il accroche."
+    },
+    {
+      "index": 3,
+      "text": "Sur une plaque recouverte de papier sulfurisé, ajoutez le céleri.\nMélangez-le avec un filet d’huile d’olive, ½ cc d'origan séché par personne, du sel et du poivre.\nEnfournez-les 5 min.\nSortez la plaque et placez les filets de cabillaud en croûte dessus, puis remettez le tout au four.\nPoursuivez la cuisson 10-12 min, ou jusqu'à ce que la croûte soit dorée, le poisson cuit à cœur (sa chair doit être d'un blanc opaque) et le céleri fondant."
+    },
+    {
+      "index": 4,
+      "text": "Ciselez la ciboulette et le reste de l'ail.\nFaites fondre une noix de beurre à feu doux dans une petite casserole, puis faites-y revenir l'ail 1-2 min, ou jusqu'à ce qu'il commence à dorer.\nDéglacez avec le jus de ¼ citron par personne et laissez réduire jusqu'à ce que la majeure partie se soit évaporée.\nIncorporez une autre noix de beurre, en fouettant à feu très doux.\nUne fois la sauce épaissie, ajoutez ⅓ de la ciboulette, salez et poivrez, puis transférez-la dans un petit bol."
+    },
+    {
+      "index": 5,
+      "text": "Égouttez les pommes de terre en conservant l'eau de cuisson.\nRéduisez-les en purée avec un presse-purée.\nAjoutez une noix de beurre par personne et un filet de lait ou d'eau de cuisson pour l’onctuosité.\nAssaisonnez avec du sel et du poivre (selon votre goût) et ⅓ de la ciboulette, puis mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez le cabillaud en croûte de parmesan, le céleri rôti et la purée dans les assiettes.\nParsemez du reste de ciboulette ciselée.\nAccompagnez de la sauce au citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-28T10:28:02+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:05:18+00:00",
+  "archivedAt": "2027-01-02T13:16:39.911Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fe8e82409293649028d?country=FR&locale=fr-FR"
+}

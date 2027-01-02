@@ -1,0 +1,133 @@
+{
+  "id": "6ac74fbde824092936490162",
+  "uuid": "b6410d6a-04a3-4733-83fb-ca0db4e180ad",
+  "uniqueRecipeCode": "QFR61264-6",
+  "name": "Poulet sauce teriyaki aux champignons",
+  "headline": "avec du riz & du poireau",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-sauce-teriyaki-aux-champignons-6ac74fbde824092936490162",
+  "slug": "poulet-sauce-teriyaki-aux-champignons",
+  "imagePath": "/image/HF_Y27_R224_W02_FR_QFR61264-6_main_high-3d19d4c7.jpg",
+  "cuisines": [
+    "Japonaise"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "season-winter",
+    "season-autumn",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "soya",
+    "gluten",
+    "wheat"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Poêle"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69fa1173cad850dbd5c505ae",
+      "name": "Sauce teriyaki",
+      "type": "teriyaki-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "65a7a87ba4190de833731872",
+      "name": "Farine",
+      "type": "farine-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition. Faites-y cuire le riz 12-14 min, ou jusqu'à ce que le riz soit tendre. Égouttez-le et réservez-le à couvert.\nCoupez le poireau en deux dans l'épaisseur, lavez-le bien, puis coupez-le en fines demi-lunes.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches."
+    },
+    {
+      "index": 2,
+      "text": "Lavez bien le citron et prélevez-en le zeste avec une râpe fine. Coupez-le en quartiers.\nFaites chauffer un filet d’huile de tournesol dans une poêle à feu vif et faites-y cuire le poulet d'un côté, les champignons et le poireau de l'autre 4-6 min. Remuez régulièrement pour qu'ils dorent bien. Poivrez. \n\nL'ASTUCE DU CHEF : Si vous êtes nombreux à table, cuisez le poulet et les légumes séparément."
+    },
+    {
+      "index": 3,
+      "text": "Lorsque le poulet est cuit à cœur, réservez-le, puis ajoutez ½ cc de farine par personne avec les légumes. Mélangez bien. \nVersez la sauce teriyaki et ajoutez, par personne : ¼ sachet de sauce soja et le jus de ¼ citron. Continuez la cuisson 1-2 min, puis ajoutez 50 ml d'eau par personne. \nRemettez le poulet, puis laissez réduire la sauce 3-4 min, ou jusqu'à ce qu'elle soit assez épaisse et enrobe bien le tout. \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans des assiettes creuses et disposez les légumes en sauce à côté.\nCoupez le poulet en tranches, puis servez-le par-dessus.\nSaupoudrez le tout d'une pincée de zeste de citron."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-24T03:33:20+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T12:52:54+00:00",
+  "archivedAt": "2027-01-02T13:16:21.071Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fbde824092936490162?country=FR&locale=fr-FR"
+}

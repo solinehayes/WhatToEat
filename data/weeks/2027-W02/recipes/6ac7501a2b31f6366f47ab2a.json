@@ -1,0 +1,171 @@
+{
+  "id": "6ac7501a2b31f6366f47ab2a",
+  "uuid": "c3e83b6c-3969-4224-939e-933ba044324b",
+  "uniqueRecipeCode": "RFR62118-6",
+  "name": "Burger aux falafels & pickles d'oignons",
+  "headline": "avec un tzatziki & une salade au zaatar",
+  "description": "Ingrédient à la une dans votre Box ! Ce yaourt à la grecque est produit 100% par la Laiterie du Forez. Cette entreprise familiale allie savoir-faire et innovation pour une onctuosité unique. Parfait pour sublimer cette recette.",
+  "url": "https://www.hellofresh.fr/recipes/burger-aux-falafels-and-pickles-doignons-6ac7501a2b31f6366f47ab2a",
+  "slug": "burger-aux-falafels-and-pickles-doignons",
+  "imagePath": "/image/HF_Y27_R212_W02_FR_RFR62118-6_main_high-78acb09d.jpg",
+  "cuisines": [
+    "Lebanese"
+  ],
+  "tags": [
+    "worldwide",
+    "extra-vegetables",
+    "healthy",
+    "season-summer",
+    "season-spring",
+    "season-winter",
+    "season-autumn",
+    "handhelds",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "sesame",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "traces-of-egg",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Saladier",
+    "Poêle",
+    "Bol",
+    "Râpe",
+    "Passoire"
+  ],
+  "prepTimeMin": 20,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6acf5ed0cefed4e870e89391",
+      "name": "Falafels",
+      "type": "falafel",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bcd683721c9a32b076b",
+      "name": "Pain burger aux graines",
+      "type": "seeded-burger-bun",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfecb9d07cd5d38d7c51",
+      "name": "Persil plat et menthe",
+      "type": "fresh-flat-leaf-parsley-and-mint",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bf2683721c9a32b078e",
+      "name": "Zaatar",
+      "type": "zaatar",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51234bc1d64f7b96e270f",
+      "name": "Vinaigre de vin rouge ou de cidre",
+      "type": "vinaigre-de-vin-rouge-ou-de-cidre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nCoupez ¼ d'oignon par personne en très fines demi-lunes et mettez-les dans un saladier.\nAjoutez une pincée de sel et de sucre, puis 1 cc de vinaigre de vin rouge par personne. Mélangez bien et laissez reposer. Remuez de temps à autre.\nAplatissez les falafels avec votre main ou le dessous d'un verre."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen-vif. Faites-y revenir les falafels 5-6 min de chaque côté. Réservez-les hors de la poêle.\nOuvrez les pains burger. Faites fondre une noix de beurre dans la même poêle à feu moyen-vif. Posez les pains (côté mie vers le bas) dans le beurre et faites-les dorer légèrement 2-3 min.\n\nL'ASTUCE DU CHEF : si vous avez un grille-pain, faites griller les pains burger jusqu'à ce qu'ils soient légèrement dorés."
+    },
+    {
+      "index": 3,
+      "text": "Râpez ¼ concombre par personne avec une râpe à gros grains, puis pressez-le dans une passoire pour enlever le plus d'eau possible.\nEffeuillez et ciselez le persil et la menthe.\nRâpez l'ail. \nDans un bol, mélangez le yaourt avec le concombre râpé, l'ail, les herbes et ½ cs d'huile d'olive par personne. Salez et poivrez.\nGardez quelques feuilles de salade pour le dressage et coupez le reste en lanières.\nCoupez le reste du concombre en demi-lunes."
+    },
+    {
+      "index": 4,
+      "text": "Recupérez quelques pickles d'oignon pour le burger et mettez-les de côté.\nDans le saladier avec le reste des oignons, incorporez la sucrine, le concombre, ½ sachet de zaatar par personne, un filet d'huile d'olive, du sel et du poivre. Mélangez bien.\nSur une des faces du pain burger, ajoutez le tzatziki, une ou deux feuilles de salade, un peu de pickles d'oignon (selon votre goût) et les falafels.\nRefermez-les et servez-les sur des assiettes avec la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-14T10:52:28+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:09:19+00:00",
+  "archivedAt": "2027-01-02T13:16:43.798Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7501a2b31f6366f47ab2a?country=FR&locale=fr-FR"
+}

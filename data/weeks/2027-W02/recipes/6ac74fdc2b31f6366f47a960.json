@@ -1,0 +1,159 @@
+{
+  "id": "6ac74fdc2b31f6366f47a960",
+  "uuid": "53dad4b5-f10c-48a2-89f5-a87413b664ee",
+  "uniqueRecipeCode": "RFR61140-7",
+  "name": "Velouté carotte-cumin du professeur McGonagall",
+  "headline": "avec ses baguettes feuilletées chèvre-menthe",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/veloute-carotte-cumin-du-professeur-mcgonagall-6ac74fdc2b31f6366f47a960",
+  "slug": "veloute-carotte-cumin-du-professeur-mcgonagall",
+  "imagePath": "/image/HF_Y27_R208_W07_FR_RFR61140-2_main_high-a4ca29ec.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "lto",
+    "season-autumn",
+    "season-spring",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Marmite à soupe ou grande casserole avec couvercle",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Mixeur plongeant"
+  ],
+  "prepTimeMin": 50,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073c039c6d10cd16eab686",
+      "name": "Pâte à tarte",
+      "type": "puff-pastry",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfadb9d07cd5d38d7b8a",
+      "name": "Menthe",
+      "type": "mint",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6943d72735efa043add8dc23",
+      "name": "Fromage de chèvre frais",
+      "type": "rind-off-goats-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nRéservez la pâte au réfrigérateur jusqu'à son utilisation.\nCiselez l'oignon. Épluchez et coupez les carottes en fines demi-lunes de 5 mm. Épluchez les pommes de terre et coupez-les en dés de 1½ cm."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d'huile d'olive dans une marmite à feu moyen-vif. Faites-y revenir l’oignon, les carottes et ⅓ sachet de cumin par personne 2-3 min.\nAjoutez les pommes de terre, versez de l'eau à hauteur, puis émiettez ¼ cube de bouillon par personne par-dessus et portez à ébullition.\nCouvrez, baissez le feu à moyen-doux. Laissez mijoter 30-35 min, ou jusqu'à ce que la pointe d'un couteau rentre facilement dans les légumes."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, effeuillez et ciselez la menthe.\nDisposez le fromage de chèvre et le fromage râpé dans un bol. Ajoutez-y la menthe, poivrez et mélangez.\nÉtalez la pâte sur une plaque recouverte de papier sulfurisé. Étirez 4 coins pour former un carré, puis coupez 4 bandes de pâte."
+    },
+    {
+      "index": 4,
+      "text": "Répartissez la farce au fromage sur toute la surface de chaque bande de pâte.\nTournez chaque bande sur elle-même pour former une torsade. Tirez délicatement sur les extrémités pour leur donner un peu de longueur.\nEnfournez-les 20-25 min, ou jusqu'à ce qu'elles soient bien dorées."
+    },
+    {
+      "index": 5,
+      "text": "Une fois les légumes cuits, versez la crème dans la marmite (gardez-en un peu pour la décoration).\nMixez avec un mixeur plongeant, ou jusqu'à obtenir une texture lisse et onctueuse.\nRectifiez l'assaisonnement selon votre goût.\n\nL'ASTUCE DU CHEF : Ajoutez un peu d'eau ou de lait pour obtenir la texture de soupe désirée."
+    },
+    {
+      "index": 6,
+      "text": "Servez le velouté de carottes dans des assiettes creuses ou dans des bols.\nDessinez la cicatrice de Harry Potter en forme d'éclair sur le velouté avec le reste de la crème.\nDisposez les baguettes feuilletées sur le bord du bol ou de l'assiette."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:26+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:35:34+00:00",
+  "archivedAt": "2027-01-02T13:16:32.735Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fdc2b31f6366f47a960?country=FR&locale=fr-FR"
+}

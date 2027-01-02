@@ -1,0 +1,185 @@
+{
+  "id": "6ac7501ee8240929364903ee",
+  "uuid": "b3eb2f6a-2458-4d75-a838-98ad65eab34c",
+  "uniqueRecipeCode": "RFR47142-11",
+  "name": "Gratin de ravioli ricotta-épinards façon bistro",
+  "headline": "avec du cantal AOP & une fondue de poireaux",
+  "description": "Le cantal AOP, fromage d'origine française possède le label AOP, garantissant une production réalisée dans son territoire d'origine et selon un savoir-faire traditionnel. Ses saveurs vous transporteront directement en Auvergne ! Le fromage utilisé dans ce plat contient de la présure animale.",
+  "url": "https://www.hellofresh.fr/recipes/gratin-de-ravioli-ricotta-epinards-facon-bistro-6ac7501ee8240929364903ee",
+  "slug": "gratin-de-ravioli-ricotta-epinards-facon-bistro",
+  "imagePath": "/image/HF_Y26_R215_W02_FR_RFR47142-4_Main_high-d9ff6cb2.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "veggie",
+    "regional-product",
+    "certified-regional-product",
+    "bistrot",
+    "classic",
+    "family-friendly",
+    "season-winter",
+    "season-spring",
+    "classic-plates",
+    "regional-specialty",
+    "pork-free",
+    "nutri-score-d"
+  ],
+  "allergens": [
+    "milk",
+    "wheat",
+    "gluten",
+    "egg",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Sauteuse avec couvercle",
+    "Râpe",
+    "Passoire",
+    "Plat à four",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf76af4af6d531d50bc7",
+      "name": "Poireau",
+      "type": "leek",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073c13df6297bb5beef178",
+      "name": "Cantal AOP",
+      "type": "cantal-cheese",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6862a8192704234ed77833af",
+      "name": "Tortelloni ricotta-épinards",
+      "type": "tortelloni-with-ricotta-and-spinach",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "69401fd11101204cae752b7a",
+      "name": "Gouda râpé",
+      "type": "grated-gouda-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122a81b4b295e66f025d",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill.\nPendant ce temps, coupez les poireaux en deux dans la longueur, lavez-les bien, puis coupez-les en fines demi-lunes. Ciselez l'ail et l'oignon. \nEffeuillez et ciselez finement le persil."
+    },
+    {
+      "index": 2,
+      "text": "Faites fondre une noix de beurre dans une sauteuse à feu moyen-vif. Faites-y revenir l'oignon, l'ail et le poireau 2 min. Déglacez avec, par personne : ½ cs de vinaigre balsamique blanc (ou de riz) et ½ cc de moutarde. Salez et poivrez.\nVersez de l’eau à mi-hauteur et ajoutez, par personne : ¼ cube de bouillon et ⅓ sachet de thym séché. Couvrez et prolongez la cuisson de 5-7 min. Remuez régulièrement."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, râpez le cantal. \nUne fois le poireau cuit, ajoutez la crème, le gouda et du persil à la sauteuse. Mélangez jusqu’à ce que l’ensemble soit homogène. \n\nL'ASTUCE DU CHEF : Si le cantal se délite trop au moment de le râper, vous pouvez le tailler en petits cubes."
+    },
+    {
+      "index": 4,
+      "text": "Portez une casserole d’eau salée à ébullition.\nFaites-y cuire les tortelloni 1 min. Égouttez-les."
+    },
+    {
+      "index": 5,
+      "text": "Dans un plat à four préalablement huilé, disposez la moitié de la fondue de poireau, puis les tortelloni et terminez avec le reste de fondue de poireau. \nRecouvrez le tout de cantal.\nEnfournez 10-12 min dans la partie haute du four, ou jusqu'à ce que le fromage soit gratiné."
+    },
+    {
+      "index": 6,
+      "text": "Servez le gratin de tortelloni dans les assiettes.\nSaupoudrez du reste de persil.\n\nL'ASTUCE DU CHEF : Si vous n’êtes pas pressé(e), laissez le gratin reposer un peu. La sauce sera ainsi moins liquide et il sera plus facile de le servir."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:11:40+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T05:31:02+00:00",
+  "archivedAt": "2027-01-02T13:16:45.258Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7501ee8240929364903ee?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "6ac74fdde824092936490215",
+  "uuid": "637277a4-0971-491d-a226-983a19a8f8ec",
+  "uniqueRecipeCode": "RFR61288-7",
+  "name": "Mandragore farcie : chou, porc haché & champis",
+  "headline": "avec une purée de carotte & des noisettes",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/mandragore-farcie-chou-porc-hache-and-champis-6ac74fdde824092936490215",
+  "slug": "mandragore-farcie-chou-porc-hache-and-champis",
+  "imagePath": "/image/HF_Y27_R206_W07_FR_RFR61288-2_main_edit_high-b2a8f363.jpg",
+  "cuisines": [
+    "Française"
+  ],
+  "tags": [
+    "egg-free",
+    "season-winter",
+    "classic-plates",
+    "regional-specialty",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "nuts",
+    "hazelnuts",
+    "soya",
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-peanuts",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-milk"
+  ],
+  "utensils": [
+    "Casserole",
+    "Saladier",
+    "Écumoire",
+    "Éplucheur",
+    "Passoire",
+    "Poêle",
+    "Mixeur plongeant",
+    "Plaque de cuisson recouverte de papier sulfurisé"
+  ],
+  "prepTimeMin": 60,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "64073f16df6297bb5beef2b7",
+      "name": "Chou vert frisé",
+      "type": "savoy-cabbage",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 3,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "668dd0f26d9531676611937b",
+      "name": "Noisettes grillées",
+      "type": "roasted-hazelnuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6943fc2935efa043add8e16d",
+      "name": "Cheddar râpé",
+      "type": "grated-cheddar-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5121d81b4b295e66f0254",
+      "name": "Œuf",
+      "type": "oeuf",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition. Préparez un saladier d'eau froide (avec des glaçons si vous en avez). \nPréchauffez le four à 220°C (200°C en chaleur tournante)."
+    },
+    {
+      "index": 2,
+      "text": "Coupez la base dure du chou, réservez 2 grandes feuilles par personne, puis hachez le reste finement.\nPlongez les feuilles de chou réservées dans l'eau bouillante, laissez-les cuire 3-4 min, puis plongez-les dans l'eau froide. Conservez la casserole d'eau chaude pour la suite.\nÉpluchez les carottes et coupez-les en rondelles.\nPlongez-les dans l'eau bouillante et faites-les cuire 15-20 min."
+    },
+    {
+      "index": 3,
+      "text": "Épongez les feuilles avec de l'essuie-tout. Avec un couteau, coupez la partie dure centrale, puis réservez les feuilles dans une assiette au réfrigérateur.\nNettoyez les champignons avec un essuie-tout humide, puis coupez-les en tranches.\nCiselez finement l'ail et l'oignon.\nConcassez les noisettes.\nLorsque les carottes sont cuites, égouttez-les, puis remettez-les dans la casserole."
+    },
+    {
+      "index": 4,
+      "text": "Faites chauffer un filet d'huile d'olive dans une grande poêle à feu moyen-vif. Faites revenir, le chou coupé, l'oignon, l'ail, les champignons et ⅓ sachet de thym séché par personne 6-8 min, ou jusqu'à ce que tout soit bien doré. Déglacez avec ¼ sachet de sauce soja par personne. \nMixez les carottes avec un mixeur plongeant jusqu'à obtenir une texture lisse. Ajoutez ½ cs de beurre par personne et mixez jusqu'à incorporation. Salez et poivrez."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, mélangez la chair à saucisse avec les champignons, l'oignon, les noisettes, le cheddar, la chapelure et l'œuf, jusqu'à obtenir une farce qui se tient. \nSortez les feuilles de chou. Prenez deux feuilles et superposez-les légèrement pour avoir une grande feuille. Répartissez une partie de la farce au centre, puis enveloppez-la avec les bords. Répétez l'opération pour avoir un chou farci par personne."
+    },
+    {
+      "index": 6,
+      "text": "Placez les choux farcis, fermeture vers le bas, sur une plaque recouverte de papier sulfurisé. Enfournez-les 20-25 min, ou jusqu'à ce qu'ils soient cuits à cœur. \nAvant de servir, réchauffez la purée de carotte.\nServez-la dans des assiettes creuses. \nDisposez les mandragores farcies par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-20T15:13:11+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T12:52:57+00:00",
+  "archivedAt": "2027-01-02T13:16:34.605Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fdde824092936490215?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "6ac7501be8240929364903e0",
+  "uuid": "6863f5f0-13d2-4d5c-8e80-17c0b5dd2f9e",
+  "uniqueRecipeCode": "QFR53754-4",
+  "name": "Nouilles de riz au porc haché & sauce hoisin",
+  "headline": "avec du beurre de cacahuète & du pak choï",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-de-riz-au-porc-hache-and-sauce-hoisin-6ac7501be8240929364903e0",
+  "slug": "nouilles-de-riz-au-porc-hache-and-sauce-hoisin",
+  "imagePath": "/image/HF_Y26_R225_W15_FR_QFR53754-2_Main_high-feac2a0e.jpg",
+  "cuisines": [
+    "Chinoise"
+  ],
+  "tags": [
+    "worldwide",
+    "quick",
+    "season-spring",
+    "season-summer",
+    "season-autumn",
+    "season-winter",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "soya",
+    "peanuts",
+    "traces-of-nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Éplucheur",
+    "Spatule",
+    "Wok ou sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6ad0c394a36577c915d171b6",
+      "name": "Pak choï",
+      "type": "pak-choi",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf68b9d07cd5d38d7a90",
+      "name": "Nouilles plates de riz",
+      "type": "flat-noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "6a3a911e4e4b173945bd693d",
+      "name": "Farce au porc",
+      "type": "pork-stuffing",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf7cb0da1947779862a5",
+      "name": "Purée de gingembre",
+      "type": "ginger-puree",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bfdfb0da1947779863ee",
+      "name": "Lait de coco",
+      "type": "coconut-milk",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6875a26ea5a49c635d8b0578",
+      "name": "Sauce hoisin",
+      "type": "hoisin-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bd39c6d10cd16eab653",
+      "name": "Beurre de cacahuètes",
+      "type": "peanut-butter",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122fbc1d64f7b96e270d",
+      "name": "Miel",
+      "type": "miel-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau à ébullition. \nÔtez la base dure du pak choï, puis coupez-le en fines longues lanières.\nCoupez le citron en quartiers.\nCiselez l'ail. Ciselez le blanc et le vert de l'oignon nouveau séparément.\nÉpluchez et coupez la carotte en deux dans l'épaisseur, puis en deux dans la longueur. Coupez-la en fins bâtonnets."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un wok ou sauteuse avec un filet d'huile de tournesol à feu moyen-vif. Ajoutez le blanc d'oignon nouveau et la carotte. Faites revenir 2-3 min.\nIncorporez la farce au porc et faites-y cuire 4-5 min en prenant soin de l'émietter avec le dos d'une spatule. \nIncorporez l'ail, la purée de gingembre (ça pique ! Dosez-la selon votre goût) et le pak choï. Poursuivez la cuisson, 2-3 min.\nFaites cuire les nouilles 4-7 min dans la casserole, ou jusqu'à ce qu'elles soient cuites (goûtez-les pour vérifier la cuisson). Égouttez-les et rincez-les à l'eau froide."
+    },
+    {
+      "index": 3,
+      "text": "Secouez le paquet de lait de coco afin que les éventuels grumeaux se décomposent.\nDéglacez le wok avec ½ cc de vinaigre balsamique blanc (ou du riz) par personne.\nVersez la sauce hoisin, le beurre de cacahuètes, le lait de coco et ½ cc de miel par personne. Mélangez et laissez réduire 3-4 min, ou jusqu'à ce que la sauce soit légèrement épaisse.\nSalez, poivrez et pressez quelques gouttes de citron (selon le goût)."
+    },
+    {
+      "index": 4,
+      "text": "Ajoutez les nouilles au wok et incorporez bien.\nServez les nouilles aux cacahuètes dans des assiettes creuses.\nSaupoudrez de vert d'oignon nouveau.\nServez le quartier restant de citron à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:11:39+00:00",
+  "hellofreshUpdatedAt": "2026-12-30T15:59:39+00:00",
+  "archivedAt": "2027-01-02T13:16:43.781Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac7501be8240929364903e0?country=FR&locale=fr-FR"
+}

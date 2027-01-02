@@ -1,0 +1,163 @@
+{
+  "id": "6ac74f96656d0794cabdfc9a",
+  "uuid": "2c1dbc00-7843-4d08-9c79-5195b110557f",
+  "uniqueRecipeCode": "QFR62247-3",
+  "name": "Bowl de saucisse fumée sauce BBQ-moutarde",
+  "headline": "avec du riz, du maïs & de la salade",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/bowl-de-saucisse-fumee-sauce-bbq-moutarde-6ac74f96656d0794cabdfc9a",
+  "slug": "bowl-de-saucisse-fumee-sauce-bbq-moutarde",
+  "imagePath": "/image/HF_Y27_R205_W02_FR_QFR62247-3_main_edited_high-f01f750b.jpg",
+  "cuisines": [
+    "American"
+  ],
+  "tags": [
+    "quick",
+    "family-friendly",
+    "season-spring",
+    "season-summer",
+    "season-autumn",
+    "season-winter",
+    "dinner-bowls",
+    "world-flavors",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "egg",
+    "mustard"
+  ],
+  "utensils": [
+    "Poêle",
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Éplucheur",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bf7eaf4af6d531d50be0",
+      "name": "Saucisse de porc fumée",
+      "type": "smoked-pork-sausage",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfaeaf4af6d531d50c81",
+      "name": "Salade",
+      "type": "baby-gem-lettuce",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfe9b0da194777986410",
+      "name": "Maïs en conserve",
+      "type": "canned-corn",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073ba69c6d10cd16eab616",
+      "name": "Mayonnaise",
+      "type": "mayonnaise",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6462c7f88c393b044d7447ca",
+      "name": "Épices pour BBQ",
+      "type": "bbq-rub",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6993594728cd689c41ea96da",
+      "name": "Sauce BBQ façon Carolina Gold",
+      "type": "south-carolina-style-bbq-sauce",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "63e5120ebc1d64f7b96e26ff",
+      "name": "Bouillon cube volaille",
+      "type": "cube-de-bouillon-de-volaille-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition avec ¼ cube de bouillon émietté par personne. Faites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. Égouttez-le et réservez-le à couvert.\nCoupez la saucisse en rondelles de 1 cm.\nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y revenir la saucisse 8-10 min, en remuant régulièrement."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, épluchez et râpez la carotte avec une râpe à gros grains.\nCiselez l'ail. Coupez la salade grossièrement.\nÉgouttez le maïs.\nCoupez le citron en quartiers.\nDans un saladier, ajoutez la carotte, le maïs, la mayonnaise, et par personne : ½ cc d'épices BBQ et le jus de ¼ citron. Salez, poivrez et mélangez."
+    },
+    {
+      "index": 3,
+      "text": "Faites une vinaigrette dans un autre saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre. Ajoutez la salade et mélangez.\nDans la poêle avec la saucisse, ajoutez la sauce BBQ façon Carolina Gold, l'ail, un filet d'eau et ½ cc d'épices BBQ par personne.\nLaissez cuire 1-2 min, ou jusqu'à ce que la sauce enrobe bien la saucisse."
+    },
+    {
+      "index": 4,
+      "text": "Servez le riz dans les assiettes.\nDisposez en cercle la saucisse, le maïs slaw et la salade.\nS'il vous en reste, versez la sauce barbecue par-dessus."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-23T11:41:09+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T12:52:52+00:00",
+  "archivedAt": "2027-01-02T13:16:14.960Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f96656d0794cabdfc9a?country=FR&locale=fr-FR"
+}

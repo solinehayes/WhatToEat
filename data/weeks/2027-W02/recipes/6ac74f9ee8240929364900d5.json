@@ -1,0 +1,166 @@
+{
+  "id": "6ac74f9ee8240929364900d5",
+  "uuid": "fdec7c65-bb59-4ba5-a1bd-e0552523f469",
+  "uniqueRecipeCode": "RFR34364-12",
+  "name": "Poulet & chou sauté à la sri lankaise",
+  "headline": "avec une sauce au curry & du riz",
+  "description": "Notre poulet est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/poulet-and-chou-saute-a-la-sri-lankaise-6ac74f9ee8240929364900d5",
+  "slug": "poulet-and-chou-saute-a-la-sri-lankaise",
+  "imagePath": "/image/HF_Y25_R220_W43_FR_RFR34364-4_Main_high-634b38dc.jpg",
+  "cuisines": [
+    "Sri Lankesisk"
+  ],
+  "tags": [
+    "spicy",
+    "healthy",
+    "extra-vegetables",
+    "high-protein",
+    "worldwide",
+    "season-winter",
+    "classic-plates",
+    "pan-asian-plates",
+    "pork-free",
+    "nutri-score-a"
+  ],
+  "allergens": [
+    "mustard",
+    "celery",
+    "milk"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Passoire",
+    "Râpe",
+    "Sauteuse",
+    "Poêle avec couvercle",
+    "Spatule"
+  ],
+  "prepTimeMin": 35,
+  "totalTimeMin": 20,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf80af4af6d531d50be2",
+      "name": "Riz",
+      "type": "basmati-rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf71b0da194777986282",
+      "name": "Chou chinois",
+      "type": "chinese-cabbage",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf99b9d07cd5d38d7b3c",
+      "name": "Piment",
+      "type": "red-pepper",
+      "amount": 0.33,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073bb59c6d10cd16eab62e",
+      "name": "Curry en poudre",
+      "type": "curry-powder",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf28b9d07cd5d38d799c",
+      "name": "Filet de poulet",
+      "type": "chicken-fillet",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 0.66,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d’eau salée à ébullition.\nFaites-y cuire le riz 12-14 min, ou jusqu'à ce qu'il soit tendre. \n\nL’ASTUCE DU CHEF : Une odeur à l’ouverture du poulet est normale : elle est liée à l’emballage qui préserve sa qualité. Laissez-le s’aérer un peu."
+    },
+    {
+      "index": 2,
+      "text": "Pendant ce temps, ciselez l'ail. \nCoupez le chou chinois en fines lanières.\nCoupez l'oignon en fines demi-lunes. \nÉpépinez et ciselez le piment (ça pique ! Dosez-le selon votre goût).\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen-vif. Faites-y revenir l'oignon et le chou, 5-6 min. \nAjoutez l'ail, le piment et ½ cc de curry (ça pique ! Dosez-le selon votre goût) par personne. Remuez 1 min. \nVersez, par personne : 1 cs d'eau, ½ cc de sucre, baissez le feu à moyen-doux et laissez confire 5-6 min de plus en remuant régulièrement. \nLorsque le riz est cuit, égouttez-le et ajoutez le zeste de citron. Réservez-le à couvert."
+    },
+    {
+      "index": 4,
+      "text": "En attendant, épongez le poulet avec de l'essuie-tout, puis salez et poivrez-le des deux côtés. \nFaites chauffer un filet d’huile d’olive dans une poêle à feu moyen-vif. Faites-y dorer le poulet 4-6 min d’un côté, puis retournez-le et couvrez.\nFaites cuire 4-6 min de plus, ou jusqu’à ce que le poulet soit cuit à cœur. Réservez-le hors de la poêle, mais conservez celle-ci pour l'étape suivante. \n\nL'ASTUCE DU CHEF : Adaptez le temps de cuisson selon l’épaisseur des filets."
+    },
+    {
+      "index": 5,
+      "text": "Déglacez la poêle avec ½ cc de vinaigre balsamique blanc (ou de riz), la quantité indiquée de crème, ½ cc de curry par personne et un filet d'eau (1-2 cs d'eau par personne). Grattez bien les sucs de cuisson avec une spatule et laissez cuire 2-3 min à feu moyen, ou jusqu'à ce que la sauce épaississe. \nSalez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Présentez le chou sauté à la sri-lankaise et le riz dans les assiettes. \nServez avec les quartiers de citron et pressez un peu de son jus sur le riz (selon le goût). \nPrésentez avec les filets de poulet. Nappez-les de sauce au curry."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:47+00:00",
+  "hellofreshUpdatedAt": "2026-12-30T15:52:13+00:00",
+  "archivedAt": "2027-01-02T13:16:14.388Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f9ee8240929364900d5?country=FR&locale=fr-FR"
+}

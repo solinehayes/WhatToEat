@@ -1,0 +1,152 @@
+{
+  "id": "6ac74fb3e824092936490135",
+  "uuid": "a07849e3-e6e3-4238-986e-cd76be81e533",
+  "uniqueRecipeCode": "RFR58965-6",
+  "name": "Sardenaira : focaccia aux sardines",
+  "headline": "avec des câpres & des épices à l'italienne",
+  "description": "-",
+  "url": "https://www.hellofresh.fr/recipes/sardenaira-focaccia-aux-sardines-6ac74fb3e824092936490135",
+  "slug": "sardenaira-focaccia-aux-sardines",
+  "imagePath": "/image/HF_Y27_R256_W02_FR_RFR58965-6_main_high-915eea07.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "pescatarian",
+    "quick",
+    "season-autumn",
+    "season-summer",
+    "season-spring",
+    "mediterranean",
+    "pork-free",
+    "pizza-flatbread",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "fish",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "traces-of-sesame",
+    "traces-of-milk",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Casserole",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Saladier"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf41b0da1947779861d8",
+      "name": "Chair de tomates",
+      "type": "tomato-passata",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69aae6d5540e60f740cbf67a",
+      "name": "Focaccia",
+      "type": "focaccia",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6957f1922e3f6a49648f6c85",
+      "name": "Sardines à l'huile d'olive",
+      "type": "sardines",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfb8b0da19477798636a",
+      "name": "Câpres",
+      "type": "capers",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 220°C sur le mode grill. \nCiselez finement l'ail et l'oignon."
+    },
+    {
+      "index": 2,
+      "text": "Faites chauffer un filet d’huile d’olive dans une petite casserole à feu moyen-vif. Faites-y revenir l’oignon et l'ail 4-5 min, ou jusqu’à ce que l’oignon soit translucide. Salez et poivrez.\nAjoutez la chair de tomates, un petit filet d'eau et, par personne : ½ cc de sucre et ⅓ sachet d'épices à l’italienne par personne (ça pique ! Dosez-les selon votre goût).\nLaissez mijoter à feu doux 4-5 min, ou jusqu'à ce que la sauce réduise légèrement. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Coupez le pain focaccia en deux dans l'épaisseur afin d'avoir deux tranches par personne. \nÉtalez la sauce tomate sur les focaccias. Répartissez les sardines et les câpres par dessus.\nEnfournez les focaccias 5-7 min dans la partie haute du four, ou jusqu'à ce qu'elles soient grillées. \nPendant ce temps, faites une vinaigrette dans un saladier en mélangeant un filet d'huile d’olive et de vinaigre balsamique avec du sel et du poivre.\nJuste avant de servir, ajoutez la salade et mélangez."
+    },
+    {
+      "index": 4,
+      "text": "Coupez les sardenairas en deux en diagonale pour obtenir quatre triangles par personne. Servez-les dans les assiettes.\nMettez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-23T14:21:12+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:58:39+00:00",
+  "archivedAt": "2027-01-02T13:16:19.179Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fb3e824092936490135?country=FR&locale=fr-FR"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "6ac75016656d0794cabe00a9",
+  "uuid": "6d6ac3fb-6b86-47b7-bf2d-d38d69339391",
+  "uniqueRecipeCode": "R16681724-16",
+  "name": "Bagel thon-crudités, sauce yaourt & houmous",
+  "headline": "avec une salade au cumin & persil",
+  "description": "Découvrez des recettes qui ont tout bon avec notre sélection de plats à moins de 650 calories par portion ! Sans compromis, préparez des plats gourmands qui vont vous simplifier la vie.",
+  "url": "https://www.hellofresh.fr/recipes/bagel-thon-crudites-sauce-yaourt-and-houmous-6ac75016656d0794cabe00a9",
+  "slug": "bagel-thon-crudites-sauce-yaourt-and-houmous",
+  "imagePath": "/image/HF_Y27_R216_W02_FR_R16681724-16_main_edited_high-f5c611c3.jpg",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "tags": [
+    "quick",
+    "calorie-smart",
+    "healthy",
+    "pescatarian",
+    "season-autumn",
+    "season-winter",
+    "season-summer",
+    "season-spring",
+    "handhelds",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "milk",
+    "egg",
+    "fish",
+    "sesame",
+    "mustard",
+    "traces-of-nuts",
+    "traces-of-sesame",
+    "traces-of-walnuts",
+    "traces-of-almonds",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Éplucheur",
+    "Saladier",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 2,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c000af4af6d531d50d96",
+      "name": "(Mini) Concombre",
+      "type": "cucumber",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf7daf4af6d531d50bdd",
+      "name": "Cumin en poudre",
+      "type": "ground-cumin",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "69411ca7351bdfaa40d7f62f",
+      "name": "Bagel",
+      "type": "bagel",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "64073be1683721c9a32b077d",
+      "name": "Thon au naturel",
+      "type": "tuna-in-water",
+      "amount": 1,
+      "unit": "boîte(s)"
+    },
+    {
+      "id": "64073ba8df6297bb5beef100",
+      "name": "Yaourt à la grecque",
+      "type": "greek-style-natural-yoghurt",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "69f9baedb066be2fe1b53723",
+      "name": "Houmous",
+      "type": "hummus",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "63e5121881b4b295e66f0251",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-extra-vierge-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nSi vous n'avez pas de grille-pain, préchauffez le four à 180°C (160°C chaleur tournante).\nCoupez le concombre en deux, puis coupez-le en demi-lunes.\nTaillez la carotte en longs rubans avec un éplucheur. Terminez au couteau lorsque cela devient fastidieux.\nCoupez le citron en quartiers.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Dans un saladier, préparez la vinaigrette en mélangeant un filet d’huile d’olive avec, par personne : ¼ jus de citron et ¼ sachet de cumin.\nAjoutez la salade, les carottes et la moitié du persil. Salez et poivrez."
+    },
+    {
+      "index": 3,
+      "text": "Coupez les bagels en deux dans l’épaisseur. Enfournez-les 4-6 min sur une plaque recouverte de papier sulfurisé ou toastez-les au grille-pain si vous en avez un.\nÉgouttez le thon, puis émiettez-le avec une fourchette.\nDans un bol, mélangez le yaourt, quelques gouttes de jus de citron (selon le goût) et le reste du persil.\nAjoutez le thon, puis salez et poivrez."
+    },
+    {
+      "index": 4,
+      "text": "Étalez un peu de houmous sur une face, puis garnissez de concombre, de salade de carotte et de thon. Refermez avec l'autre face du bagel.\nAjoutez le reste du concombre dans la salade et servez à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:11:22+00:00",
+  "hellofreshUpdatedAt": "2026-12-30T15:50:32+00:00",
+  "archivedAt": "2027-01-02T13:16:41.799Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac75016656d0794cabe00a9?country=FR&locale=fr-FR"
+}

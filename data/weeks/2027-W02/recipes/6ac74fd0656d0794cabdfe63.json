@@ -1,0 +1,160 @@
+{
+  "id": "6ac74fd0656d0794cabdfe63",
+  "uuid": "c40d231a-cd6a-4949-af38-8598d9dd1129",
+  "uniqueRecipeCode": "RNL0819-65",
+  "name": "Orzo, bœuf haché & duo de fromages",
+  "headline": "avec des épices à l'italienne & des carottes",
+  "description": "Notre bœuf est 100% origine France*.\n*En cas de problème d'approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/orzo-boeuf-hache-and-duo-de-fromages-6ac74fd0656d0794cabdfe63",
+  "slug": "orzo-boeuf-hache-and-duo-de-fromages",
+  "imagePath": "/image/HF_Y25_R205_W16_FR_RNL0819-49_Main_R_high-5e20597b.jpg",
+  "cuisines": [
+    "Italienne"
+  ],
+  "tags": [
+    "family-friendly",
+    "season-autumn",
+    "season-summer",
+    "season-winter",
+    "pasta-noodles",
+    "mediterranean",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "milk",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens",
+    "traces-of-sulphites"
+  ],
+  "utensils": [
+    "Casserole avec couvercle",
+    "Râpe",
+    "Éplucheur",
+    "Spatule",
+    "Wok ou sauteuse avec couvercle"
+  ],
+  "prepTimeMin": 30,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bfbfb0da194777986386",
+      "name": "Carotte",
+      "type": "carrot",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6879957ec30d33981f9ac4ed",
+      "name": "Orzo",
+      "type": "orzo",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "6405bfefb9d07cd5d38d7c59",
+      "name": "Concentré de tomates",
+      "type": "tomato-concentrate",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073bc09c6d10cd16eab63a",
+      "name": "Fromage frais aux herbes",
+      "type": "fresh-herb-cheese",
+      "amount": 1,
+      "unit": "pot(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5121081b4b295e66f024d",
+      "name": "Bouillon de légumes",
+      "type": "bouillon-de-legumes-ml",
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "63e5121cbc1d64f7b96e2705",
+      "name": "Beurre",
+      "type": "beurre-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez la quantité indiquée de bouillon à ébullition dans une casserole pour l'orzo.\n\nLE SAVIEZ-VOUS ? L'orzo est une variété de pâte dont le nom provient de sa forme, le mot « orzo » signifiant « orge » en italien."
+    },
+    {
+      "index": 2,
+      "text": "Ciselez finement les oignons et l'ail.\nÉpluchez la carotte ou lavez-la soigneusement, puis râpez-la."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire l'orzo 10-12 min à feu doux et à couvert dans le bouillon en remuant régulièrement. \nSi l'orzo commence à accrocher, versez de l'eau ou du bouillon supplémentaire.\nUne fois l'orzo cuit, égrainez-le à la fourchette."
+    },
+    {
+      "index": 4,
+      "text": "Faites fondre une noix de beurre dans un wok ou une sauteuse à feu moyen. Faites-y revenir l'oignon et l'ail 1-2 min.\nVersez, par personne : ⅓ sachet de concentré de tomates et ¼ sachet d'épices à l’italienne (ça pique ! Dosez-les selon votre goût).\nIncorporez le bœuf haché et faites revenir 2-3 min en émiettant la viande avec le dos d'une spatule.\nAjoutez la carotte, couvrez et faites cuire 7 min de plus."
+    },
+    {
+      "index": 5,
+      "text": "Incorporez le fromage frais aux herbes à la sauteuse ainsi que 2 cs d'eau par personne et laissez réduire 1 min, ou jusqu'à obtenir la texture onctueuse souhaitée. \nAjoutez l'orzo à la sauteuse. Mélangez. Salez et poivrez."
+    },
+    {
+      "index": 6,
+      "text": "Servez l'orzo dans des assiettes creuses.\nSaupoudrez le tout de fromage râpé."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:25+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T07:55:15+00:00",
+  "archivedAt": "2027-01-02T13:16:30.082Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fd0656d0794cabdfe63?country=FR&locale=fr-FR"
+}

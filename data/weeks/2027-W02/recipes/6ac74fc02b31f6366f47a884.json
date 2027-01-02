@@ -1,0 +1,170 @@
+{
+  "id": "6ac74fc02b31f6366f47a884",
+  "uuid": "9f187be6-f519-44a4-8f05-e42aa11d424a",
+  "uniqueRecipeCode": "QFR60234-4",
+  "name": "Nouilles sautées au porc & chou à la coréenne",
+  "headline": "avec des cacahuètes concassées & du citron",
+  "description": "Notre viande de porc est 100% origine France* et nos charcuteries origine UE.\n*En cas de problème d’approvisionnement nous favorisons des fournisseurs européens de qualité équivalente.",
+  "url": "https://www.hellofresh.fr/recipes/nouilles-sautees-au-porc-and-chou-a-la-coreenne-6ac74fc02b31f6366f47a884",
+  "slug": "nouilles-sautees-au-porc-and-chou-a-la-coreenne",
+  "imagePath": "/image/HF_Y27_R203_W02_FR_QFR60234-4_main_high-94186c95.jpg",
+  "cuisines": [
+    "Coréenne"
+  ],
+  "tags": [
+    "quick",
+    "worldwide",
+    "season-winter",
+    "season-autumn",
+    "pasta-noodles",
+    "pan-asian-plates",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "wheat",
+    "gluten",
+    "oats",
+    "kamut",
+    "barley",
+    "rye",
+    "spelt",
+    "soya",
+    "peanuts",
+    "traces-of-almonds",
+    "traces-of-cashew_nuts",
+    "traces-of-nuts",
+    "traces-of-hazelnuts",
+    "traces-of-brazil_nuts",
+    "traces-of-macadamia",
+    "traces-of-pistachio",
+    "traces-of-walnuts",
+    "traces-of-pecan_nuts",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Râpe",
+    "Casserole avec couvercle",
+    "Spatule",
+    "Wok ou sauteuse",
+    "Passoire"
+  ],
+  "prepTimeMin": 25,
+  "totalTimeMin": 25,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bfe6b9d07cd5d38d7c3f",
+      "name": "Oignon nouveau",
+      "type": "spring-onions",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf3aaf4af6d531d50acd",
+      "name": "Gingembre frais",
+      "type": "ginger",
+      "amount": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "6405bf71b0da194777986282",
+      "name": "Chou chinois",
+      "type": "chinese-cabbage",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf47b0da1947779861e7",
+      "name": "Chair à saucisse",
+      "type": "pork-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6a214753ca82b4c04e08d1a2",
+      "name": "Nouilles de blé",
+      "type": "mie-noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "6407391f9c6d10cd16eab608",
+      "name": "Sauce soja",
+      "type": "soy-sauce",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "69a99dc6e566b4ce79046852",
+      "name": "Sauce bulgogi",
+      "type": "bulgogi-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6a9fdb2cd83fec55e3ccb672",
+      "name": "Cacahuètes non salées",
+      "type": "unsalted-roasted-peanuts",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5120f81b4b295e66f024c",
+      "name": "Huile de tournesol",
+      "type": "huile-de-tournesol-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "64062eb8b9d07cd5d38d7cd9",
+      "name": "Sucre",
+      "type": "sucre-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPortez une casserole d'eau salée à ébullition.\nCiselez séparément le blanc et le vert de l'oignon nouveau.\nRâpez l'ail et le gingembre (ça pique ! Dosez-le selon votre goût). \nRetirez la base dure du chou, puis coupez-le en fines lanières.\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers."
+    },
+    {
+      "index": 2,
+      "text": "Dans un wok ou une sauteuse, faites chauffer un filet d'huile de tournesol à feu vif. \nLorsque l'huile est chaude, ajoutez la chair à saucisse en l'émiettant avec une spatule. Ajoutez l'ail, le gingembre, le blanc de l'oignon, du poivre et faites cuire 2-3 min, ou jusqu'à ce que la viande commence à dorer. \nIncorporez le chou, couvrez, puis continuez la cuisson 2-3 min, ou jusqu'à ce que la chair à saucisse soit cuite et le chou tendre."
+    },
+    {
+      "index": 3,
+      "text": "Faites cuire les nouilles 2-3 min dans la casserole d'eau bouillante. Égouttez-les, puis ajoutez-les au wok ou la sauteuse. \nIncorporez également la sauce bulgogi, une pincée de zeste de citron et, par personne : ¼ sachet de sauce soja, ½ cc de sucre et le jus de ¼ citron. \nMélangez jusqu'à ce que la sauce enrobe bien tous les éléments."
+    },
+    {
+      "index": 4,
+      "text": "Concassez les cacahuètes.\nServez les nouilles dans des assiettes creuses. \nGarnissez-les avec les cacahuètes concassées ainsi que le vert de l'oignon nouveau."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-24T02:29:15+00:00",
+  "hellofreshUpdatedAt": "2026-12-09T12:52:52+00:00",
+  "archivedAt": "2027-01-02T13:16:22.958Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fc02b31f6366f47a884?country=FR&locale=fr-FR"
+}

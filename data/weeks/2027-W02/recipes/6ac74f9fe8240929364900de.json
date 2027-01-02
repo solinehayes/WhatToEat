@@ -1,0 +1,173 @@
+{
+  "id": "6ac74f9fe8240929364900de",
+  "uuid": "f19d112c-02ea-41d3-8aeb-f92b0973c442",
+  "uniqueRecipeCode": "QFR39103-12",
+  "name": "Lieu en croûte persillée & boulgour aux légumes",
+  "headline": "avec du citron & une sauce ravigote",
+  "description": "Votre Box contient des produits de la mer issus de la pêche durable ou de l’aquaculture. Tous sont certifiés par un organisme indépendant selon les référentiels ASC, MSC ou GLOBAL G.A.P.",
+  "url": "https://www.hellofresh.fr/recipes/lieu-en-croute-persillee-and-boulgour-aux-legumes-6ac74f9fe8240929364900de",
+  "slug": "lieu-en-croute-persillee-and-boulgour-aux-legumes",
+  "imagePath": "/image/HF_Y25_R228_W25_FR_QFR39103-3_Main_high-ea5a0143.jpg",
+  "cuisines": [
+    "Mediterranean"
+  ],
+  "tags": [
+    "pescatarian",
+    "quick-prep",
+    "coconut",
+    "season-spring",
+    "season-summer",
+    "classic-plates",
+    "mediterranean",
+    "pork-free",
+    "source-of-fibre",
+    "nutri-score-b"
+  ],
+  "allergens": [
+    "gluten",
+    "wheat",
+    "fish",
+    "mustard",
+    "egg",
+    "traces-of-celery",
+    "maycontaintracesofallergens",
+    "traces-of-rye",
+    "traces-of-barley",
+    "traces-of-gluten",
+    "traces-of-oats",
+    "traces-of-kamut",
+    "traces-of-khorasan"
+  ],
+  "utensils": [
+    "Râpe",
+    "Bol",
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Casserole avec couvercle"
+  ],
+  "prepTimeMin": 45,
+  "totalTimeMin": 15,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405c011af4af6d531d50dcd",
+      "name": "Citron",
+      "type": "lemon",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bbb683721c9a32b074f",
+      "name": "Chapelure panko",
+      "type": "panko-breadcrumbs",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "id": "6765305f9905c923d7fd4a7d",
+      "name": "Filet de lieu noir",
+      "type": "salted-saithe-skinless",
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "6691c4d4857799fb13525473",
+      "name": "Mélange de légumes découpés",
+      "type": "winter-veggie-mix",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "68c89c8804558429ef02854a",
+      "name": "Boulgour",
+      "type": "bulgur",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "694559ea3e57376810f94a74",
+      "name": "Épices à l'italienne",
+      "type": "spice-mix-buon-appetito",
+      "amount": 0.66,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "64073bb19c6d10cd16eab626",
+      "name": "Sauce ravigote",
+      "type": "ravigote-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e5122181b4b295e66f0258",
+      "name": "Beurre",
+      "type": "beurre-cc",
+      "amount": 2,
+      "unit": "cc"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 1,
+      "unit": "cs"
+    },
+    {
+      "id": "63e5122da0a0603e5708dcc3",
+      "name": "Vinaigre balsamique blanc / riz",
+      "type": "vinaigre-balsamique-blanc-ou-de-riz-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122081b4b295e66f0256",
+      "name": "Bouillon cube légumes",
+      "type": "cube-de-bouillon-de-legumes-pc",
+      "amount": 0.5,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 210°C (190°C chaleur tournante).\nLavez bien le citron et prélevez-en le zeste avec une râpe fine, puis coupez-le en quartiers. Râpez l'ail.\nEffeuillez et ciselez le persil."
+    },
+    {
+      "index": 2,
+      "text": "Dans un bol, mélangez, par personne : 10 g de chapelure, la moitié du persil et 1 cc de beurre avec le bout des doigts jusqu'à former une pâte à crumble. Ajoutez une pincée de zeste de citron, salez légèrement et poivrez.\nÉpongez les filets de lieu avec de l'essuie-tout, salez et poivrez-les.\nDisposez-les sur une plaque recouverte de papier sulfurisé et ajoutez la chapelure par-dessus. Pressez fermement pour que la chapelure accroche.\nEnfournez-les 10-20 min, ou jusqu'à ce que la croûte soit dorée et le poisson cuit à cœur (sa chair doit être d'un blanc opaque)."
+    },
+    {
+      "index": 3,
+      "text": "Pendant ce temps, faites chauffer un filet d’huile d’olive à feu moyen-vif dans une casserole et faites-y revenir le mélange de légumes 2-3 min. Déglacez la casserole avec ½ cc de vinaigre balsamique blanc (ou de riz) par personne.\nAjoutez-y le boulgour, l'ail et ⅓ sachet d'épices à l'italienne par personne (ça pique ! Dosez-les selon votre goût). Mélangez, poivrez et couvrez d'eau à hauteur en émiettant le cube de bouillon. Laissez mijoter à couvert 10-12 min à feu doux, ou jusqu'à ce que le boulgour soit tendre.\n\nL'ASTUCE DU CHEF : Versez un filet d'eau si le boulgour n'est pas assez cuit."
+    },
+    {
+      "index": 4,
+      "text": "Lorsque le boulgour est cuit, égrainez-le à la fourchette avec ½ cc de beurre par personne, pressez quelques gouttes de jus de citron par-dessus, ajoutez le reste de persil, rectifiez l'assaisonnement en sel et en poivre, puis mélangez.\nServez le boulgour aux légumes dans les assiettes. Disposez le poisson en croûte par-dessus. Accompagnez le tout de sauce ravigote.\nArrosez le poisson et le boulgour de quelques gouttes de jus de citron s'il vous en reste."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:09:47+00:00",
+  "hellofreshUpdatedAt": "2026-12-31T11:41:54+00:00",
+  "archivedAt": "2027-01-02T13:16:14.328Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74f9fe8240929364900de?country=FR&locale=fr-FR"
+}

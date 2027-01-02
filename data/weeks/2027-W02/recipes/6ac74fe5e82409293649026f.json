@@ -1,0 +1,180 @@
+{
+  "id": "6ac74fe5e82409293649026f",
+  "uuid": "8962ef8a-fc68-4197-9296-15bff7e692ef",
+  "uniqueRecipeCode": "RFR61139-7",
+  "name": "Jacket Potato au bœuf comme à Poudlard",
+  "headline": "avec une sauce crème-moutarde & champignons",
+  "description": "Des dîners version extraordinaire avec cette recette élaborée par nos chefs, inspirée de la Série Originale HBO Harry Potter à l’école des sorciers.",
+  "url": "https://www.hellofresh.fr/recipes/jacket-potato-au-boeuf-comme-a-poudlard-6ac74fe5e82409293649026f",
+  "slug": "jacket-potato-au-boeuf-comme-a-poudlard",
+  "imagePath": "/image/HF_Y27_R207_W07_FR_RFR61139-2_main_high-aa3ae71a.jpg",
+  "cuisines": [
+    "British"
+  ],
+  "tags": [
+    "family-friendly",
+    "classic",
+    "season-autumn",
+    "season-winter",
+    "classic-plates",
+    "classic-euro-dishes",
+    "pork-free",
+    "nutri-score-c"
+  ],
+  "allergens": [
+    "milk",
+    "barley",
+    "soya",
+    "gluten",
+    "mustard",
+    "traces-of-mustard",
+    "traces-of-soya",
+    "maycontaintracesofallergens"
+  ],
+  "utensils": [
+    "Plaque de cuisson recouverte de papier sulfurisé",
+    "Poêle",
+    "Saladier"
+  ],
+  "prepTimeMin": 40,
+  "totalTimeMin": 35,
+  "difficulty": 1,
+  "servings": 2,
+  "ingredients": [
+    {
+      "id": "6405bf22b0da194777986166",
+      "name": "Pommes de terre",
+      "type": "potato",
+      "amount": 2,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "676532827de812ab26271664",
+      "name": "Champignons de Paris",
+      "type": "button-mushrooms",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "id": "686bd9ac700c002ea1507ade",
+      "name": "Gousse d'ail",
+      "type": "garlic-clove",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bff8b0da194777986443",
+      "name": "Oignon",
+      "type": "onion",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6405bf95b0da1947779862f8",
+      "name": "Persil",
+      "type": "flat-leaf-parsley",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644b3e9905c923d7fd39b7",
+      "name": "Viande hachée au bœuf",
+      "type": "beef-mince",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "6405bf48b9d07cd5d38d7a14",
+      "name": "Thym séché",
+      "type": "dried-thyme",
+      "amount": 0.5,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "67644fb37de812ab26270590",
+      "name": "Crème liquide",
+      "type": "light-cooking-cream",
+      "amount": 1,
+      "unit": "paquet(s)"
+    },
+    {
+      "id": "64073ba5df6297bb5beef0f3",
+      "name": "Fromage râpé à l'italienne",
+      "type": "grated-italian-cheese",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "6405bf36b0da1947779861b1",
+      "name": "Salade en sachet",
+      "type": "salad",
+      "amount": 1,
+      "unit": "pièce(s)"
+    },
+    {
+      "id": "6911bdf17071e7616aa80819",
+      "name": "Sauce Worcestershire",
+      "type": "worcester-sauce",
+      "amount": 1,
+      "unit": "sachet(s)"
+    },
+    {
+      "id": "63e51230bc1d64f7b96e270e",
+      "name": "Huile d'olive",
+      "type": "huile-dolive-cs",
+      "amount": 2,
+      "unit": "cs"
+    },
+    {
+      "id": "63e51230a0a0603e5708dcc5",
+      "name": "Moutarde",
+      "type": "moutarde-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5121c81b4b295e66f0253",
+      "name": "Vinaigre balsamique noir",
+      "type": "vinaigre-balsamique-noir-cc",
+      "amount": 1,
+      "unit": "cc"
+    },
+    {
+      "id": "63e5122b81b4b295e66f025e",
+      "name": "Poivre et sel",
+      "type": "poivre-et-sel-au-gout",
+      "amount": null,
+      "unit": "selon le goût"
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "text": "Veillez à bien respecter les quantités indiquées à gauche pour préparer votre recette !\nPréchauffez le four à 240°C (220°C chaleur tournante).\nCoupez les pommes de terre en deux dans le sens de la longueur et placez-les sur une plaque recouverte de papier sulfurisé. \nArrosez-les d'un filet d'huile d'olive pour bien les enrober, salez et poivrez. Disposez-les côté coupé vers le bas."
+    },
+    {
+      "index": 2,
+      "text": "Enfournez-les 30-40 min dans la partie haute du four, ou jusqu'à ce que les pommes de terre soient tendres et qu'un couteau s'y enfonce facilement.\nPendant ce temps, coupez les champignons en tranches.\nCiselez finement l'ail et l'oignon.\nEffeuillez et ciselez finement le persil."
+    },
+    {
+      "index": 3,
+      "text": "Faites chauffer une poêle avec un mince filet d'huile d'olive à feu moyen-vif. Faites-y revenir la viande hachée  2-3 min. \nAjoutez l'oignon, les champignons, l'ail et ¼ sachet de thym séché par personne. Faites-les cuire 8-10 min, ou jusqu'à ce que les légumes soient fondants."
+    },
+    {
+      "index": 4,
+      "text": "Baissez le feu à moyen-doux, puis incorporez la crème, le fromage, la sauce worcestershire et la moutarde. Mélangez bien.\nLaissez réduire la sauce 3-4 min, ou jusqu’à l’obtention d’une consistance crémeuse. Salez et poivrez.\n\nL'ASTUCE DU CHEF : Ajoutez un filet d'eau si la sauce est trop épaisse."
+    },
+    {
+      "index": 5,
+      "text": "Dans un saladier, mélangez un filet d’huile d’olive et de vinaigre balsamique. Salez et poivrez.\nJuste avant de servir, ajoutez la salade. Mélangez."
+    },
+    {
+      "index": 6,
+      "text": "Servez les pommes de terre dans les assiettes.\nVersez la sauce aux champignons par-dessus et saupoudrez avec le persil.\nServez la salade à côté."
+    }
+  ],
+  "hellofreshCreatedAt": "2026-10-08T08:10:44+00:00",
+  "hellofreshUpdatedAt": "2026-12-24T04:20:06+00:00",
+  "archivedAt": "2027-01-02T13:16:36.527Z",
+  "source": "https://www.hellofresh.fr/gw/api/recipes/6ac74fe5e82409293649026f?country=FR&locale=fr-FR"
+}
